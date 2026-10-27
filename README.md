@@ -1,5 +1,9 @@
 # Aperio for iOS
 
+## Current design preview — not for distribution
+
+The October 27 reader redesign is held for visual approval. See [the preview brief](docs/READER-PREVIEW.md). Do not package or upload it yet; use only local simulator/emulator previews.
+
 A fresh SwiftUI implementation of the Aperio reading experience. This branch contains only the new native app, its tests and build tooling, and the current website's saved content and artwork. The earlier Expo app is a reference, not a dependency.
 
 ## Run

@@ -5,11 +5,7 @@ struct ReaderView: View {
     @EnvironmentObject var personal: PersonalStore
     @EnvironmentObject var navigation: NavigationState
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
-    private enum PickerDestination: String, Identifiable {
-        case books, chapters
-        var id: String { rawValue }
-    }
-    @State private var picker: PickerDestination?
+    @State private var picker = false
     @State private var editPassage: Passage?
     @State private var focus = false
     @State private var studyFraction: CGFloat?
@@ -18,14 +14,20 @@ struct ReaderView: View {
     private var journey: Journey? { library.home.journeys.first { $0.id == personal.data.activeJourney } }
     var body: some View {
         VStack(spacing:0) {
-            HStack(spacing:12) {
-                Button { picker = .books } label: {
-                    HStack(spacing:8) { Text(library.books[passage.book].name).lineLimit(1).minimumScaleFactor(0.7); Image(systemName:"chevron.down").font(.caption) }.frame(maxWidth:.infinity).frame(height:45)
-                }.accessibilityIdentifier("reader.bookPicker")
-                Button { picker = .chapters } label: {
-                    HStack(spacing:8) { Text(passage.chapter == 0 ? "Introduction" : "Chapter \(passage.chapter)").lineLimit(1).minimumScaleFactor(0.7); Image(systemName:"chevron.down").font(.caption) }.frame(maxWidth:.infinity).frame(height:45)
-                }.accessibilityIdentifier("reader.chapterPicker")
-            }.font(.subheadline.weight(.semibold)).buttonStyle(PickerButton()).padding(.horizontal,20).padding(.vertical,14)
+            Button { picker = true } label: {
+                HStack(spacing:12) {
+                    Text(library.name(passage,verse:true)).font(.subheadline.weight(.semibold))
+                        .lineLimit(1).minimumScaleFactor(0.75)
+                    Text("BSB").font(.caption2.weight(.medium)).tracking(1).foregroundStyle(Theme.muted)
+                    Image(systemName:"chevron.down").font(.caption.weight(.semibold)).foregroundStyle(Theme.olive)
+                }.padding(.horizontal,20).frame(minHeight:48)
+                    .foregroundStyle(Theme.ink).background(Theme.paper,in:Capsule())
+                    .overlay { Capsule().strokeBorder(Theme.line.opacity(0.7),lineWidth:0.75) }
+                    .shadow(color:Theme.graphite.opacity(0.05),radius:8,y:2)
+            }.buttonStyle(.plain).padding(.horizontal,20).padding(.vertical,10)
+                .accessibilityLabel("Choose passage, \(library.name(passage,verse:true))")
+                .accessibilityHint("Choose a book, chapter, and verse")
+                .accessibilityIdentifier("reader.passagePicker")
             GeometryReader { geometry in
             let halfFraction = min(1,(geometry.frame(in:.global).maxY + geometry.safeAreaInsets.bottom)/2/max(1,geometry.size.height))
             ZStack(alignment:.bottomTrailing) {
@@ -75,13 +77,14 @@ struct ReaderView: View {
                     Button { navigation.study = true } label: {
                         HStack(spacing:12) {
                             ZStack {
-                                Image(systemName:"book.pages.fill").font(.system(size:25,weight:.light)).foregroundStyle(Theme.sage)
+                                Image(systemName:"book.pages.fill").font(.system(size:25,weight:.light)).foregroundStyle(Theme.olive)
                                 Rectangle().fill(Theme.ribbon).frame(width:3,height:10).offset(x:6,y:15)
                             }.frame(width:32,height:38)
-                            Text("Study Center").font(.subheadline.weight(.semibold)).foregroundStyle(Theme.paper)
-                        }.padding(.horizontal,20).frame(height:58).background(Theme.graphite,in:Capsule())
-                            .overlay { Capsule().strokeBorder(Theme.sage.opacity(0.65),lineWidth:1.5).padding(3) }
-                            .shadow(color:.black.opacity(0.17),radius:12,y:5)
+                            Text("Study Center").font(.subheadline.weight(.semibold)).foregroundStyle(Theme.ink)
+                            Image(systemName:"chevron.up").font(.caption.weight(.semibold)).foregroundStyle(Theme.olive)
+                        }.padding(.horizontal,18).frame(height:54).background(Theme.paper,in:Capsule())
+                            .overlay { Capsule().strokeBorder(Theme.line,lineWidth:0.75) }
+                            .shadow(color:Theme.graphite.opacity(0.12),radius:12,y:4)
                     }.buttonStyle(.plain).frame(maxWidth:.infinity,alignment:.center).padding(.trailing,64).padding(.bottom,13)
                         .accessibilityLabel("Open Study Center").accessibilityIdentifier("reader.study")
                 }
@@ -96,8 +99,9 @@ struct ReaderView: View {
             }
         }.animation(reduceMotion ? nil : .easeInOut(duration:0.32),value:navigation.study)
             .onChange(of:navigation.study) { _,open in if !open { studyFraction = nil } }
-            .sheet(item:$picker) { destination in
-                PassagePicker(library:library,initialBook:destination == .chapters ? passage.book : nil).environmentObject(navigation)
+            .sheet(isPresented:$picker) {
+                PassagePicker(library:library,passage:passage).environmentObject(navigation)
+                    .presentationDetents([.large]).presentationDragIndicator(.visible).presentationCornerRadius(28)
             }
             .sheet(item:$editPassage) { p in AnnotationEditor(passage:p,library:library).environmentObject(navigation) }
     }
@@ -134,56 +138,141 @@ struct ReaderView: View {
 func highlight(_ color: String?) -> Color {
     switch color { case "olive":Theme.sage.opacity(0.65); case "gold":Color(hex:0xF2DB91).opacity(0.55); case "rose":Color(hex:0xEABFBE).opacity(0.55); case "blue":Color(hex:0xB8D6E3).opacity(0.55); default:.clear }
 }
-struct PickerButton: ButtonStyle {
-    func makeBody(configuration:Configuration)->some View { configuration.label.foregroundStyle(Theme.paper).background(Theme.graphite,in:RoundedRectangle(cornerRadius:10)).overlay { RoundedRectangle(cornerRadius:10).strokeBorder(Theme.olive,lineWidth:configuration.isPressed ? 2 : 0) } }
-}
+/// A staged selection: browsing never changes the reader until Read is tapped.
 struct PassagePicker: View {
+    private enum Section: String { case books, chapters, verses }
     let library: ContentLibrary
     @EnvironmentObject var navigation: NavigationState
     @EnvironmentObject var personal: PersonalStore
-    @Environment(\.dismiss) var dismiss
+    @Environment(\.dismiss) private var dismiss
     @State private var query = ""
-    @State private var chosen: Int?
-    init(library:ContentLibrary,initialBook:Int? = nil) {
+    @State private var section: Section = .books
+    @State private var book: Int
+    @State private var chapter: Int
+    @State private var verse: Int
+    init(library:ContentLibrary,passage:Passage) {
         self.library = library
-        _chosen = State(initialValue:initialBook)
+        _book = State(initialValue:passage.book)
+        _chapter = State(initialValue:passage.chapter)
+        _verse = State(initialValue:passage.verse)
     }
+    private var selection: Passage { Passage(book:book,chapter:chapter,verse:verse) }
     var body: some View {
-        NavigationStack {
+        VStack(spacing:0) {
+            HStack {
+                Text("Find a passage.").font(Theme.serif(27))
+                Spacer()
+                Button { dismiss() } label: { Image(systemName:"xmark").frame(width:44,height:44) }
+                    .accessibilityLabel("Close passage picker").accessibilityIdentifier("picker.close")
+            }.padding(.horizontal,22).padding(.top,24).padding(.bottom,12)
+            HStack(spacing:8) {
+                control("Book",value:library.books[book].name,target:.books).frame(maxWidth:.infinity)
+                control("Chapter",value:chapter == 0 ? "Intro" : "\(chapter)",target:.chapters).frame(maxWidth:.infinity)
+                control("Verse",value:chapter == 0 ? "—" : "\(verse)",target:.verses).frame(maxWidth:.infinity)
+                    .disabled(chapter == 0).opacity(chapter == 0 ? 0.45 : 1)
+            }.padding(.horizontal,22).padding(.bottom,18)
+            Divider().overlay(Theme.line)
             ScrollView {
                 VStack(alignment:.leading,spacing:20) {
-                    if let chosen {
-                        Text(library.books[chosen].name).font(Theme.serif(36))
-                        Button("Introduction to \(library.books[chosen].name)") { open(chosen,0) }.buttonStyle(AperioButton())
-                        LazyVGrid(columns:[GridItem(.adaptive(minimum:56))],spacing:12) {
-                            ForEach(1...library.books[chosen].chapters.count,id:\.self) { ch in
-                                let current = chosen == navigation.passage.book && ch == navigation.passage.chapter
-                                Button("\(ch)") { open(chosen,ch) }
-                                    .font(.headline).frame(maxWidth:.infinity).frame(height:50)
-                                    .foregroundStyle(current ? Theme.paper : Theme.olive)
-                                    .background(current ? Theme.graphite : Theme.sage.opacity(0.32),in:RoundedRectangle(cornerRadius:10))
-                                    .accessibilityLabel("Chapter \(ch)")
-                                    .accessibilityIdentifier("picker.chapter.\(ch)")
-                                    .accessibilityAddTraits(current ? .isSelected : [])
-                            }
-                        }
-                    } else {
-                        TextField("Find a book",text:$query).padding(14).background(.white,in:RoundedRectangle(cornerRadius:12)).autocorrectionDisabled().accessibilityIdentifier("picker.bookSearch")
-                        ForEach([0,39],id:\.self) { start in
-                            Eyebrow(text:start == 0 ? "Old Testament" : "New Testament")
-                            ForEach(start..<(start == 0 ? 39 : 66),id:\.self) { b in
-                                if query.isEmpty || library.books[b].name.localizedCaseInsensitiveContains(query) {
-                                    Button { chosen = b } label:{ HStack { Text(library.books[b].name).font(Theme.serif(22)); Spacer(); Text("\(library.books[b].chapters.count)").font(.caption).foregroundStyle(Theme.muted); Image(systemName:"chevron.right").font(.caption) }.padding(.vertical,12).contentShape(Rectangle()) }.buttonStyle(.plain)
-                                }
+                    switch section {
+                    case .books: books
+                    case .chapters: chapters
+                    case .verses: verses
+                    }
+                }.padding(22).frame(maxWidth:.infinity,alignment:.leading)
+            }.id(section).accessibilityIdentifier("picker.content").scrollDismissesKeyboard(.interactively)
+            VStack(spacing:0) {
+                Divider().overlay(Theme.line)
+                Button { open() } label: {
+                    HStack {
+                        Text("Read \(library.name(selection,verse:true))").lineLimit(1).minimumScaleFactor(0.7)
+                        Spacer(minLength:8)
+                        Image(systemName:"arrow.right")
+                    }.frame(maxWidth:.infinity)
+                }.buttonStyle(AperioButton()).padding(18).accessibilityIdentifier("picker.read")
+            }.background(Theme.paper)
+        }.background(Theme.paper).foregroundStyle(Theme.ink).tint(Theme.olive)
+    }
+    private func control(_ title:String,value:String,target:Section) -> some View {
+        Button { section = target } label: {
+            VStack(alignment:.leading,spacing:6) {
+                Text(title.uppercased()).font(.system(size:10,weight:.semibold)).tracking(1.2).foregroundStyle(Theme.muted)
+                HStack(spacing:4) {
+                    Text(value).font(.subheadline.weight(.semibold)).lineLimit(1).minimumScaleFactor(0.65)
+                    Spacer(minLength:0)
+                    Image(systemName:"chevron.down").font(.system(size:9,weight:.semibold))
+                }.foregroundStyle(Theme.olive)
+            }.padding(12).frame(maxWidth:.infinity,minHeight:70,alignment:.leading)
+                .background(section == target ? Theme.sage.opacity(0.32) : Theme.paper,in:RoundedRectangle(cornerRadius:13))
+                .overlay { RoundedRectangle(cornerRadius:13).strokeBorder(section == target ? Theme.olive.opacity(0.45) : Theme.line,lineWidth:0.75) }
+        }.buttonStyle(.plain).accessibilityLabel("\(title), \(value)")
+            .accessibilityIdentifier("picker.\(target.rawValue)").accessibilityAddTraits(section == target ? .isSelected : [])
+    }
+    private var books: some View {
+        VStack(alignment:.leading,spacing:20) {
+            HStack { Image(systemName:"magnifyingglass").foregroundStyle(Theme.muted); TextField("Find a book",text:$query).autocorrectionDisabled().accessibilityIdentifier("picker.bookSearch") }
+                .padding(14).background(.white.opacity(0.65),in:RoundedRectangle(cornerRadius:12))
+                .overlay { RoundedRectangle(cornerRadius:12).strokeBorder(Theme.line,lineWidth:0.75) }
+            ForEach([0,39],id:\.self) { start in
+                let matches = (start..<(start == 0 ? 39 : 66)).filter { query.isEmpty || library.books[$0].name.localizedCaseInsensitiveContains(query) }
+                if !matches.isEmpty {
+                    Eyebrow(text:start == 0 ? "Old Testament" : "New Testament")
+                    LazyVGrid(columns:[GridItem(.adaptive(minimum:130),spacing:10)],spacing:10) {
+                        ForEach(matches,id:\.self) { index in
+                            tile(library.books[index].name,selected:book == index,id:"picker.book.\(index)") {
+                                if book != index { book = index; chapter = 0; verse = 1 }
+                                query = ""; section = .chapters
                             }
                         }
                     }
-                }.padding(24)
-            }.background(Theme.paper).navigationTitle(chosen == nil ? "Choose a book" : "Choose a chapter").navigationBarTitleDisplayMode(.inline).toolbar {
-                if chosen != nil { ToolbarItem(placement:.cancellationAction) { Button("Books") { chosen = nil } } }
-                ToolbarItem(placement:.confirmationAction) { Button("Done") { dismiss() } }
+                }
             }
-        }.tint(Theme.olive)
+            if !query.isEmpty && !library.books.contains(where:{$0.name.localizedCaseInsensitiveContains(query)}) {
+                Text("No books match that name.").foregroundStyle(Theme.muted)
+            }
+        }
     }
-    func open(_ book:Int,_ chapter:Int) { personal.update { $0.activeJourney = nil }; navigation.read(Passage(book:book,chapter:chapter)); dismiss() }
+    private var chapters: some View {
+        VStack(alignment:.leading,spacing:18) {
+            Text(library.books[book].name).font(Theme.serif(25))
+            Button { chapter = 0; verse = 1 } label: {
+                HStack { Image(systemName:"text.book.closed"); Text("Introduction to \(library.books[book].name)"); Spacer(); if chapter == 0 { Image(systemName:"checkmark") } }.frame(minHeight:48)
+            }.buttonStyle(.plain).foregroundStyle(Theme.olive).accessibilityIdentifier("picker.introduction")
+            Eyebrow(text:"Choose a chapter")
+            LazyVGrid(columns:[GridItem(.adaptive(minimum:52),spacing:10)],spacing:10) {
+                ForEach(1...library.books[book].chapters.count,id:\.self) { value in
+                    tile("\(value)",selected:chapter == value,id:"picker.chapter.\(value)") {
+                        if chapter != value { chapter = value; verse = library.verses(selection).first?.v ?? 1 }
+                        section = .verses
+                    }.accessibilityLabel("Chapter \(value)")
+                }
+            }
+        }
+    }
+    private var verses: some View {
+        VStack(alignment:.leading,spacing:18) {
+            Text("\(library.books[book].name) \(chapter)").font(Theme.serif(25))
+            Eyebrow(text:"Choose a verse")
+            LazyVGrid(columns:[GridItem(.adaptive(minimum:52),spacing:10)],spacing:10) {
+                ForEach(library.verses(selection)) { value in
+                    tile("\(value.v)",selected:verse == value.v,id:"picker.verse.\(value.v)") { verse = value.v }
+                        .accessibilityLabel("Verse \(value.v)")
+                }
+            }
+        }
+    }
+    private func tile(_ title:String,selected:Bool,id:String,action:@escaping ()->Void) -> some View {
+        Button(action:action) {
+            Text(title).font(.subheadline.weight(selected ? .semibold : .regular)).lineLimit(1).minimumScaleFactor(0.65)
+                .frame(maxWidth:.infinity,minHeight:48).padding(.horizontal,6)
+                .foregroundStyle(selected ? Theme.olive : Theme.ink)
+                .background(selected ? Theme.sage.opacity(0.45) : .white.opacity(0.55),in:RoundedRectangle(cornerRadius:10))
+                .overlay { RoundedRectangle(cornerRadius:10).strokeBorder(selected ? Theme.olive.opacity(0.5) : Theme.line.opacity(0.7),lineWidth:0.75) }
+        }.buttonStyle(.plain).accessibilityIdentifier(id).accessibilityAddTraits(selected ? .isSelected : [])
+    }
+    private func open() {
+        personal.update { $0.activeJourney = nil }
+        navigation.read(selection)
+        dismiss()
+    }
 }
