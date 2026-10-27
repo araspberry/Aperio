@@ -10,7 +10,7 @@ The owner requested this design in **both iPhone and Android**, using two suppli
 - The picker opens as a sheet, with Book, Chapter and Verse controls pinned above the selection area, and a Read action below it.
 - Full book names, Testament sections and book search remain available. Chapters and verses use touch-sized number grids.
 - Selecting a new book stages its introduction; choosing a chapter opens the verse grid. Changing the chapter resets the verse safely. Only Read commits the destination and leaves an active thread. Closing or dismissing the sheet preserves the reader's place.
-- Study Center's closed pill uses the reading page's exact paper color, subtle border/shadow, olive book/chevron and red ribbon. Its open, opaque graphite study drawer retains its adjustable height and independent content scrolling.
+- Study Center's closed pill is centered on the full screen width, with text and an olive chevron only (the book icon and its ribbon were removed at the owner's request). It uses the reading page's exact paper color and a subtle border/shadow. Its open, opaque graphite study drawer retains its adjustable height and independent content scrolling.
 - The existing header, + menu, Scripture, commentary and personal data behavior remain in place. No new Bible translation or standalone Strong's feature is included in this visual experiment.
 
 ## Verification
@@ -24,3 +24,5 @@ Passed on October 27:
 The iOS targeted test and Android instrumented suite are the checks run for this change; this is not a new full release-acceptance run. A complete device/accessibility matrix and release validation remain for after visual approval.
 
 Preview captures/logs are retained in each repository's ignored `artifacts/reader-preview/` folder. Android's log is `artifacts/reader-preview-test.log`. The previous Android release-bundle report belongs to the earlier source checkpoint and must not be used to certify this changed UI.
+
+Follow-up: centered the Study Center pill on the full screen and removed its book/ribbon icon. iOS simulator build and Android Kotlin compilation passed; the refreshed iPhone preview was visually checked at Hebrews 11:8. The earlier full preview UI checks were not repeated for this layout-only adjustment. Release hold remains in effect.

@@ -76,16 +76,12 @@ struct ReaderView: View {
                 if passage.chapter > 0 && !focus && !navigation.study {
                     Button { navigation.study = true } label: {
                         HStack(spacing:12) {
-                            ZStack {
-                                Image(systemName:"book.pages.fill").font(.system(size:25,weight:.light)).foregroundStyle(Theme.olive)
-                                Rectangle().fill(Theme.ribbon).frame(width:3,height:10).offset(x:6,y:15)
-                            }.frame(width:32,height:38)
                             Text("Study Center").font(.subheadline.weight(.semibold)).foregroundStyle(Theme.ink)
                             Image(systemName:"chevron.up").font(.caption.weight(.semibold)).foregroundStyle(Theme.olive)
                         }.padding(.horizontal,18).frame(height:54).background(Theme.paper,in:Capsule())
                             .overlay { Capsule().strokeBorder(Theme.line,lineWidth:0.75) }
                             .shadow(color:Theme.graphite.opacity(0.12),radius:12,y:4)
-                    }.buttonStyle(.plain).frame(maxWidth:.infinity,alignment:.center).padding(.trailing,64).padding(.bottom,13)
+                    }.buttonStyle(.plain).frame(maxWidth:.infinity,alignment:.center).padding(.bottom,13)
                         .accessibilityLabel("Open Study Center").accessibilityIdentifier("reader.study")
                 }
                 if let journey, !navigation.study, passage.chapter > 0 {
