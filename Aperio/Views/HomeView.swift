@@ -29,7 +29,8 @@ struct HomeView: View {
     var onDailyVerse: () -> Void = {}
     @EnvironmentObject var personal: PersonalStore
     @EnvironmentObject var navigation: NavigationState
-    @State private var allThreads = false
+    @State private var plans: PlansRoute?
+    @State private var planDay: PlanDayRoute?
     @State private var quiz = false
     @State private var ritual = false
     @State private var revealed = Int.max
@@ -56,21 +57,26 @@ struct HomeView: View {
     private var verseText: String { thought.text }
     private var verseReference: String { thought.reference + " · BSB" }
     private var doneToday: Bool { (personal.data.rhythmDays ?? []).contains(RhythmWeek.key(Date())) }
-    /// Featured threads first, then the rest, for the horizontal row.
-    private var journeys: [Journey] {
-        let featured = ["wisdom","prayer","mercy"]
-        let first = featured.compactMap { id in library.home.journeys.first { $0.id == id } }
-        return first + library.home.journeys.filter { !featured.contains($0.id) }
+    /// Plans to suggest on Today: ones not yet started, short ones first.
+    private var suggested: [ReadingPlan] {
+        let featured = ["peace","newfaith","grief","john","psalmsproverbs","year"]
+        let first = featured.compactMap { library.plan($0) }
+        return (first + library.plans.filter { !featured.contains($0.id) }).filter { !personal.status($0).started || personal.status($0).finished }
     }
-    private var activeJourney: Journey? { library.home.journeys.first { $0.id == personal.data.activeJourney } }
+    /// The plan on Today: the one last chosen, if it still has days to read.
+    private var activePlan: ReadingPlan? {
+        library.plan(personal.data.activePlan).flatMap { personal.status($0).finished ? nil : $0 }
+            ?? personal.activePlans(library).first
+    }
     var body: some View {
         GeometryReader { outer in
             ScrollView {
                 VStack(alignment:.leading,spacing:0) {
                     verseOfTheDay(top:outer.safeAreaInsets.top)
-                    continueCard.padding(.horizontal,20).padding(.top,6)
+                    if let plan = activePlan { todaysPlan(plan).padding(.horizontal,20).padding(.top,6) }
+                    continueCard.padding(.horizontal,20).padding(.top,activePlan == nil ? 6 : 10)
                     weekRhythm.padding(.horizontal,20).padding(.top,10)
-                    threads.padding(.top,24)
+                    plansRow.padding(.top,24)
                     tiles.padding(.horizontal,20).padding(.top,22)
                 }.padding(.bottom,AperioTabBar.clearance+24)
             }.ignoresSafeArea(.container,edges:.top)
@@ -83,7 +89,7 @@ struct HomeView: View {
                         .ignoresSafeArea(.container,edges:.top).allowsHitTesting(false)
                 }
         }
-        .onAppear { HomeStatusBar.set(dark:!light.dark); arrive() }
+        .onAppear { HomeStatusBar.set(dark:!light.dark); arrive(); personal.migrateThreadsToPlans(library) }
         .onChange(of:light.dark) { _,dark in HomeStatusBar.set(dark:!dark) }
         .onDisappear { HomeStatusBar.set(dark:false) }
         .fullScreenCover(isPresented:$ritual) {
@@ -91,18 +97,13 @@ struct HomeView: View {
                             onReadInContext:{ ritual = false; readInContext() })
                 .environmentObject(personal).environmentObject(navigation)
         }
-        .sheet(isPresented:$quiz) { QuizView(daily:daily,library:library).environmentObject(navigation) }
-        .sheet(isPresented:$allThreads) {
-            NavigationStack {
-                ScrollView {
-                    LazyVStack(spacing:18) {
-                        ForEach(library.home.journeys) { journey in
-                            Button { allThreads = false; start(journey) } label: { ThreadCover(journey:journey,library:library,compact:false) }.buttonStyle(.plain)
-                        }
-                    }.padding(20)
-                }.background(Theme.paper).navigationTitle("All threads").navigationBarTitleDisplayMode(.inline)
-                    .toolbar { ToolbarItem(placement:.confirmationAction) { Button("Done") { allThreads = false } } }
-            }.tint(Theme.olive)
+        .fullScreenCover(isPresented:$quiz) { QuizView(daily:daily,library:library).environmentObject(navigation).environmentObject(personal) }
+        .sheet(item:$plans) { route in PlansSheet(library:library,route:route).environmentObject(personal).environmentObject(navigation) }
+        .fullScreenCover(item:$planDay) { route in
+            if let plan = library.plan(route.plan) {
+                PlanDayView(plan:plan,day:route.day,library:library,onOpenBible:{ passage in planDay = nil; navigation.read(passage) })
+                    .environmentObject(personal).environmentObject(navigation)
+            }
         }
     }
 
@@ -191,23 +192,51 @@ struct HomeView: View {
 
     // MARK: Continue, threads, tiles
 
-    @ViewBuilder private var continueCard: some View {
-        if let journey = activeJourney {
-            let done = min(personal.data.journeyProgress[journey.id] ?? 0,journey.steps.count)
-            let step = journey.steps[min(done,journey.steps.count-1)]
-            Button { start(journey) } label: {
-                continueLayout(eyebrow:"Continue · " + journey.title,
-                               title:"\(step.book) \(step.chapter) · Reading \(min(done+1,journey.steps.count)) of \(journey.steps.count)",
-                               progress:Double(done)/Double(max(1,journey.steps.count)))
-            }.buttonStyle(.plain).accessibilityIdentifier("home.continue")
-        } else {
-            let place = personal.data.passage
-            let chapters = library.valid(place) ? library.books[place.book].chapters.count : 1
-            Button { navigation.read(place) } label: {
-                continueLayout(eyebrow:"Continue reading",title:library.name(place),
-                               progress:Double(max(0,place.chapter))/Double(max(1,chapters)))
-            }.buttonStyle(.plain).accessibilityIdentifier("home.continue")
-        }
+    private var continueCard: some View {
+        let place = personal.data.passage
+        let chapters = library.valid(place) ? library.books[place.book].chapters.count : 1
+        return Button { navigation.read(place) } label: {
+            continueLayout(eyebrow:"Continue reading",title:library.name(place),
+                           progress:Double(max(0,place.chapter))/Double(max(1,chapters)))
+        }.buttonStyle(.plain).accessibilityIdentifier("home.continue")
+    }
+    /// Today's reading in the current plan, one tap from starting.
+    private func todaysPlan(_ plan: ReadingPlan) -> some View {
+        let status = personal.status(plan)
+        let next = status.next ?? 0
+        let doneToday = status.nextDoneToday
+        return VStack(alignment:.leading,spacing:12) {
+            Button { plans = PlansRoute(plan:plan.id) } label: {
+                HStack(spacing:14) {
+                    PlanCoverImage(plan:plan,library:library).frame(width:58,height:58).clipShape(RoundedRectangle(cornerRadius:12))
+                    VStack(alignment:.leading,spacing:4) {
+                        Text((doneToday ? "Up next · " : "Today’s reading · ") + "Day \(next+1) of \(plan.days.count)")
+                            .font(.caption2.weight(.bold)).textCase(.uppercase).tracking(1.2).foregroundStyle(Theme.olive).lineLimit(1)
+                        Text(plan.days[next].title).font(Theme.serif(20)).foregroundStyle(Theme.ink).lineLimit(2)
+                        Text(plan.title + " · " + plan.days[next].reference).font(.caption).foregroundStyle(Theme.muted).lineLimit(1)
+                    }
+                    Spacer(minLength:0)
+                }.contentShape(Rectangle())
+            }.buttonStyle(.plain).accessibilityIdentifier("home.plan.open")
+            PlanProgressBar(fraction:status.fraction)
+            HStack(spacing:10) {
+                if doneToday {
+                    Label("Today’s reading done",systemImage:"checkmark.circle.fill").font(.subheadline.weight(.semibold)).foregroundStyle(Theme.olive)
+                    Spacer()
+                    Button("Read ahead") { planDay = PlanDayRoute(day:next,preview:false,plan:plan.id) }.font(.subheadline.weight(.semibold))
+                        .foregroundStyle(Theme.olive).frame(minHeight:44).accessibilityIdentifier("home.plan.start")
+                } else {
+                    Button { planDay = PlanDayRoute(day:next,preview:false,plan:plan.id) } label: {
+                        HStack(spacing:8) { Image(systemName:"book.fill"); Text(status.behind >= 2 ? "Pick up where you left off" : "Start Day \(next+1)") }
+                            .font(.subheadline.weight(.semibold)).frame(maxWidth:.infinity,minHeight:46)
+                            .foregroundStyle(Theme.isNight ? Theme.paper : Color.white).background(Theme.olive,in:Capsule())
+                    }.buttonStyle(.plain).accessibilityIdentifier("home.plan.start")
+                }
+            }
+        }.padding(16)
+            .background(Theme.card,in:RoundedRectangle(cornerRadius:18))
+            .overlay { RoundedRectangle(cornerRadius:18).strokeBorder(Theme.line,lineWidth:1) }
+            .accessibilityElement(children:.contain).accessibilityIdentifier("home.plan")
     }
     private func continueLayout(eyebrow:String,title:String,progress:Double) -> some View {
         HStack(spacing:14) {
@@ -263,18 +292,19 @@ struct HomeView: View {
             data.rhythmDays = Array(days.suffix(120))
         }
     }
-    private var threads: some View {
+    private var plansRow: some View {
         VStack(alignment:.leading,spacing:10) {
             HStack(alignment:.firstTextBaseline) {
-                Text("Threads").font(.caption.weight(.bold)).textCase(.uppercase).tracking(1.5).foregroundStyle(Theme.muted)
+                Text("Reading plans").font(.caption.weight(.bold)).textCase(.uppercase).tracking(1.5).foregroundStyle(Theme.muted)
                 Spacer()
-                Button("All threads") { allThreads = true }.font(.subheadline.weight(.semibold)).foregroundStyle(Theme.olive).frame(minHeight:44)
-                    .accessibilityIdentifier("home.allThreads")
+                Button("Browse all") { plans = PlansRoute(plan:nil) }.font(.subheadline.weight(.semibold)).foregroundStyle(Theme.olive).frame(minHeight:44)
+                    .accessibilityIdentifier("home.plans.browse")
             }.padding(.horizontal,20)
             ScrollView(.horizontal,showsIndicators:false) {
                 LazyHStack(spacing:10) {
-                    ForEach(journeys) { journey in
-                        Button { start(journey) } label: { ThreadCover(journey:journey,library:library,compact:true) }.buttonStyle(.plain)
+                    ForEach(suggested) { plan in
+                        Button { plans = PlansRoute(plan:plan.id) } label: { PlanCard(plan:plan,library:library,compact:true) }.buttonStyle(.plain)
+                            .accessibilityIdentifier("home.planCard.\(plan.id)")
                     }
                 }.padding(.horizontal,20)
             }.frame(height:200)
@@ -282,8 +312,11 @@ struct HomeView: View {
     }
     private var tiles: some View {
         HStack(spacing:10) {
-            tile(title:"Today’s quiz",detail:"\(daily.questions.count) questions · \(daily.book) \(daily.chapter)",icon:"sparkles",id:"home.quiz") { quiz = true }
-            tile(title:"Prayer",detail:"Bring what’s on your heart",icon:"hands.sparkles",id:"home.prayer") { navigation.tab = 2 }
+            let score = personal.data.quizScores[daily.id]
+            tile(title:"Today’s quiz",detail:score.map { "Done · \($0) of \(daily.questions.count) right" } ?? "\(daily.questions.count) questions · \(daily.book) \(daily.chapter)",
+                 icon:score == nil ? "sparkles" : "checkmark.circle",id:"home.quiz") { quiz = true }
+            let open = personal.data.prayers.filter { !$0.answered }.count
+            tile(title:"Prayer",detail:open > 0 ? "\(open) on your list · Pray now" : "Bring what’s on your heart",icon:"hands.sparkles",id:"home.prayer") { navigation.tab = 2 }
         }
     }
     private func tile(title:String,detail:String,icon:String,id:String,action:@escaping ()->Void) -> some View {
@@ -297,17 +330,11 @@ struct HomeView: View {
                 .contentShape(RoundedRectangle(cornerRadius:16))
         }.buttonStyle(.plain).accessibilityIdentifier(id)
     }
-    private func start(_ journey: Journey) {
-        let index = min(personal.data.journeyProgress[journey.id] ?? 0,journey.steps.count-1)
-        let step = journey.steps[index]
-        personal.update { $0.activeJourney = journey.id }
-        if let p = library.passage(book:step.book,chapter:step.chapter,verse:step.verse) { navigation.read(p) }
-    }
 }
 
 /// The app shows light status-bar text over its graphite header. On Home's
 /// light washes the clock and battery switch to dark text.
-private enum HomeStatusBar {
+enum HomeStatusBar {
     @available(iOS, deprecated: 9.0)
     static func set(dark: Bool) {
         UIApplication.shared.setStatusBarStyle(dark ? .darkContent : .lightContent,animated:true)
@@ -410,36 +437,6 @@ private struct ProgressLine: View {
     }
 }
 
-/// A thread's motion cover: compact for the Home row, full width for All threads.
-struct ThreadCover: View {
-    let journey: Journey
-    let library: ContentLibrary
-    let compact: Bool
-    @EnvironmentObject var personal: PersonalStore
-    var body: some View {
-        let height: CGFloat = compact ? 200 : 300
-        let width: CGFloat? = compact ? 156 : nil
-        let done = personal.data.journeyProgress[journey.id] ?? 0
-        ZStack(alignment:.bottomLeading) {
-            MotionCover(url:library.root.appendingPathComponent(journey.video),poster:library.root.appendingPathComponent(journey.poster)).frame(width:width,height:height).frame(maxWidth:compact ? width : .infinity).clipped()
-            LinearGradient(colors:[.clear,Color(hex:0x303536).opacity(0.3),Color(hex:0x303536).opacity(0.98)],startPoint:.top,endPoint:.bottom)
-            VStack(alignment:.leading,spacing:compact ? 5 : 10) {
-                Eyebrow(text:journey.tag,light:true)
-                Text(journey.title).font(Theme.serif(compact ? 18 : 29)).tracking(-0.4).lineLimit(compact ? 3 : nil)
-                if !compact { Text(journey.description).font(.subheadline).lineSpacing(3) }
-                if compact {
-                    ProgressLine(progress:Double(done)/Double(max(1,journey.steps.count)),track:Color.white.opacity(0.25),fill:.white).padding(.top,4)
-                } else {
-                    HStack { Text(done > 0 ? "Keep following" : "Explore this thread").font(.caption.weight(.bold)); Spacer(); Image(systemName:"arrow.right") }
-                        .foregroundStyle(Color(hex:0xCDD6B8)).padding(.top,6)
-                }
-            }.padding(compact ? 13 : 23).foregroundStyle(.white)
-        }.frame(width:width,height:height).frame(maxWidth:compact ? width : .infinity).clipShape(RoundedRectangle(cornerRadius:compact ? 16 : 20))
-            .accessibilityElement(children:.combine).accessibilityAddTraits(.isButton)
-            .accessibilityValue(done > 0 ? "\(min(done,journey.steps.count)) of \(journey.steps.count) readings done" : "")
-    }
-}
-
 struct MotionCover: View {
     let url: URL; let poster: URL
     @Environment(\.accessibilityReduceMotion) var reduceMotion
@@ -468,104 +465,6 @@ struct MovieLayer: UIViewRepresentable {
     func makeUIView(context:Context)->PlayerView { let view = PlayerView(); view.playerLayer.videoGravity = .resizeAspectFill; view.playerLayer.player = player; view.isUserInteractionEnabled = false; return view }
     func updateUIView(_ view:PlayerView,context:Context) { view.playerLayer.player = player }
 }
-private enum QuizColors {
-    static let terracotta = Color(hex:0x91482F)
-    static let teal = Color(hex:0x285D5B)
-    static let gold = Color(hex:0x735717)
-    static let peach = Color(hex:0xFAE3D3)
-    static let mint = Color(hex:0xDFECE4)
-    static let cream = Color(hex:0xFBF1D9)
-    // The quiz keeps its warm light look in every reading appearance.
-    static let ink = Color(hex:0x252826)
-    static let muted = Color(hex:0x676B63)
-    static let page = Color(hex:0xFAF9F6)
-    static func accent(_ index:Int) -> Color { [terracotta,teal,gold][index % 3] }
-    static func wash(_ index:Int) -> Color { [peach,mint,cream][index % 3] }
-}
-
-struct QuizView: View {
-    let daily: DailyReading; let library: ContentLibrary
-    @Environment(\.dismiss) var dismiss
-    @EnvironmentObject var personal: PersonalStore
-    @EnvironmentObject var navigation: NavigationState
-    @State private var answers = [Int:Int]()
-    private var complete:Bool { answers.count == daily.questions.count }
-    var body: some View {
-        NavigationStack {
-            ScrollView { VStack(alignment:.leading,spacing:22) {
-                VStack(alignment:.leading,spacing:16) {
-                    Label("YOUR DAILY DISCOVERY",systemImage:"sparkles")
-                        .font(.caption2.weight(.bold)).tracking(1.5).foregroundStyle(QuizColors.terracotta)
-                    Text("Look a little closer.").font(Theme.serif(32)).tracking(-0.7)
-                    Text("Take your time. Every answer opens up something to learn.").font(.subheadline).lineSpacing(4).foregroundStyle(QuizColors.muted)
-                    HStack {
-                        Text("\(daily.book) \(daily.chapter)").font(.caption.weight(.semibold)).foregroundStyle(QuizColors.teal)
-                        Spacer()
-                        Text("\(answers.count) of \(daily.questions.count) explored").font(.caption.weight(.semibold)).foregroundStyle(QuizColors.terracotta)
-                            .accessibilityIdentifier("quiz.progress")
-                    }
-                    HStack(spacing:6) {
-                        ForEach(daily.questions.indices,id:\.self) { index in
-                            Capsule().fill(answers[index] == nil ? .white.opacity(0.85) : QuizColors.accent(index)).frame(height:5)
-                        }
-                    }.accessibilityHidden(true)
-                }.padding(22).frame(maxWidth:.infinity,alignment:.leading)
-                    .background(LinearGradient(colors:[QuizColors.peach,QuizColors.cream],startPoint:.topLeading,endPoint:.bottomTrailing),in:RoundedRectangle(cornerRadius:22))
-                ForEach(Array(daily.questions.enumerated()),id:\.offset) { index,question in
-                    VStack(alignment:.leading,spacing:16) {
-                        HStack(spacing:10) {
-                            Text(String(format:"%02d",index+1)).font(.system(.subheadline,design:.rounded).weight(.bold))
-                                .frame(width:38,height:38).foregroundStyle(.white).background(QuizColors.accent(index),in:RoundedRectangle(cornerRadius:12))
-                            Text("QUESTION \(index+1)").font(.caption2.weight(.bold)).tracking(1.5).foregroundStyle(QuizColors.accent(index))
-                            Spacer()
-                            if answers[index] != nil { Image(systemName:"checkmark.seal.fill").foregroundStyle(QuizColors.accent(index)).accessibilityLabel("Question explored") }
-                        }
-                        Text(question.prompt).font(Theme.serif(23)).fixedSize(horizontal:false,vertical:true)
-                        ForEach(question.options.indices,id:\.self) { option in
-                            let answered = answers[index] != nil
-                            let correct = answered && option == question.answer
-                            let selected = answers[index] == option
-                            Button { guard answers[index] == nil else { return }; answers[index] = option
-                                if answers.count == daily.questions.count { personal.update { $0.quizScores[daily.id] = answers.filter { daily.questions[$0.key].answer == $0.value }.count } }
-                            } label: {
-                                HStack(alignment:.top,spacing:12) {
-                                    Text(String(UnicodeScalar(65+option)!)).font(.caption.weight(.semibold))
-                                        .frame(width:25,height:25).foregroundStyle(QuizColors.accent(index)).background(QuizColors.wash(index),in:Circle()).accessibilityHidden(true)
-                                    Text(question.options[option]).font(.subheadline).lineSpacing(3).multilineTextAlignment(.leading).frame(maxWidth:.infinity,alignment:.leading)
-                                    if correct { Image(systemName:"checkmark.circle.fill").foregroundStyle(QuizColors.teal) }
-                                    else if selected { Image(systemName:"arrow.turn.down.right").foregroundStyle(QuizColors.terracotta) }
-                                }.padding(14).frame(maxWidth:.infinity,minHeight:52,alignment:.leading)
-                                    .foregroundStyle(QuizColors.ink)
-                                    .background(correct ? QuizColors.mint : selected ? QuizColors.peach : .white.opacity(0.8),in:RoundedRectangle(cornerRadius:14))
-                                    .overlay { RoundedRectangle(cornerRadius:14).strokeBorder(correct ? QuizColors.teal.opacity(0.65) : selected ? QuizColors.terracotta.opacity(0.55) : QuizColors.accent(index).opacity(0.16),lineWidth:correct || selected ? 1.5 : 1) }
-                            }.buttonStyle(.plain).accessibilityIdentifier("quiz.\(index).option.\(option)")
-                                .accessibilityValue(correct ? "Correct answer" : selected ? "Your answer" : "")
-                                .accessibilityAddTraits(selected ? .isSelected : [])
-                        }
-                        if let selected = answers[index] {
-                            VStack(alignment:.leading,spacing:8) {
-                                Label(selected == question.answer ? "That’s right." : "A detail to take with you.",systemImage:selected == question.answer ? "checkmark.circle" : "lightbulb")
-                                    .font(.subheadline.weight(.semibold)).foregroundStyle(QuizColors.teal)
-                                Text(question.explanation).font(.subheadline).lineSpacing(5).foregroundStyle(QuizColors.ink.opacity(0.85))
-                            }.padding(16).frame(maxWidth:.infinity,alignment:.leading).background(.white.opacity(0.65),in:RoundedRectangle(cornerRadius:14))
-                        }
-                    }.padding(20).frame(maxWidth:.infinity,alignment:.leading).background(QuizColors.wash(index).opacity(0.65),in:RoundedRectangle(cornerRadius:22))
-                        .overlay { RoundedRectangle(cornerRadius:22).strokeBorder(QuizColors.accent(index).opacity(0.14),lineWidth:1) }
-                }
-                if complete {
-                    VStack(alignment:.leading,spacing:10) {
-                        Label("A little wiser, one passage at a time.",systemImage:"sparkles").font(.headline).foregroundStyle(QuizColors.teal)
-                        Text("You explored all \(daily.questions.count) questions. Take these discoveries back into the passage.").font(.subheadline).lineSpacing(4).foregroundStyle(QuizColors.muted)
-                    }.padding(.vertical,8)
-                }
-                Button { navigation.read(daily.passage); dismiss() } label: {
-                    HStack { Text("Return to the passage"); Spacer(); Image(systemName:"arrow.right") }.frame(maxWidth:.infinity)
-                }.buttonStyle(AperioButton())
-            }.padding(20) }.background(QuizColors.page).navigationTitle("Today’s discovery").navigationBarTitleDisplayMode(.inline).toolbar { ToolbarItem(placement:.confirmationAction) { Button("Done") { dismiss() } } }
-        }.tint(QuizColors.teal).foregroundStyle(QuizColors.ink).environment(\.colorScheme,.light)
-    }
-}
-
 /// Begin today: a short guided time with the verse, one step at a time.
 /// Read, Reflect, Pray, then what was saved to the Journal.
 struct TodayRitualView: View {

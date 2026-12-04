@@ -749,6 +749,111 @@ final class AperioUITests: XCTestCase {
         if app.buttons["Automatic"].waitForExistence(timeout:5) { app.buttons["Automatic"].tap() }
     }
 
+    func testPlansQuizAndPrayer() {
+        continueAfterFailure = false
+        let folder = ProcessInfo.processInfo.environment["UX_SCREENS_DIR"]
+        let app = XCUIApplication()
+        func shot(_ name:String) {
+            sleep(1)
+            let image = app.screenshot()
+            let attachment = XCTAttachment(screenshot:image); attachment.name = name; attachment.lifetime = .keepAlways; add(attachment)
+            if let folder { try? image.pngRepresentation.write(to:URL(fileURLWithPath:folder).appendingPathComponent(name+".png")) }
+        }
+        func tap(_ id:String,_ timeout:Double = 8) {
+            let element = app.descendants(matching:.any)[id].firstMatch
+            XCTAssertTrue(element.waitForExistence(timeout:timeout),id); element.tap()
+        }
+        app.launchEnvironment["APERIO_UI_TEST"] = "1"
+        app.launchEnvironment["APERIO_UI_TEST_RESET"] = "1"
+        app.launch()
+        XCTAssertTrue(app.buttons["home.begin"].waitForExistence(timeout:20))
+        app.swipeUp(); shot("47-today-plans-row")
+        // Browse all plans.
+        tap("home.plans.browse")
+        XCTAssertTrue(app.descendants(matching:.any)["plans.card.peace"].firstMatch.waitForExistence(timeout:8))
+        shot("48-plans-library")
+        tap("plans.need.Grief"); shot("49-plans-filter-grief")
+        tap("plans.need.All")
+        tap("plans.card.peace")
+        XCTAssertTrue(app.descendants(matching:.any)["plan.primary"].firstMatch.waitForExistence(timeout:8))
+        shot("50-plan-detail")
+        app.swipeUp(); shot("51-plan-path")
+        app.swipeDown(); app.swipeDown()
+        tap("plan.primary")
+        XCTAssertTrue(app.descendants(matching:.any)["planDay.title"].firstMatch.waitForExistence(timeout:8))
+        shot("52-plan-day-intro")
+        tap("planDay.next"); shot("53-plan-day-read")
+        tap("planDay.next")
+        let reflection = app.textViews["planDay.reflection"]
+        XCTAssertTrue(reflection.waitForExistence(timeout:5)); reflection.tap()
+        reflection.typeText("I want to name my worry about work to God today.")
+        app.descendants(matching:.any)["Reflect"].firstMatch.tap()
+        shot("54-plan-day-reflect")
+        tap("planDay.next")
+        XCTAssertTrue(app.staticTexts["planDay.doneTitle"].waitForExistence(timeout:5))
+        shot("55-plan-day-complete")
+        tap("planDay.done")
+        XCTAssertTrue(app.descendants(matching:.any)["plan.day.0"].firstMatch.waitForExistence(timeout:8))
+        app.swipeUp(); shot("56-plan-path-progress")
+        app.navigationBars.buttons.element(boundBy:0).tap()
+        tap("plans.done")
+        app.swipeDown(); app.swipeDown()
+        XCTAssertTrue(app.descendants(matching:.any)["home.plan"].firstMatch.waitForExistence(timeout:8))
+        shot("57-today-plan-card")
+        // Today's quiz.
+        app.swipeUp()
+        tap("home.quiz")
+        XCTAssertTrue(app.buttons["quiz.0.option.0"].waitForExistence(timeout:8))
+        shot("58-quiz-question")
+        app.buttons["quiz.0.option.1"].tap()
+        XCTAssertTrue(app.descendants(matching:.any)["quiz.feedback"].firstMatch.waitForExistence(timeout:5))
+        shot("59-quiz-feedback")
+        tap("quiz.next"); app.buttons["quiz.1.option.1"].tap(); tap("quiz.next")
+        app.buttons["quiz.2.option.2"].tap(); tap("quiz.next")
+        XCTAssertTrue(app.staticTexts["quiz.summary"].waitForExistence(timeout:5))
+        shot("60-quiz-summary")
+        tap("quiz.done")
+        // Prayer.
+        tap("tab.journal")
+        XCTAssertTrue(app.buttons["prayer.begin"].waitForExistence(timeout:8))
+        shot("61-prayer-home")
+        tap("prayer.new")
+        let title = app.textFields["prayer.title"]; XCTAssertTrue(title.waitForExistence(timeout:5)); title.tap(); title.typeText("Mom’s surgery on Friday")
+        app.buttons["Family"].tap()
+        let body = app.textViews["prayer.body"]; body.tap(); body.typeText("Give the doctors steady hands and give Mom peace.")
+        shot("62-prayer-editor")
+        app.buttons["Save"].tap()
+        XCTAssertTrue(app.buttons["prayer.prayed"].waitForExistence(timeout:5))
+        app.buttons["prayer.prayed"].tap()
+        shot("63-prayer-list")
+        tap("prayer.answered")
+        let testimony = app.textFields["prayer.testimony"]; XCTAssertTrue(testimony.waitForExistence(timeout:5)); testimony.tap()
+        testimony.typeText("The surgery went well and Mom is home.")
+        shot("64-prayer-answered-sheet")
+        tap("prayer.saveAnswered")
+        app.buttons["Answered · 1"].firstMatch.tap()
+        shot("65-prayer-answered-list")
+        tap("prayer.begin")
+        XCTAssertTrue(app.buttons["session.start"].waitForExistence(timeout:5))
+        shot("66-pray-now-setup")
+        tap("session.minutes.1"); tap("session.start")
+        XCTAssertTrue(app.staticTexts["session.part"].waitForExistence(timeout:5))
+        shot("67-pray-now-guided")
+        tap("session.amen")
+        XCTAssertTrue(app.staticTexts["session.done"].waitForExistence(timeout:5))
+        shot("68-pray-now-amen")
+        tap("session.close")
+        // Night.
+        app.buttons["header.appearance"].tap(); app.buttons["Night"].tap(); sleep(1)
+        tap("tab.today"); sleep(1)
+        tap("home.plan.open")
+        XCTAssertTrue(app.descendants(matching:.any)["plan.primary"].firstMatch.waitForExistence(timeout:8))
+        shot("69-plan-detail-night")
+        app.navigationBars.buttons.element(boundBy:0).tap()
+        tap("plans.done")
+        app.buttons["header.appearance"].tap(); app.buttons["Automatic"].tap()
+    }
+
     func testTodayBackdrop() {
         continueAfterFailure = false
         let folder = ProcessInfo.processInfo.environment["UX_SCREENS_DIR"]
@@ -957,15 +1062,14 @@ final class AperioUITests: XCTestCase {
         shot("17-search-topic")
         app.buttons["Done"].tap()
 
-        // A thread: the dock shows its title and Next.
+        // A reading plan opens its own page from Today.
         app.buttons["tab.today"].tap()
-        let firstThread = app.scrollViews.descendants(matching:.button).matching(NSPredicate(format:"label CONTAINS[c] 'Wisdom'")).firstMatch
-        if firstThread.waitForExistence(timeout:5) {
-            firstThread.tap()
-            XCTAssertTrue(app.buttons["reader.dock.next"].waitForExistence(timeout:10))
-            sleep(1)
-            shot("18-thread-dock")
-        } else { XCTFail("No thread cover found on Home") }
+        app.swipeUp()
+        let browse = app.buttons["home.plans.browse"]
+        XCTAssertTrue(browse.waitForExistence(timeout:8)); browse.tap()
+        XCTAssertTrue(app.descendants(matching:.any)["plans.card.peace"].firstMatch.waitForExistence(timeout:8))
+        sleep(1)
+        shot("18-reading-plans")
     }
 
 

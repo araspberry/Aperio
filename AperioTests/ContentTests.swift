@@ -31,6 +31,43 @@ final class ContentTests: XCTestCase {
         XCTAssertFalse(try library.references(psalm).isEmpty)
         for row in try library.occurrences("H7462") { XCTAssertTrue(row.count >= 3); XCTAssertTrue(library.valid(Passage(book:row[0],chapter:row[1],verse:row[2]))) }
     }
+    func testReadingPlansPointAtRealScripture() throws {
+        let library = try library()
+        XCTAssertEqual(Set(library.plans.map(\.id)).count,library.plans.count)
+        for plan in library.plans {
+            XCTAssertFalse(plan.days.isEmpty,plan.id)
+            XCTAssertTrue(FileManager.default.fileExists(atPath:library.root.appendingPathComponent(plan.cover).path),plan.cover)
+            for (index,day) in plan.days.enumerated() {
+                XCTAssertFalse(day.title.isEmpty || day.intro.isEmpty || day.prompt.isEmpty,"\(plan.id) \(index)")
+                for reading in day.readings {
+                    XCTAssertNotNil(library.passage(reading),"\(plan.id) \(reading.label)")
+                    let verses = library.verses(reading)
+                    XCTAssertFalse(verses.isEmpty,"\(plan.id) \(reading.label)")
+                    if let end = reading.end { XCTAssertTrue(verses.contains { $0.contains(end) },"\(plan.id) \(reading.label)") }
+                }
+            }
+        }
+        let year = try XCTUnwrap(library.plan("year"))
+        XCTAssertEqual(year.days.count,365)
+        XCTAssertEqual(year.days.reduce(0) { $0 + $1.readings.count },1189)
+        XCTAssertEqual(try XCTUnwrap(library.plan("gospels")).days.count,30)
+        XCTAssertEqual(year.days[0].reference,"Genesis 1–3")
+    }
+    func testPlanScheduleIsGentle() throws {
+        let library = try library()
+        let plan = try XCTUnwrap(library.plan("peace"))
+        let calendar = Calendar(identifier:.gregorian)
+        let start = calendar.date(from:DateComponents(year:2026,month:3,day:1))!
+        let later = calendar.date(byAdding:.day,value:4,to:start)!
+        var status = PlanStatus(plan:plan,progress:PlanProgress(started:start,done:[0]),now:later,calendar:calendar)
+        XCTAssertEqual(status.next,1)
+        XCTAssertEqual(status.scheduled,4)
+        XCTAssertEqual(status.behind,3)
+        // Shifting puts the next unread day on today.
+        status = PlanStatus(plan:plan,progress:PlanProgress(started:status.shiftedStart,done:[0]),now:later,calendar:calendar)
+        XCTAssertEqual(status.behind,0)
+        XCTAssertEqual(status.scheduled,1)
+    }
     func testSearchAndJourneyDestinations() throws {
         let library = try library()
         XCTAssertTrue(library.search("Psalm 23:1").contains { $0.passage == Passage(book:18,chapter:23,verse:1) })
