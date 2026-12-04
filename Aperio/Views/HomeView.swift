@@ -100,8 +100,7 @@ struct HomeView: View {
                 Spacer()
                 Button(action:onSearch) { Image(systemName:"magnifyingglass").font(.title3).frame(width:44,height:44) }
                     .accessibilityLabel("Search Scripture")
-                Button(action:onDailyVerse) { Image(systemName:"sun.max").font(.title3).frame(width:44,height:44) }
-                    .accessibilityLabel("Verse of the Day options").accessibilityIdentifier("header.subscribe")
+                AppearanceMenuButton()
             }.foregroundStyle(light.ink.opacity(0.85))
             Text(greeting).font(.caption.weight(.semibold)).textCase(.uppercase).tracking(1.4)
                 .foregroundStyle(light.muted).padding(.top,14)

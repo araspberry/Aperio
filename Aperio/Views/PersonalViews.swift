@@ -254,9 +254,9 @@ struct YouView: View {
         VStack(alignment:.leading,spacing:14) {
             Eyebrow(text:"You")
             VStack(spacing:0) {
-                row("Reading settings","textformat.size",id:"you.settings",action:onSettings)
+                row("Verse of the Day reminders","bell",id:"you.dailyVerse",action:onDailyVerse)
                 Divider().overlay(Theme.line).padding(.leading,52)
-                row("Verse of the Day","sun.max",id:"you.dailyVerse",action:onDailyVerse)
+                row("Reading settings","textformat.size",id:"you.settings",action:onSettings)
                 if showGiving {
                     Divider().overlay(Theme.line).padding(.leading,52)
                     row("Give","heart",id:"you.give") { navigation.tab = 5 }

@@ -6,7 +6,7 @@ enum ReadingAppearance: String, CaseIterable, Identifiable {
     case automatic, paper, sepia, night
     var id: String { rawValue }
     var title: String { switch self { case .automatic: "Automatic"; case .paper: "Paper"; case .sepia: "Sepia"; case .night: "Night" } }
-    var icon: String { switch self { case .automatic: "circle.lefthalf.filled"; case .paper: "sun.max"; case .sepia: "cup.and.saucer"; case .night: "moon" } }
+    var icon: String { switch self { case .automatic: "circle.lefthalf.filled"; case .paper: "sun.max"; case .sepia: "sun.horizon"; case .night: "moon" } }
     /// The palette actually shown, given the iPhone's current color scheme.
     func resolved(system: ColorScheme) -> ReadingAppearance {
         self == .automatic ? (system == .dark ? .night : .paper) : self

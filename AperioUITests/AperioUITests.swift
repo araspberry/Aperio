@@ -417,8 +417,8 @@ final class AperioUITests: XCTestCase {
         app.launchEnvironment["APERIO_UI_TEST"] = "1"
         app.launchEnvironment["APERIO_UI_TEST_RESET"] = "1"
         app.launch()
-        XCTAssertTrue(app.buttons["header.subscribe"].waitForExistence(timeout:20))
-        app.buttons["header.subscribe"].tap()
+        XCTAssertTrue(app.buttons["tab.you"].waitForExistence(timeout:20))
+        app.buttons["tab.you"].tap(); app.buttons["you.dailyVerse"].tap()
         XCTAssertTrue(app.segmentedControls["subscribe.delivery"].buttons["On my phone"].isSelected)
         let toggle = app.switches["notifications.enabled"]
         XCTAssertTrue(toggle.waitForExistence(timeout:5))
@@ -442,7 +442,7 @@ final class AperioUITests: XCTestCase {
         let expectedBook = app.buttons["reader.passagePicker"].label
         let expectedChapter = app.buttons["reader.passagePicker"].label
         let destination = XCTAttachment(screenshot:app.screenshot()); destination.name = "Notification opens Scripture"; destination.lifetime = .keepAlways; add(destination)
-        app.buttons["header.subscribe"].tap()
+        app.buttons["tab.you"].tap(); app.buttons["you.dailyVerse"].tap()
         XCTAssertEqual(app.switches["notifications.enabled"].value as? String,"1")
         for _ in 0..<4 { if preview.isHittable { break }; app.swipeUp() }
         preview.tap()
@@ -454,7 +454,7 @@ final class AperioUITests: XCTestCase {
         XCTAssertEqual(app.buttons["reader.passagePicker"].label,expectedBook)
         XCTAssertEqual(app.buttons["reader.passagePicker"].label,expectedChapter)
         let cold = XCTAttachment(screenshot:app.screenshot()); cold.name = "Notification opens Scripture after termination"; cold.lifetime = .keepAlways; add(cold)
-        app.buttons["header.subscribe"].tap()
+        app.buttons["tab.you"].tap(); app.buttons["you.dailyVerse"].tap()
         if app.switches["notifications.enabled"].value as? String == "1" { app.switches["notifications.enabled"].tap() }
         XCTAssertEqual(app.switches["notifications.enabled"].value as? String,"0")
         app.segmentedControls["subscribe.delivery"].buttons["By email"].tap()
@@ -470,8 +470,8 @@ final class AperioUITests: XCTestCase {
         app.launchEnvironment["APERIO_UI_TEST_RESET"] = "1"
         app.launchEnvironment["APERIO_TEST_STOREFRONT"] = "USA"
         app.launch()
-        XCTAssertTrue(app.buttons["header.subscribe"].waitForExistence(timeout:20))
-        app.buttons["header.subscribe"].tap()
+        XCTAssertTrue(app.buttons["tab.you"].waitForExistence(timeout:20))
+        app.buttons["tab.you"].tap(); app.buttons["you.dailyVerse"].tap()
         app.segmentedControls["subscribe.delivery"].buttons["By email"].tap()
         XCTAssertTrue(app.buttons["subscribe.verse_only"].waitForExistence(timeout:5))
         app.buttons["subscribe.verse_and_updates"].tap()
@@ -550,9 +550,9 @@ final class AperioUITests: XCTestCase {
         app.launchEnvironment["APERIO_UI_TEST_RESET"] = "1"
         app.launchEnvironment["APERIO_TEST_STOREFRONT"] = "USA"
         app.launch()
-        XCTAssertTrue(app.buttons["header.subscribe"].waitForExistence(timeout:20))
+        XCTAssertTrue(app.buttons["tab.you"].waitForExistence(timeout:20))
         let home = XCTAttachment(screenshot:app.screenshot()); home.name = "Refined header"; home.lifetime = .keepAlways; add(home)
-        app.buttons["header.subscribe"].tap()
+        app.buttons["tab.you"].tap(); app.buttons["you.dailyVerse"].tap()
         app.segmentedControls["subscribe.delivery"].buttons["By email"].tap()
         XCTAssertTrue(app.textFields["subscribe.email"].waitForExistence(timeout:5))
         XCTAssertFalse(app.buttons["subscribe.submit"].isEnabled)
@@ -717,6 +717,35 @@ final class AperioUITests: XCTestCase {
 
     /// Walks through the design-review changes and saves screenshots to the
     /// folder named by TEST_RUNNER_UX_SCREENS_DIR, when it is set.
+    func testAppearanceMenu() {
+        continueAfterFailure = false
+        let folder = ProcessInfo.processInfo.environment["UX_SCREENS_DIR"]
+        let app = XCUIApplication()
+        func shot(_ name:String) {
+            let image = app.screenshot()
+            let attachment = XCTAttachment(screenshot:image); attachment.name = name; attachment.lifetime = .keepAlways; add(attachment)
+            if let folder { try? image.pngRepresentation.write(to:URL(fileURLWithPath:folder).appendingPathComponent(name+".png")) }
+        }
+        app.launchEnvironment["APERIO_UI_TEST"] = "1"
+        app.launchEnvironment["APERIO_UI_TEST_RESET"] = "1"
+        app.launch()
+        let button = app.buttons["header.appearance"]
+        XCTAssertTrue(button.waitForExistence(timeout:20))
+        button.tap()
+        XCTAssertTrue(app.buttons["Night"].waitForExistence(timeout:5))
+        sleep(1); shot("27-appearance-menu")
+        app.buttons["Night"].tap(); sleep(1)
+        XCTAssertEqual(app.buttons["header.appearance"].value as? String,"Night")
+        shot("28-appearance-night")
+        app.buttons["header.appearance"].tap()
+        XCTAssertTrue(app.buttons["Automatic"].waitForExistence(timeout:5)); app.buttons["Automatic"].tap()
+        app.buttons["tab.you"].tap()
+        XCTAssertTrue(app.buttons["you.dailyVerse"].waitForExistence(timeout:5))
+        sleep(1); shot("29-you-daily-verse")
+        app.buttons["you.dailyVerse"].tap()
+        XCTAssertTrue(app.descendants(matching:.any)["On my phone"].firstMatch.waitForExistence(timeout:5))
+    }
+
     func testWordStudyInStudyCenter() {
         continueAfterFailure = false
         let folder = ProcessInfo.processInfo.environment["UX_SCREENS_DIR"]

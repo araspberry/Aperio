@@ -73,6 +73,26 @@ struct TextSizeControl: View {
     }
 }
 
+/// The top-bar appearance switch: a small menu with the four choices. Its icon
+/// shows the current choice; the same setting as the reader's Aa sheet.
+struct AppearanceMenuButton: View {
+    @EnvironmentObject var personal: PersonalStore
+    var body: some View {
+        let current = personal.data.readingAppearance
+        Menu {
+            Picker("Appearance",selection:Binding(get:{ personal.data.readingAppearance },
+                                                    set:{ value in personal.update { $0.appearance = value.rawValue } })) {
+                ForEach(ReadingAppearance.allCases) { option in
+                    Label(option.title,systemImage:option.icon).tag(option)
+                }
+            }
+        } label: {
+            Image(systemName:current.icon).font(.title3).frame(width:44,height:44)
+        }.accessibilityLabel("Appearance").accessibilityValue(current.title)
+            .accessibilityIdentifier("header.appearance")
+    }
+}
+
 struct AppearanceChooser: View {
     @EnvironmentObject var personal: PersonalStore
     var body: some View {
