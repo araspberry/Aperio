@@ -749,6 +749,31 @@ final class AperioUITests: XCTestCase {
         if app.buttons["Automatic"].waitForExistence(timeout:5) { app.buttons["Automatic"].tap() }
     }
 
+    func testTodayBackdrop() {
+        continueAfterFailure = false
+        let folder = ProcessInfo.processInfo.environment["UX_SCREENS_DIR"]
+        let app = XCUIApplication()
+        func shot(_ name:String) {
+            let image = app.screenshot()
+            let attachment = XCTAttachment(screenshot:image); attachment.name = name; attachment.lifetime = .keepAlways; add(attachment)
+            if let folder { try? image.pngRepresentation.write(to:URL(fileURLWithPath:folder).appendingPathComponent(name+".png")) }
+        }
+        func pick(_ mode:String) {
+            app.buttons["header.appearance"].tap()
+            XCTAssertTrue(app.buttons[mode].waitForExistence(timeout:5)); app.buttons[mode].tap(); sleep(2)
+        }
+        app.launchEnvironment["APERIO_UI_TEST"] = "1"
+        app.launchEnvironment["APERIO_UI_TEST_RESET"] = "1"
+        app.launch()
+        XCTAssertTrue(app.buttons["header.appearance"].waitForExistence(timeout:20))
+        pick("Paper")
+        XCTAssertTrue(app.buttons["home.begin"].isHittable)
+        shot("44-today-gradient-paper")
+        pick("Sepia"); shot("45-today-gradient-sepia")
+        pick("Night"); shot("46-today-gradient-night")
+        pick("Automatic")
+    }
+
     func testAppearanceMenu() {
         continueAfterFailure = false
         let folder = ProcessInfo.processInfo.environment["UX_SCREENS_DIR"]

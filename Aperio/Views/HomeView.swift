@@ -21,14 +21,6 @@ enum MorningLight {
     var muted: Color { dark ? Color(hex:0xB3B7AE) : Color(hex:0x5E625B) }
     var accent: Color { dark ? Color(hex:0xCDD6B8) : Color(hex:0x536143) }
     var question: Color { dark ? Color(hex:0xD6D8D0) : Color(hex:0x4C5047) }
-    var hills: (far: Color, near: Color) {
-        switch self {
-        case .morning: (Color(hex:0xC9B48C),Color(hex:0x8E9467))
-        case .midday: (Color(hex:0xB9C6A4),Color(hex:0x7F8F63))
-        case .evening: (Color(hex:0xB98F84),Color(hex:0x7D6E5C))
-        case .night: (Color(hex:0x2F393A),Color(hex:0x394442))
-        }
-    }
 }
 
 struct HomeView: View {
@@ -58,7 +50,8 @@ struct HomeView: View {
         return salutation + (personal.data.name.isEmpty ? "" : ", \(personal.data.name)") + " · " + weekday
     }
     /// Night appearance keeps the night wash at any hour, so Home is never a bright panel in the dark.
-    private var light: MorningLight { Theme.isNight ? .night : MorningLight(hour:hour) }
+    /// Text colours over the backdrop: dark ink normally, light ink in Night.
+    private var light: MorningLight { Theme.isNight ? .night : .midday }
     private var thought: DailyThought { DailyThought(library:library,passage:daily.passage) }
     private var verseText: String { thought.text }
     private var verseReference: String { thought.reference + " · BSB" }
@@ -83,7 +76,10 @@ struct HomeView: View {
             }.ignoresSafeArea(.container,edges:.top)
                 .overlay(alignment:.top) {
                     // Keeps the clock and battery readable when the page scrolls beneath them.
-                    light.colors[0].frame(height:outer.safeAreaInsets.top)
+                    // A soft fade, not a band, so there is no line under the status bar.
+                    LinearGradient(stops:[.init(color:TodayBackdrop.top,location:0),.init(color:TodayBackdrop.top,location:0.6),
+                                          .init(color:TodayBackdrop.top.opacity(0),location:1)],startPoint:.top,endPoint:.bottom)
+                        .frame(height:outer.safeAreaInsets.top+22)
                         .ignoresSafeArea(.container,edges:.top).allowsHitTesting(false)
                 }
         }
@@ -159,9 +155,9 @@ struct HomeView: View {
                 }.accessibilityLabel("Share today’s verse").accessibilityIdentifier("home.share")
             }.padding(.top,10)
         }
-        .padding(.horizontal,22).padding(.top,top+4).padding(.bottom,58)
+        .padding(.horizontal,22).padding(.top,top+4).padding(.bottom,30)
         .frame(maxWidth:.infinity,alignment:.leading)
-        .background { LivingSky(light:light,hour:hour) }
+        .background { TodayBackdrop() }
     }
     /// Dark text on the pale sage of Night's accent; paper-white on olive otherwise.
     private var beginText: Color { light.dark ? Color(hex:0x1D2120) : Color(hex:0xFAF9F6) }
@@ -376,74 +372,28 @@ enum RhythmWeek {
     }
 }
 
-/// An illustrated horizon behind the verse. The sun climbs from low left at
-/// dawn to high at noon and sets low right; night brings a moon and stars.
-/// Its glow drifts very slowly, and holds still under Reduce Motion.
-struct LivingSky: View {
-    let light: MorningLight
-    let hour: Int
-    @Environment(\.accessibilityReduceMotion) private var reduceMotion
-    private var arc: Double { min(1,max(0,(Double(hour) + 0.5 - 5) / 16)) }
+/// A calm wash behind the verse: soft sage with a breath of olive at the top,
+/// easing into paper white and a faint warm gray. Night is deep olive to
+/// graphite. The page below continues in the same paper colour, so there is
+/// no edge between them.
+struct TodayBackdrop: View {
+    /// The colour at the very top, also used behind the status bar.
+    static var top: Color { Theme.isNight ? Color(hex:0x2C3530) : Color(hex:0xDDE3D0) }
     var body: some View {
-        GeometryReader { geometry in
-            if reduceMotion {
-                scene(size:geometry.size,time:0)
+        ZStack {
+            if Theme.isNight {
+                LinearGradient(stops:[.init(color:Self.top,location:0),.init(color:Color(hex:0x262D2A),location:0.45),
+                                      .init(color:Theme.paper,location:1)],startPoint:.top,endPoint:.bottom)
+                RadialGradient(colors:[Color(hex:0x536143).opacity(0.22),.clear],center:UnitPoint(x:0.15,y:0.32),startRadius:0,endRadius:380)
             } else {
-                TimelineView(.animation(minimumInterval:1/12)) { context in
-                    scene(size:geometry.size,time:context.date.timeIntervalSinceReferenceDate)
-                }
+                LinearGradient(stops:[.init(color:Self.top,location:0),.init(color:Color(hex:0xE9ECE2),location:0.4),
+                                      .init(color:Color(hex:0xF3F2EE),location:0.75),.init(color:Theme.paper,location:1)],
+                               startPoint:.top,endPoint:.bottom)
+                RadialGradient(colors:[Color(hex:0x536143).opacity(0.08),.clear],center:UnitPoint(x:0.1,y:0.32),startRadius:0,endRadius:380)
+                RadialGradient(colors:[Color(hex:0xCDD6B8).opacity(0.45),.clear],center:UnitPoint(x:0.95,y:0.3),startRadius:0,endRadius:280)
             }
-        }.clipped().accessibilityHidden(true)
+        }.ignoresSafeArea(.container,edges:.top).accessibilityHidden(true)
     }
-    private func scene(size: CGSize, time: Double) -> some View {
-        let w = size.width, h = size.height
-        let sway = sin(time / 9)
-        return ZStack {
-            LinearGradient(colors:light.colors,startPoint:.top,endPoint:.bottom)
-            if light == .night {
-                ForEach(Array(LivingSky.stars.enumerated()),id:\.offset) { index,star in
-                    Circle().fill(Color.white.opacity(0.55 + 0.3 * sin(time / 2.5 + Double(index))))
-                        .frame(width:star.2,height:star.2).position(x:w * star.0,y:h * star.1)
-                }
-                let moon = CGPoint(x:w * 0.56,y:h * 0.15)
-                RadialGradient(colors:[Color(hex:0xF1EEDD).opacity(0.22),Color(hex:0xF1EEDD).opacity(0)],center:.center,startRadius:0,endRadius:90)
-                    .frame(width:180,height:180).position(moon).offset(x:sway * 4)
-                CrescentShape().fill(Color(hex:0xF1EEDD)).frame(width:30,height:30).position(moon)
-            } else {
-                // The sun travels across the band above the verse: low left at dawn,
-                // high at noon, low right at dusk.
-                let sun = CGPoint(x:w * (0.10 + 0.80 * arc),y:h * (0.27 - 0.17 * sin(.pi * arc)))
-                RadialGradient(colors:[sunColor.opacity(0.85),sunColor.opacity(0.25),sunColor.opacity(0)],center:.center,startRadius:0,endRadius:190)
-                    .frame(width:380,height:380).position(sun).offset(x:sway * 10,y:cos(time / 11) * 6)
-                Circle().fill(sunColor).frame(width:52,height:52).blur(radius:1.5).position(sun)
-            }
-            hill(width:w,height:h,base:h - 64,rise:30,phase:0.30).fill(light.hills.far.opacity(light.dark ? 1 : 0.45))
-            hill(width:w,height:h,base:h - 40,rise:22,phase:0.72).fill(light.hills.near.opacity(light.dark ? 1 : 0.40))
-            hill(width:w,height:h,base:h - 16,rise:10,phase:0.45).fill(Theme.paper)
-        }
-    }
-    private var sunColor: Color {
-        switch light { case .morning: Color(hex:0xFFC873); case .midday: Color(hex:0xFFEFB8); default: Color(hex:0xF29A6E) }
-    }
-    /// A soft rolling hill whose crest sits at `phase` across the width.
-    private func hill(width: CGFloat, height: CGFloat, base: CGFloat, rise: CGFloat, phase: CGFloat) -> Path {
-        Path { path in
-            path.move(to:CGPoint(x:0,y:base))
-            path.addCurve(to:CGPoint(x:width,y:base + rise * 0.3),
-                          control1:CGPoint(x:width * phase * 0.6,y:base - rise),
-                          control2:CGPoint(x:width * (phase + (1 - phase) * 0.5),y:base - rise * 0.8))
-            path.addLine(to:CGPoint(x:width,y:height)); path.addLine(to:CGPoint(x:0,y:height)); path.closeSubpath()
-        }
-    }
-    /// A crescent: the full moon with an offset disc taken out of it.
-    struct CrescentShape: Shape {
-        func path(in rect: CGRect) -> Path {
-            Path(ellipseIn:rect).subtracting(Path(ellipseIn:rect.offsetBy(dx:rect.width * 0.32,dy:-rect.height * 0.2)))
-        }
-    }
-    private static let stars: [(CGFloat,CGFloat,CGFloat)] = [
-        (0.08,0.07,2),(0.18,0.18,1.5),(0.30,0.05,2.5),(0.42,0.14,1.5),(0.55,0.06,2),(0.63,0.21,1.5),
-        (0.93,0.28,2),(0.70,0.04,1.5),(0.12,0.33,1.5),(0.48,0.30,1.5),(0.86,0.42,1.5),(0.25,0.44,2)]
 }
 
 private struct ProgressLine: View {
@@ -673,8 +623,8 @@ struct TodayRitualView: View {
         .background {
             ZStack(alignment:.top) {
                 Theme.paper
-                LinearGradient(colors:[light.colors[light.dark ? 2 : 1].opacity(Theme.isNight ? 0.6 : 0.55),Theme.paper],startPoint:.top,endPoint:.bottom)
-                    .frame(height:320)
+                LinearGradient(colors:[TodayBackdrop.top,Theme.paper],startPoint:.top,endPoint:.bottom)
+                    .frame(height:360)
             }.ignoresSafeArea()
         }
         .foregroundStyle(Theme.ink).tint(Theme.olive)
