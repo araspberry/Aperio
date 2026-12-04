@@ -7,31 +7,33 @@ struct ReaderWordSelection: Identifiable {
     var id: String { "\(passage.id):\(word.id)" }
 }
 
-/// SwiftUI keeps the verse as continuous, wrapping text. Only exact supplied
-/// phrase ranges become links; spaces, punctuation and unmatched text stay plain.
+/// The verse at the top of Study Center › Words. Only exact supplied phrase
+/// ranges become links; spaces, punctuation and unmatched text stay plain.
 struct WordLinkedScripture: View {
     let text: String
     let spans: [WordStudySpan]
     let size: CGFloat
-    var highlightColor: String? = nil
+    var selectedID: String? = nil
     let onSelect: (StudyWord) -> Void
 
     private var linkedText: AttributedString {
         var content = AttributedString(text)
+        content.foregroundColor = Theme.onDark.opacity(0.62)
         for span in spans {
             guard let range = Range(span.range,in:text),
                   let start = AttributedString.Index(range.lowerBound,within:content),
                   let end = AttributedString.Index(range.upperBound,within:content),
                   let url = URL(string:"aperio-word://lookup/\(span.id)") else { continue }
+            let chosen = span.word.id == selectedID
             content[start..<end].link = url
-            content[start..<end].foregroundColor = Theme.ink
+            content[start..<end].foregroundColor = chosen ? Theme.graphite : Theme.onDark
+            content[start..<end].backgroundColor = chosen ? Theme.sage : nil
         }
         return content
     }
     var body: some View {
-        Text(linkedText).font(Theme.serif(size)).lineSpacing(9)
-            .markerHighlight(highlightColor)
-            .tint(Theme.ink).frame(maxWidth:.infinity,alignment:.leading)
+        Text(linkedText).font(Theme.serif(size)).lineSpacing(11)
+            .tint(Theme.onDark).frame(maxWidth:.infinity,alignment:.leading)
             .environment(\.openURL,OpenURLAction { url in
                 guard url.scheme == "aperio-word", url.host == "lookup",
                       let id = Int(url.lastPathComponent),
@@ -42,77 +44,59 @@ struct WordLinkedScripture: View {
     }
 }
 
-/// Colors are local to word study so the reader's established palette is unchanged.
+/// Word study lives inside the Study Center, so it shares its dark surface.
 enum WordStudyStyle {
-    // Owner-selected preview: Aperio olive, near-white, and no enclosing card.
-    static var accent: Color { Theme.olive }
-    static var background: Color { Theme.paper }
-    static var ink: Color { Theme.ink }
-    static var muted: Color { Theme.muted }
-    static var accentText: Color { Theme.olive }
-    static var deepAccent: Color { Theme.olive }
-    static var badge: Color { Theme.olive.opacity(0.12) }
+    static var ink: Color { Theme.onDark }
+    static var muted: Color { Theme.onDark.opacity(0.65) }
+    static var accentText: Color { Theme.sage }
+    static var deepAccent: Color { Theme.sage }
+    static var badge: Color { Theme.sage.opacity(0.14) }
 }
 
-struct ReaderWordSheet: View {
-    let selection: ReaderWordSelection
+/// One word, explained: the phrase, the Hebrew or Greek behind it, its meaning
+/// here, and where else Scripture uses it.
+struct WordStudyDetailView: View {
+    let word: StudyWord
+    let passage: Passage
     let library: ContentLibrary
-    let onClose: () -> Void
     let onRead: (Passage) -> Void
     @State private var lexemes = [String:Lexeme]()
     @State private var details = [String:WordStudyDetail]()
-    private var word: StudyWord { selection.word }
 
     var body: some View {
-        VStack(spacing:0) {
-            HStack(alignment:.center) {
-                VStack(alignment:.leading,spacing:5) {
-                    Text("WORD STUDY").font(.caption.weight(.bold)).tracking(2.4)
-                        .foregroundStyle(WordStudyStyle.accentText)
-                    Text("\(library.name(selection.passage,verse:true)) · BSB")
-                        .font(.subheadline).foregroundStyle(WordStudyStyle.muted)
-                }
-                Spacer(minLength:12)
-                Button(action:onClose) {
-                    Image(systemName:"xmark").font(.system(size:15,weight:.semibold))
-                        .frame(width:44,height:44)
-                        .background(WordStudyStyle.ink.opacity(0.05),in:Circle())
-                }.buttonStyle(.plain).accessibilityLabel("Close word study").accessibilityIdentifier("wordStudy.close")
-            }.padding(.horizontal,24).padding(.top,4).padding(.bottom,16)
-            ScrollView {
-                VStack(alignment:.leading,spacing:20) {
-                    VStack(alignment:.leading,spacing:9) {
-                        Text(word.g).font(Theme.serif(28)).foregroundStyle(WordStudyStyle.ink)
-                            .accessibilityIdentifier("wordStudy.phrase")
-                        Text(word.o).font(.system(size:32,design:.serif)).foregroundStyle(WordStudyStyle.accentText)
-                            .fixedSize(horizontal:false,vertical:true).accessibilityIdentifier("wordStudy.original")
-                        Text([word.tr,word.lang].filter { !$0.isEmpty }.joined(separator:" · "))
-                            .font(.subheadline).foregroundStyle(WordStudyStyle.muted)
-                    }.padding(.top,20)
-                    ForEach(word.ids,id:\.self) { id in
-                        WordStudyEntryContent(id:id,entry:lexemes[id],detail:details[id],passage:selection.passage,
-                                           library:library,onRead:{ onClose(); onRead($0) })
-                    }
-                    if !word.grammar.isEmpty {
-                        DisclosureGroup {
-                            Text(word.grammar).font(.subheadline).lineSpacing(5)
-                                .foregroundStyle(WordStudyStyle.ink).padding(.top,12)
-                        } label: {
-                            Label("Grammar in this verse",systemImage:"textformat.abc")
-                                .font(.subheadline.weight(.semibold)).frame(minHeight:44)
-                        }.tint(WordStudyStyle.deepAccent).foregroundStyle(WordStudyStyle.deepAccent)
-                    }
-                    Text("Read the word in its context. English phrases and Hebrew or Greek words do not always match one for one.")
-                        .font(.caption).foregroundStyle(WordStudyStyle.muted).lineSpacing(4)
-                    Text("BSB word alignment · Strong’s dictionary\nSaved word study, available offline.")
-                        .font(.caption2).foregroundStyle(WordStudyStyle.muted).lineSpacing(3)
-                }.padding(.horizontal,24).padding(.bottom,24).frame(maxWidth:.infinity,alignment:.leading)
-            }.accessibilityIdentifier("wordStudy.content")
-        }.foregroundStyle(WordStudyStyle.ink)
-            .onAppear {
-                lexemes = (try? library.lexemes(word.lang)) ?? [:]
-                details = (try? library.wordStudyDetails()) ?? [:]
+        VStack(alignment:.leading,spacing:20) {
+            VStack(alignment:.leading,spacing:9) {
+                Text(word.g).font(Theme.serif(28)).foregroundStyle(WordStudyStyle.ink)
+                    .accessibilityIdentifier("wordStudy.phrase")
+                Text(word.o).font(.system(size:32,design:.serif)).foregroundStyle(WordStudyStyle.accentText)
+                    .fixedSize(horizontal:false,vertical:true).accessibilityIdentifier("wordStudy.original")
+                Text([word.tr,word.lang].filter { !$0.isEmpty }.joined(separator:" · "))
+                    .font(.subheadline).foregroundStyle(WordStudyStyle.muted)
             }
+            ForEach(word.ids,id:\.self) { id in
+                WordStudyEntryContent(id:id,entry:lexemes[id],detail:details[id],passage:passage,
+                                   library:library,onRead:onRead)
+            }
+            if !word.grammar.isEmpty {
+                DisclosureGroup {
+                    Text(word.grammar).font(.subheadline).lineSpacing(5)
+                        .foregroundStyle(WordStudyStyle.ink).padding(.top,12)
+                } label: {
+                    Label("Grammar in this verse",systemImage:"textformat.abc")
+                        .font(.subheadline.weight(.semibold)).frame(minHeight:44)
+                }.tint(WordStudyStyle.deepAccent).foregroundStyle(WordStudyStyle.deepAccent)
+            }
+            Text("Read the word in its context. English phrases and Hebrew or Greek words do not always match one for one.")
+                .font(.caption).foregroundStyle(WordStudyStyle.muted).lineSpacing(4)
+            Text("BSB word alignment · Strong’s dictionary\nSaved word study, available offline.")
+                .font(.caption2).foregroundStyle(WordStudyStyle.muted).lineSpacing(3)
+        }.foregroundStyle(WordStudyStyle.ink).frame(maxWidth:.infinity,alignment:.leading)
+            .accessibilityElement(children:.contain).accessibilityIdentifier("wordStudy.content")
+            .onAppear(perform:load).onChange(of:word.id) { _,_ in load() }
+    }
+    private func load() {
+        lexemes = (try? library.lexemes(word.lang)) ?? [:]
+        details = (try? library.wordStudyDetails()) ?? [:]
     }
 }
 
@@ -221,7 +205,7 @@ private struct WordStudyEntryContent: View {
             }
         }.foregroundStyle(WordStudyStyle.ink).tint(WordStudyStyle.deepAccent)
             .frame(maxWidth:.infinity,alignment:.leading)
-            .environment(\.colorScheme,.light)
+            .environment(\.colorScheme,.dark)
     }
     private var strongBadge: some View {
         Text("Strong’s \(id)").font(.subheadline.weight(.bold))

@@ -98,14 +98,6 @@ struct AppShell: View {
                 }
                 .animation(.easeInOut(duration:reduceMotion ? 0.15 : 0.25),value:showTabBar)
         }.background(Theme.graphite.ignoresSafeArea(edges:.top)).background(Theme.paper.ignoresSafeArea(edges:.bottom)).foregroundStyle(Theme.ink).tint(Theme.olive)
-            .accessibilityHidden(navigation.wordSelection != nil)
-            .overlay {
-                if let selection = navigation.wordSelection {
-                    ReaderWordOverlay(selection:selection,library:library,
-                        onClose:{ navigation.wordSelection = nil },onRead:{ navigation.read($0) })
-                        .id(selection.id)
-                }
-            }
             .environmentObject(navigation)
             .task { await giving.observe() }
             .task { await notifications.refresh() }

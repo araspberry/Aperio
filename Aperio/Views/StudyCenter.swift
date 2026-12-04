@@ -56,8 +56,6 @@ struct StudyCenter: View {
     @State private var words = [String:[StudyWord]]()
     @State private var references = [CrossReference]()
     @State private var selected: StudyWord?
-    @State private var lexemes = [String:Lexeme]()
-    @State private var occurrences = [[Int]]()
     @State private var error: String?
     private let tabs = [("Commentary","text.alignleft"),("Insight","lightbulb"),("Lexicon","character.book.closed"),("More","ellipsis")]
     /// Plain-language names shown to readers; the keys above stay stable.
@@ -115,11 +113,20 @@ struct StudyCenter: View {
                 .onChange(of:verseGroups.map(\.id)) { _,_ in scrollToSelectedVerse(proxy) }
                 .onChange(of:scripture.verses(passage,library:library).map(\.number)) { _,_ in scrollToSelectedVerse(proxy) }
                 .onAppear { scrollToSelectedVerse(proxy) }
+                .task(id:tab) {
+                    // A tab opened from another tab lays out first, then finds the verse.
+                    try? await Task.sleep(for:.milliseconds(300))
+                    scrollToSelectedVerse(proxy)
+                }
               }
             }
         }.frame(maxWidth:.infinity,maxHeight:.infinity,alignment:.top)
             .foregroundStyle(Theme.onDark)
-            .onAppear(perform:load).onChange(of:passage) { _,_ in load() }
+            .onAppear { load(); openPressedWord() }.onChange(of:passage) { _,_ in load(); openPressedWord() }
+            .onChange(of:navigation.wordSelection?.id) { _,_ in openPressedWord() }
+            .onChange(of:navigation.selectedVerse) { _,_ in
+                if let selected, !(words[String(wordVerse)] ?? []).contains(where: { $0.id == selected.id }) { self.selected = nil }
+            }
     }
     private var moreBack: some View {
         Button { tab = "More" } label: { Label("All study tools",systemImage:"arrow.left") }
@@ -292,41 +299,58 @@ struct StudyCenter: View {
             }.padding(.top,12)
         }.tint(Theme.sage).font(.subheadline).accessibilityIdentifier("verses.sources")
     }
+    /// A word pressed in the reader opens here, in Words, on its own verse.
+    private func openPressedWord() {
+        guard let pressed = navigation.wordSelection, pressed.passage.book == passage.book,
+              pressed.passage.chapter == passage.chapter else { return }
+        navigation.selectedVerse = pressed.passage.verse
+        tab = "Lexicon"; selected = pressed.word
+        navigation.wordSelection = nil
+    }
+    private var wordVerse: Int { navigation.selectedVerse ?? passage.verse }
     @ViewBuilder var lexiconBody: some View {
-        if scripture.translation == .nlt {
-            Text("Original-language phrases below use BSB wording; they are not a word-for-word alignment of the NLT.").font(.caption).foregroundStyle(Theme.sage)
+        let verseWords = words[String(wordVerse)] ?? []
+        let verseText = library.verses(passage).first(where: { $0.v == wordVerse })?.t ?? ""
+        HStack(alignment:.firstTextBaseline) {
+            Eyebrow(text:"Verse \(wordVerse) · BSB",light:true)
+            Spacer()
+            Menu {
+                ForEach(library.verses(passage)) { verse in
+                    Button("Verse \(verse.v)") { navigation.selectedVerse = verse.v }
+                }
+            } label: { Label("Change verse",systemImage:"chevron.up.chevron.down").font(.caption.weight(.semibold)) }
+                .tint(Theme.sage).accessibilityIdentifier("words.verse.picker")
         }
-        if let selected {
-            Button { self.selected = nil } label:{ Label("Back to Words",systemImage:"arrow.left") }.font(.subheadline).foregroundStyle(Theme.sage)
-            Text(selected.o).font(.system(size:39,design:.serif)).frame(maxWidth:.infinity,alignment:.leading)
-            Text(selected.tr).font(.title3).foregroundStyle(Theme.sage)
-            ReadingText(text:selected.g,size:24)
-            Text(selected.lang + " · " + selected.grammar).font(.subheadline).lineSpacing(4).foregroundStyle(Theme.onDark.opacity(0.65))
-            ForEach(selected.ids,id:\.self) { id in
-                if let entry = lexemes[id] {
-                    Eyebrow(text:id,light:true)
-                    ReadingText(text:entry.strongs_def ?? entry.kjv_def ?? "No definition recorded.")
-                }
-            }
-            Text("Other passages with this word").font(Theme.serif(23))
-            Text("A shared original-language word doesn’t always carry the same meaning. Read each passage in context.").font(.caption).foregroundStyle(Theme.onDark.opacity(0.65))
-            ForEach(Array(occurrences.prefix(20).enumerated()),id:\.offset) { _,row in
-                if row.count >= 3 {
-                    let p = Passage(book:row[0],chapter:row[1],verse:row[2])
-                    if library.valid(p) { Button(library.name(p,verse:true)) { navigation.read(p) }.foregroundStyle(Theme.sage).padding(.vertical,6) }
-                }
-            }
+        WordLinkedScripture(text:verseText,
+                            spans:WordStudyAlignment.spans(in:verseText,words:verseWords,translation:.bsb),
+                            size:21,selectedID:selected?.id) { word in
+            withAnimation(reduceMotion ? nil : .easeInOut(duration:0.18)) { selected = word }
+        }.accessibilityIdentifier("words.verse")
+        if scripture.translation == .nlt {
+            Text("Words follow the BSB wording; they are not a word-for-word alignment of the NLT.").font(.caption).foregroundStyle(Theme.sage)
+        }
+        if verseWords.isEmpty {
+            Text("No aligned original-language phrases are available for this verse.").font(.subheadline)
+        } else if let selected {
+            Divider().overlay(.white.opacity(0.15))
+            WordStudyDetailView(word:selected,passage:Passage(book:passage.book,chapter:passage.chapter,verse:wordVerse),
+                                library:library,onRead:{ navigation.read($0) }).id(selected.id)
+            Divider().overlay(.white.opacity(0.15))
+            HStack(spacing:10) {
+                Button { tab = "Commentary" } label: { Label("What this verse means",systemImage:"text.alignleft") }
+                    .accessibilityIdentifier("words.toVerse")
+                Spacer(minLength:8)
+                Button { self.selected = nil } label: { Text("All words") }
+                    .accessibilityIdentifier("words.all")
+            }.font(.subheadline.weight(.semibold)).foregroundStyle(Theme.sage).frame(minHeight:44)
         } else {
-            Text("The words behind the Word.").font(Theme.serif(29))
-            Text("Choose a phrase to explore the Hebrew or Greek, its grammar, and its meaning.").font(.subheadline).lineSpacing(4).foregroundStyle(Theme.onDark.opacity(0.7))
-            HStack { Text("Verse"); Spacer(); Picker("Verse",selection:Binding(get:{navigation.selectedVerse ?? passage.verse},set:{navigation.selectedVerse = $0})) { ForEach(library.verses(passage)) { verse in Text("\(verse.v)").tag(verse.v) } }.tint(Theme.sage) }
-            let verse = navigation.selectedVerse ?? passage.verse
-            ForEach(words[String(verse)] ?? []) { word in
-                Button { selected = word; lexemes = (try? library.lexemes(word.lang)) ?? [:]; occurrences = word.ids.first.flatMap { try? library.occurrences($0) } ?? [] } label:{
+            Text("Tap any word in the verse above, or press and hold a word while you read.")
+                .font(.subheadline).lineSpacing(4).foregroundStyle(Theme.onDark.opacity(0.7))
+            ForEach(verseWords) { word in
+                Button { withAnimation(reduceMotion ? nil : .easeInOut(duration:0.18)) { selected = word } } label:{
                     HStack(alignment:.top) { VStack(alignment:.leading,spacing:8) { Text(word.g).font(Theme.serif(22)); Text(word.tr).font(.caption).foregroundStyle(Theme.sage) }; Spacer(); Text(word.o).font(.system(size:23,design:.serif)).foregroundStyle(Theme.sage) }.padding(17).frame(maxWidth:.infinity,alignment:.leading).background(.white.opacity(0.055),in:RoundedRectangle(cornerRadius:12))
-                }.buttonStyle(.plain)
+                }.buttonStyle(.plain).accessibilityIdentifier("words.word.\(word.g)")
             }
-            if (words[String(verse)] ?? []).isEmpty { Text("No aligned original-language phrases are available for this verse.").font(.subheadline) }
         }
     }
     @ViewBuilder var crossReferences: some View {

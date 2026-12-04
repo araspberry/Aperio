@@ -717,6 +717,43 @@ final class AperioUITests: XCTestCase {
 
     /// Walks through the design-review changes and saves screenshots to the
     /// folder named by TEST_RUNNER_UX_SCREENS_DIR, when it is set.
+    func testWordStudyInStudyCenter() {
+        continueAfterFailure = false
+        let folder = ProcessInfo.processInfo.environment["UX_SCREENS_DIR"]
+        let app = XCUIApplication()
+        func shot(_ name:String) {
+            let image = app.screenshot()
+            let attachment = XCTAttachment(screenshot:image); attachment.name = name; attachment.lifetime = .keepAlways; add(attachment)
+            if let folder { try? image.pngRepresentation.write(to:URL(fileURLWithPath:folder).appendingPathComponent(name+".png")) }
+        }
+        app.launchEnvironment["APERIO_UI_TEST"] = "1"
+        app.launchEnvironment["APERIO_UI_TEST_RESET"] = "1"
+        app.launch()
+        app.open(URL(string:"aperio://reader/#Ephesians/2/8")!)
+        let verse = app.otherElements["verse.8"]
+        XCTAssertTrue(verse.waitForExistence(timeout:15)); sleep(1)
+        verse.coordinate(withNormalizedOffset:CGVector(dx:0.45,dy:0.3)).press(forDuration:0.9)
+        let phrase = app.staticTexts["wordStudy.phrase"]
+        XCTAssertTrue(phrase.waitForExistence(timeout:5))
+        XCTAssertTrue(app.buttons["study.Lexicon"].isSelected)
+        let first = phrase.label
+        sleep(1); shot("24-word-study-in-study-center")
+        // Choose another word straight from the verse.
+        let links = app.otherElements["words.verse"].links.count > 0 ? app.otherElements["words.verse"].links : app.links
+        let other = links.allElementsBoundByIndex.first { $0.isHittable && $0.label != first }
+        XCTAssertNotNil(other); other?.tap()
+        XCTAssertTrue(app.staticTexts["wordStudy.phrase"].waitForExistence(timeout:5))
+        XCTAssertNotEqual(app.staticTexts["wordStudy.phrase"].label,first)
+        sleep(1); shot("25-word-study-another-word")
+        // From a word to what the verse means.
+        let content = app.scrollViews["study.content"]
+        let toVerse = app.buttons["words.toVerse"]
+        for _ in 0..<10 where !toVerse.isHittable { content.swipeUp() }
+        toVerse.tap()
+        XCTAssertTrue(app.buttons["study.Commentary"].isSelected)
+        sleep(1); shot("26-word-to-verse-notes")
+    }
+
     func testUXReviewTour() {
         continueAfterFailure = true
         let folder = ProcessInfo.processInfo.environment["UX_SCREENS_DIR"]
@@ -760,9 +797,10 @@ final class AperioUITests: XCTestCase {
 
         // Press and hold a word for word study.
         verse.coordinate(withNormalizedOffset:CGVector(dx:0.45,dy:0.3)).press(forDuration:0.9)
-        let drawer = app.buttons["wordStudy.close"]
-        if drawer.waitForExistence(timeout:5) { sleep(1); shot("05-word-study"); app.buttons["wordStudy.close"].tap() }
-        else { XCTFail("Long press did not open word study") }
+        if app.staticTexts["wordStudy.phrase"].waitForExistence(timeout:5) {
+            XCTAssertTrue(app.buttons["study.Lexicon"].isSelected,"Word study opens in Study Center › Words")
+            sleep(1); shot("05-word-study"); app.buttons["Close Study Center"].tap(); sleep(1)
+        } else { XCTFail("Long press did not open word study") }
 
         // Swipe left for the next chapter, right to return.
         scroll.swipeLeft()

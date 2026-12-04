@@ -118,7 +118,6 @@ struct ReaderView: View {
             guard !navigation.study else { return }
             forward ? next() : previous()
         },onReadingScroll:readingScroll,onLongPress:{ point in
-            guard !navigation.study else { return }
             press = ReaderPress(point:point)
         })
     }
@@ -267,7 +266,11 @@ struct ReaderView: View {
         guard let word, wordStudyEnabled, scripture.translation == .bsb else { tapVerse(verse); return }
         wordHintShown = true
         actionVerse = nil
+        // Word study is part of the Study Center: open it on Words, on this word.
         navigation.wordSelection = ReaderWordSelection(passage:Passage(book:passage.book,chapter:passage.chapter,verse:verse),word:word)
+        navigation.selectedVerse = verse
+        if !navigation.study { studyFraction = 0.8 }
+        navigation.study = true
     }
     private func dismissSelection() {
         if actionVerse != nil { actionVerse = nil }
