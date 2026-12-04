@@ -1,0 +1,100 @@
+{
+  "sourceRows": 31086,
+  "distinctBooks": 66,
+  "importedWorkbookRows": 28936,
+  "preservedExistingRows": 2150,
+  "preservedExistingChapters": 72,
+  "newChapters": 1117,
+  "supplementalNotes": [
+    {
+      "book": "Matthew",
+      "chapter": 17,
+      "verse": 21
+    },
+    {
+      "book": "Matthew",
+      "chapter": 18,
+      "verse": 11
+    },
+    {
+      "book": "Matthew",
+      "chapter": 23,
+      "verse": 14
+    },
+    {
+      "book": "Mark",
+      "chapter": 7,
+      "verse": 16
+    },
+    {
+      "book": "Mark",
+      "chapter": 9,
+      "verse": 44
+    },
+    {
+      "book": "Mark",
+      "chapter": 9,
+      "verse": 46
+    },
+    {
+      "book": "Mark",
+      "chapter": 11,
+      "verse": 26
+    },
+    {
+      "book": "Mark",
+      "chapter": 15,
+      "verse": 28
+    },
+    {
+      "book": "Luke",
+      "chapter": 17,
+      "verse": 36
+    },
+    {
+      "book": "Luke",
+      "chapter": 23,
+      "verse": 17
+    },
+    {
+      "book": "John",
+      "chapter": 5,
+      "verse": 4
+    },
+    {
+      "book": "Acts",
+      "chapter": 8,
+      "verse": 37
+    },
+    {
+      "book": "Acts",
+      "chapter": 15,
+      "verse": 34
+    },
+    {
+      "book": "Acts",
+      "chapter": 24,
+      "verse": 7
+    },
+    {
+      "book": "Acts",
+      "chapter": 28,
+      "verse": 29
+    },
+    {
+      "book": "Romans",
+      "chapter": 16,
+      "verse": 24
+    }
+  ],
+  "bookMappings": [],
+  "invalidReferences": [],
+  "duplicateReferences": [],
+  "blankCommentaries": [],
+  "remainingWithoutCommentary": [],
+  "paragraphBreakRows": 29091,
+  "textPolicy": "Every imported Commentary cell is stored unchanged, including paragraph breaks; existing chapters are byte-preserved.",
+  "reviewPolicy": "Workbook content is owner supplied, not claimed independently AI-reviewed. Supplemental notes have a separate independent review.",
+  "verifiedVerbatimRows": 28936,
+  "sourceWorkbookUnchanged": true
+}

@@ -1,0 +1,160 @@
+{
+  "date": "2026-11-09",
+  "timeZone": "America/New_York",
+  "writer": "AI drafting agent /root/genesis13_14",
+  "status": "draft-awaiting-independent-review",
+  "humanTheologicalReview": "pending",
+  "drafts": [
+    {
+      "file": "genesis-21.json",
+      "bookIndex": 0,
+      "chapter": 21,
+      "writer": "AI drafting agent /root/genesis13_14",
+      "sha256": "b49b0338fa1fb9ff98fbb37f8d87b7525908b054de11143bc8f29cf3986284d1",
+      "sections": 20,
+      "expectedVerses": 34,
+      "coveredVerses": 34,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1971,
+      "reviewedRanges": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          14,
+          14
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          17,
+          17
+        ],
+        [
+          18,
+          19
+        ],
+        [
+          20,
+          21
+        ],
+        [
+          22,
+          22
+        ],
+        [
+          23,
+          24
+        ],
+        [
+          25,
+          26
+        ],
+        [
+          27,
+          27
+        ],
+        [
+          28,
+          30
+        ],
+        [
+          31,
+          32
+        ],
+        [
+          33,
+          34
+        ]
+      ]
+    }
+  ],
+  "actualWriterChecks": [
+    "Read the updated native continuation document. Checked the assigned scratch location before drafting: it was absent, so no prior Genesis 21 draft was overwritten. Wrote only the requested chapter and writer record in parent scratch.",
+    "Read all 34 verses of Genesis 21 from the actual bundled BSB and divided them into 20 ordered units, each with two substantive paragraphs. Every verse is covered exactly once.",
+    "Read the full official NET Genesis 21 translator and study notes on the classic.NET endpoint, including the relevant Hebrew forms and syntax notes. Read BDB H6711, H7650, and H884, plus actual Hebrew-text analyses of Genesis 21:9 and 21:33. Only the relevant lexical/text content was used; no generated BibleHub essays were used.",
+    "Checked Genesis 17:12,19 and 18:10–15 for the prescribed name, eighth-day circumcision, Sarah’s laughter, and the promised timing. The opening unit treats paqad as divine attention expressed in action, without extending its semantic range into unsupported theology.",
+    "Checked the Piel participle metsaheq in Genesis 21:9 against BDB H6711 and NET note 17. Read all Galatians 4:21–31. The draft gives hostile mocking a reasoned preference in light of Sarah’s response and Paul’s later persecution reading, preserves the precise action’s uncertainty, and does not treat all possible lexical senses as simultaneous facts.",
+    "The Galatians 4 discussion is expressly identified as Paul’s later covenant comparison involving promise, slavery, freedom, and inheritance. The immediate Genesis household conflict remains distinct from that later theological argument.",
+    "Checked Ishmael’s chronology directly: Genesis 17:24–25 gives Abraham 99 and Ishmael 13; Genesis 21:5 gives Abraham 100 when Isaac is born; Genesis 21:8 places the departure after Isaac’s weaning. The draft describes Ishmael as an adolescent, about 14 at Isaac’s birth and older at expulsion, without inventing an exact weaning or expulsion age.",
+    "Did not copy NET 21:15 note 29’s incorrect age 13 at the later wilderness event. The Genesis 21:14 syntax note is treated cautiously; the draft does not assert that Ishmael was carried on Hagar’s shoulders or was an infant.",
+    "Read Genesis 16:10–16 and17:18–21 alongside21:11–21. The draft distinguishes the covenant line through Isaac from the promised nation and continued divine care for Ishmael. It says God heard Hagar’s affliction in Genesis 16 and Ishmael’s voice in Genesis 21, without inventing a recorded prayer by the boy.",
+    "Checked Hagar’s distress and the rescue sequence in Genesis 21:15–19. The well is described as revealed when God opens her eyes; no claim is made that it newly appeared, that its location had supernatural symbolism, or that the danger was imaginary.",
+    "Read Genesis 20:1–18 for Abimelech’s earlier encounter with Abraham and Sarah, his kindness, the deception about Sarah, and Abraham’s prayer. The later oath’s concern for honest relations is anchored to that actual narrative.",
+    "Checked Genesis 21:25–32, BDB H884, and BDB H7650 for the well, seven ewe lambs, and oath. The draft explains the lambs as a witness because the text itself supplies that purpose, and treats seven/oath/name as narrative wordplay rather than a universal numerical ritual.",
+    "Checked Genesis 21:33 Hebrew text for El Olam and retained the biblical rendering Eternal God. The closing prose observes Abraham’s continued residence in another people’s land without invented historical dates or speculative Philistine identifications.",
+    "Read every final unit for substantive coverage and prose. Removed an awkward future phrase, made two paragraphs more affirmative, and changed a title that could imply unrecorded public witnesses. Applied the parent’s requested 21:9 refinement so the text’s uncertainty is stated without introducing an unrecorded assault scenario.",
+    "Ran the native scripts/verse_study.py validator on final bytes with the actual bundled canon. No coverage, source-ID, empty prose, repeated-paragraph, or length/grouping flags. Verified draft and human-review-pending statuses and two paragraphs per unit.",
+    "Compared final normalized twelve-word spans with all 1,190 local chapter-essay JSON files except index.json; no matching spans. Compared full normalized paragraphs with existing verse-study chapters; no duplicates. This is only a local exact-overlap check, not comprehensive plagiarism certification.",
+    "No app integration, simulator run, archive, packaging, upload, translation change, or public publication was performed by this writer."
+  ],
+  "checkedWebSources": [
+    "https://classic.net.bible.org/bible.php?book=Gen&chapter=21",
+    "https://biblehub.com/bdb/6711.htm",
+    "https://biblehub.com/bdb/7650.htm",
+    "https://biblehub.com/bdb/884.htm",
+    "https://biblehub.com/text/genesis/21-9.htm",
+    "https://biblehub.com/text/genesis/21-33.htm"
+  ],
+  "bundledScriptureChecked": [
+    "Genesis 16:10–16",
+    "Genesis 17:12,18–21,24–25",
+    "Genesis 18:10–15",
+    "Genesis 20",
+    "Genesis 21",
+    "Galatians 4:21–31"
+  ],
+  "sourceCorrectionsAndLimits": [
+    "NET Genesis 21:15 note 29 labels Ishmael thirteen at the wilderness episode. The explicit Genesis chronology requires an older adolescent; this note’s age was not adopted.",
+    "The accessed BibleHub BDB H5288 page displayed an unrelated homonym entry and forms rather than a usable boy/youth definition. It was not used as a draft source; the age conclusion is based on Genesis chronology."
+  ],
+  "resolvedProseCorrections": [
+    {
+      "passage": "Genesis 21:9",
+      "requestedBy": "parent /root",
+      "correction": "Removed an unnecessary invented-assault contrast; retained the direct statement that Genesis leaves the precise action unstated."
+    },
+    {
+      "passage": "Genesis 21:18–19",
+      "requestedBy": "writer self-check; independently noted by reviewer /root/genesis6_evidence",
+      "correction": "Replaced God’s opened future draws her back with natural wording about acting on the promise and returning to her son’s side."
+    }
+  ],
+  "limitations": [
+    "Independent AI review is being finalized separately; this writer record is not independent approval.",
+    "Human theological review remains pending.",
+    "Local preview release hold remains in force."
+  ]
+}

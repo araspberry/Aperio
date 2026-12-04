@@ -1,0 +1,571 @@
+{
+  "writer": "exodus17_20_writer",
+  "reviewDate": "2026-11-11",
+  "status": "writer-checked-awaiting-independent-review",
+  "humanTheologicalReview": "pending",
+  "checks": [
+    "Read all four primary chapters and all cited cross-reference chapters; public-domain BSB text and translator footnotes, not website commentary, used.",
+    "Every unit composed fresh and read against its cited passages; no original-language derivations or unsupported historical reconstructions.",
+    "Exact sequential coverage, two paragraphs per unit, source resolution, and final hashes checked."
+  ],
+  "unitChecks": [
+    {
+      "chapter": 17,
+      "range": "1–3",
+      "check": "Commanded travel, real thirst, accusation, and testing are explicit; verse 7 supplies the explanatory question.",
+      "sourceIds": [
+        "ex17"
+      ],
+      "decision": "checked-by-writer"
+    },
+    {
+      "chapter": 17,
+      "range": "4–6",
+      "check": "Rock command distinguished from Numbers 20 without importing it; 1 Corinthians 10:1–5 is identified as later interpretation.",
+      "sourceIds": [
+        "ex17",
+        "cor10"
+      ],
+      "decision": "checked-by-writer"
+    },
+    {
+      "chapter": 17,
+      "range": "7–7",
+      "check": "Name meanings checked against BSB translator footnotes; application limited to narrative testing rather than all questioning.",
+      "sourceIds": [
+        "ex17"
+      ],
+      "decision": "checked-by-writer"
+    },
+    {
+      "chapter": 17,
+      "range": "8–10",
+      "check": "Deuteronomy detail explicitly marked later; Exodus names attack and Joshua’s commission.",
+      "sourceIds": [
+        "ex17",
+        "deut25"
+      ],
+      "decision": "checked-by-writer"
+    },
+    {
+      "chapter": 17,
+      "range": "11–13",
+      "check": "Hands, support, sunset and sword verified; prayer is not falsely reported as explicit speech.",
+      "sourceIds": [
+        "ex17"
+      ],
+      "decision": "checked-by-writer"
+    },
+    {
+      "chapter": 17,
+      "range": "14–16",
+      "check": "Judgment severity retained, no invented detailed conquest command here; later Israel command and Christian nonvengeance distinguished.",
+      "sourceIds": [
+        "ex17",
+        "deut25",
+        "rom12"
+      ],
+      "decision": "checked-by-writer"
+    },
+    {
+      "chapter": 18,
+      "range": "1–4",
+      "check": "Names explained in verses and BSB footnotes; no invented reason or date for sending Zipporah back.",
+      "sourceIds": [
+        "ex18"
+      ],
+      "decision": "checked-by-writer"
+    },
+    {
+      "chapter": 18,
+      "range": "5–8",
+      "check": "Family arrival, greeting and report of hardships all explicit; application follows testimony content.",
+      "sourceIds": [
+        "ex18"
+      ],
+      "decision": "checked-by-writer"
+    },
+    {
+      "chapter": 18,
+      "range": "9–12",
+      "check": "Jethro’s confession and meal verified; no undocumented complete conversion biography asserted.",
+      "sourceIds": [
+        "ex18"
+      ],
+      "decision": "checked-by-writer"
+    },
+    {
+      "chapter": 18,
+      "range": "13–16",
+      "check": "Inquiring, disputes and instruction verified; bottleneck is a transparent inference from waiting and solitary judging.",
+      "sourceIds": [
+        "ex18"
+      ],
+      "decision": "checked-by-writer"
+    },
+    {
+      "chapter": 18,
+      "range": "17–18",
+      "check": "Warning addresses both Moses and people; no diagnosis or universal efficiency formula introduced.",
+      "sourceIds": [
+        "ex18"
+      ],
+      "decision": "checked-by-writer"
+    },
+    {
+      "chapter": 18,
+      "range": "19–20",
+      "check": "Mediation and teaching are explicit; application does not turn this into a required modern organizational scheme.",
+      "sourceIds": [
+        "ex18"
+      ],
+      "decision": "checked-by-writer"
+    },
+    {
+      "chapter": 18,
+      "range": "21–23",
+      "check": "Qualifications, major/minor distinction, conditional divine direction and hoped-for peace checked.",
+      "sourceIds": [
+        "ex18"
+      ],
+      "decision": "checked-by-writer"
+    },
+    {
+      "chapter": 18,
+      "range": "24–27",
+      "check": "Four-verse coherent implementation/departure sequence; no continuing role invented for Jethro.",
+      "sourceIds": [
+        "ex18"
+      ],
+      "decision": "checked-by-writer"
+    },
+    {
+      "chapter": 19,
+      "range": "1–2",
+      "check": "Arrival and third month verified; Exodus 3:12 explicit mountain worship promise, no archaeological identification.",
+      "sourceIds": [
+        "ex19",
+        "ex3"
+      ],
+      "decision": "checked-by-writer"
+    },
+    {
+      "chapter": 19,
+      "range": "3–4",
+      "check": "Eagles’ wings read as imagery, personal destination explicit; prior chapter context preserves hardships.",
+      "sourceIds": [
+        "ex19"
+      ],
+      "decision": "checked-by-writer"
+    },
+    {
+      "chapter": 19,
+      "range": "5–6",
+      "check": "Conditional covenant, whole-earth ownership and later Peter reuse verified; corporate priesthood distinguished from office.",
+      "sourceIds": [
+        "ex19",
+        "pet2"
+      ],
+      "decision": "checked-by-writer"
+    },
+    {
+      "chapter": 19,
+      "range": "7–9",
+      "check": "Collective response and stated purpose of audible encounter checked; no claim of already completed covenant ratification.",
+      "sourceIds": [
+        "ex19"
+      ],
+      "decision": "checked-by-writer"
+    },
+    {
+      "chapter": 19,
+      "range": "10–11",
+      "check": "Washing and third-day descent explicit; no unsupported prediction of resurrection or inner cleansing mechanism.",
+      "sourceIds": [
+        "ex19"
+      ],
+      "decision": "checked-by-writer"
+    },
+    {
+      "chapter": 19,
+      "range": "12–13",
+      "check": "Severity and horn retained; BSB approach/go up variant and subsequent restrictions prevent blanket permission; Hebrews context checked.",
+      "sourceIds": [
+        "ex19",
+        "heb12"
+      ],
+      "decision": "checked-by-writer"
+    },
+    {
+      "chapter": 19,
+      "range": "14–15",
+      "check": "Temporary contextual abstinence distinguished from permanent exclusion or condemnation; no unverified ritual etymology.",
+      "sourceIds": [
+        "ex19"
+      ],
+      "decision": "checked-by-writer"
+    },
+    {
+      "chapter": 19,
+      "range": "16–19",
+      "check": "Four-verse coherent theophany; all phenomena and divine answer verified; no volcanic certainty or Spirit identification.",
+      "sourceIds": [
+        "ex19"
+      ],
+      "decision": "checked-by-writer"
+    },
+    {
+      "chapter": 19,
+      "range": "20–22",
+      "check": "Priests mentioned before later institution; identity left open, protection identified as inference from warning to avert death.",
+      "sourceIds": [
+        "ex19"
+      ],
+      "decision": "checked-by-writer"
+    },
+    {
+      "chapter": 19,
+      "range": "23–25",
+      "check": "Named permission for Aaron and Moses retained alongside priest/people ban; verse 4 contextual balance checked.",
+      "sourceIds": [
+        "ex19"
+      ],
+      "decision": "checked-by-writer"
+    },
+    {
+      "chapter": 20,
+      "range": "1–3",
+      "check": "Identity and rescue precede prohibition; before/besides rendering verified in BSB footnote.",
+      "sourceIds": [
+        "ex20"
+      ],
+      "decision": "checked-by-writer"
+    },
+    {
+      "chapter": 20,
+      "range": "4–6",
+      "check": "Idol worship context, numerical contrast and those-who-hate wording preserved; Ezekiel supplies counterevidence to inherited-guilt fatalism.",
+      "sourceIds": [
+        "ex20",
+        "ez18"
+      ],
+      "decision": "checked-by-writer"
+    },
+    {
+      "chapter": 20,
+      "range": "7–7",
+      "check": "No lexical derivation asserted; false oath example directly from Leviticus 19:11–12.",
+      "sourceIds": [
+        "ex20",
+        "lev19"
+      ],
+      "decision": "checked-by-writer"
+    },
+    {
+      "chapter": 20,
+      "range": "8–11",
+      "check": "Four-verse complete Sabbath command; creation rationale and Deuteronomy liberation rationale distinguished without resolving denominational observance.",
+      "sourceIds": [
+        "ex20",
+        "deut5"
+      ],
+      "decision": "checked-by-writer"
+    },
+    {
+      "chapter": 20,
+      "range": "12–12",
+      "check": "Both parents and land promise retained; Ephesians includes parental responsibility; no guaranteed individual lifespan claimed.",
+      "sourceIds": [
+        "ex20",
+        "eph6"
+      ],
+      "decision": "checked-by-writer"
+    },
+    {
+      "chapter": 20,
+      "range": "13–14",
+      "check": "Murder/adultery wording checked; Matthew connection preserves heart concern without equating legal consequences of thoughts and acts.",
+      "sourceIds": [
+        "ex20",
+        "matt5"
+      ],
+      "decision": "checked-by-writer"
+    },
+    {
+      "chapter": 20,
+      "range": "15–16",
+      "check": "Witness context kept; Ephesians truth/work/sharing/Spirit verified as later canonical connection.",
+      "sourceIds": [
+        "ex20",
+        "eph4"
+      ],
+      "decision": "checked-by-writer"
+    },
+    {
+      "chapter": 20,
+      "range": "17–17",
+      "check": "Entire list and ancient servitude acknowledged; Romans 7 citation and good-law distinction verified.",
+      "sourceIds": [
+        "ex20",
+        "rom7"
+      ],
+      "decision": "checked-by-writer"
+    },
+    {
+      "chapter": 20,
+      "range": "18–19",
+      "check": "Deuteronomy approval prevents unsupported condemnation; direct experience and death fear kept precise.",
+      "sourceIds": [
+        "ex20",
+        "deut5"
+      ],
+      "decision": "checked-by-writer"
+    },
+    {
+      "chapter": 20,
+      "range": "20–21",
+      "check": "Fear distinction is contextual explanation, not manufactured Hebrew distinction; darkness explicitly locates divine presence.",
+      "sourceIds": [
+        "ex20"
+      ],
+      "decision": "checked-by-writer"
+    },
+    {
+      "chapter": 20,
+      "range": "22–23",
+      "check": "Speech from heaven and silver/gold ban verified; no invented claim that all artistic representation is prohibited.",
+      "sourceIds": [
+        "ex20"
+      ],
+      "decision": "checked-by-writer"
+    },
+    {
+      "chapter": 20,
+      "range": "24–26",
+      "check": "Altar materials, offerings, divine naming initiative and exposure rationale verified; no speculative anti-pagan or tool symbolism.",
+      "sourceIds": [
+        "ex20"
+      ],
+      "decision": "checked-by-writer"
+    }
+  ],
+  "checkedSources": [
+    {
+      "id": "ex17",
+      "url": "https://biblehub.com/bsb/exodus/17.htm",
+      "readDate": "2026-11-11",
+      "readTextSha256": "3828e3571764cba3b1587ebbb8f967a05cb5f96be684f37c52dd628fe3897839",
+      "scope": "Scripture and translator footnotes above See also; no appended site commentary"
+    },
+    {
+      "id": "ex18",
+      "url": "https://biblehub.com/bsb/exodus/18.htm",
+      "readDate": "2026-11-11",
+      "readTextSha256": "be68a4f54263d5eea21c5e3e66f8971bed95c99afb13cef58b8df24515909f0e",
+      "scope": "Scripture and translator footnotes above See also; no appended site commentary"
+    },
+    {
+      "id": "ex19",
+      "url": "https://biblehub.com/bsb/exodus/19.htm",
+      "readDate": "2026-11-11",
+      "readTextSha256": "5f3c541d6299ee012ab3ca2bf26897bbda2bb44d74a6f41737aa6e6d7358d6e1",
+      "scope": "Scripture and translator footnotes above See also; no appended site commentary"
+    },
+    {
+      "id": "ex20",
+      "url": "https://biblehub.com/bsb/exodus/20.htm",
+      "readDate": "2026-11-11",
+      "readTextSha256": "e540c88a22e2b85dca9c8a775b69df00d51da568dc06395e842ce6bfaf8f9eb0",
+      "scope": "Scripture and translator footnotes above See also; no appended site commentary"
+    },
+    {
+      "id": "cor10",
+      "url": "https://biblehub.com/bsb/1_corinthians/10.htm",
+      "readDate": "2026-11-11",
+      "readTextSha256": "be0e46f80096be4ab5f000c140a1e0581567acce0c9965d0850592cb0289941b",
+      "scope": "Scripture and translator footnotes above See also; no appended site commentary"
+    },
+    {
+      "id": "deut25",
+      "url": "https://biblehub.com/bsb/deuteronomy/25.htm",
+      "readDate": "2026-11-11",
+      "readTextSha256": "b3d615fbf692e08c8626f25c0dfbff4b363881da63d19a7dd8e39bc925399cd5",
+      "scope": "Scripture and translator footnotes above See also; no appended site commentary"
+    },
+    {
+      "id": "rom12",
+      "url": "https://biblehub.com/bsb/romans/12.htm",
+      "readDate": "2026-11-11",
+      "readTextSha256": "fede3260f1d1c11a1ccffd2d8f6146cedb05df286891114f4753f1d64a1531de",
+      "scope": "Scripture and translator footnotes above See also; no appended site commentary"
+    },
+    {
+      "id": "pet2",
+      "url": "https://biblehub.com/bsb/1_peter/2.htm",
+      "readDate": "2026-11-11",
+      "readTextSha256": "60b68365203cfa15fc416c63e06f74402b77c853d9f2022623ed7c5a7056b6d4",
+      "scope": "Scripture and translator footnotes above See also; no appended site commentary"
+    },
+    {
+      "id": "heb12",
+      "url": "https://biblehub.com/bsb/hebrews/12.htm",
+      "readDate": "2026-11-11",
+      "readTextSha256": "3e3f10398460907bf76bb3d763f70a1a5eb0a2915353cc7f88e067eb6d6d9c61",
+      "scope": "Scripture and translator footnotes above See also; no appended site commentary"
+    },
+    {
+      "id": "ez18",
+      "url": "https://biblehub.com/bsb/ezekiel/18.htm",
+      "readDate": "2026-11-11",
+      "readTextSha256": "ea93751d0e8ed0e148db3adc3607fe84fbbebaa76b757ba66ff0486fac441896",
+      "scope": "Scripture and translator footnotes above See also; no appended site commentary"
+    },
+    {
+      "id": "deut5",
+      "url": "https://biblehub.com/bsb/deuteronomy/5.htm",
+      "readDate": "2026-11-11",
+      "readTextSha256": "39a49d82c69bafc46d88c25307a9d812c42e6ad21779029a5912b24f4d2b3d3a",
+      "scope": "Scripture and translator footnotes above See also; no appended site commentary"
+    },
+    {
+      "id": "matt5",
+      "url": "https://biblehub.com/bsb/matthew/5.htm",
+      "readDate": "2026-11-11",
+      "readTextSha256": "c06c968cfe7ff0974163e6e4e9b8fb0658bc5f019f56bab5bd67caec4463b475",
+      "scope": "Scripture and translator footnotes above See also; no appended site commentary"
+    },
+    {
+      "id": "eph4",
+      "url": "https://biblehub.com/bsb/ephesians/4.htm",
+      "readDate": "2026-11-11",
+      "readTextSha256": "61ed25dc56fcd5a4998ffd61d99427918bc1eed09ebc42bbefdec0ed4122e34f",
+      "scope": "Scripture and translator footnotes above See also; no appended site commentary"
+    },
+    {
+      "id": "rom7",
+      "url": "https://biblehub.com/bsb/romans/7.htm",
+      "readDate": "2026-11-11",
+      "readTextSha256": "f61ca78399d1709bab06e3df6403b505f22242332d62105cf50b2fe05ff37d1b",
+      "scope": "Scripture and translator footnotes above See also; no appended site commentary"
+    },
+    {
+      "id": "lev19",
+      "url": "https://biblehub.com/bsb/leviticus/19.htm",
+      "readDate": "2026-11-11",
+      "readTextSha256": "4513e16a080ceda81b22033d11fb2c7217719dbaa587958f7c5163921fc6a2ef",
+      "scope": "Scripture and translator footnotes above See also; no appended site commentary"
+    },
+    {
+      "id": "ex3",
+      "url": "https://biblehub.com/bsb/exodus/3.htm",
+      "readDate": "2026-11-11",
+      "readTextSha256": "d7bf36b2a7093eb337511148b4d78e904b22a9dfc16c2b3f24c9c189e35daa47",
+      "scope": "Scripture and translator footnotes above See also; no appended site commentary"
+    },
+    {
+      "id": "eph6",
+      "url": "https://biblehub.com/bsb/ephesians/6.htm",
+      "readDate": "2026-11-11",
+      "readTextSha256": "8624c30c9c9e7a52104073413237ab3500e3ed98597fb3184e3c9b6f8d7419ee",
+      "scope": "Scripture and translator footnotes above See also; no appended site commentary"
+    }
+  ],
+  "drafts": [
+    {
+      "file": "/Users/alexanderraspberry/Documents/Codex/2026-09-29/ok/work/verse-study-expansion/exodus17-20/exodus-17.json",
+      "bookIndex": 1,
+      "chapter": 17,
+      "writer": "exodus17_20_writer",
+      "sha256": "8ef86f0f4f266fc002f32c07d054d18bb2d0051491bd85314cc9cff28e71bdb6",
+      "unitCount": 6,
+      "expectedVerses": 16,
+      "coveredVerses": 16,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 625,
+      "unitWordCounts": [
+        104,
+        105,
+        102,
+        102,
+        103,
+        109
+      ]
+    },
+    {
+      "file": "/Users/alexanderraspberry/Documents/Codex/2026-09-29/ok/work/verse-study-expansion/exodus17-20/exodus-18.json",
+      "bookIndex": 1,
+      "chapter": 18,
+      "writer": "exodus17_20_writer",
+      "sha256": "2a2badb065ad827b19b717c5c1dea355244ce17e6da317547ea90058b93ce33e",
+      "unitCount": 8,
+      "expectedVerses": 27,
+      "coveredVerses": 27,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 767,
+      "unitWordCounts": [
+        96,
+        90,
+        94,
+        103,
+        94,
+        96,
+        99,
+        95
+      ]
+    },
+    {
+      "file": "/Users/alexanderraspberry/Documents/Codex/2026-09-29/ok/work/verse-study-expansion/exodus17-20/exodus-19.json",
+      "bookIndex": 1,
+      "chapter": 19,
+      "writer": "exodus17_20_writer",
+      "sha256": "2d0eeb37c9208c9cf4a42f015386df4ebba402408436944f2177344adfce0d82",
+      "unitCount": 10,
+      "expectedVerses": 25,
+      "coveredVerses": 25,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1004,
+      "unitWordCounts": [
+        101,
+        100,
+        108,
+        100,
+        93,
+        103,
+        103,
+        97,
+        100,
+        99
+      ]
+    },
+    {
+      "file": "/Users/alexanderraspberry/Documents/Codex/2026-09-29/ok/work/verse-study-expansion/exodus17-20/exodus-20.json",
+      "bookIndex": 1,
+      "chapter": 20,
+      "writer": "exodus17_20_writer",
+      "sha256": "cd3a3ec2e34564dade6ef0e72b7033721cb0205256c163c40ab09b4e4a38fe2f",
+      "unitCount": 12,
+      "expectedVerses": 26,
+      "coveredVerses": 26,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1205,
+      "unitWordCounts": [
+        98,
+        103,
+        99,
+        103,
+        98,
+        97,
+        101,
+        101,
+        95,
+        105,
+        100,
+        105
+      ]
+    }
+  ]
+}

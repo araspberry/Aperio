@@ -1,0 +1,17 @@
+{
+  "frozenAt": "2026-11-10T23:36:29.523918+00:00",
+  "frozenBy": "primary /root",
+  "decision": "All61 units,122 paragraphs,96 source entries and both complete writer records read; all final prose and source refinements accepted. Explicit full-batch freeze for independent final validation/seal; not itself independent approval.",
+  "files": {
+    "genesis-49.json": "e2cd4b39057a8564bc06b62651c8f32ca3cc5a88e774509395d4a1818ce4259f",
+    "genesis-50.json": "4fb011fc2c12f077c8f8b4fc64289e0f2766619f10e0bde186b422a80c400f5e",
+    "exodus-1.json": "3c4493df40c4b5fafe89983f1dd8f2ff8c8917d67e309ed577be95e41b7d0711",
+    "exodus-2.json": "087df0c358f91b68dc7b6ffb8059e35c0cb1b22452ab07759e4a0b2a68c09ae9",
+    "genesis-49-50-checks.json": "139b36264542cdf13293f7228785ed666fcb4ac46702ffed8440c04fe8fcefad",
+    "exodus-1-2-checks.json": "7f72e0a2bc9b6fd94301b68870fc0607a4936578c9a195b302cf15ad6e1eca64"
+  },
+  "humanTheologicalReview": "pending",
+  "release": "local-preview-only",
+  "supersededFreezeAt": "2026-11-10T23:35:53.001470+00:00",
+  "recordCorrection": "Genesis writer corrected one historical provenance sentence just before receiving the freeze: parent requested Genesis48 source-scope and Genesis50:21 clarity; writer added Deuteronomy support. Parent reread this exact correction; draft content unchanged."
+}

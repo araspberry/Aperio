@@ -1,0 +1,399 @@
+{
+  "preintegration-preservation-hashes.json": {
+    "count": 14,
+    "files": [
+      {
+        "file": "aperio-ios/Aperio.xcodeproj/project.pbxproj",
+        "expected": "b8bdd7491167807a03cdaa2511d7a1885076b2fb5368bf243e56c2613cfe8a0b",
+        "actual": "b8bdd7491167807a03cdaa2511d7a1885076b2fb5368bf243e56c2613cfe8a0b",
+        "unchanged": true
+      },
+      {
+        "file": "aperio-ios/Aperio/AperioApp.swift",
+        "expected": "2cca12e8cdfda5ca1f83630a7a68ed1b23f20ebd7d6dc2416e2bfe3a42132e96",
+        "actual": "2cca12e8cdfda5ca1f83630a7a68ed1b23f20ebd7d6dc2416e2bfe3a42132e96",
+        "unchanged": true
+      },
+      {
+        "file": "aperio-ios/Aperio/Content/data/word-study-details.json",
+        "expected": "acd22b057605d9b77f02b720c33a91d30e4a8e324933f79188e803e88b879bd8",
+        "actual": "acd22b057605d9b77f02b720c33a91d30e4a8e324933f79188e803e88b879bd8",
+        "unchanged": true
+      },
+      {
+        "file": "aperio-ios/Aperio/Core/Content.swift",
+        "expected": "68e7a241a3306c8c32e929d1f6f4076ec65ca392a42148fc626ab993e5b0face",
+        "actual": "68e7a241a3306c8c32e929d1f6f4076ec65ca392a42148fc626ab993e5b0face",
+        "unchanged": true
+      },
+      {
+        "file": "aperio-ios/Aperio/Views/HomeView.swift",
+        "expected": "053330708fb2e99ffc3f22e5cac3651d75a0b252b9ddeaa8426d93ebfd0cfd3a",
+        "actual": "053330708fb2e99ffc3f22e5cac3651d75a0b252b9ddeaa8426d93ebfd0cfd3a",
+        "unchanged": true
+      },
+      {
+        "file": "aperio-ios/Aperio/Views/PersonalViews.swift",
+        "expected": "52d0490014e43231aea4a4390e848c4bcad2fd959257e1b63949503f74a978e8",
+        "actual": "52d0490014e43231aea4a4390e848c4bcad2fd959257e1b63949503f74a978e8",
+        "unchanged": true
+      },
+      {
+        "file": "aperio-ios/Aperio/Views/ReaderView.swift",
+        "expected": "df509836609159a40a8c1aaa73ed13a6956f1a6d5393cbefba065e70ddd2d870",
+        "actual": "df509836609159a40a8c1aaa73ed13a6956f1a6d5393cbefba065e70ddd2d870",
+        "unchanged": true
+      },
+      {
+        "file": "aperio-ios/Aperio/Views/ReaderWordOverlay.swift",
+        "expected": "8ef1baa7e9007c233557ff432c870d0bbcfe330e0c1b6f20930bdef9e20ad24d",
+        "actual": "8ef1baa7e9007c233557ff432c870d0bbcfe330e0c1b6f20930bdef9e20ad24d",
+        "unchanged": true
+      },
+      {
+        "file": "aperio-ios/Aperio/Views/ReaderWordStudy.swift",
+        "expected": "9b7da626da8f3c5d8df0f08f3c0cbd1072fea87032a4f784614f6c1b064a805b",
+        "actual": "9b7da626da8f3c5d8df0f08f3c0cbd1072fea87032a4f784614f6c1b064a805b",
+        "unchanged": true
+      },
+      {
+        "file": "aperio-ios/Aperio/Views/StudyCenter.swift",
+        "expected": "df7b0a60877ef7e339b3d4a86ee51c284f8e91b899b546f63122e72f96e5bb53",
+        "actual": "df7b0a60877ef7e339b3d4a86ee51c284f8e91b899b546f63122e72f96e5bb53",
+        "unchanged": true
+      },
+      {
+        "file": "aperio-ios/AperioUITests/AperioUITests.swift",
+        "expected": "79272ebd4f5782cae460f4e83d14d43c3661d36a3a5d271eb7bac15bf0ed2ee7",
+        "actual": "79272ebd4f5782cae460f4e83d14d43c3661d36a3a5d271eb7bac15bf0ed2ee7",
+        "unchanged": true
+      },
+      {
+        "file": "aperio-ios/docs/STRONGS-POPUP-PREVIEW.md",
+        "expected": "2a5de99d89e79cfc4bac580f27e22169163be68b3163bd1ffa87621829835310",
+        "actual": "2a5de99d89e79cfc4bac580f27e22169163be68b3163bd1ffa87621829835310",
+        "unchanged": true
+      },
+      {
+        "file": "aperio/PRODUCT-DIRECTION.md",
+        "expected": "4fdab2ac42a8600c7a636e6c25c0f45a3c55f8ed99e65c2507855f7cbfa5c5d0",
+        "actual": "4fdab2ac42a8600c7a636e6c25c0f45a3c55f8ed99e65c2507855f7cbfa5c5d0",
+        "unchanged": true
+      },
+      {
+        "file": "aperio/editorial/continuation.md",
+        "expected": "f8ae3892b1ad246c445b7cb12c277fd248e3aa928c600494f94004bcc064a852",
+        "actual": "f8ae3892b1ad246c445b7cb12c277fd248e3aa928c600494f94004bcc064a852",
+        "unchanged": true
+      }
+    ]
+  },
+  "preintegration-existing-chapter-hashes.json": {
+    "count": 50,
+    "files": [
+      {
+        "file": "aperio-ios/Aperio/Content/data/verse-study/0/1.json",
+        "expected": "9a5928df9da647c8561ed4f656b797ac547ff45069bcb0e9a44a1d252b962958",
+        "actual": "9a5928df9da647c8561ed4f656b797ac547ff45069bcb0e9a44a1d252b962958",
+        "unchanged": true
+      },
+      {
+        "file": "aperio-ios/Aperio/Content/data/verse-study/0/2.json",
+        "expected": "8d004335bedfc33fb60c8c26457b890ddc05138545cfedbd51c2d6c83bfd5380",
+        "actual": "8d004335bedfc33fb60c8c26457b890ddc05138545cfedbd51c2d6c83bfd5380",
+        "unchanged": true
+      },
+      {
+        "file": "aperio-ios/Aperio/Content/data/verse-study/0/3.json",
+        "expected": "6b0e3f2534b6d826c6830d07383c0db010ecb2c6fb557e9ac8a3d86d137ec4cd",
+        "actual": "6b0e3f2534b6d826c6830d07383c0db010ecb2c6fb557e9ac8a3d86d137ec4cd",
+        "unchanged": true
+      },
+      {
+        "file": "aperio-ios/Aperio/Content/data/verse-study/0/4.json",
+        "expected": "a1819eb12df7b582b1f0e178d8c549d2e6d9c613be0202c4d93bec71e63d261f",
+        "actual": "a1819eb12df7b582b1f0e178d8c549d2e6d9c613be0202c4d93bec71e63d261f",
+        "unchanged": true
+      },
+      {
+        "file": "aperio-ios/Aperio/Content/data/verse-study/0/5.json",
+        "expected": "10370d556bab375f87aa4f3dd766bebe269e718bc9684eaaf63efb0fd2b3c31b",
+        "actual": "10370d556bab375f87aa4f3dd766bebe269e718bc9684eaaf63efb0fd2b3c31b",
+        "unchanged": true
+      },
+      {
+        "file": "aperio-ios/Aperio/Content/data/verse-study/0/6.json",
+        "expected": "6c22e1816bf35f94aa4454f6a327840018d77f28eed1dd88a3859beefc75e82f",
+        "actual": "6c22e1816bf35f94aa4454f6a327840018d77f28eed1dd88a3859beefc75e82f",
+        "unchanged": true
+      },
+      {
+        "file": "aperio-ios/Aperio/Content/data/verse-study/0/7.json",
+        "expected": "49316927f77c6535eeb690e384ca96f593a2e15507cba479a1cc2184c1678c4b",
+        "actual": "49316927f77c6535eeb690e384ca96f593a2e15507cba479a1cc2184c1678c4b",
+        "unchanged": true
+      },
+      {
+        "file": "aperio-ios/Aperio/Content/data/verse-study/0/8.json",
+        "expected": "d1fa611b9edc643658a0f6dc594dbf0c8b8ad550be4ce14a9b75a6586a941327",
+        "actual": "d1fa611b9edc643658a0f6dc594dbf0c8b8ad550be4ce14a9b75a6586a941327",
+        "unchanged": true
+      },
+      {
+        "file": "aperio-ios/Aperio/Content/data/verse-study/0/9.json",
+        "expected": "fb0e6ff256ffd4b7732ec323ec154ee39e5d4ebf44a7aa3a342ab096ac78420b",
+        "actual": "fb0e6ff256ffd4b7732ec323ec154ee39e5d4ebf44a7aa3a342ab096ac78420b",
+        "unchanged": true
+      },
+      {
+        "file": "aperio-ios/Aperio/Content/data/verse-study/0/10.json",
+        "expected": "731574960f14f0d0689f63545e91f3d3cc41d0101cc2f59696855405cffc3dce",
+        "actual": "731574960f14f0d0689f63545e91f3d3cc41d0101cc2f59696855405cffc3dce",
+        "unchanged": true
+      },
+      {
+        "file": "aperio-ios/Aperio/Content/data/verse-study/0/11.json",
+        "expected": "36939e0dbb7081f57b10884381ea202a86721dbefeca4cc934519835f23ab34d",
+        "actual": "36939e0dbb7081f57b10884381ea202a86721dbefeca4cc934519835f23ab34d",
+        "unchanged": true
+      },
+      {
+        "file": "aperio-ios/Aperio/Content/data/verse-study/0/12.json",
+        "expected": "cefa1d87035ff7482413eace7e9a3ce329c267cb44004b86ace5286791ab2e4e",
+        "actual": "cefa1d87035ff7482413eace7e9a3ce329c267cb44004b86ace5286791ab2e4e",
+        "unchanged": true
+      },
+      {
+        "file": "aperio-ios/Aperio/Content/data/verse-study/0/13.json",
+        "expected": "1de24d063c8c58344f2d61d723ecfb29af51840107f3362876e758cfa3a51a49",
+        "actual": "1de24d063c8c58344f2d61d723ecfb29af51840107f3362876e758cfa3a51a49",
+        "unchanged": true
+      },
+      {
+        "file": "aperio-ios/Aperio/Content/data/verse-study/0/14.json",
+        "expected": "045a5f9916dd1e3984700e97177f8036d64e0cbd2e961c1aa81d5603da640ead",
+        "actual": "045a5f9916dd1e3984700e97177f8036d64e0cbd2e961c1aa81d5603da640ead",
+        "unchanged": true
+      },
+      {
+        "file": "aperio-ios/Aperio/Content/data/verse-study/0/15.json",
+        "expected": "a24fb1fe0011b26d3c5db8573ad749241256e52d2605aec27e2c3a1063fb1892",
+        "actual": "a24fb1fe0011b26d3c5db8573ad749241256e52d2605aec27e2c3a1063fb1892",
+        "unchanged": true
+      },
+      {
+        "file": "aperio-ios/Aperio/Content/data/verse-study/0/16.json",
+        "expected": "487fc23f2a8c72df7aa8d70522c508b1d2dc3cf747a739270788c30ec139d256",
+        "actual": "487fc23f2a8c72df7aa8d70522c508b1d2dc3cf747a739270788c30ec139d256",
+        "unchanged": true
+      },
+      {
+        "file": "aperio-ios/Aperio/Content/data/verse-study/0/17.json",
+        "expected": "733e622e4855ad557b1a4ea8a63bcb9d3d9b50e307d452b6d3cef2cefc606ca0",
+        "actual": "733e622e4855ad557b1a4ea8a63bcb9d3d9b50e307d452b6d3cef2cefc606ca0",
+        "unchanged": true
+      },
+      {
+        "file": "aperio-ios/Aperio/Content/data/verse-study/0/18.json",
+        "expected": "577ec5812a2b13081a18cbed777aa3b7a454372a891cecf4a359125933766fdd",
+        "actual": "577ec5812a2b13081a18cbed777aa3b7a454372a891cecf4a359125933766fdd",
+        "unchanged": true
+      },
+      {
+        "file": "aperio-ios/Aperio/Content/data/verse-study/0/19.json",
+        "expected": "10ce3f2223369f91cbe3bad13b0ce70eb257611fb89ba1dc9369e9d166500589",
+        "actual": "10ce3f2223369f91cbe3bad13b0ce70eb257611fb89ba1dc9369e9d166500589",
+        "unchanged": true
+      },
+      {
+        "file": "aperio-ios/Aperio/Content/data/verse-study/0/20.json",
+        "expected": "6e75311f796c9eb73823610f33bfbf9d914e6e950e0da55ab8548377e51032eb",
+        "actual": "6e75311f796c9eb73823610f33bfbf9d914e6e950e0da55ab8548377e51032eb",
+        "unchanged": true
+      },
+      {
+        "file": "aperio-ios/Aperio/Content/data/verse-study/0/21.json",
+        "expected": "b49b0338fa1fb9ff98fbb37f8d87b7525908b054de11143bc8f29cf3986284d1",
+        "actual": "b49b0338fa1fb9ff98fbb37f8d87b7525908b054de11143bc8f29cf3986284d1",
+        "unchanged": true
+      },
+      {
+        "file": "aperio-ios/Aperio/Content/data/verse-study/0/22.json",
+        "expected": "206ec785217915954673196bec678f5c37a4f7beabddf1ea28ddc5675b711b09",
+        "actual": "206ec785217915954673196bec678f5c37a4f7beabddf1ea28ddc5675b711b09",
+        "unchanged": true
+      },
+      {
+        "file": "aperio-ios/Aperio/Content/data/verse-study/0/23.json",
+        "expected": "cf7b40e11953868742a3e66e468c45a46adbce321853a16ff9f9adaebf7663d5",
+        "actual": "cf7b40e11953868742a3e66e468c45a46adbce321853a16ff9f9adaebf7663d5",
+        "unchanged": true
+      },
+      {
+        "file": "aperio-ios/Aperio/Content/data/verse-study/0/24.json",
+        "expected": "ca15cb6d9fc93361ff23a213212609d53fac7c43f155000a88f9943fd39dbe55",
+        "actual": "ca15cb6d9fc93361ff23a213212609d53fac7c43f155000a88f9943fd39dbe55",
+        "unchanged": true
+      },
+      {
+        "file": "aperio-ios/Aperio/Content/data/verse-study/0/25.json",
+        "expected": "4e75ca5d0468a066f93fa64b04b6f0d615eb92bd3950897963e2371b49126131",
+        "actual": "4e75ca5d0468a066f93fa64b04b6f0d615eb92bd3950897963e2371b49126131",
+        "unchanged": true
+      },
+      {
+        "file": "aperio-ios/Aperio/Content/data/verse-study/0/26.json",
+        "expected": "bc860827e82c62003f5fe3561cc96613924d4725d679c39df4094fabbdce60ef",
+        "actual": "bc860827e82c62003f5fe3561cc96613924d4725d679c39df4094fabbdce60ef",
+        "unchanged": true
+      },
+      {
+        "file": "aperio-ios/Aperio/Content/data/verse-study/0/27.json",
+        "expected": "54df1796e4e2705bbdbdac96c34abdde81ef4860849ba086256edb55f33557ec",
+        "actual": "54df1796e4e2705bbdbdac96c34abdde81ef4860849ba086256edb55f33557ec",
+        "unchanged": true
+      },
+      {
+        "file": "aperio-ios/Aperio/Content/data/verse-study/0/28.json",
+        "expected": "d57f44ca91b048f78ba97eba0791f96166cfef175e68a777e88e4cc270bd14ee",
+        "actual": "d57f44ca91b048f78ba97eba0791f96166cfef175e68a777e88e4cc270bd14ee",
+        "unchanged": true
+      },
+      {
+        "file": "aperio-ios/Aperio/Content/data/verse-study/0/29.json",
+        "expected": "d78c3c5782f6a4bf037de3ac8d06fed01da06aec0b53f4754406f5f7f75a9ebb",
+        "actual": "d78c3c5782f6a4bf037de3ac8d06fed01da06aec0b53f4754406f5f7f75a9ebb",
+        "unchanged": true
+      },
+      {
+        "file": "aperio-ios/Aperio/Content/data/verse-study/0/30.json",
+        "expected": "b174667c3f0e9d77c5d35609673d504823fd1d6dcf8a1dd24b8653d7e449b539",
+        "actual": "b174667c3f0e9d77c5d35609673d504823fd1d6dcf8a1dd24b8653d7e449b539",
+        "unchanged": true
+      },
+      {
+        "file": "aperio-ios/Aperio/Content/data/verse-study/0/31.json",
+        "expected": "8c11294ff61a5ea5ea12ba92c498548155d6b963492c897cf4682b9bd1cfa744",
+        "actual": "8c11294ff61a5ea5ea12ba92c498548155d6b963492c897cf4682b9bd1cfa744",
+        "unchanged": true
+      },
+      {
+        "file": "aperio-ios/Aperio/Content/data/verse-study/0/32.json",
+        "expected": "52c775c931912197e7e25cd640797fa622c05d15b10fc2dca0f9d3ac2d108a14",
+        "actual": "52c775c931912197e7e25cd640797fa622c05d15b10fc2dca0f9d3ac2d108a14",
+        "unchanged": true
+      },
+      {
+        "file": "aperio-ios/Aperio/Content/data/verse-study/0/33.json",
+        "expected": "794cf1672fa233c0f37bc60d426bd5b79b04dde5054a15b1fd97655abe005fe1",
+        "actual": "794cf1672fa233c0f37bc60d426bd5b79b04dde5054a15b1fd97655abe005fe1",
+        "unchanged": true
+      },
+      {
+        "file": "aperio-ios/Aperio/Content/data/verse-study/0/34.json",
+        "expected": "281af651e4b6a77db9c3893468eb1712482ce0f2ddf5627b9925c95bd3dc0e12",
+        "actual": "281af651e4b6a77db9c3893468eb1712482ce0f2ddf5627b9925c95bd3dc0e12",
+        "unchanged": true
+      },
+      {
+        "file": "aperio-ios/Aperio/Content/data/verse-study/0/35.json",
+        "expected": "8ea10baa76c1ffe9586edf8780f4fed35a289d67167612ecdde6709cb513103f",
+        "actual": "8ea10baa76c1ffe9586edf8780f4fed35a289d67167612ecdde6709cb513103f",
+        "unchanged": true
+      },
+      {
+        "file": "aperio-ios/Aperio/Content/data/verse-study/0/36.json",
+        "expected": "dceaf0148ad32890cef320b6264f8e49e97d5cbb78357b515959613cb9777353",
+        "actual": "dceaf0148ad32890cef320b6264f8e49e97d5cbb78357b515959613cb9777353",
+        "unchanged": true
+      },
+      {
+        "file": "aperio-ios/Aperio/Content/data/verse-study/0/37.json",
+        "expected": "86ea14c7d6363d15551b2ea390c21b0c3a53d248270b324f8fcbdf231866f3f2",
+        "actual": "86ea14c7d6363d15551b2ea390c21b0c3a53d248270b324f8fcbdf231866f3f2",
+        "unchanged": true
+      },
+      {
+        "file": "aperio-ios/Aperio/Content/data/verse-study/0/38.json",
+        "expected": "cd61dc7092cd6c1f1818f7d00c9e141a563b7d22b8b56fc2ee4a5e7a771cc7fd",
+        "actual": "cd61dc7092cd6c1f1818f7d00c9e141a563b7d22b8b56fc2ee4a5e7a771cc7fd",
+        "unchanged": true
+      },
+      {
+        "file": "aperio-ios/Aperio/Content/data/verse-study/0/39.json",
+        "expected": "94b607d7cabe5d7a87810abb9e11608229709020e57819bc07737be7fdb385c6",
+        "actual": "94b607d7cabe5d7a87810abb9e11608229709020e57819bc07737be7fdb385c6",
+        "unchanged": true
+      },
+      {
+        "file": "aperio-ios/Aperio/Content/data/verse-study/0/40.json",
+        "expected": "560b1e9cfac698efad0a824668f2acee0e51065046e144758123ace0b2f07a6b",
+        "actual": "560b1e9cfac698efad0a824668f2acee0e51065046e144758123ace0b2f07a6b",
+        "unchanged": true
+      },
+      {
+        "file": "aperio-ios/Aperio/Content/data/verse-study/0/41.json",
+        "expected": "77885125945ffce4664070bd0395069db4bba9fcf01c179cd444829d8b625c44",
+        "actual": "77885125945ffce4664070bd0395069db4bba9fcf01c179cd444829d8b625c44",
+        "unchanged": true
+      },
+      {
+        "file": "aperio-ios/Aperio/Content/data/verse-study/0/42.json",
+        "expected": "9740bbaeecbd274049c0e361d2ae6b89407fcbae14d41e668d84a00218c08cdb",
+        "actual": "9740bbaeecbd274049c0e361d2ae6b89407fcbae14d41e668d84a00218c08cdb",
+        "unchanged": true
+      },
+      {
+        "file": "aperio-ios/Aperio/Content/data/verse-study/0/43.json",
+        "expected": "3f11d9acd12160e20c73dcc868280df89502493247dd45dd03fb0377d906ada0",
+        "actual": "3f11d9acd12160e20c73dcc868280df89502493247dd45dd03fb0377d906ada0",
+        "unchanged": true
+      },
+      {
+        "file": "aperio-ios/Aperio/Content/data/verse-study/0/44.json",
+        "expected": "99b1dba44a10438d7203dc248bd86863e30d404de55464b68e6629d7d80367f1",
+        "actual": "99b1dba44a10438d7203dc248bd86863e30d404de55464b68e6629d7d80367f1",
+        "unchanged": true
+      },
+      {
+        "file": "aperio-ios/Aperio/Content/data/verse-study/0/45.json",
+        "expected": "8d46a4790b9f1f88b1424dcac2817ff5392a0069fe716c25d66e086806e676a9",
+        "actual": "8d46a4790b9f1f88b1424dcac2817ff5392a0069fe716c25d66e086806e676a9",
+        "unchanged": true
+      },
+      {
+        "file": "aperio-ios/Aperio/Content/data/verse-study/0/46.json",
+        "expected": "82b5bbfcba4aa161e8226eced229067a041fd441dbb0e24eec383a6034a08d52",
+        "actual": "82b5bbfcba4aa161e8226eced229067a041fd441dbb0e24eec383a6034a08d52",
+        "unchanged": true
+      },
+      {
+        "file": "aperio-ios/Aperio/Content/data/verse-study/0/47.json",
+        "expected": "0cf040323ecb1939279ee953e3b38240689f1968f23333aeaf415233fcad4d4c",
+        "actual": "0cf040323ecb1939279ee953e3b38240689f1968f23333aeaf415233fcad4d4c",
+        "unchanged": true
+      },
+      {
+        "file": "aperio-ios/Aperio/Content/data/verse-study/0/48.json",
+        "expected": "915c82b747fdb16079c1cf47237740f7b4a62daf428e55b51ae02ae5ccd5b0af",
+        "actual": "915c82b747fdb16079c1cf47237740f7b4a62daf428e55b51ae02ae5ccd5b0af",
+        "unchanged": true
+      },
+      {
+        "file": "aperio-ios/Aperio/Content/data/verse-study/44/1.json",
+        "expected": "22f15d1ef9e3b8d168f4de6a11a493483d98a3b05731fb6f8e44b7d952dfd70f",
+        "actual": "22f15d1ef9e3b8d168f4de6a11a493483d98a3b05731fb6f8e44b7d952dfd70f",
+        "unchanged": true
+      },
+      {
+        "file": "aperio-ios/Aperio/Content/data/verse-study/45/14.json",
+        "expected": "f076b74332b1315a651b50bd6ca1124478eaca41a80985f0d911c4c5ece22064",
+        "actual": "f076b74332b1315a651b50bd6ca1124478eaca41a80985f0d911c4c5ece22064",
+        "unchanged": true
+      }
+    ]
+  },
+  "checkedAt": "2026-11-10T23:38:17.558444+00:00",
+  "status": "passed",
+  "checkNote": "Initial read-only helper assumed both baseline files used a files wrapper; corrected to accept the saved flat chapter map. No source content was changed."
+}

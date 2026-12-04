@@ -1,0 +1,302 @@
+{
+  "checkedAt": "2026-11-10T23:33:29.265044+00:00",
+  "writer": "AI drafting agent /root/genesis15_16",
+  "status": "editorial-draft",
+  "humanTheologicalReview": "pending",
+  "independentReview": "The parent has read all twenty-six units and their source entries. The separate reviewer /root/genesis6_evidence has reported complete Exodus 1 reading without required correction and is completing Exodus 2. Parent refinements to Exodus 2:21–22 and 24 have been applied and disclosed. This is the writer evidence record, not an independent exact-byte seal or authorization to integrate. Final parent freeze and independent approval remain separate.",
+  "drafts": [
+    {
+      "file": "exodus-1.json",
+      "bookIndex": 1,
+      "chapter": 1,
+      "writer": "AI drafting agent /root/genesis15_16",
+      "sha256": "3c4493df40c4b5fafe89983f1dd8f2ff8c8917d67e309ed577be95e41b7d0711",
+      "sections": 12,
+      "expectedVerses": 22,
+      "coveredVerses": 22,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1253,
+      "editorialFlags": []
+    },
+    {
+      "file": "exodus-2.json",
+      "bookIndex": 1,
+      "chapter": 2,
+      "writer": "AI drafting agent /root/genesis15_16",
+      "sha256": "087df0c358f91b68dc7b6ffb8059e35c0cb1b22452ab07759e4a0b2a68c09ae9",
+      "sections": 14,
+      "expectedVerses": 25,
+      "coveredVerses": 25,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1515,
+      "editorialFlags": []
+    }
+  ],
+  "unitLengths": [
+    {
+      "chapter": 1,
+      "start": 1,
+      "end": 4,
+      "words": 105
+    },
+    {
+      "chapter": 1,
+      "start": 5,
+      "end": 6,
+      "words": 106
+    },
+    {
+      "chapter": 1,
+      "start": 7,
+      "end": 7,
+      "words": 109
+    },
+    {
+      "chapter": 1,
+      "start": 8,
+      "end": 10,
+      "words": 107
+    },
+    {
+      "chapter": 1,
+      "start": 11,
+      "end": 11,
+      "words": 106
+    },
+    {
+      "chapter": 1,
+      "start": 12,
+      "end": 12,
+      "words": 100
+    },
+    {
+      "chapter": 1,
+      "start": 13,
+      "end": 14,
+      "words": 101
+    },
+    {
+      "chapter": 1,
+      "start": 15,
+      "end": 16,
+      "words": 107
+    },
+    {
+      "chapter": 1,
+      "start": 17,
+      "end": 17,
+      "words": 104
+    },
+    {
+      "chapter": 1,
+      "start": 18,
+      "end": 19,
+      "words": 101
+    },
+    {
+      "chapter": 1,
+      "start": 20,
+      "end": 21,
+      "words": 101
+    },
+    {
+      "chapter": 1,
+      "start": 22,
+      "end": 22,
+      "words": 106
+    },
+    {
+      "chapter": 2,
+      "start": 1,
+      "end": 2,
+      "words": 112
+    },
+    {
+      "chapter": 2,
+      "start": 3,
+      "end": 4,
+      "words": 107
+    },
+    {
+      "chapter": 2,
+      "start": 5,
+      "end": 6,
+      "words": 108
+    },
+    {
+      "chapter": 2,
+      "start": 7,
+      "end": 9,
+      "words": 104
+    },
+    {
+      "chapter": 2,
+      "start": 10,
+      "end": 10,
+      "words": 111
+    },
+    {
+      "chapter": 2,
+      "start": 11,
+      "end": 12,
+      "words": 108
+    },
+    {
+      "chapter": 2,
+      "start": 13,
+      "end": 14,
+      "words": 108
+    },
+    {
+      "chapter": 2,
+      "start": 15,
+      "end": 15,
+      "words": 109
+    },
+    {
+      "chapter": 2,
+      "start": 16,
+      "end": 17,
+      "words": 111
+    },
+    {
+      "chapter": 2,
+      "start": 18,
+      "end": 20,
+      "words": 107
+    },
+    {
+      "chapter": 2,
+      "start": 21,
+      "end": 22,
+      "words": 102
+    },
+    {
+      "chapter": 2,
+      "start": 23,
+      "end": 23,
+      "words": 107
+    },
+    {
+      "chapter": 2,
+      "start": 24,
+      "end": 24,
+      "words": 113
+    },
+    {
+      "chapter": 2,
+      "start": 25,
+      "end": 25,
+      "words": 108
+    }
+  ],
+  "legacyOverlap": {
+    "normalizedConsecutiveWords": 12,
+    "legacyChapterFilesRead": 1190,
+    "matchingWindows": 0,
+    "matches": []
+  },
+  "actualChecks": [
+    "Read the current native continuation and progress records, preserving the owner’s scholarly, relatable voice, Scripture-interpreting-Scripture rule, human-review distinction and release hold. The integrated checkpoint was Genesis 1–48 plus Romans 1 and 1 Corinthians 14: 50 chapters and 1546 verses. Inspected the assigned scratch directory before writing; no Exodus 1 or 2 draft existed. Read all 47 bundled BSB verses and wrote fresh commentary for all of them.",
+    "Ran native verse_study.py canon() and validate() on both final scratch documents. Additional assertions confirm ordered coverage of Exodus 1:1–22 and 2:1–25 without gaps or duplicate verses, two substantive paragraphs per unit, no repeated paragraphs within or across the two chapters, retained draft/human-pending status, and all source IDs defined and used. Unit lengths are recorded separately; the genealogical opening appropriately groups four named-list verses.",
+    "Read the complete NET Exodus 1 chapter and all sixty translator/study notes, and Exodus 2 with all ninety-five notes, using successive page ranges to recover the full material. Treated speculative identifications and reconstructions as secondary proposals rather than narrator facts. No cited article inside the NET notes was used as if personally consulted.",
+    "Checked Exodus 1:1–6 beside bundled Genesis 46:1–7,26–27 and Genesis 50:22–26. The household count and Joseph’s prior arrival are distinguished from a complete count of every accompanying person. The generational deaths do not cancel the promise of eventual departure. No unsupported reconstruction of genealogical birth chronology or an invented calendar is supplied.",
+    "Read actual Hebrew Exodus 1:7 and Genesis 1:28 plus substantive BDB H6509. The same parah/rabah roots and filling language support the creation-blessing connection. Read Genesis 47:27 and the promise in Genesis 46:3 for the direct narrative continuity. Growth is not reduced to statistics or made into a universal promise of individual fertility.",
+    "Checked Pharaoh’s speech in Exodus 1:8–10 against the narrator’s report and read Genesis 41:53–57. The hypothetical enemy alliance is identified as Pharaoh’s fear, not an actual reported Israelite plot. The king’s unknown identity and the named building sites do not warrant a definite dynasty or exodus date; none is asserted.",
+    "Read Genesis 15:12–16 for the affliction-and-deliverance context used in Exodus 1:12. The commentary distinguishes persistence under oppression from the claim that abuse itself is good or that harmful rulers are morally vindicated by later providence.",
+    "Read substantive BDB H6531 and Leviticus 25:39–43. Perekh is used for harshness in Exodus 1:13–14 and in the later prohibition on harsh rule over an impoverished fellow Israelite; the commentary keeps that later legal context specific. BDB’s incidental initial Leviticus 25:33 reference is not used; its explicit 25:43 and Exodus entries support the explanation.",
+    "Checked Exodus 1:15–21 for the named Shiphrah/Puah and unnamed king contrast, the actual command and their actual refusal. No precise ethnic identification, supervisory hierarchy, exclusive count of all midwives, or speculative birthstool reconstruction is imposed.",
+    "Read actual Hebrew Exodus 1:17 and BDB H3372’s substantive fear/reverence entry, including its explicit Exodus 1:17,21 citations. Read Acts 5:27–32. The later apostolic connection is marked as a different setting with a shared priority of obedience to God. Their preservation of children remains the concrete action in Exodus.",
+    "Checked the midwives’ explanation as reported speech rather than an independently verified account of every birth. The commentary identifies the expressly stated fear of God as the reason for divine favor and does not turn the episode into a universal approval of deception. Families given to them remain a particular gift, not a measure of every person’s faithfulness.",
+    "Checked the transition from the public Nile decree in Exodus 1:22 to the child’s preservation in 2:1–10. The roles of mother, sister and Pharaoh’s daughter are explained through their narrated actions, without inventing the king’s unspoken assumptions about women or a detailed rescue plan.",
+    "Read Exodus 6:20, Numbers 26:59 and Hebrews 11:23–27. The mother’s actual concealment and the child’s beauty are retained without implying that appearance determines a right to life. Later biblical family names and Hebrews’ interpretation of the parents’ faith are explicitly distinguished from the initial unnamed scene; no sister age, weaning age or exact family timetable is supplied.",
+    "Read actual Hebrew Exodus 2:3 and substantive BDB H8392, plus Genesis 6:14–18 and the earlier flood context. Tebah is the same Hebrew vessel word in the Moses and Noah narratives. Moses is placed among reeds at the riverbank, not described as cast adrift downstream. The analogy is preservation amid water-related danger, while Pharaoh’s violent threat remains distinct from the flood narrative.",
+    "Checked Exodus 2:5–9 directly. The princess’s recognition and compassion are explicit; a dynasty, private religious interpretation of the river, universal Egyptian nursing custom or fabricated identity for her is not asserted. The sister’s initiative, the mother’s return and the offered wages are narrated details, and the larger population’s continuing danger is preserved.",
+    "Read actual Hebrew Exodus 2:10, substantive BDB H4872 and the relevant NET naming note. The Mosheh/mashah connection is described as wordplay, with a probable Egyptian child/son connection carefully qualified. No complete lost theophoric name, asserted princess language fluency or speculative theology of the Nile is invented.",
+    "Read Exodus 2:11–15 beside all Acts 7:17–36. Moses’ killing and concealment, fear and escape are plainly narrated. Stephen’s later description of his protective intent, expected recognition and eventual commission is identified as a later canonical exposition. No divine command to kill or general endorsement of violent self-appointment is inferred. Hebrews 11:27 is not used to erase Exodus’s explicit fear or force an unexamined chronological resolution.",
+    "Read Genesis 24:15–20 and Genesis 29:1–14 beside the well meeting in Exodus 2:15–20. This is a contextual narrative parallel, not a claim that all details or persons correspond. The daughters’ perceived Egyptian identity for Moses is distinguished from the narrator’s Hebrew kinship description. Exodus 3:1 directly supplies Jethro; the Reuel/Jethro relation remains unexplained rather than confidently harmonized.",
+    "Read actual Hebrew Exodus 2:22 and substantive BDB H1616. The ger/Gershom sound connection and foreign-resident status are grounded in Moses’ stated explanation without claiming a settled full etymology. Read Exodus 23:9 for the later ethical use of remembered alien status. Removed an awkward phrase about work’s setting: this unit now simply states that Moses has found welcome and a family.",
+    "Read actual Hebrew Exodus 2:24 and substantive BDB H2142’s divine-remembrance/covenant sections, including its explicit Exodus 2:24 citation. Read Genesis 8:1–5, Genesis 9:11–16 and Exodus 6:1–8. Covenant remembrance is connected to faithful action rather than prior divine forgetfulness. BDB’s malformed Exodus 6:25 cross-reference is not relied upon; the actual Exodus 6:5–8 text was read directly.",
+    "At the parent’s request, read Luke 1:67–75 including the explicit Spirit reference in verse 67, and refined Exodus 2:24 to name Zechariah, filled with the Holy Spirit, praising covenant mercy and coming deliverance. This is identified as a later Christian connection; Exodus 2 itself is not relabeled as an explicit statement about the Spirit. Broadened the luke1 source label accordingly.",
+    "Read actual Hebrew Exodus 2:25 and NET note 95. The final clause states that God knew without an expressed object. Exodus 3:7–10 supplies the following explanation through seen affliction, heard crying, known pain and the commissioned deliverer. The contrast with Pharaoh’s failure to know Joseph in 1:8 is contextual, not a claim that every occurrence of knowing always means salvation.",
+    "Reread all 52 paragraphs for specific explanation, natural scholarly tone, moral clarity and careful theological scope. The narration, later canonical interpretation, lexical insight and application are distinguished. God’s preserving love, faithful power and redemptive direction arise from the actual story; no repeated generic template or unsupported Spirit identification is inserted.",
+    "Compared normalized consecutive twelve-word windows from all 52 paragraphs with all 1190 local native legacy chapter-essay JSON files, excluding index.json. No matching windows were found. This is a limited local exact-overlap check, not an originality certificate against every publication.",
+    "Only the two assigned scratch drafts and their writer evidence record were created as deliverables. No app/UI/Site edits, existing content overwrite, version change, simulator run, build, archive, package, store action, public deployment, audience change or visitor-time AI generation occurred. Parent review, freeze, independent seal and integration remain separate."
+  ],
+  "webSourcesActuallyRead": [
+    "https://classic.net.bible.org/bible.php?book=Exo&chapter=1",
+    "https://biblehub.com/text/exodus/1-7.htm",
+    "https://biblehub.com/text/genesis/1-28.htm",
+    "https://biblehub.com/text/exodus/1-17.htm",
+    "https://biblehub.com/bdb/6509.htm",
+    "https://biblehub.com/bdb/6531.htm",
+    "https://biblehub.com/bdb/3372.htm",
+    "https://classic.net.bible.org/bible.php?book=Exo&chapter=2",
+    "https://biblehub.com/text/exodus/2-3.htm",
+    "https://biblehub.com/text/exodus/2-10.htm",
+    "https://biblehub.com/text/exodus/2-22.htm",
+    "https://biblehub.com/text/exodus/2-24.htm",
+    "https://biblehub.com/text/exodus/2-25.htm",
+    "https://biblehub.com/bdb/8392.htm",
+    "https://biblehub.com/bdb/4872.htm",
+    "https://biblehub.com/bdb/1616.htm",
+    "https://biblehub.com/bdb/2142.htm"
+  ],
+  "additionalWebSourceActuallyRead": [
+    "https://biblehub.com/bdb/1481.htm"
+  ],
+  "failedSourceAccess": [
+    {
+      "url": "https://biblehub.com/bdb/1647.htm",
+      "result": "Web open returned inaccessible; not listed as a source or relied on. The actual Hebrew 2:22 and BDB H1616 support the limited ger wordplay claim."
+    }
+  ],
+  "localScriptureActuallyRead": [
+    "Exodus 1:1–22",
+    "Exodus 2:1–25",
+    "Genesis 1:26–28",
+    "Genesis 15:12–16",
+    "Genesis 46:1–7,26–27",
+    "Genesis 50:22–26",
+    "Genesis 6:14–18",
+    "Genesis 8:1–5",
+    "Genesis 9:11–16",
+    "Exodus 3:1–12",
+    "Exodus 6:1–8,20",
+    "Numbers 26:59",
+    "Hebrews 11:23–27",
+    "Acts 7:17–36",
+    "Genesis 24:15–20",
+    "Genesis 29:1–14",
+    "Exodus 23:9",
+    "Luke 1:67–75",
+    "Genesis 41:53–57",
+    "Acts 5:27–32",
+    "Leviticus 25:39–43",
+    "Genesis 47:27"
+  ],
+  "resolvedWriterRefinements": [
+    {
+      "unit": "Exodus 2:21–22",
+      "requestedBy": "writer / parent /root",
+      "change": "Removed the awkward phrase work’s practical setting; the sentence now says Moses has found welcome and a family. The change was first made before the readiness message and confirmed after the parent independently requested it."
+    },
+    {
+      "unit": "Exodus 2:24",
+      "requestedBy": "parent /root",
+      "change": "Read and added Luke 1:67, named Zechariah filled with the Holy Spirit, and made the later covenant-mercy connection personal and specific. Expanded luke1’s source label to 1:67–75."
+    }
+  ],
+  "limitations": [
+    "Human theological review is pending; this writer record is not the separate independent AI review or parent authorization to integrate.",
+    "No definite Egyptian chronology, dynasty, Pharaoh or princess identification is claimed. Names of cities alone are not treated as decisive dating evidence.",
+    "The two midwives’ exact ethnicity and organization are not settled here. Their courage is affirmed without supplying an unrestricted theory of deception or a universal fertility reward.",
+    "Moses’ Egyptian name connection and the Reuel/Jethro relation remain qualified. Later biblical identifications and interpretations are marked as such, not silently inserted as narrated inner thoughts.",
+    "Public BSB links identify Scripture actually read from the local bundle. NET notes, named primary Hebrew text-analysis pages and substantive BDB entries were directly read online. Unread works cited inside NET were not independently consulted.",
+    "The NET historical, age, nursing, private-motive and speculative theological claims noted in the actual checks were not imported as facts. Inaccessible BDB H1647 was not used.",
+    "The limited twelve-word overlap comparison concerns only the specified local legacy corpus; no global plagiarism certification is claimed.",
+    "No app integration, simulator/build result or release is claimed. The owner-approved olive, frameless near-white Strong’s popup and later user edits remain untouched."
+  ]
+}

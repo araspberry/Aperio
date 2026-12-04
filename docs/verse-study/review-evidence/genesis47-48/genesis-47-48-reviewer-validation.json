@@ -1,0 +1,196 @@
+{
+  "checkedAt": "2026-11-10T23:01:43.795842+00:00",
+  "reviewer": "Independent AI reviewer /root/genesis6_evidence",
+  "status": "passed",
+  "humanTheologicalReview": "pending",
+  "drafts": [
+    {
+      "file": "genesis-47.json",
+      "filename": "genesis-47.json",
+      "bookIndex": 0,
+      "chapter": 47,
+      "writer": "AI drafting agent /root/genesis13_14",
+      "sha256": "0cf040323ecb1939279ee953e3b38240689f1968f23333aeaf415233fcad4d4c",
+      "sections": 17,
+      "expectedVerses": 31,
+      "coveredVerses": 31,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1802,
+      "wordCountMethod": "Whitespace-delimited paragraph words; titles and metadata excluded.",
+      "reviewedRanges": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          13,
+          15
+        ],
+        [
+          16,
+          17
+        ],
+        [
+          18,
+          19
+        ],
+        [
+          20,
+          21
+        ],
+        [
+          22,
+          22
+        ],
+        [
+          23,
+          24
+        ],
+        [
+          25,
+          26
+        ],
+        [
+          27,
+          27
+        ],
+        [
+          28,
+          28
+        ],
+        [
+          29,
+          30
+        ],
+        [
+          31,
+          31
+        ]
+      ],
+      "editorialFlags": [],
+      "sourceCount": 25,
+      "writerChecksSha256": "34c2b6d52a5679f87792c319509117dffc588c0b8c967dda9d192d254413a68d"
+    },
+    {
+      "file": "genesis-48.json",
+      "filename": "genesis-48.json",
+      "bookIndex": 0,
+      "chapter": 48,
+      "writer": "AI drafting agent /root/genesis15_16",
+      "sha256": "915c82b747fdb16079c1cf47237740f7b4a62daf428e55b51ae02ae5ccd5b0af",
+      "sections": 14,
+      "expectedVerses": 22,
+      "coveredVerses": 22,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1536,
+      "wordCountMethod": "Whitespace-delimited paragraph words; titles and metadata excluded.",
+      "reviewedRanges": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          12,
+          14
+        ],
+        [
+          15,
+          15
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          17,
+          18
+        ],
+        [
+          19,
+          19
+        ],
+        [
+          20,
+          20
+        ],
+        [
+          21,
+          21
+        ],
+        [
+          22,
+          22
+        ]
+      ],
+      "editorialFlags": [],
+      "sourceCount": 30,
+      "writerChecksSha256": "07cc55e31f1e5682fb39b6476da8bfd913e66dd45ff3050e3c748cf1f0546bb4"
+    }
+  ],
+  "totals": {
+    "chapters": 2,
+    "units": 31,
+    "verses": 53,
+    "paragraphs": 62,
+    "paragraphWords": 3338
+  },
+  "coverage": "All 53 canonical verses covered exactly once in order.",
+  "sources": "Every source ID resolves; every defined source is used.",
+  "paragraphs": "Every unit has two nonblank paragraphs.",
+  "duplicateParagraphs": {
+    "withinBatch": [],
+    "savedCloseReadingChapterFilesCompared": 48,
+    "matches": []
+  },
+  "legacyOverlap": {
+    "normalizedConsecutiveWords": 12,
+    "legacyChapterFilesRead": 1190,
+    "matchingWindows": 0,
+    "matches": []
+  },
+  "frozenHashesMatchWriterChecks": true,
+  "scope": "Structural validation and limited local duplicate/overlap checks only; not comprehensive plagiarism certification. No app edits/build/release.",
+  "parentFullBatchFreezeConfirmed": true
+}

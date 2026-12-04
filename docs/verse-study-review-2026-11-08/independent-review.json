@@ -1,0 +1,124 @@
+{
+  "reviewDate": "2026-11-08",
+  "reviewer": "Independent AI reviewer /root/word_alignment",
+  "status": "editorial-draft",
+  "humanTheologicalReview": "pending",
+  "decision": "passed-independent-ai-review-for-preview",
+  "scope": "Read all 48 section drafts and checked complete coverage, actual lexical claims, primary Scripture context, selected translator notes, and accessible writing. This is not human theological approval or a comprehensive originality audit.",
+  "drafts": [
+    {
+      "file": "romans-1.json",
+      "sha256": "22f15d1ef9e3b8d168f4de6a11a493483d98a3b05731fb6f8e44b7d952dfd70f",
+      "sections": 22,
+      "expectedVerses": 32,
+      "coveredVerses": 32,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1947
+    },
+    {
+      "file": "1-corinthians-14.json",
+      "sha256": "f076b74332b1315a651b50bd6ca1124478eaca41a80985f0d911c4c5ece22064",
+      "sections": 26,
+      "expectedVerses": 40,
+      "coveredVerses": 40,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 2134
+    }
+  ],
+  "optionalImprovements": [
+    {
+      "file": "romans-1.json",
+      "passage": "1:17",
+      "suggestion": "Add the NET Romans1:17 translator note to support the stated interpretive range for righteousness of God and from faith to faith. Existing Romans3 and Habakkuk citations correctly support the main exposition.",
+      "source": "https://classic.net.bible.org/verse.php?book=Rom&chapter=1&verse=17"
+    },
+    {
+      "file": "romans-1.json",
+      "passage": "1:18",
+      "suggestion": "Add existing bsb-romans2 sourceId to this section because it explicitly draws on the next chapter."
+    },
+    {
+      "file": "1-corinthians-14.json",
+      "passage": "14:29",
+      "suggestion": "Use Paul makes discernment part of the gathering’s responsibility rather than implying the word others unambiguously means every member; the verse itself does not resolve whether other prophets or the broader assembly are meant."
+    },
+    {
+      "file": "1-corinthians-14.json",
+      "passage": "14:34–35",
+      "suggestion": "A short note that some manuscripts place these verses after verse40 would help explain why the passage receives unusual scrutiny, but is not necessary for this concise introductory preview. The BSB footnote verifies the relocation; do not turn relocation into a claim that the verses are absent or certainly not Pauline.",
+      "source": "https://biblehub.com/bsb/1_corinthians/14.htm"
+    }
+  ],
+  "actualChecks": [
+    "Parsed both JSON files; all sourceIds resolve within their document. Every verse appears in one and only one section, in sequence, with substantive prose.",
+    "Read all prose against the full BSB Romans1 and1Corinthians14 text. Used Scripture and publisher/translator footnotes, not BibleHub generated summaries or competitor commentary.",
+    "Verified G1401 doulos slave/bondservant, G3860 paradidomi hand over/deliver, G818 atimazo dishonor/treat shamefully and passive occurrence Romans1:24, G3619 oikodome literal building and figurative edification, G181 akatastasia instability/disorder/disturbance with1Cor14:33 occurrence in Strong/Thayer text.",
+    "Romans1:3–4 correctly observes Son before resurrection and avoids adoptionism. NET note supports Son-in-power interpretation but records spirit-of-holiness ambiguity.",
+    "Romans1:17 correctly reports BSB start-to-finish paraphrase and faith-to-faith footnote; checked Habakkuk2:4 and Romans3:22–26.",
+    "Romans1:26–27 accurately preserves Paul’s negative assessment and does not infer a specified disease. Checked Romans2:1 and3:9 for the wider argument. Direct primary-source advocacy verifies existence of contemporary disagreement; source addition requested.",
+    "1Cor14:21–22 correctly reads Isaiah28:11–13 as warning/judgment context and does not contradict outsider conviction in14:24–25. Wording can function as a sign is appropriately modest.",
+    "1Cor14:33 explains disorder in congregational context without turning it into a promise against all uncertainty. BSB footnote confirms alternative sentence division.",
+    "1Cor14:34–35 correctly juxtaposes11:5, marks competing readings as proposals, accurately attributes weighing-prophecy reading to NET, and avoids unsupported seating/shouting reconstruction.",
+    "1Cor14:37–38 textual variant accurately follows BSB footnote (BYZ/TR ignorant).",
+    "Writing addresses Paul and the specific passages; vocabulary is broadly accessible and Greek terms are explained. No future-event prediction or speculative prophecy is invented. Applications are recognizably pastoral inferences, with canonical references distinguished.",
+    "This review did not use the competing app’s commentary as source prose. No obvious borrowed prose was identified, but no corpus-wide plagiarism scan was performed and the reviewer cannot certify the author’s entire composition process.",
+    "Re-read the revised Romans 1:3–4 paragraph and NET source reference; the interpretive qualification resolves R1. Coverage and all sourceIds revalidated against the final file hashes recorded above.",
+    "Verified added source provenance: Richard B. Hays, Relations Natural and Unnatural: A Response to John Boswell’s Exegesis of Romans 1, original journal article scan; checked the title, author, abstract and opening argument supporting the traditional interpretation. This is a historical 1986 argument, not a claim about all the author’s later positions.",
+    "Verified Matthew Vines transcript on his own website, specifically its Romans 1 discussion distinguishing condemned behavior from committed contemporary relationships; it supports existence of the affirming viewpoint reported in the draft.",
+    "Verified D. A. Carson article author attribution and permission/provenance footnote, and sections on competing interpretations including noisy speech. It supplements the already-checked NET note without presenting Carson’s preferred reading as settled consensus."
+  ],
+  "checkedSources": [
+    "https://biblehub.com/bsb/romans/1.htm",
+    "https://biblehub.com/bsb/romans/2.htm",
+    "https://biblehub.com/bsb/romans/3.htm",
+    "https://biblehub.com/bsb/habakkuk/2.htm",
+    "https://biblehub.com/bsb/1_corinthians/14.htm",
+    "https://biblehub.com/bsb/1_corinthians/11.htm",
+    "https://biblehub.com/bsb/1_corinthians/13.htm",
+    "https://biblehub.com/bsb/isaiah/28.htm",
+    "https://biblehub.com/greek/1401.htm",
+    "https://biblehub.com/greek/3860.htm",
+    "https://biblehub.com/greek/818.htm",
+    "https://biblehub.com/greek/3619.htm",
+    "https://biblehub.com/greek/181.htm",
+    "https://classic.net.bible.org/verse.php?book=Rom&chapter=1&verse=4",
+    "https://classic.net.bible.org/verse.php?book=Rom&chapter=1&verse=17",
+    "https://classic.net.bible.org/verse.php?book=1Co&chapter=14&tab=commentaries&verse=34",
+    "https://classic.net.bible.org/verse.php?book=1Co&chapter=14&verse=29",
+    "https://classic.net.bible.org/verse.php?book=1Co&chapter=14&verse=22",
+    "https://reformationproject.org/case/romans/",
+    "https://www.dennyburk.com/Stuff/1986-Hays-Nature.pdf",
+    "https://matthewvines.com/transcript/",
+    "https://new.bible.org/seriespage/6-silent-churches-role-women-1-corinthians-1433b-36"
+  ],
+  "limitations": [
+    "No changes made to either draft or app.",
+    "No claim of human theological approval.",
+    "Modern interpretive positions are documented as positions, not independently established as correct.",
+    "Review does not imply exhaustive treatment of all scholarly positions.",
+    "The optional editorial suggestions remain non-blocking; no required correction remains for this preview. Human theological review remains pending."
+  ],
+  "resolvedCorrections": [
+    {
+      "id": "R1",
+      "file": "romans-1.json",
+      "passage": "1:3–4",
+      "issue": "The final sentence identifies Spirit of holiness with the Holy Spirit without acknowledging the interpretive alternative. BSB capitalization supports that reading, but the draft presents it as settled.",
+      "requestedChange": "Qualify the identification. Suggested wording: Many interpreters understand Spirit of holiness as the Holy Spirit; others take it as a reference to Christ’s own spirit. Paul links the risen Son with power and lordship. Add the NET translator note to sourceIds.",
+      "source": "https://classic.net.bible.org/verse.php?book=Rom&chapter=1&verse=4",
+      "resolution": "Verified in the revised exact draft: Spirit of holiness is qualified and NET Romans 1:4 is cited."
+    },
+    {
+      "id": "R2",
+      "file": "romans-1.json",
+      "passage": "1:26–27",
+      "issue": "The sentence describing contemporary affirming interpretation is reasonable but its currently attached Bible-text sources do not establish what modern interpreters argue.",
+      "requestedChange": "Add a primary source from an actual advocate, explicitly identified as evidence of the alternative interpretation rather than a neutral or definitive account. The checked Reformation Project page directly distinguishes Paul’s condemned acts from committed contemporary relationships. Alternatively omit the unsourced modern-position summary; do not silently present disputed historical claims as fact.",
+      "source": "https://reformationproject.org/case/romans/",
+      "resolution": "Verified Hays 1986 original paper and Vines own transcript; both are now cited for Romans 1:26–27. Reformation Project was a reviewer corroboration, not required as an extra draft source."
+    }
+  ],
+  "requiredCorrections": []
+}

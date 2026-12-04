@@ -1,0 +1,120 @@
+{
+  "date": "2026-11-09",
+  "verifiedAt": "2026-11-09T21:34:56.234077-05:00",
+  "triggeredAt": "2026-11-10T02:22:21.413Z",
+  "scope": "Genesis 21–22 close-reading commentary, local iOS preview only",
+  "batchSizing": "Two chapters for careful review of the Hagar/Ishmael and Isaac narratives.",
+  "coverage": {
+    "targetBooks": 66,
+    "targetChapters": 1189,
+    "targetVerses": 31102,
+    "reviewedChapters": 24,
+    "reviewedVerses": 644,
+    "reviewedUnits": 374,
+    "remainingChapters": 1165,
+    "completedBooks": []
+  },
+  "exactManifestSha256": "83cf6a02de4558b0baeb0181cd9bc9f09ec064f05b14ec2c07bab15c84590186",
+  "batch": {
+    "chapters": 2,
+    "units": 35,
+    "verses": 58,
+    "paragraphs": 70,
+    "paragraphWords": 3558
+  },
+  "independentReviewRecords": [
+    "docs/verse-study/reviews/genesis-21-22-independent-review.json"
+  ],
+  "checks": [
+    {
+      "check": "Independent AI content review",
+      "result": "passed",
+      "scope": "All 35 units and 70 paragraphs, actual language and biblical claims, final hashes and resolved revisions. Human theological review remains pending."
+    },
+    {
+      "check": "Parent content reading",
+      "result": "passed",
+      "scope": "Read every unit and final prose revisions against all bundled BSB verses of Genesis 21–22; directly checked Galatians4:21–31, Hebrews11:17–19, James2:20–24,2Chronicles3:1–2,Genesis16:15–16 and17:18–27. Read actual NET21/22 translator notes and BDB nasah/yachid; confirmed NET21 age discrepancy against Scripture. Other source verification is documented by independent reviewer."
+    },
+    {
+      "check": "Exact-byte integration and corpus audit",
+      "result": "passed",
+      "scope": "All24 chapters match independent-review hashes, ordered coverage and source IDs validate, no duplicated full paragraphs. Integrated21/22 bytes and saved writer records match frozen scratch files."
+    },
+    {
+      "check": "Swift VerseStudyTests",
+      "result": "passed",
+      "tests": 8,
+      "failures": 0,
+      "log": "/tmp/aperio-genesis21-22-content-tests.log"
+    },
+    {
+      "check": "Debug simulator build",
+      "result": "passed",
+      "log": "/tmp/aperio-genesis21-22-preview-build.log"
+    },
+    {
+      "check": "Compiled resource comparison",
+      "result": "passed",
+      "scope": "Built manifest equals source and all24 compiled chapters match reviewed hashes."
+    },
+    {
+      "check": "Simulator install and normal-profile launch",
+      "result": "passed",
+      "device": "F94E7BC9-8147-43D1-A576-8784BE142410",
+      "launchPID": 63992,
+      "version": "2.0.2",
+      "build": "33"
+    },
+    {
+      "check": "Visual UI inspection",
+      "result": "not rerun",
+      "reason": "Content-only batch; no new visual or full UI-suite pass claimed."
+    }
+  ],
+  "parentSourcesRead": [
+    "https://classic.net.bible.org/bible.php?book=Gen&chapter=21",
+    "https://classic.net.bible.org/bible.php?book=Gen&chapter=22&mode=print",
+    "https://biblehub.com/bdb/3173.htm",
+    "https://biblehub.com/bdb/5254.htm"
+  ],
+  "sourceAccessLimits": "Parent legacy NET21/22 and ordinary classic22 requests failed; successful alternatives above were read. No successful read of failed pages is claimed.",
+  "nextChapters": [
+    {
+      "bookIndex": 0,
+      "book": "Genesis",
+      "chapter": 23,
+      "verses": 20
+    },
+    {
+      "bookIndex": 0,
+      "book": "Genesis",
+      "chapter": 24,
+      "verses": 67
+    },
+    {
+      "bookIndex": 0,
+      "book": "Genesis",
+      "chapter": 25,
+      "verses": 34
+    },
+    {
+      "bookIndex": 0,
+      "book": "Genesis",
+      "chapter": 26,
+      "verses": 35
+    }
+  ],
+  "publication": "Local preview only; no archive, version bump, store upload, submission, public Site deployment, audience change or Android release.",
+  "humanTheologicalReview": "pending",
+  "automation": {
+    "id": "continue-aperio-commentary",
+    "name": "Continue Aperio verse commentary",
+    "status": "ACTIVE",
+    "rrule": "FREQ=HOURLY;INTERVAL=1",
+    "persistedSettingsCheckedAt": "2026-11-09T21:34:56.234077-05:00",
+    "promptSha256": "fed17f34056a013f3d37bd6dc9e20a404d9058df60d1bb1c09b520cc43172a93",
+    "changedThisRun": false
+  },
+  "legacyEssayFollowups": "Older Genesis6/9 essay issues remain separate; no legacy essays changed."
+}

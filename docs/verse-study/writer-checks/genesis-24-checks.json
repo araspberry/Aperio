@@ -1,0 +1,75 @@
+{
+  "checkedAt": "2026-11-10T03:33:28.997624+00:00",
+  "writer": "AI drafting agent /root/genesis15_16",
+  "status": "editorial-draft",
+  "humanTheologicalReview": "pending",
+  "independentReview": "Final exact-hash approval pending; this record is a writer check, not independent approval.",
+  "drafts": [
+    {
+      "file": "genesis-24.json",
+      "bookIndex": 0,
+      "chapter": 24,
+      "writer": "AI drafting agent /root/genesis15_16",
+      "sha256": "ca15cb6d9fc93361ff23a213212609d53fac7c43f155000a88f9943fd39dbe55",
+      "sections": 28,
+      "expectedVerses": 67,
+      "coveredVerses": 67,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 2847,
+      "editorialFlags": []
+    }
+  ],
+  "actualChecks": [
+    "Read current native VERSE-COMMENTARY-CONTINUATION.md and checked the target scratch directory before drafting. Read every bundled BSB verse of Genesis 23 and 24. Wrote 28 fresh close-reading units covering all 67 Genesis 24 verses exactly once; two substantive paragraphs per unit. Native validate() passed with no editorial flags and all sourceIds resolved. The four-verse units 5–8 and 17–20 follow coherent conditions/actions; all remaining units cover one to three verses.",
+    "Read Genesis 15:2–4 but did not identify the unnamed Genesis 24 servant as Eliezer. Read Genesis 47:29–31 for the actual repeated thigh-oath gesture in a family obligation. The draft names the gesture’s uncertain precise symbolism and does not convert speculative anatomical/circumcision explanations into fact.",
+    "Read Genesis 12:1–7,17:15–21 and 28:1–5 for the relationship of kinship, promised descendants and land. Joshua 24:2–3 was considered as a check against assuming all ancestral relatives were monotheists. The prose explains Isaac’s particular family/land situation rather than applying a modern ethnic marriage prohibition.",
+    "Genesis 24:5–8 explicitly releases the servant if the woman will not follow;39–41 reports the family’s refusal as a release condition;55–58 places Rebekah’s answer in the immediate dispute about delaying departure. The draft keeps these distinct details together, recognizes her actual willingness and initiative, and does not invent a modern marriage procedure or claim that her answer concerns timing alone without her willingness to go.",
+    "Read NET Genesis 24 notes throughout using the classic passage endpoint, including oath, appointed sign, hospitality, retelling, blessing and uncertain field activity. The prayer is treated as a particular request within the narrative, followed by actual investigation of kinship, household response and Rebekah’s answer. No universal formula for divination or spouse selection is prescribed; no camel-water quantity or historical journey length is invented.",
+    "Read BDB H2617 hesed and H571 emet, both explicitly citing Genesis 24:27/49. Read actual Hebrew 24:27 and 49 to verify the repeated pair and its divine/human contexts. The notes explain faithful kindness and reliability without reducing all uses of either term to one theological definition.",
+    "Read BDB H6743 tsalach, explicitly listing the Hiphil form at 24:21 and the journey-success sense at 21,40,42,56. The draft relates success to fulfillment of Abraham’s entrusted mission and does not import the separate rush-upon sense of another lexical entry.",
+    "The repeated narrative in 34–49 was read sentence by sentence against 1–28. Units explain distinct functions: household resources and promised heir; why these relatives are approached; oath limits; prayer requested before arrival; inward prayer and Rebekah’s independent action; family identity and worship; request for an answer. The draft does not copy earlier paragraphs or use generic repetition as coverage.",
+    "Genesis 24:22–23 brings out jewelry before the kinship question;47 retells the family question before placement of the jewelry. The draft acknowledges the differing arrangement and does not manufacture an unseen harmonization or declare deception. Rebekah is correctly identified as Nahor’s granddaughter, through Bethuel and Milcah. NET notes 39–44 and 82–83 were checked as relevant.",
+    "Genesis 24:28–33 names Laban’s sight of jewelry, hearing of Rebekah’s report and welcome. The draft stays with these stated triggers and does not inherit NET’s claim about his hidden obsession/greed as an established motive. No unreported intention or bargain for a higher payment is supplied at 55–56.",
+    "Genesis 24:50–51 is explained as the family recognizing God’s direction in the servant’s account, not as a newly narrated audible divine oracle. Their acceptance remains distinct from the later direct question to Rebekah. Gifts at 53 are described as the stated gifts, without unsupported exact legal bride-price claims.",
+    "Read Genesis 22:17–24 and actual Hebrew 24:60 for the close gate/offspring blessing echo. Earlier direct Hebrew 22:17 reading in this same task supports shared possess/offspring/gate wording; the enemy expression differs (22:17 enemies,24:60 those hating). Draft therefore says closely recalls/similar words, not an identical full formula. It relates Rebekah’s future to the promised family without imposing a modern political application.",
+    "Read Genesis 16:13–14 for Beer-lahai-roi; the draft uses that actual geographical/canonical association without inventing a reunion with Hagar or Ishmael. Read Hebrew 24:63 and the Strong’s/NAS lexicon portions of H7742 plus NET note 108 for uncertain suach: meditation is the BSB rendering, walking/relaxing are alternative renderings. The BDB H7742 page contained no substantive entry and was not used as lexical support.",
+    "Read Genesis 25:19–20, which explicitly supplies Isaac’s marriage age, and 35:8, which names Rebekah’s nurse; these were considered but not added to the final prose. No age for Rebekah or inferred age for Isaac at the earlier binding is asserted. The veil is described as her actual action in meeting Isaac, without presenting a reconstructed universal custom as certain.",
+    "Genesis 24:66–67 and the complete preceding chapter 23 support the report to Isaac, marriage, love, Sarah’s tent and comfort following her death. The conclusion explains the transition between generations without inventing Isaac’s private thoughts in the field or casting Rebekah as a replacement person for Sarah.",
+    "Normalized 12-word windows from every final draft paragraph were compared against all native chapter-commentary JSON text except index.json. Zero matches. This is a limited overlap check, not comprehensive plagiarism certification.",
+    "Only the assigned scratch files were written. No app/Site edits, integration, build, packaging, version bump, store submission, deployment or visitor-time generation occurred. Reviewer has read all units and reported no correction requests, but final exact-hash batch approval is separate from this writer record.",
+    "Applied the parent’s final prose refinement at Genesis 24:64–65, naming Abraham directly in the concluding sentence. Revalidated the final bytes and repeated the 12-word overlap check with zero matches; exact hash and word count refreshed."
+  ],
+  "webSourcesActuallyRead": [
+    "https://classic.net.bible.org/passage.php?passage=gen+24",
+    "https://biblehub.com/bdb/2617.htm",
+    "https://biblehub.com/bdb/571.htm",
+    "https://biblehub.com/bdb/6743.htm",
+    "https://biblehub.com/hebrew/7742.htm (Strong’s and NAS concordance portions only; later generated topical discussion not used)",
+    "https://biblehub.com/text/genesis/24-63.htm",
+    "https://biblehub.com/text/genesis/24-27.htm",
+    "https://biblehub.com/text/genesis/24-49.htm",
+    "https://biblehub.com/text/genesis/24-60.htm"
+  ],
+  "localScriptureActuallyRead": [
+    "Genesis 23:1–20",
+    "Genesis 24:1–67",
+    "Genesis 47:29–31",
+    "Genesis 12:1–7",
+    "Genesis 15:2–4",
+    "Genesis 17:15–21",
+    "Genesis 22:17–24",
+    "Genesis 16:13–14",
+    "Genesis 25:19–20",
+    "Genesis 35:8",
+    "Genesis 28:1–5",
+    "Joshua 24:2–3"
+  ],
+  "limitations": [
+    "Human theological review remains pending.",
+    "Final exact-hash independent AI review and parent integration remain separate steps.",
+    "No new rendering, app build, integration or release verification is claimed.",
+    "The BDB suach endpoint lacked a substantive entry; the actual Strong’s/NAS entries and NET translator uncertainty were used instead.",
+    "Only primary Scripture, translator and lexical material was used as evidence; BibleHub’s generated topical article was not adopted."
+  ]
+}

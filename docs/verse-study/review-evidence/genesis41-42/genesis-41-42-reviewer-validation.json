@@ -1,0 +1,274 @@
+{
+  "checkedAt": "2026-11-10T19:54:48.553819+00:00",
+  "reviewer": "Independent AI reviewer /root/genesis6_evidence",
+  "status": "passed",
+  "humanTheologicalReview": "pending",
+  "drafts": [
+    {
+      "file": "genesis-41.json",
+      "filename": "genesis-41.json",
+      "bookIndex": 0,
+      "chapter": 41,
+      "writer": "AI drafting agent /root/genesis13_14",
+      "sha256": "77885125945ffce4664070bd0395069db4bba9fcf01c179cd444829d8b625c44",
+      "sections": 30,
+      "expectedVerses": 57,
+      "coveredVerses": 57,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 3195,
+      "wordCountMethod": "Whitespace-delimited paragraph words; titles and metadata excluded.",
+      "reviewedRanges": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          14,
+          14
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          17,
+          19
+        ],
+        [
+          20,
+          21
+        ],
+        [
+          22,
+          24
+        ],
+        [
+          25,
+          27
+        ],
+        [
+          28,
+          29
+        ],
+        [
+          30,
+          31
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          33,
+          34
+        ],
+        [
+          35,
+          36
+        ],
+        [
+          37,
+          38
+        ],
+        [
+          39,
+          40
+        ],
+        [
+          41,
+          42
+        ],
+        [
+          43,
+          44
+        ],
+        [
+          45,
+          45
+        ],
+        [
+          46,
+          46
+        ],
+        [
+          47,
+          48
+        ],
+        [
+          49,
+          49
+        ],
+        [
+          50,
+          51
+        ],
+        [
+          52,
+          52
+        ],
+        [
+          53,
+          54
+        ],
+        [
+          55,
+          56
+        ],
+        [
+          57,
+          57
+        ]
+      ],
+      "editorialFlags": [],
+      "sourceCount": 24
+    },
+    {
+      "file": "genesis-42.json",
+      "filename": "genesis-42.json",
+      "bookIndex": 0,
+      "chapter": 42,
+      "writer": "AI drafting agent /root/genesis15_16",
+      "sha256": "9740bbaeecbd274049c0e361d2ae6b89407fcbae14d41e668d84a00218c08cdb",
+      "sections": 18,
+      "expectedVerses": 38,
+      "coveredVerses": 38,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1923,
+      "wordCountMethod": "Whitespace-delimited paragraph words; titles and metadata excluded.",
+      "reviewedRanges": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          9,
+          12
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          15,
+          17
+        ],
+        [
+          18,
+          20
+        ],
+        [
+          21,
+          22
+        ],
+        [
+          23,
+          24
+        ],
+        [
+          25,
+          26
+        ],
+        [
+          27,
+          28
+        ],
+        [
+          29,
+          32
+        ],
+        [
+          33,
+          34
+        ],
+        [
+          35,
+          35
+        ],
+        [
+          36,
+          36
+        ],
+        [
+          37,
+          37
+        ],
+        [
+          38,
+          38
+        ]
+      ],
+      "editorialFlags": [],
+      "sourceCount": 16
+    }
+  ],
+  "totals": {
+    "chapters": 2,
+    "units": 48,
+    "verses": 95,
+    "paragraphs": 96,
+    "paragraphWords": 5118
+  },
+  "coverage": "All 95 canonical verses covered exactly once in order.",
+  "sources": "Every source ID resolves; every defined source is used.",
+  "paragraphs": "Every unit has two nonblank paragraphs.",
+  "duplicateParagraphs": {
+    "withinBatch": [],
+    "savedCloseReadingChapterFilesCompared": 42,
+    "matches": []
+  },
+  "legacyOverlap": {
+    "normalizedConsecutiveWords": 12,
+    "legacyChapterFilesRead": 1190,
+    "matchingWindows": 0,
+    "matches": []
+  },
+  "frozenHashesMatchWriterChecks": true,
+  "scope": "Structural validation and limited local duplicate/overlap checks only; not comprehensive plagiarism certification. No app edits/build/release.",
+  "parentFullBatchFreezeConfirmed": true,
+  "writerRecords": [
+    {
+      "file": "genesis-41-checks.json",
+      "sha256": "3e87225f0b02bda5571fa0a5f2d908fc67f462d81fbd0d9a18e780ed13f7d09f",
+      "completeRecordRead": true
+    },
+    {
+      "file": "genesis-42-checks.json",
+      "sha256": "70630267e0d9e91f802f34dab465d839eb9e511a9be69d81fe7ca5f05a758dde",
+      "completeRecordRead": true
+    }
+  ]
+}

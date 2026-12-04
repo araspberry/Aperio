@@ -1,0 +1,51 @@
+{
+  "checkedAt": "2026-11-10T19:49:08.844473+00:00",
+  "reviewer": "Independent AI reviewer /root/genesis6_evidence",
+  "status": "historical-provisional-findings-correction-resolved",
+  "humanTheologicalReview": "pending",
+  "draftSha256": "197421cdd2fac39b09dc33a7f29e0425075d164499d5227f7c2dbf081921243e",
+  "stats": {
+    "sections": 18,
+    "verses": 38,
+    "paragraphWords": 1930,
+    "editorialFlags": []
+  },
+  "allUnitsRead": 18,
+  "allParagraphsRead": 36,
+  "allSourceEntriesRead": 16,
+  "coverageExactOnce": true,
+  "allSourceIdsResolve": true,
+  "allDefinedSourcesUsed": true,
+  "requiredCorrections": [
+    {
+      "range": [
+        37,
+        37
+      ],
+      "reason": "Final sentence describes Reuben’s private willingness; contrast the actual pledges instead.",
+      "suggested": "Those later actions put the cost upon Judah himself, whereas Reuben’s proposed penalty falls upon his sons."
+    }
+  ],
+  "actualChecks": [
+    "All38 primary verses and all18 units/36 paragraphs read against the actual narrative.",
+    "Recognition wordplay supported by actual42:7 and substantive BDB5234. No private test strategy asserted as certain.",
+    "The initial and revised custody arrangements are distinguished; fear of God and life provision are explicit.",
+    "Repeated distress, guilt, refusal to listen and blood accountability checked against actual42:21–22 and9:5; brothers’ interpretation distinguished from Joseph’s actual survival.",
+    "Rachel’s death/Benjamin relationship checked in35:16–20 and44:18–34.",
+    "Interpreter, tears, Simeon, returned silver, lodging discovery and home discovery agree with narration; unreported motives left open.",
+    "Retelling changes and Jacob’s grief are contextualized;43–45 used as later narrative illumination.",
+    "Sheol explanation supported by actual37:35/42:38 and named BDB entry.",
+    "Parent’s newer frameless olive/near-white popup direction and release hold reread; no app files touched."
+  ],
+  "limits": [
+    "Genesis41 unwritten/unreviewed at this check.",
+    "This is not the final exact-hash independent batch approval. Writer checks/freeze and parent full-batch approval remain required.",
+    "No final combined duplicate/legacy-overlap claim yet."
+  ],
+  "resolution": {
+    "reviewedAt": "2026-11-10T19:53:06.650505+00:00",
+    "finalChapterSha256": "9740bbaeecbd274049c0e361d2ae6b89407fcbae14d41e668d84a00218c08cdb",
+    "correction": "42:37 now contrasts the actual proposed costs; 42:5–6 refinement and gen45 source addition reread and accepted.",
+    "requiredCorrectionsRemaining": []
+  }
+}

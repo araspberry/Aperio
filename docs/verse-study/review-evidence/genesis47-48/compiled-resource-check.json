@@ -1,0 +1,11 @@
+{
+  "checkedAt": "2026-11-10T23:04:10.064835+00:00",
+  "result": "passed",
+  "manifestSha256": "54f826c5874faca25c669a331219c6590a04e291a0a7942bd13c126051912c7e",
+  "compiledChapterCount": 50,
+  "allCompiledChaptersMatchReviewedSource": true,
+  "version": "2.0.2",
+  "build": "33",
+  "bundleId": "com.aperio.bible",
+  "verificationRetry": "Initial read-only ad hoc check incorrectly duplicated verse-study in resource paths and stopped with FileNotFoundError. Corrected base path to Content/data; all 50 resources now compared successfully. No source or build repair was needed."
+}

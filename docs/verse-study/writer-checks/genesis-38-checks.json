@@ -1,0 +1,167 @@
+{
+  "checkedAt": "2026-11-10T10:41:30.445960+00:00",
+  "writer": "AI drafting agent /root/genesis15_16",
+  "status": "editorial-draft",
+  "humanTheologicalReview": "pending",
+  "independentReview": "The coherent draft has been sent to the parent and independent reviewer. Their full content readings and exact-hash approval remain separate and pending. This record documents writer checks only.",
+  "drafts": [
+    {
+      "file": "genesis-38.json",
+      "bookIndex": 0,
+      "chapter": 38,
+      "writer": "AI drafting agent /root/genesis15_16",
+      "sha256": "cd61dc7092cd6c1f1818f7d00c9e141a563b7d22b8b56fc2ee4a5e7a771cc7fd",
+      "sections": 16,
+      "expectedVerses": 30,
+      "coveredVerses": 30,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1667,
+      "editorialFlags": []
+    }
+  ],
+  "unitLengths": [
+    {
+      "start": 1,
+      "end": 3,
+      "words": 99
+    },
+    {
+      "start": 4,
+      "end": 5,
+      "words": 100
+    },
+    {
+      "start": 6,
+      "end": 7,
+      "words": 97
+    },
+    {
+      "start": 8,
+      "end": 8,
+      "words": 105
+    },
+    {
+      "start": 9,
+      "end": 10,
+      "words": 101
+    },
+    {
+      "start": 11,
+      "end": 11,
+      "words": 102
+    },
+    {
+      "start": 12,
+      "end": 14,
+      "words": 109
+    },
+    {
+      "start": 15,
+      "end": 16,
+      "words": 110
+    },
+    {
+      "start": 17,
+      "end": 18,
+      "words": 103
+    },
+    {
+      "start": 19,
+      "end": 20,
+      "words": 100
+    },
+    {
+      "start": 21,
+      "end": 23,
+      "words": 106
+    },
+    {
+      "start": 24,
+      "end": 24,
+      "words": 107
+    },
+    {
+      "start": 25,
+      "end": 25,
+      "words": 108
+    },
+    {
+      "start": 26,
+      "end": 26,
+      "words": 105
+    },
+    {
+      "start": 27,
+      "end": 28,
+      "words": 102
+    },
+    {
+      "start": 29,
+      "end": 30,
+      "words": 113
+    }
+  ],
+  "legacyOverlap": {
+    "normalizedConsecutiveWords": 12,
+    "legacyChapterFilesRead": 1190,
+    "matchingWindows": 0,
+    "matches": []
+  },
+  "actualChecks": [
+    "Read the current native VERSE-COMMENTARY-CONTINUATION.md at the checkpoint through Genesis 36 and checked the assigned scratch directory before writing. No saved Genesis 38 draft existed. Read all 30 bundled BSB verses of Genesis 38. Wrote 16 fresh units with two substantive paragraphs each, exact ordered coverage and no duplicated paragraphs. Native validate() passes; every source ID resolves, every listed source is used, and no editorial flags are present.",
+    "Read Genesis 37:26–36 alongside Genesis 38’s opening and recognition scene. Judah’s proposal about Joseph and the brothers’ deception are primary narrative facts; the draft does not assign Judah an unreported private reason for leaving or compress multiple births, marriages and deaths into a calculated timetable. Shua is identified as Judah’s wife’s father, not the personal name of the wife.",
+    "Read the complete accessible NET Genesis 38 text and translator notes in successive page reads. Separated actual translations and linguistic notes from speculative interpretive assertions. Er’s specific wrongdoing is left unspecified, and the narrator’s explicit connection between the sons’ conduct and their deaths is not displaced onto Tamar.",
+    "Read BDB H2992, actual Hebrew Genesis 38:8 and Deuteronomy 25:5, and bundled Deuteronomy 25:5–10. The same yabam verb names the brother-in-law’s duty in these passages. The concern for preserving the deceased brother’s line is grounded in the texts, while the later law’s public refusal procedure is distinguished from Onan’s narrated death. No assumption that Sinai law already operated in identical form or that refusal always carried a death penalty is made.",
+    "Read actual Hebrew 38:9 and NET notes 17–20. The repeated action and stated purpose of withholding offspring from the deceased brother are retained. The note explains the sexual participation and deliberate frustration of the responsibility toward the brother and Tamar. It does not use this particular account as a self-sufficient general ruling on every form of contraception or invent masturbation as the described act.",
+    "Checked Judah’s explicit fear in 38:11 and Tamar’s observation in 38:14. His fear of losing Shelah and the failure to give the now-grown son are narrated facts. NET note 23’s speculation that Judah knew the sons’ nature and note 30’s assertion that Tamar already knew his sexual inclinations are not adopted as reported motives. Tamar’s vulnerability is explained through the withheld promise rather than an invented age, duration of waiting, family conversation or formal release.",
+    "Read actual Hebrew 38:15 and BDB H2181. The note preserves Judah’s perception that the covered woman is a prostitute and his failure to recognize her. It does not convert that one narrated perception into a universal historical rule about veils or attribute prostitution to all women using face coverings. The pregnancy’s paternity is explicitly established in the text before the later accusation.",
+    "Checked the seal, cord, staff, goat and clothing sequence directly against 38:17–20 and 25–26. The objects’ evidential role rests on Judah’s later recognition. No specific archaeological seal shape, emblem, inscription or unrecorded design is invented. The failed attempt to recover them is distinguished from a completed payment or a narrated continuing sexual arrangement.",
+    "Read actual Hebrew 38:21 and BDB H6945, which contains the substantive masculine and feminine entry and explicitly lists the broader prostitute use in Genesis 38:21–22. Also read BDB H2181 and actual Hebrew 38:15. The distinction between zonah and qedeshah is explained without presenting a shrine, ritual, festival or cultic office for Tamar as a narrated fact. NET note 41’s categorical cult-prostitution reconstruction is not adopted. BDB H6948 returned forms alone and was not used as a substantive definition source.",
+    "Read actual Hebrew 38:24, BDB H2181 and NET notes 43–46. The accusation is reported to Judah, and the burning sentence is his command. No divine instruction, priestly ancestry for Tamar, universal legal precedent or later-law justification is invented. His severity is compared with his own prior conduct and withheld obligation within the chapter.",
+    "Read actual Hebrew Genesis 37:32 and 38:25 and BDB H5234. Both passages use the same hakker-na imperative-plus-particle request to recognize or identify. The comparison distinguishes the brothers’ use of Joseph’s robe to sustain a false conclusion from Tamar’s use of Judah’s objects to disclose the actual father. The earlier words are assigned to the brothers collectively, not to an individually quoted speech by Judah that Genesis 37 does not provide.",
+    "Read actual Hebrew 38:26 and BDB H6663. The expression can mean being more in the right; Judah gives his failure to give Tamar to Shelah as his reason. The draft treats this as a specific admission and vindication of her claim in the dispute, not universal approval of every action. NET note 50’s sweeping statement that every means was legally entitled is not imported. The final no-further-relations notice remains explicit.",
+    "Read actual Hebrew 38:29–30 and BDB H6555/H2226, checking the full birth sequence against 38:27–30. Zerah is the child whose hand receives the scarlet thread, and Perez is born first after the hand withdraws. NET note 55 incorrectly assigns the first hand to Perez; that error is excluded. Parats and the cognate breach word explain Perez’s name. Zerah receives no explicit narrative etymology, so the note does not equate the scarlet word shani with his name or invent a supernatural significance for the thread.",
+    "Read all bundled Ruth 4 and Matthew 1:1–17. Ruth 4:12 explicitly names Tamar and Perez in the blessing, and 4:18–22 traces Perez to David. Matthew 1:3 names Tamar and both sons within Jesus’ genealogy. These are clearly later canonical connections, not words spoken by Judah or a claim that the Genesis characters knew the later genealogy. The ancestry does not become a blanket approval of all preceding conduct.",
+    "Reread all units for specific verse explanation, natural accessible prose, named people, appropriate moral clarity and restrained qualifications. Compared normalized twelve-word windows of every commentary paragraph against all 1,190 native legacy chapter-commentary JSON files except index.json; zero matches were found. This is a limited exact-overlap check, not comprehensive plagiarism certification.",
+    "Created only the assigned scratch draft and writer record as deliverables. No native app or Site integration, simulator build, archive, package, version change, store submission, deployment, audience change or visitor-time generation occurred. Parent integration, independent exact-hash sealing and release decisions remain separate."
+  ],
+  "webSourcesActuallyRead": [
+    "https://classic.net.bible.org/bible.php?book=Gen&chapter=38&mode=print",
+    "https://biblehub.com/bdb/2992.htm",
+    "https://biblehub.com/bdb/2181.htm",
+    "https://biblehub.com/bdb/6945.htm",
+    "https://biblehub.com/bdb/5234.htm",
+    "https://biblehub.com/bdb/6663.htm",
+    "https://biblehub.com/bdb/6555.htm",
+    "https://biblehub.com/bdb/2226.htm",
+    "https://biblehub.com/text/genesis/38-8.htm",
+    "https://biblehub.com/text/genesis/38-9.htm",
+    "https://biblehub.com/text/genesis/38-15.htm",
+    "https://biblehub.com/text/genesis/38-21.htm",
+    "https://biblehub.com/text/genesis/38-24.htm",
+    "https://biblehub.com/text/genesis/38-25.htm",
+    "https://biblehub.com/text/genesis/38-26.htm",
+    "https://biblehub.com/text/genesis/38-29.htm",
+    "https://biblehub.com/text/genesis/38-30.htm",
+    "https://biblehub.com/text/genesis/37-32.htm",
+    "https://biblehub.com/text/deuteronomy/25-5.htm"
+  ],
+  "localScriptureActuallyRead": [
+    "Genesis 38:1–30",
+    "Genesis 37:26–36",
+    "Deuteronomy 25:5–10",
+    "Ruth 4:1–22",
+    "Matthew 1:1–17"
+  ],
+  "resolvedWriterRefinements": [],
+  "limitations": [
+    "Human theological review remains pending. Writer checks are separate from independent content and exact-hash approval.",
+    "No integration, simulator rendering, build or release verification is claimed.",
+    "Public BSB URLs identify Scripture actually read in the bundled text, not separate web fetches. Generated online topical or homiletical additions were not used.",
+    "BDB 6948 returned only forms. An exploratory 6947 request was for the wrong neighboring entry (Kadesh-barnea) and also returned forms only. Neither is cited; substantive qedeshah evidence was read under BDB 6945.",
+    "NET Genesis 38 note 55 contains an apparent Perez/Zerah identification error. Notes 23,30,41,50 include unreported private motives, cultic reconstruction or broad legal approval that have not been adopted as narrated facts.",
+    "The literal birth narrative is explained without a speculative medical reconstruction; precise ages, a detailed elapsed chronology and unrecorded private motives are not supplied.",
+    "The later Deuteronomy law and canonical genealogies illuminate the narrative in their own contexts; they are not retrojected wholesale into the earlier story."
+  ]
+}

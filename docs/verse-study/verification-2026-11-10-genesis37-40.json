@@ -1,0 +1,138 @@
+{
+  "date": "2026-11-10",
+  "verifiedAt": "2026-11-10T10:58:10.991743+00:00",
+  "triggeredAt": "2026-11-10T10:33:51.798Z",
+  "scope": "Genesis 37–40 close-reading commentary, local iOS preview only",
+  "batchSizing": "Genesis 37–38 completed first; the owner explicitly requested the next batch during this run, adding Genesis 39–40. Four chapters total, with separate complete independent reviews.",
+  "coverage": {
+    "targetBooks": 66,
+    "targetChapters": 1189,
+    "targetVerses": 31102,
+    "reviewedChapters": 42,
+    "reviewedVerses": 1268,
+    "reviewedUnits": 696,
+    "remainingChapters": 1147,
+    "completedBooks": []
+  },
+  "exactManifestSha256": "a3d4edc58e3ef2e1de8f4d3d09f452e912e97faa9a76eda65f76bb94ceaaf7c7",
+  "batch": {
+    "chapters": 4,
+    "units": 61,
+    "verses": 112,
+    "paragraphs": 122,
+    "paragraphWords": 6518
+  },
+  "independentReviewRecords": [
+    {
+      "file": "docs/verse-study/reviews/genesis-37-38-independent-review.json",
+      "sha256": "0c1e7ecb9f8e4e100a465e7335666d1fbbf911c4f762e722fcb47b2af09fe1ee"
+    },
+    {
+      "file": "docs/verse-study/reviews/genesis-39-40-independent-review.json",
+      "sha256": "b2bf09c9a7883150bbaf7302b2d2f177fab2e6cf5470a072a7f019e893715c95"
+    }
+  ],
+  "checks": [
+    {
+      "check": "Independent AI content review",
+      "result": "passed",
+      "scope": "Every new unit, paragraph and source entry read; final corrections reread and exact frozen hashes sealed. No unresolved required corrections. Human theological review remains pending."
+    },
+    {
+      "check": "Parent content reading",
+      "result": "passed",
+      "scope": "All 61 units/122 paragraphs, source entries, four full writer records, both independent review records and validation reports read. Actual biblical, Hebrew, lexical and translator claims checked; source access and interpretive limits recorded in both evidence directories."
+    },
+    {
+      "check": "Exact-byte integration and corpus audit",
+      "result": "passed",
+      "scope": "All 42 saved chapters match independent review hashes with complete ordered coverage and resolving source IDs. No duplicate paragraphs. New drafts, review records, writer records and preserved evidence match frozen scratch bytes."
+    },
+    {
+      "check": "Integration pipeline regression tests",
+      "result": "passed",
+      "tests": 10,
+      "failures": 0,
+      "log": "/tmp/aperio-genesis37-40-pipeline-tests.log"
+    },
+    {
+      "check": "Swift VerseStudyTests",
+      "result": "passed",
+      "tests": 8,
+      "failures": 0,
+      "log": "/tmp/aperio-genesis37-40-content-tests.log"
+    },
+    {
+      "check": "Debug simulator build",
+      "result": "passed",
+      "log": "/tmp/aperio-genesis37-40-preview-build.log"
+    },
+    {
+      "check": "Compiled resource comparison",
+      "result": "passed",
+      "scope": "Built manifest equals source; all 42 built chapter files match reviewed source hashes."
+    },
+    {
+      "check": "Simulator installation and normal-profile launch",
+      "result": "passed",
+      "device": "F94E7BC9-8147-43D1-A576-8784BE142410",
+      "launchPID": 95346,
+      "version": "2.0.2",
+      "build": "33",
+      "note": "Installation exit success confirmed before launch. Existing profile preserved; no UI automation or fresh visual inspection claimed."
+    },
+    {
+      "check": "Preexisting work preservation and whitespace",
+      "result": "passed",
+      "scope": "All eight preexisting tracked native changes and two preexisting tracked Site changes retain baseline hashes; native and Site git diff --check passed."
+    },
+    {
+      "check": "Visual UI inspection",
+      "result": "not rerun",
+      "reason": "Content-only batch; no fresh visual or complete UI-suite pass claimed."
+    }
+  ],
+  "reviewEvidenceDirectories": [
+    "docs/verse-study/review-evidence/genesis37-38",
+    "docs/verse-study/review-evidence/genesis39-40"
+  ],
+  "nextChapters": [
+    {
+      "bookIndex": 0,
+      "book": "Genesis",
+      "chapter": 41,
+      "verses": 57
+    },
+    {
+      "bookIndex": 0,
+      "book": "Genesis",
+      "chapter": 42,
+      "verses": 38
+    },
+    {
+      "bookIndex": 0,
+      "book": "Genesis",
+      "chapter": 43,
+      "verses": 34
+    },
+    {
+      "bookIndex": 0,
+      "book": "Genesis",
+      "chapter": 44,
+      "verses": 34
+    }
+  ],
+  "ownerVoiceDirection": "Scholarly, relatable, illuminating and relevant. Draw contextual connections with God’s love and power, redemption and the Holy Spirit where warranted; distinguish explicit statements, later canonical connections, theological interpretation and application. Saved as standing direction in the continuation document.",
+  "publication": "Local preview only; no archive, version bump, store upload, submission, public Site deployment, audience change or Android release.",
+  "humanTheologicalReview": "pending",
+  "automation": {
+    "id": "continue-aperio-commentary",
+    "name": "Continue Aperio verse commentary",
+    "status": "ACTIVE",
+    "rrule": "FREQ=HOURLY;INTERVAL=1",
+    "persistedSettingsCheckedAt": "2026-11-10T10:54:31.686030+00:00",
+    "promptSha256": "fed17f34056a013f3d37bd6dc9e20a404d9058df60d1bb1c09b520cc43172a93",
+    "changedThisRun": false
+  },
+  "legacyEssayFollowups": "Known older Genesis 6/9 essay issues remain separate; no legacy essay changes."
+}

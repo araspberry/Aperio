@@ -1,0 +1,292 @@
+{
+  "reviewDate": "2026-11-09",
+  "reviewedAt": "2026-11-10T04:30:36.418314+00:00",
+  "reviewer": "Independent AI reviewer /root/genesis6_evidence",
+  "status": "editorial-draft",
+  "humanTheologicalReview": "pending",
+  "decision": "passed-independent-ai-review-for-preview",
+  "scope": "Every unit and paragraph independently read and checked; final age-neutral wording reread. Approval applies only to the listed frozen bytes for local preview integration. Parent confirmed the full batch freeze before sealing.",
+  "drafts": [
+    {
+      "file": "genesis-25.json",
+      "filename": "genesis-25.json",
+      "bookIndex": 0,
+      "chapter": 25,
+      "writer": "AI drafting agent /root/genesis13_14",
+      "sha256": "4e75ca5d0468a066f93fa64b04b6f0d615eb92bd3950897963e2371b49126131",
+      "sections": 19,
+      "expectedVerses": 34,
+      "coveredVerses": 34,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1887,
+      "wordCountMethod": "Whitespace-delimited paragraph words; titles and metadata excluded.",
+      "reviewedRanges": [
+        [
+          1,
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          12,
+          16
+        ],
+        [
+          17,
+          17
+        ],
+        [
+          18,
+          18
+        ],
+        [
+          19,
+          20
+        ],
+        [
+          21,
+          21
+        ],
+        [
+          22,
+          22
+        ],
+        [
+          23,
+          23
+        ],
+        [
+          24,
+          25
+        ],
+        [
+          26,
+          26
+        ],
+        [
+          27,
+          27
+        ],
+        [
+          28,
+          28
+        ],
+        [
+          29,
+          30
+        ],
+        [
+          31,
+          33
+        ],
+        [
+          34,
+          34
+        ]
+      ],
+      "editorialFlags": []
+    },
+    {
+      "file": "genesis-26.json",
+      "filename": "genesis-26.json",
+      "bookIndex": 0,
+      "chapter": 26,
+      "writer": "AI drafting agent /root/genesis15_16",
+      "sha256": "bc860827e82c62003f5fe3561cc96613924d4725d679c39df4094fabbdce60ef",
+      "sections": 18,
+      "expectedVerses": 35,
+      "coveredVerses": 35,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1745,
+      "wordCountMethod": "Whitespace-delimited paragraph words; titles and metadata excluded.",
+      "reviewedRanges": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          12,
+          14
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          17,
+          18
+        ],
+        [
+          19,
+          20
+        ],
+        [
+          21,
+          22
+        ],
+        [
+          23,
+          24
+        ],
+        [
+          25,
+          25
+        ],
+        [
+          26,
+          27
+        ],
+        [
+          28,
+          29
+        ],
+        [
+          30,
+          31
+        ],
+        [
+          32,
+          33
+        ],
+        [
+          34,
+          35
+        ]
+      ],
+      "editorialFlags": []
+    }
+  ],
+  "totals": {
+    "chapters": 2,
+    "units": 37,
+    "verses": 69,
+    "paragraphs": 74,
+    "paragraphWords": 3632
+  },
+  "requiredCorrections": [],
+  "resolvedCorrections": [
+    {
+      "passage": "Genesis 25:29–30",
+      "origin": "Parent; independently reread and confirmed",
+      "resolution": "Replaced the unsupported young-man description with Esau in his hunger, preserving the point without assigning an unstated age."
+    }
+  ],
+  "actualChecks": [
+    "Read the current continuation rules, all 69 bundled BSB verses, every NET Genesis 25–26 translator/study note, all 37 draft units and all 74 paragraphs. Reread the final Genesis 25:29–30 refinement after writer freeze. The four-verse and five-verse groups in 25:1–4 and 12–16 preserve coherent genealogies; all other units cover one to three verses.",
+    "Genesis 25:1–11: checked Keturah and her six sons against 1 Chronicles 1:32–33 without forcing the family summary into strict chronology. Gifts, Isaac’s inheritance and the covenant distinction agree with Genesis 17:19–21. Abraham’s age, promised peaceful death, and the gathered-to-people idiom were checked against Genesis 15:15, BDB H622 and Jacob’s death before burial in Genesis 49–50. Both sons’ burial, the purchased cave, and Beer-lahai-roi’s Hagar/Isaac associations match Genesis 16,23–24.",
+    "Genesis 25:12–22: counted Ishmael’s twelve named leaders against the promise in Genesis 17:20 and checked his death notice. Actual Hebrew 25:18 and 16:12 share the before/against-all-his-brothers phrase but use different final verbs. BDB naphal and NET support settlement/hostility uncertainty; the preference for hostile relations is argued from the explicit conflict in 16:12, with the geographical reading retained. Primary ages establish Isaac at seventy-five and the twins at fifteen when Abraham dies; the account at 25:19 returns to earlier years. The twenty-year marriage-to-birth interval and Rebekah’s inquiry are accurate without invented inquiry mechanics.",
+    "Genesis 25:23–28: checked the actual two-nations oracle and its older/younger reversal against Genesis 36 and 2 Samuel 8:14. Romans 9:10–16 is identified as Paul’s later election argument, without reducing it to a mere national observation or treating the Genesis oracle as a complete account of individual eternal destinies. BDB H6119 and Genesis 27:36 distinguish heel wordplay from the later supplanting accusation. BDB H8535, actual Hebrew 25:27 and Job 1:1 support the contextual tam discussion without declaring Jacob morally flawless. The parents’ stated preferences and later household consequences match Genesis 27.",
+    "Genesis 25:29–34: actual repeated ha-adom and BDB H123 support the red/Edom narrative connection. The final wording no longer assigns Esau an unstated age. BDB H1062 and Genesis 27:36 distinguish birthright from the later blessing; no unverified ancient-law reconstruction is used. The narrator’s despised-birthright verdict and the Hebrews 12:16–17 warning are represented without claiming that God refuses all later repentance.",
+    "Genesis 26:1–11: checked famine and Gerar echoes against Genesis 12 and 20 without identifying the rulers as certainly the same individual. Promise, residence, obedience and oath language fit Genesis 22. Actual Hebrew 26:5 and Deuteronomy 11:1 share charge, statutes and commandments vocabulary, with different fourth terms; the draft says similar language and does not claim Abraham possessed the complete Sinai code. Genesis 12,17 and22 verify the concrete commands mentioned. BDB H6711 and Hebrew 26:8 support the contextual marital-affection sense and Isaac/laughter wordplay. The potential sexual violation is kept distinct from a narrated encounter, and the protective decree is accurately described.",
+    "Genesis 26:12–22: harvest, servants, livestock, envy, blocked wells and expulsion match the text. The hundredfold yield remains particular to Isaac’s story. Exodus 1:8–10 supplies a meaningful later fear-of-growth parallel while the different outcomes remain explicit. Reopened wells and retained names follow the actual account. BDB H6230/H7856/H7344, Hebrew 26:22 and NET support Esek, Sitnah and Rehoboth without invented sites, well ownership rulings or spiritual allegories.",
+    "Genesis 26:23–35: checked the renewed presence promise, altar/tent/well and Abraham’s earlier worship at Beersheba. The delegation’s selective claim to have done only good is distinguished from the narrator’s record of hostility and expulsion. Feast, oath and peaceful departure follow the narrative. Hebrew 26:33, BDB H7656, NET and Genesis 21:22–34 support the Shibah/oath association while preserving Beersheba’s earlier name association. Esau’s age and named wives, the parents’ grief, and the transition through Genesis 27:46–28:9 are accurate; the women’s unreported conduct is not invented.",
+    "Ran the actual native canon() and validate() functions on both final frozen files. Exact SHA-256 values match both writer freezes and the parent’s confirmed batch freeze. All 69 verses occur once in order, all sourceIds resolve, every unit has two nonblank paragraphs, and no editorial flags remain. All 74 normalized paragraphs were checked against one another and 26 saved close-reading files: zero duplicates. Twelve-word sequences were checked against recursive string values in all 1,190 local chapter-essay JSON files excluding index: zero matches.",
+    "Validated the completed review with native review_entries(), rechecked its draft hashes, and atomically renamed the fully populated temporary record to the final review path. Only scratch research, validation and review records were written. This reviewer performed no app edits, integration, build, UI test, packaging or deployment."
+  ],
+  "checkedSources": [
+    "https://classic.net.bible.org/bible.php?book=Gen&chapter=25",
+    "https://classic.net.bible.org/bible.php?book=Gen&chapter=26",
+    "https://biblehub.com/bdb/8535.htm",
+    "https://biblehub.com/text/genesis/25-18.htm",
+    "https://biblehub.com/bdb/1062.htm",
+    "https://biblehub.com/bdb/5307.htm",
+    "https://biblehub.com/text/genesis/25-27.htm",
+    "https://biblehub.com/text/genesis/26-8.htm",
+    "https://biblehub.com/text/genesis/26-22.htm",
+    "https://biblehub.com/bdb/6230.htm",
+    "https://biblehub.com/bdb/7856.htm",
+    "https://biblehub.com/bdb/7344.htm",
+    "https://biblehub.com/text/genesis/26-33.htm",
+    "https://biblehub.com/bdb/6711.htm",
+    "https://biblehub.com/bdb/7656.htm",
+    "https://biblehub.com/text/genesis/16-12.htm",
+    "https://biblehub.com/text/genesis/25-23.htm",
+    "https://biblehub.com/bdb/622.htm",
+    "https://biblehub.com/bdb/6119.htm",
+    "https://biblehub.com/bdb/123.htm",
+    "https://biblehub.com/text/genesis/25-30.htm",
+    "https://biblehub.com/text/genesis/26-5.htm",
+    "https://biblehub.com/text/deuteronomy/11-1.htm",
+    "https://classic.net.bible.org/passage.php?passage=gen+26"
+  ],
+  "checkedBundledScripture": {
+    "file": "/Users/alexanderraspberry/Documents/Codex/2026-09-29/ok/aperio-ios/Aperio/Content/data/bible.json",
+    "passages": [
+      "Genesis 25:1–34",
+      "Genesis 26:1–35",
+      "Genesis 12:1–4,10–20",
+      "Genesis 15:1,5–6,15",
+      "Genesis 16:11–16",
+      "Genesis 17:4–6,19–21",
+      "Genesis 20:1–18",
+      "Genesis 21:5,22–34",
+      "Genesis 22:16–18",
+      "Genesis 27:36",
+      "Genesis 28:1–5,8–9",
+      "Genesis 36:1–3",
+      "Deuteronomy 21:15–17",
+      "1 Chronicles 1:32–33",
+      "Romans 9:6–16",
+      "Hebrews 12:14–17",
+      "Job 1:1",
+      "Exodus 1:8–10",
+      "Genesis 23:17–20",
+      "Genesis 24:1–9,62–67",
+      "Genesis 27:1–46",
+      "Genesis 36:8–9",
+      "Genesis 49:29–33",
+      "Genesis 50:12–14",
+      "Genesis 21:12–21",
+      "2 Samuel 8:13–14",
+      "Deuteronomy 11:1",
+      "Genesis 17:9–14",
+      "Genesis 22:1–3"
+    ],
+    "method": "Actual bundled text read directly; not a claim that every corresponding Scripture web URL was fetched."
+  },
+  "sourceResearchRecord": "genesis-25-26-reviewer-source-research.json",
+  "validationRecord": "genesis-25-26-reviewer-validation.json",
+  "limitations": [
+    "Human theological review remains pending; independent AI review is a limited check, not human approval.",
+    "NET Genesis 25 note 12 misleadingly associates the post-Abraham blessing with the earlier twenty-year wait for children. The draft follows the actual Genesis ages and narrative return instead. NET note 49’s sweeping moral characterization of Edomites is not adopted.",
+    "BDB H1062 contains an erroneous Genesis 23:34 link; the actual birthright passage is Genesis 25:34. External articles and reconstructed ancient-law arguments cited by NET were not independently read or used as established findings.",
+    "Exact local overlap checks are limited and do not constitute comprehensive plagiarism certification.",
+    "Local preview only. Public/mobile release, packaging and deployment remain on hold."
+  ]
+}

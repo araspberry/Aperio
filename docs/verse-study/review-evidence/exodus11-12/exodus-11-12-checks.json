@@ -1,0 +1,551 @@
+{
+  "writer": "/root/exodus11_12_writer",
+  "checkDate": "2026-11-10",
+  "status": "writer-checks-complete",
+  "humanTheologicalReview": "pending",
+  "scope": "Fresh scratch-only Exodus 11–12 close-reading commentary; 61 verses in 29 units and 58 paragraphs. No native integration, app edit, build, packaging or release performed.",
+  "actualSourceReadings": [
+    {
+      "sourceId": "ex11",
+      "url": "https://biblehub.com/bsb/exodus/11.htm",
+      "readVia": "/Users/alexanderraspberry/Documents/Codex/2026-09-29/ok/aperio-ios/Aperio/Content/data/bible.json",
+      "readScope": "Exodus 11:1–10, supplied primary-scripture.json and native canon comparison"
+    },
+    {
+      "sourceId": "ex10",
+      "url": "https://biblehub.com/bsb/exodus/10.htm",
+      "readVia": "/Users/alexanderraspberry/Documents/Codex/2026-09-29/ok/aperio-ios/Aperio/Content/data/bible.json",
+      "readScope": "Exodus 10:21–29"
+    },
+    {
+      "sourceId": "ex6",
+      "url": "https://biblehub.com/bsb/exodus/6.htm",
+      "readVia": "/Users/alexanderraspberry/Documents/Codex/2026-09-29/ok/aperio-ios/Aperio/Content/data/bible.json",
+      "readScope": "Exodus 6:1–8"
+    },
+    {
+      "sourceId": "ex3",
+      "url": "https://biblehub.com/bsb/exodus/3.htm",
+      "readVia": "/Users/alexanderraspberry/Documents/Codex/2026-09-29/ok/aperio-ios/Aperio/Content/data/bible.json",
+      "readScope": "Exodus 3:16–22"
+    },
+    {
+      "sourceId": "ex12",
+      "url": "https://biblehub.com/bsb/exodus/12.htm",
+      "readVia": "/Users/alexanderraspberry/Documents/Codex/2026-09-29/ok/aperio-ios/Aperio/Content/data/bible.json",
+      "readScope": "Exodus 12:1–51, supplied primary-scripture.json and native canon comparison"
+    },
+    {
+      "sourceId": "net11",
+      "url": "https://classic.net.bible.org/bible.php?book=Exo&chapter=11&mode=print",
+      "readVia": "web open",
+      "readScope": "Complete print-page chapter and notes 1–21",
+      "specificUse": "Notes 1 and 5 for the qualified audience sequence and asking verb."
+    },
+    {
+      "sourceId": "ex4",
+      "url": "https://biblehub.com/bsb/exodus/4.htm",
+      "readVia": "/Users/alexanderraspberry/Documents/Codex/2026-09-29/ok/aperio-ios/Aperio/Content/data/bible.json",
+      "readScope": "Exodus 4:18–23"
+    },
+    {
+      "sourceId": "ex1",
+      "url": "https://biblehub.com/bsb/exodus/1.htm",
+      "readVia": "/Users/alexanderraspberry/Documents/Codex/2026-09-29/ok/aperio-ios/Aperio/Content/data/bible.json",
+      "readScope": "Exodus 1:8–22"
+    },
+    {
+      "sourceId": "ex9",
+      "url": "https://biblehub.com/bsb/exodus/9.htm",
+      "readVia": "/Users/alexanderraspberry/Documents/Codex/2026-09-29/ok/aperio-ios/Aperio/Content/data/bible.json",
+      "readScope": "Exodus 9:13–35"
+    },
+    {
+      "sourceId": "ex13",
+      "url": "https://biblehub.com/bsb/exodus/13.htm",
+      "readVia": "/Users/alexanderraspberry/Documents/Codex/2026-09-29/ok/aperio-ios/Aperio/Content/data/bible.json",
+      "readScope": "Exodus 13:1–16"
+    },
+    {
+      "sourceId": "heb12_6",
+      "url": "https://biblehub.com/text/exodus/12-6.htm",
+      "readVia": "web open",
+      "readScope": "Hebrew text table, including ben ha‘arbayim",
+      "specificUse": "Actual form checked; translation range established through NET note 21 rather than a one-to-one English mapping."
+    },
+    {
+      "sourceId": "net12",
+      "url": "https://classic.net.bible.org/bible.php?book=Exo&chapter=12&mode=print",
+      "readVia": "web open",
+      "readScope": "Complete print-page chapter and notes 1–111, read in successive web excerpts",
+      "specificUse": "Notes 21, 26, 33 and 47 support the draft’s specialist timing, lexical caution and penalty discussion. Notes 88, 92, 99, 101 and 104–110 also read as checks; alternate demographic/chronological reconstructions are not adopted."
+    },
+    {
+      "sourceId": "deut16",
+      "url": "https://biblehub.com/bsb/deuteronomy/16.htm",
+      "readVia": "/Users/alexanderraspberry/Documents/Codex/2026-09-29/ok/aperio-ios/Aperio/Content/data/bible.json",
+      "readScope": "Deuteronomy 16:1–8"
+    },
+    {
+      "sourceId": "heb12_13",
+      "url": "https://biblehub.com/text/exodus/12-13.htm",
+      "readVia": "web open",
+      "readScope": "Hebrew text table, including upasachti",
+      "specificUse": "Actual verb form and the surrounding sign/protection clause checked."
+    },
+    {
+      "sourceId": "bdb6452",
+      "url": "https://biblehub.com/bdb/6452.htm",
+      "readVia": "web open",
+      "readScope": "Brown–Driver–Briggs H6452, both numbered entries",
+      "specificUse": "Exodus and Isaiah usages checked, without deriving a confident etymology from the limp/hop entry."
+    },
+    {
+      "sourceId": "isa31",
+      "url": "https://biblehub.com/bsb/isaiah/31.htm",
+      "readVia": "/Users/alexanderraspberry/Documents/Codex/2026-09-29/ok/aperio-ios/Aperio/Content/data/bible.json",
+      "readScope": "Isaiah 31:1–9"
+    },
+    {
+      "sourceId": "cor5",
+      "url": "https://biblehub.com/bsb/1_corinthians/5.htm",
+      "readVia": "/Users/alexanderraspberry/Documents/Codex/2026-09-29/ok/aperio-ios/Aperio/Content/data/bible.json",
+      "readScope": "1 Corinthians 5:1–13"
+    },
+    {
+      "sourceId": "gen15",
+      "url": "https://biblehub.com/bsb/genesis/15.htm",
+      "readVia": "/Users/alexanderraspberry/Documents/Codex/2026-09-29/ok/aperio-ios/Aperio/Content/data/bible.json",
+      "readScope": "Genesis 15:12–21"
+    },
+    {
+      "sourceId": "gen17",
+      "url": "https://biblehub.com/bsb/genesis/17.htm",
+      "readVia": "/Users/alexanderraspberry/Documents/Codex/2026-09-29/ok/aperio-ios/Aperio/Content/data/bible.json",
+      "readScope": "Genesis 17:9–14"
+    },
+    {
+      "sourceId": "john19",
+      "url": "https://biblehub.com/bsb/john/19.htm",
+      "readVia": "/Users/alexanderraspberry/Documents/Codex/2026-09-29/ok/aperio-ios/Aperio/Content/data/bible.json",
+      "readScope": "John 19:28–42"
+    },
+    {
+      "sourceId": "ps34",
+      "url": "https://biblehub.com/bsb/psalms/34.htm",
+      "readVia": "/Users/alexanderraspberry/Documents/Codex/2026-09-29/ok/aperio-ios/Aperio/Content/data/bible.json",
+      "readScope": "Psalm 34:15–22"
+    },
+    {
+      "sourceId": "acts15",
+      "url": "https://biblehub.com/bsb/acts/15.htm",
+      "readVia": "/Users/alexanderraspberry/Documents/Codex/2026-09-29/ok/aperio-ios/Aperio/Content/data/bible.json",
+      "readScope": "Acts 15:1–29"
+    }
+  ],
+  "additionalActualReadings": [
+    {
+      "url": "https://biblehub.com/text/isaiah/31-5.htm",
+      "readVia": "web open",
+      "readScope": "Actual Hebrew table for Isaiah 31:5, including pasoach; corroborates BDB’s lexical parallel."
+    },
+    {
+      "url": "https://biblehub.com/bdb/1060.htm",
+      "readVia": "web open",
+      "readScope": "BDB firstborn entry inspected; no age-specific lexical assertion added to final drafts."
+    },
+    {
+      "readVia": "/Users/alexanderraspberry/Documents/Codex/2026-09-29/ok/aperio-ios/Aperio/Content/data/bible.json",
+      "readScope": "Galatians 3:15–29 inspected while considering chronology; no chronology harmonization drawn from it in final drafts."
+    }
+  ],
+  "perUnitChecks": [
+    {
+      "chapter": 11,
+      "range": "1–1",
+      "specificCheck": "Full departure reverses the livestock restriction; Exodus 6:1 anticipates expulsion.",
+      "sourceIds": [
+        "ex11",
+        "ex10",
+        "ex6"
+      ],
+      "paragraphs": 2,
+      "paragraphWordCount": 85
+    },
+    {
+      "chapter": 11,
+      "range": "2–3",
+      "specificCheck": "Asking is not an asserted repayment loan; favor and later granting of requests establish the immediate account.",
+      "sourceIds": [
+        "ex11",
+        "ex3",
+        "ex12",
+        "net11"
+      ],
+      "paragraphs": 2,
+      "paragraphWordCount": 95
+    },
+    {
+      "chapter": 11,
+      "range": "4–6",
+      "specificCheck": "Firstborn warning is read with Exodus 4:22–23 and 1:22; individual guilt or motives are not invented and bereavement remains explicit.",
+      "sourceIds": [
+        "ex11",
+        "ex4",
+        "ex1"
+      ],
+      "paragraphs": 2,
+      "paragraphWordCount": 127
+    },
+    {
+      "chapter": 11,
+      "range": "7–8",
+      "specificCheck": "Dog image and distinction retained; same-audience arrangement is presented as a possible reading, not established chronology.",
+      "sourceIds": [
+        "ex11",
+        "ex10",
+        "net11"
+      ],
+      "paragraphs": 2,
+      "paragraphWordCount": 100
+    },
+    {
+      "chapter": 11,
+      "range": "9–10",
+      "specificCheck": "Divine hardening remains explicit alongside Pharaoh’s responsible sinful hardening in Exodus 9:34.",
+      "sourceIds": [
+        "ex11",
+        "ex9"
+      ],
+      "paragraphs": 2,
+      "paragraphWordCount": 117
+    },
+    {
+      "chapter": 12,
+      "range": "1–2",
+      "specificCheck": "First month of reckoning is linked to Exodus 13:3–4 without imposing an additional civil-calendar history.",
+      "sourceIds": [
+        "ex12",
+        "ex13"
+      ],
+      "paragraphs": 2,
+      "paragraphWordCount": 97
+    },
+    {
+      "chapter": 12,
+      "range": "3–4",
+      "specificCheck": "Household sharing follows the number and eating capacity given; no later minimum group size is imported.",
+      "sourceIds": [
+        "ex12"
+      ],
+      "paragraphs": 2,
+      "paragraphWordCount": 99
+    },
+    {
+      "chapter": 12,
+      "range": "5–6",
+      "specificCheck": "Animal criteria follow the primary text; the actual Hebrew timing phrase and qualified range are checked against Hebrew text and NET note 21.",
+      "sourceIds": [
+        "ex12",
+        "heb12_6",
+        "net12"
+      ],
+      "paragraphs": 2,
+      "paragraphWordCount": 108
+    },
+    {
+      "chapter": 12,
+      "range": "7–8",
+      "specificCheck": "Blood and meal share a household; unleavened bread receives its stated explanation from 12:39 and Deuteronomy 16:3; herb symbolism is not invented.",
+      "sourceIds": [
+        "ex12",
+        "deut16"
+      ],
+      "paragraphs": 2,
+      "paragraphWordCount": 103
+    },
+    {
+      "chapter": 12,
+      "range": "9–10",
+      "specificCheck": "Cooking and disposal directions are accurately distinguished from unprovided allegorical explanations.",
+      "sourceIds": [
+        "ex12"
+      ],
+      "paragraphs": 2,
+      "paragraphWordCount": 105
+    },
+    {
+      "chapter": 12,
+      "range": "11–11",
+      "specificCheck": "Travel readiness and haste are tied to 12:31–39 and not generalized as a requirement for constant hurry.",
+      "sourceIds": [
+        "ex12"
+      ],
+      "paragraphs": 2,
+      "paragraphWordCount": 104
+    },
+    {
+      "chapter": 12,
+      "range": "12–13",
+      "specificCheck": "The appointed sign, divine protection, pasach entry, matching Isaiah usage and etymological uncertainty are distinguished.",
+      "sourceIds": [
+        "ex12",
+        "heb12_13",
+        "bdb6452",
+        "isa31",
+        "net12"
+      ],
+      "paragraphs": 2,
+      "paragraphWordCount": 130
+    },
+    {
+      "chapter": 12,
+      "range": "14–14",
+      "specificCheck": "Memorial is connected to the later children’s question in this chapter.",
+      "sourceIds": [
+        "ex12"
+      ],
+      "paragraphs": 2,
+      "paragraphWordCount": 85
+    },
+    {
+      "chapter": 12,
+      "range": "15–16",
+      "specificCheck": "Seven days, assembly boundaries and food allowance checked; severity of cutting off retained with the procedure left unspecified.",
+      "sourceIds": [
+        "ex12",
+        "net12"
+      ],
+      "paragraphs": 2,
+      "paragraphWordCount": 106
+    },
+    {
+      "chapter": 12,
+      "range": "17–18",
+      "specificCheck": "Accomplished rescue language within instructions and evening festival boundaries checked without adding an unsupported hour.",
+      "sourceIds": [
+        "ex12"
+      ],
+      "paragraphs": 2,
+      "paragraphWordCount": 101
+    },
+    {
+      "chapter": 12,
+      "range": "19–20",
+      "specificCheck": "Native/resident scope is distinguished from Paul’s later moral use; all of 1 Corinthians 5 read for context.",
+      "sourceIds": [
+        "ex12",
+        "cor5"
+      ],
+      "paragraphs": 2,
+      "paragraphWordCount": 108
+    },
+    {
+      "chapter": 12,
+      "range": "21–23",
+      "specificCheck": "Hyssop use, remaining inside and the LORD restraining the destroyer checked; no personal identification or botanical species added.",
+      "sourceIds": [
+        "ex12"
+      ],
+      "paragraphs": 2,
+      "paragraphWordCount": 107
+    },
+    {
+      "chapter": 12,
+      "range": "24–25",
+      "specificCheck": "Future observance in the land is related to Exodus 6:8, not invented details of later rites.",
+      "sourceIds": [
+        "ex12",
+        "ex6"
+      ],
+      "paragraphs": 2,
+      "paragraphWordCount": 100
+    },
+    {
+      "chapter": 12,
+      "range": "26–28",
+      "specificCheck": "Children’s question, our homes, worship and obedience checked; Exodus 13:8 provides the personal remembrance comparison.",
+      "sourceIds": [
+        "ex12",
+        "ex13"
+      ],
+      "paragraphs": 2,
+      "paragraphWordCount": 104
+    },
+    {
+      "chapter": 12,
+      "range": "29–30",
+      "specificCheck": "Palace/prison/livestock scope and lament retained; no personal charge against each victim is invented.",
+      "sourceIds": [
+        "ex12",
+        "ex11"
+      ],
+      "paragraphs": 2,
+      "paragraphWordCount": 119
+    },
+    {
+      "chapter": 12,
+      "range": "31–33",
+      "specificCheck": "Release includes the previously withheld livestock; blessing request is not asserted to be conversion.",
+      "sourceIds": [
+        "ex12",
+        "ex10",
+        "ex11"
+      ],
+      "paragraphs": 2,
+      "paragraphWordCount": 110
+    },
+    {
+      "chapter": 12,
+      "range": "34–36",
+      "specificCheck": "Granting requested goods and hurried dough preparation checked against Exodus 3 and Genesis 15:14; no theft or repayable-loan claim.",
+      "sourceIds": [
+        "ex12",
+        "ex3",
+        "gen15"
+      ],
+      "paragraphs": 2,
+      "paragraphWordCount": 106
+    },
+    {
+      "chapter": 12,
+      "range": "37–39",
+      "specificCheck": "About 600,000 is the reported male figure; no exact total, smaller reconstruction, group motive or location identification supplied.",
+      "sourceIds": [
+        "ex12",
+        "ex10"
+      ],
+      "paragraphs": 2,
+      "paragraphWordCount": 109
+    },
+    {
+      "chapter": 12,
+      "range": "40–41",
+      "specificCheck": "430 years is reported as residence in the supplied text; Exodus 1 distinguishes the later oppressive policy; no Pharaoh or absolute date invented.",
+      "sourceIds": [
+        "ex12",
+        "ex1"
+      ],
+      "paragraphs": 2,
+      "paragraphWordCount": 109
+    },
+    {
+      "chapter": 12,
+      "range": "42–42",
+      "specificCheck": "Vigil explanation explicitly follows BSB’s rendering; no unqualified claim about the only possible Hebrew syntax.",
+      "sourceIds": [
+        "ex12"
+      ],
+      "paragraphs": 2,
+      "paragraphWordCount": 92
+    },
+    {
+      "chapter": 12,
+      "range": "43–45",
+      "specificCheck": "Household circumcision compared with Genesis 17:9–14; coercive slavery not romanticized and later foreigner provision retained.",
+      "sourceIds": [
+        "ex12",
+        "gen17"
+      ],
+      "paragraphs": 2,
+      "paragraphWordCount": 107
+    },
+    {
+      "chapter": 12,
+      "range": "46–47",
+      "specificCheck": "Unbroken bones and household meal checked; John 19 connection includes Psalm 34 as another canonical parallel, not an exclusive quotation claim.",
+      "sourceIds": [
+        "ex12",
+        "john19",
+        "ps34"
+      ],
+      "paragraphs": 2,
+      "paragraphWordCount": 104
+    },
+    {
+      "chapter": 12,
+      "range": "48–49",
+      "specificCheck": "Resident admission under the same law distinguished from Acts 15’s later Gentile decision; Spirit and faith statements remain in their actual context.",
+      "sourceIds": [
+        "ex12",
+        "acts15"
+      ],
+      "paragraphs": 2,
+      "paragraphWordCount": 107
+    },
+    {
+      "chapter": 12,
+      "range": "50–51",
+      "specificCheck": "Closing obedience repeats verse 28; the LORD’s accomplished departure closes the chapter’s narrative and ritual movement.",
+      "sourceIds": [
+        "ex12"
+      ],
+      "paragraphs": 2,
+      "paragraphWordCount": 99
+    }
+  ],
+  "actualChecks": [
+    "Imported native scripts/verse_study.py, loaded canon(root), and called validate(document, canon) on both scratch files; both passed with no editorial flags.",
+    "Compared supplied primary-scripture.json for both assigned chapters with the corresponding native BSB verse arrays; exact matches.",
+    "Confirmed every verse exactly once in ascending order, two paragraphs in every unit, no blank text, and all source IDs resolved and used.",
+    "Compared normalized draft paragraphs and 12-word sequences against all 62 current native verse-study chapter files and both corresponding native legacy chapter essays; no matches found.",
+    "Writer reread all final prose, titles and source entries against primary texts and named specialist sources; independent AI review is separate and no human approval is claimed."
+  ],
+  "limitedOverlapCheck": {
+    "nativeFiles": 62,
+    "nativeParagraphs": 2036,
+    "legacyFiles": 2,
+    "ngramLength": 12,
+    "exactNativeParagraphMatches": [],
+    "ngramMatches": []
+  },
+  "sourceReuseNotes": {
+    "net11": "Only short original summaries of notes 1 and 5 are used; no extended quotations. Other narrative explanation derives from the native biblical text.",
+    "net12": "The three specialist second paragraphs total 186 words altogether, including BDB-derived information and original contextual reasoning; the actual NET-derived portion is smaller. Other commentary is independent close reading of the bundled biblical text.",
+    "scopeLimit": "The overlap check covers current native verse-study prose and the Exodus 11–12 legacy essays only. It is not a worldwide plagiarism search."
+  },
+  "resolvedChanges": [],
+  "accessLimits": [
+    "Canonical passages were read from the bundled BSB. Their source URLs are reader-facing Bible Hub references; this record does not claim those BSB mirror pages were separately fetched.",
+    "NET notes and specified Hebrew/BDB pages were accessible through web open. Books and articles cited inside NET notes were not directly inspected and are not claimed as independent sources.",
+    "No Greek/Samaritan textual wording or reduced population calculation is asserted. The supplied BSB figures are explained as the text presents them.",
+    "Human theological review remains pending."
+  ],
+  "drafts": [
+    {
+      "file": "exodus-11.json",
+      "bookIndex": 1,
+      "chapter": 11,
+      "writer": "/root/exodus11_12_writer",
+      "sha256": "ece027080d841134b4ba0e137b2b661eb32ee0c6b85a558fb3bc338cfc1cd13e",
+      "sections": 5,
+      "expectedVerses": 10,
+      "coveredVerses": 10,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 524,
+      "editorialFlags": []
+    },
+    {
+      "file": "exodus-12.json",
+      "bookIndex": 1,
+      "chapter": 12,
+      "writer": "/root/exodus11_12_writer",
+      "sha256": "4c8198eb3d9b997ff9a5877b7ffe00e351ad82f17519445f6ffafcbaf04a762c",
+      "sections": 24,
+      "expectedVerses": 51,
+      "coveredVerses": 51,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 2519,
+      "editorialFlags": []
+    }
+  ],
+  "finalCounts": {
+    "chapters": 2,
+    "verses": 61,
+    "sections": 29,
+    "paragraphs": 58,
+    "paragraphWordCount": 3043
+  }
+}

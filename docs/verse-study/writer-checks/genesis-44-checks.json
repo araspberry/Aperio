@@ -1,0 +1,177 @@
+{
+  "checkedAt": "2026-11-10T20:55:09.709069+00:00",
+  "writer": "AI drafting agent /root/genesis15_16",
+  "status": "editorial-draft",
+  "humanTheologicalReview": "pending",
+  "independentReview": "The separate reviewer /root/genesis6_evidence reports a complete reading of all sixteen units, thirty-two paragraphs and the original twenty-one source entries, with no required content corrections. The parent also reports a full prose and source reading with no prose corrections requested, while completing additional direct checks. One subsequently consulted BDB nephesh source has been added and disclosed to both readers. This record documents writer checks only; exact-byte independent sealing and parent freeze authorization remain separate.",
+  "drafts": [
+    {
+      "file": "genesis-44.json",
+      "bookIndex": 0,
+      "chapter": 44,
+      "writer": "AI drafting agent /root/genesis15_16",
+      "sha256": "99b1dba44a10438d7203dc248bd86863e30d404de55464b68e6629d7d80367f1",
+      "sections": 16,
+      "expectedVerses": 34,
+      "coveredVerses": 34,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1719,
+      "editorialFlags": []
+    }
+  ],
+  "unitLengths": [
+    {
+      "start": 1,
+      "end": 2,
+      "words": 101
+    },
+    {
+      "start": 3,
+      "end": 5,
+      "words": 110
+    },
+    {
+      "start": 6,
+      "end": 8,
+      "words": 110
+    },
+    {
+      "start": 9,
+      "end": 10,
+      "words": 109
+    },
+    {
+      "start": 11,
+      "end": 13,
+      "words": 106
+    },
+    {
+      "start": 14,
+      "end": 15,
+      "words": 113
+    },
+    {
+      "start": 16,
+      "end": 16,
+      "words": 109
+    },
+    {
+      "start": 17,
+      "end": 17,
+      "words": 104
+    },
+    {
+      "start": 18,
+      "end": 20,
+      "words": 102
+    },
+    {
+      "start": 21,
+      "end": 23,
+      "words": 101
+    },
+    {
+      "start": 24,
+      "end": 26,
+      "words": 111
+    },
+    {
+      "start": 27,
+      "end": 29,
+      "words": 114
+    },
+    {
+      "start": 30,
+      "end": 31,
+      "words": 103
+    },
+    {
+      "start": 32,
+      "end": 32,
+      "words": 106
+    },
+    {
+      "start": 33,
+      "end": 33,
+      "words": 111
+    },
+    {
+      "start": 34,
+      "end": 34,
+      "words": 109
+    }
+  ],
+  "legacyOverlap": {
+    "normalizedConsecutiveWords": 12,
+    "legacyChapterFilesRead": 1190,
+    "matchingWindows": 0,
+    "matches": []
+  },
+  "actualChecks": [
+    "Read the current native VERSE-COMMENTARY-CONTINUATION.md and VERSE-COMMENTARY-PROGRESS.md, including the November 10 voice refinement, integrated Genesis 1–42 checkpoint, release hold and later popup-preservation instruction. Checked the assigned scratch directory before drafting; no Genesis 44 draft was present. Read the entire bundled BSB Genesis 44 chapter, recovering initially truncated output in separate reads of verses 1–23 and 24–34. Wrote sixteen fresh small connected units, covering all thirty-four verses once in order, with two paragraphs per unit.",
+    "Ran the native verse_study.py canon() and validate() functions directly on the scratch chapter. Exact coverage, source references, status and paragraph checks pass. Additional writer assertions confirm two paragraphs per unit, no duplicated paragraphs, all twenty-two sources used, and every used source ID defined. Word counts are recorded separately for each unit; the few units slightly exceeding 110 words retain substantive contextual explanation rather than padding.",
+    "Read all Genesis 44 NET text and all fifty-three translator notes. Note 16 appears to omit a negative in its explanation of the steward’s reply, whereas verse 10 clearly reduces the proposed penalty. Note 19 presents a precise private testing intention as settled; the draft explains the observable moral parallel without presenting a complete hidden strategy as narrated fact. No NET commentary prose was copied.",
+    "Checked the sequence of food, returned silver, planted cup, departure, pursuit and accusation directly against 44:1–6. Benjamin’s innocence of stealing the cup follows from the disclosed planting. The note distinguishes Joseph’s instructions and the steward’s spoken allegation from a true account of Benjamin’s conduct; it does not describe the apparently incriminating discovery as proof of actual theft.",
+    "Read all Genesis 43, including the earlier explanation to the steward in 43:19–23 and meal arrangement in 43:33. The brothers’ appeal to returned silver uses information the steward already knows; his role in planting the cup is separately explicit. The oldest-to-youngest search recalls the prior age-ordered meal, without inventing a ritual reason for either order.",
+    "Compared the brothers’ proposed punishment in 44:9 with the steward’s terms in 44:10 and Joseph’s insistence in 44:17. The proposed death is not retained; the threatened penalty is servitude for the man possessing the cup, with the others free. All brothers subsequently tear their clothes and return. Read Genesis 37:18–35 for Reuben’s and Jacob’s separate earlier tearing of clothes and Judah’s proposal to sell Joseph.",
+    "Read actual Hebrew 44:5 and 44:15, substantive BDB H5172 and actual Hebrew Deuteronomy 18:10. The Hebrew uses the real divination verb, with an emphatic infinitive construction in Genesis; Deuteronomy uses a form of the same verb among prohibited practices. Read Deuteronomy 18:9–14, Genesis 40:8 and 41:14–16,25–32 for the contextual contrast between divination and Joseph’s attribution of interpretation to God. The draft neither reduces the term to ordinary cleverness nor claims certainty that Joseph performed a particular divinatory act or never practiced divination. BDB’s cup-mechanism reconstruction is not imported as a narrated event.",
+    "Read actual Hebrew 44:12 and 44:16. The finding of the cup and the finding of wrongdoing use forms of the same matsa root; the draft describes repeated finding language without claiming identical inflections. Read Genesis 42:21–24 for the brothers’ earlier expressed guilt over Joseph. That supplies the strongest contextual background for Judah’s confession while the present theft accusation remains staged and Judah’s exact referent is unnamed in 44:16.",
+    "Compared 44:17 with Genesis 37:26–27 and the subsequent speech. The offer to leave Benjamin behind creates a concrete parallel with Judah’s earlier proposal to sell Joseph. The draft explains the stakes of Judah’s response without asserting that the narrator discloses every part of Joseph’s intention or turning detention and planted evidence into a universal method of reconciliation.",
+    "Read the entire speech in 44:18–34 as an address by Judah within the unfolding encounter. The reported death of Benjamin’s brother remains the family’s account while Joseph is alive. Read 42:29–38 and all Genesis 43 for Jacob’s concern, the food shortage, the delay and Judah’s repeated conditions. The draft does not give an invented age to Benjamin, call him Jacob’s only remaining son, or treat Judah’s warning of Jacob’s death as an independently narrated forecast.",
+    "Checked the retelling in 44:21–26 against the demands and household deliberation in Genesis 42–43. The practical pressure of hunger and the condition that Benjamin accompany them explain the reluctant return. The notes do not collapse the extended plea into generic statements; each unit traces its distinct contribution to the argument: family circumstances, the official’s requirement, the food crisis, remembered grief, attachment, guarantee and personal offer.",
+    "Read Genesis 37:31–35 against Judah’s quotation of Jacob in 44:27–29. The bloodied robe contributes to Jacob’s mistaken conclusion about a wild animal, while Joseph’s survival is known to the narrator and reader. The brothers’ concealment has lasting consequences for Jacob’s grief. The draft describes Judah’s present appeal without inventing private motives or claiming that all details of the earlier sale are uncontested.",
+    "Read actual Hebrew 44:30 and substantive BDB H5315. Nephesh occurs twice in the expression of life bound to life; BDB specifically cites Genesis 44:30 under life. The note explains the depth of the attachment and keeps the forecast of death through sorrow within Judah’s own urgent appeal. Added the BDB source to this unit after the first parent and independent readings and notified both readers; no prose changed.",
+    "Read actual Hebrew 43:9 and 44:32 and substantive BDB H6148. The relevant arab usage concerns guarantee or surety for a person’s safety; both passages use that verb. No theology is derived from a separate uncertain etymological connection with mixing. The note connects Judah’s earlier personal pledge with the specific cost he offers in the next verse.",
+    "Read actual Hebrew 44:33: the offer is to remain as a servant or slave in the younger brother’s place. The draft explicitly names loss of freedom, not an offer of death. Read Mark 10:35–45 in its setting of service and the Son of Man’s life given as a ransom for many. The limited Christian comparison is expressly labeled a later theological connection, not a direct prediction in Judah’s speech; the difference between Judah’s freedom for one brother and Jesus’ life for many is retained.",
+    "Read Genesis 45:1–5 after 44:34. The draft places Joseph’s inability to restrain his emotion after Judah’s appeal as the narrative reports, without supplying an exact private psychological process or claiming that restoration is already complete before the next chapter. The changed response to a threatened brother is illustrated by actual actions and words, not a claim that the earlier wrongs have been erased.",
+    "Reread every paragraph for natural scholarly clarity, named people, narrative specificity and the owner’s desired illumination. The explanatory emphasis varies with the verses. Compassion, costly responsibility and the explicitly marked Christian connection arise from the narrative and canonical passages; no unsupported Holy Spirit reference or repeated devotional template was inserted.",
+    "Compared normalized twelve-word windows from every fresh commentary paragraph against all 1190 native legacy chapter-commentary JSON files except index.json. Zero matching windows were found. This limited local exact-overlap check is not comprehensive plagiarism certification.",
+    "Only the assigned scratch chapter and writer record are deliverables from this task. No app/UI or Strong’s popup file, bundled commentary, Site, version, simulator build, archive, package, store submission, deployment, audience setting or visitor-time generation was changed. Exact independent review sealing, parent integration and any later release verification remain separate."
+  ],
+  "webSourcesActuallyRead": [
+    "https://classic.net.bible.org/bible.php?book=Gen&chapter=44&mode=print",
+    "https://biblehub.com/bdb/5172.htm",
+    "https://biblehub.com/bdb/6148.htm",
+    "https://biblehub.com/text/genesis/44-5.htm",
+    "https://biblehub.com/text/genesis/44-12.htm",
+    "https://biblehub.com/text/genesis/44-15.htm",
+    "https://biblehub.com/text/genesis/44-16.htm",
+    "https://biblehub.com/text/genesis/44-30.htm",
+    "https://biblehub.com/text/genesis/44-32.htm",
+    "https://biblehub.com/text/genesis/43-9.htm",
+    "https://biblehub.com/text/genesis/44-33.htm",
+    "https://biblehub.com/text/deuteronomy/18-10.htm",
+    "https://biblehub.com/bdb/5315.htm"
+  ],
+  "localScriptureActuallyRead": [
+    "Genesis 44:1–34",
+    "Genesis 43:1–34",
+    "Genesis 42:21–24",
+    "Genesis 42:29–38",
+    "Genesis 37:18–35",
+    "Genesis 40:8",
+    "Genesis 41:14–16",
+    "Genesis 41:25–32",
+    "Genesis 45:1–5",
+    "Deuteronomy 18:9–14",
+    "Mark 10:35–45"
+  ],
+  "resolvedWriterRefinements": [
+    {
+      "unit": "44:30–31",
+      "requestedBy": "writer",
+      "change": "Attached the actually consulted substantive BDB H5315 entry, which explicitly supports nephesh as life in Genesis 44:30. Added its source record and notified parent and reviewer; no prose changed."
+    }
+  ],
+  "limitations": [
+    "Human theological review remains pending. The writer record does not itself constitute independent exact-hash approval, parent freeze or integration.",
+    "The public BSB URLs identify passages actually read in the bundled text; separate web retrieval of those BSB pages is not claimed. Original-language pages, BDB entries and NET text/notes were directly consulted online.",
+    "The cup is explicitly planted, while divination occurs in reported claims. The evidence does not settle every question about Joseph’s practices or reveal his complete private strategy. The notes preserve those limits and do not recommend coercion or fabricated accusations as a reconciliation method.",
+    "Judah’s confession in 44:16 is interpreted through the earlier explicit guilt in 42:21–22; the precise offense is not named in his present speech. The draft does not turn the staged theft into actual guilt.",
+    "The Mark 10 comparison is a Christian theological reading across the canon, not a claim that Genesis explicitly predicts Jesus in this speech or that Judah offers his life rather than his freedom. No appeal to Hebrews 7 was included or claimed as a writer-read source for this draft.",
+    "NET note 16 has an apparent missing negative, and note 19 supplies a complete private motive that the narrative does not explicitly state. Those formulations are not adopted as facts.",
+    "No integration, simulator, build or release check is claimed. The app’s approved olive and near-white frameless popup and all other newer app edits remain outside this writer’s work.",
+    "Twelve-word comparison detects only normalized exact matches within the specified local legacy corpus; it does not certify originality against all possible external publications."
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "date": "2026-11-11",
+  "status": "completed-local-preview",
+  "writer": "/root/exodus13_16_writer",
+  "reviewer": "/root/exodus13_16_writer/independent_reviewer",
+  "humanTheologicalReview": "pending",
+  "releaseHold": true,
+  "chapters": [
+    13,
+    14,
+    15,
+    16
+  ],
+  "verses": 116,
+  "units": 47,
+  "paragraphs": 94,
+  "paragraphWordCount": 4742,
+  "writerChecksSha256": "089db3bfeaae4f78241ae345a3484d82f4c71469aeee04da3c8b9949dd6f07dd",
+  "drafts": [
+    {
+      "file": "/Users/alexanderraspberry/Documents/Codex/2026-09-29/ok/work/verse-study-expansion/exodus13-16/exodus-13.json",
+      "bookIndex": 1,
+      "chapter": 13,
+      "writer": "exodus13_16_writer",
+      "sha256": "bfe090425d2044223ae94a024bf5b084ac0dc3b2e7ba3e1a8da3d986f523ef86",
+      "unitCount": 9,
+      "expectedVerses": 22,
+      "coveredVerses": 22,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 914
+    },
+    {
+      "file": "/Users/alexanderraspberry/Documents/Codex/2026-09-29/ok/work/verse-study-expansion/exodus13-16/exodus-14.json",
+      "bookIndex": 1,
+      "chapter": 14,
+      "writer": "exodus13_16_writer",
+      "sha256": "a75f927c14d4a6799aa8cfa0852ef148b85d42a4dcaf1807f617cc71490d5a5f",
+      "unitCount": 12,
+      "expectedVerses": 31,
+      "coveredVerses": 31,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1209
+    },
+    {
+      "file": "/Users/alexanderraspberry/Documents/Codex/2026-09-29/ok/work/verse-study-expansion/exodus13-16/exodus-15.json",
+      "bookIndex": 1,
+      "chapter": 15,
+      "writer": "exodus13_16_writer",
+      "sha256": "c72208b7169fcb82f1e92a2ee26bdb55dbad89bfe1d4a2c63cbc0a55edc136e3",
+      "unitCount": 12,
+      "expectedVerses": 27,
+      "coveredVerses": 27,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1214
+    },
+    {
+      "file": "/Users/alexanderraspberry/Documents/Codex/2026-09-29/ok/work/verse-study-expansion/exodus13-16/exodus-16.json",
+      "bookIndex": 1,
+      "chapter": 16,
+      "writer": "exodus13_16_writer",
+      "sha256": "1c8d829e7a43db6d02e45c7e0e29aeab8925cd63270da0722a025ddafde7b44c",
+      "unitCount": 14,
+      "expectedVerses": 36,
+      "coveredVerses": 36,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1405
+    }
+  ],
+  "nextStep": "Parent reads all drafts and review evidence, verifies hashes, and alone integrates if validation gate passes. Human theological review and release hold remain.",
+  "independentReviewSha256": "48117015e5a38974c1d3b83045848ebe5e0a705117854d78c99cc62475da3266",
+  "reviewerSourceResearchSha256": "812a0bfd4db18467904e5b17d2edb54363d6ffdc6615ea617af99156998d4f71",
+  "coverage": {
+    "targetBooks": 66,
+    "targetChapters": 1189,
+    "targetVerses": 31102,
+    "reviewedChapters": 68,
+    "reviewedVerses": 2056,
+    "reviewedUnits": 1093,
+    "remainingChapters": 1121,
+    "completedBooks": [
+      "Genesis"
+    ]
+  },
+  "parentReading": "All 47 final units read in full; independent review accepted.",
+  "nextAction": "Exodus 17\u201320; check saved drafts first.",
+  "validation": "Corpus audit, 10 pipeline tests, 8 Swift tests, Debug build, all 68 compiled hashes passed; simulator install/launch passed process 54553. No fresh visual check claimed."
+}

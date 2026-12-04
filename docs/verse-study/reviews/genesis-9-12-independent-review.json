@@ -1,0 +1,395 @@
+{
+  "reviewDate": "2026-11-09",
+  "reviewedAt": "2026-11-09T13:47:42.040181+00:00",
+  "reviewer": "Independent AI reviewer /root/word_alignment",
+  "status": "editorial-draft",
+  "humanTheologicalReview": "pending",
+  "decision": "passed-independent-ai-review-for-preview",
+  "scope": "Independent close-reading review of every Genesis 9–12 unit, actual source claims and complete coverage. This is AI editorial review, not human theological approval. Only the exact recorded file bytes passed.",
+  "drafts": [
+    {
+      "file": "genesis-9.json",
+      "filename": "genesis-9.json",
+      "bookIndex": 0,
+      "chapter": 9,
+      "writer": "AI drafting agent /root/verse_commentary",
+      "sha256": "fb0e6ff256ffd4b7732ec323ec154ee39e5d4ebf44a7aa3a342ab096ac78420b",
+      "sections": 18,
+      "expectedVerses": 29,
+      "coveredVerses": 29,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1730,
+      "wordCountMethod": "whitespace-delimited paragraph words",
+      "reviewedRanges": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          14,
+          15
+        ],
+        [
+          16,
+          17
+        ],
+        [
+          18,
+          19
+        ],
+        [
+          20,
+          21
+        ],
+        [
+          22,
+          22
+        ],
+        [
+          23,
+          23
+        ],
+        [
+          24,
+          25
+        ],
+        [
+          26,
+          27
+        ],
+        [
+          28,
+          29
+        ]
+      ]
+    },
+    {
+      "file": "genesis-10.json",
+      "filename": "genesis-10.json",
+      "bookIndex": 0,
+      "chapter": 10,
+      "writer": "AI drafting agent /root/verse_commentary",
+      "sha256": "731574960f14f0d0689f63545e91f3d3cc41d0101cc2f59696855405cffc3dce",
+      "sections": 15,
+      "expectedVerses": 32,
+      "coveredVerses": 32,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1427,
+      "wordCountMethod": "whitespace-delimited paragraph words",
+      "reviewedRanges": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          15,
+          18
+        ],
+        [
+          19,
+          20
+        ],
+        [
+          21,
+          21
+        ],
+        [
+          22,
+          23
+        ],
+        [
+          24,
+          25
+        ],
+        [
+          26,
+          29
+        ],
+        [
+          30,
+          31
+        ],
+        [
+          32,
+          32
+        ]
+      ]
+    },
+    {
+      "file": "genesis-11.json",
+      "filename": "genesis-11.json",
+      "bookIndex": 0,
+      "chapter": 11,
+      "writer": "AI drafting agent /root/verse_study_ui",
+      "sha256": "36939e0dbb7081f57b10884381ea202a86721dbefeca4cc934519835f23ab34d",
+      "sections": 13,
+      "expectedVerses": 32,
+      "coveredVerses": 32,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1229,
+      "wordCountMethod": "whitespace-delimited paragraph words",
+      "reviewedRanges": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          12,
+          15
+        ],
+        [
+          16,
+          19
+        ],
+        [
+          20,
+          23
+        ],
+        [
+          24,
+          26
+        ],
+        [
+          27,
+          28
+        ],
+        [
+          29,
+          30
+        ],
+        [
+          31,
+          32
+        ]
+      ]
+    },
+    {
+      "file": "genesis-12.json",
+      "filename": "genesis-12.json",
+      "bookIndex": 0,
+      "chapter": 12,
+      "writer": "AI drafting agent /root/verse_study_ui",
+      "sha256": "cefa1d87035ff7482413eace7e9a3ce329c267cb44004b86ace5286791ab2e4e",
+      "sections": 12,
+      "expectedVerses": 20,
+      "coveredVerses": 20,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1137,
+      "wordCountMethod": "whitespace-delimited paragraph words",
+      "reviewedRanges": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          11,
+          13
+        ],
+        [
+          14,
+          16
+        ],
+        [
+          17,
+          17
+        ],
+        [
+          18,
+          19
+        ],
+        [
+          20,
+          20
+        ]
+      ]
+    }
+  ],
+  "requiredCorrections": [],
+  "resolvedCorrections": [
+    {
+      "id": "G9-FIRST-SPEECH",
+      "file": "genesis-9.json",
+      "passage": "9:1",
+      "issue": "The opening previously called this God’s first recorded speech after the flood, overlooking Genesis 8:15–17.",
+      "resolution": "Writer changed the opening to the renewal of the Genesis 1 blessing. Reviewer reread the corrected final unit against Genesis 8–9."
+    },
+    {
+      "id": "G11-DESCENT-IRONY",
+      "file": "genesis-11.json",
+      "passage": "11:5",
+      "issue": "Viewed from above underplayed the actual coming down to inspect a supposedly heaven-reaching tower.",
+      "resolution": "Writer explicitly restored God coming down as the narrative irony; final paragraph checked against verse 5."
+    }
+  ],
+  "actualChecks": [
+    "Read every paragraph in all 58 close-reading units against the actual bundled BSB Genesis 9–12 text. All 113 verses are covered exactly once in order, in single verses or coherent groups of at most four verses. The four-verse groups preserve connected name lists in Genesis 10 or paired genealogy entries in Genesis 11, not chapter essays relabeled as verse notes.",
+    "Parsed each frozen draft once, checked its SHA-256 against the writer-confirmed hash, derived expected verse numbers from the actual bundled canon, checked exact ordered coverage, sourceId resolution, unique source identifiers, and absence of repeated full paragraphs. The recorded review applies only to these exact bytes.",
+    "Genesis 9: checked the renewed creation blessing, food instructions, life/blood connection, accountability for human bloodshed, and human image rationale against Genesis 1, 4 and 9 and Leviticus 17:10–14. BDB H5315 supports life/living being here; the draft does not collapse the word into a theory of an immaterial soul.",
+    "Genesis 9:6: the note describes the severe life-for-life response in this speech and its image-of-God rationale. It does not silently turn the verse into a directive about a contemporary criminal penalty, nor claim that one modern policy follows without interpretive work.",
+    "Genesis 9:8–17: checked covenant beneficiaries and the specific no-repeat-flood promise; no blanket immunity from every local disaster is promised. BDB H7198 supports both bow and rainbow, while NET notes qualify the weapon-laid-aside inference as disputed. BDB H2142 and Genesis 8 support remembrance expressed in action.",
+    "Genesis 9:18–29: read all family relationships, Noah’s intoxication, Ham’s seeing/telling, and the contrasting covering response. NET treats sexual reconstructions as disputed proposals rather than narrated facts. The curse is addressed to Canaan; no skin-color statement, modern racial hierarchy, or curse of all Ham’s descendants is invented. Why Canaan receives it is not falsely resolved.",
+    "Genesis 9:26–27: read both the older NET chapter notes and the updated NET translation footnotes on BibleGateway. Only the updated source contains the God/Japheth subject discussion; the draft cites that source for the actual ambiguity. Japheth’s enlargement wordplay is distinguished from the question of who dwells in Shem’s tents.",
+    "Genesis 10: verified every named branch, the seven sons of Japheth, four named sons of Ham, five sons of Shem, and thirteen sons of Joktan against the Scripture. NABRE’s own notes support the Table of Nations description, human family perspective, and the Madai/Medes and Javan/Greeks associations. The draft does not turn the ancient table into an exact modern racial or geopolitical map.",
+    "Genesis 10:4–5 and 24–25: BDB H1471 directly supports goy/goyim as nation/people in Genesis 10; BDB H6385 supports palag divide. NET10 gives more than one proposal for Peleg’s division and favors the Babel connection. The draft qualifies that preference and supplies no geological mechanism.",
+    "Genesis 10:8–14: read BSB translation footnotes and NET10 for Nimrod before/in defiance of the LORD, the Nimrod/Asshur subject alternative, and the Casluhites/Caphtorites placement of the Philistine parenthesis. Amos 9:7 was read directly for Caphtor. The draft does not settle disputed identity, grammar or migration history beyond those sources.",
+    "Genesis 10:21: BSB’s main text and footnote allow opposite readings of the Shem/Japheth birth-order phrase. The draft accurately reports both. The reviewer noticed that older NET10 and NET12 genealogical notes favor different birth-order reconstructions; no claim of their agreement was accepted or added.",
+    "Genesis 10:30: BDB H4852 records different proposed identifications of Mesha; BDB H5611 explicitly qualifies the usual Sephar identification. The draft correctly leaves the endpoints uncertain rather than supplying an unsupported modern route.",
+    "Genesis 11:1–9: checked the broad survey/backstory sequence with Genesis 10 and NET11, Shinar as Babylonia, and the eastward/from-east translation alternative. Read BDB H894 and H1101: the Babel/balal connection is narrative sound-play, not a claim that the historical Babylonian place-name derives from the Hebrew verb. The final 11:5 wording explicitly retains God coming down to inspect the supposedly heaven-reaching tower.",
+    "Genesis 11:10–26: checked every father/son and relevant age, including Eber’s 464 years and Peleg’s 239 years. Read Luke 3:34–36 and NET11 on the additional Cainan in the Greek genealogy. The note distinguishes this textual difference from the Hebrew-based BSB Genesis list without inventing an absolute chronology or forcing a birth order from a three-son summary.",
+    "Genesis 11:27–32: checked Lot, Haran, Terah, Abram, Sarai, Milcah and Nahor’s relationships; distinguished the two Nahors; confirmed the Ur-to-Haran journey and intended Canaan destination. Read Genesis 17:15–21 for Sarah and the promised Isaac. Childlessness is not blamed on Sarai or explained by an invented moral cause.",
+    "Genesis 12:1–9: actual NET translator notes support the emphatic lekh lekha departure, zera as offspring, and travel by stages. BDB H2233 was read through its offspring/descendants senses rather than relying only on a seed gloss. The note identifies the BSB rendering of outward blessing; it does not treat this rendering as the only proposed reading.",
+    "Genesis 12:3–5: read Galatians 3:7–9 and Hebrews 11:8–10 directly. Paul’s interpretation of blessing and Hebrews’ account of departure are explicitly later canonical readings, not presented as meanings that a single Hebrew word proves by itself. Abram’s age, companions, arrival and the prior presence of Canaanites are checked against Genesis 11–12.",
+    "Genesis 12:10–20: NET12 supports gur as temporary residence. The draft distinguishes the reported famine and Abram’s stated fear from an invented divine condemnation of the trip or an established fact that Egyptians would murder him. Read Genesis 20:9–13 for Abraham’s later half-sister explanation. Sarai’s risk, gifts, plagues, Pharaoh’s rebuke and departure follow the narrative without adding unrecorded sexual details or Sarai’s thoughts.",
+    "Reread the final Genesis 9:1 and 11:5 corrections after writer confirmation. Ran a normalized 12-word-window comparison of the final prose against every local chapter-commentary JSON file except index.json; no matching window was found. This limited local exact-span test is not comprehensive plagiarism certification.",
+    "Sources consulted were actual Scripture, original lexicon entries and translator notes. BibleHub’s generated summaries were not used as evidence or source prose. Draft status and human theological review pending remain intact."
+  ],
+  "checkedSources": [
+    "https://bible.org/sites/bible.org/resources/netbible/gen10_notes.htm",
+    "https://bible.org/sites/bible.org/resources/netbible/gen11_notes.htm",
+    "https://bible.org/sites/bible.org/resources/netbible/gen12_notes.htm",
+    "https://bible.org/sites/bible.org/resources/netbible/gen9_notes.htm",
+    "https://bible.usccb.org/bible/genesis/10",
+    "https://biblehub.com/bdb/1101.htm",
+    "https://biblehub.com/bdb/1471.htm",
+    "https://biblehub.com/bdb/2142.htm",
+    "https://biblehub.com/bdb/2233.htm",
+    "https://biblehub.com/bdb/4852.htm",
+    "https://biblehub.com/bdb/5315.htm",
+    "https://biblehub.com/bdb/5611.htm",
+    "https://biblehub.com/bdb/6385.htm",
+    "https://biblehub.com/bdb/7198.htm",
+    "https://biblehub.com/bdb/894.htm",
+    "https://biblehub.com/bsb/amos/9.htm",
+    "https://biblehub.com/bsb/galatians/3.htm",
+    "https://biblehub.com/bsb/genesis/1.htm",
+    "https://biblehub.com/bsb/genesis/10.htm",
+    "https://biblehub.com/bsb/genesis/11.htm",
+    "https://biblehub.com/bsb/genesis/12.htm",
+    "https://biblehub.com/bsb/genesis/17.htm",
+    "https://biblehub.com/bsb/genesis/20.htm",
+    "https://biblehub.com/bsb/genesis/4.htm",
+    "https://biblehub.com/bsb/genesis/5.htm",
+    "https://biblehub.com/bsb/genesis/6.htm",
+    "https://biblehub.com/bsb/genesis/8.htm",
+    "https://biblehub.com/bsb/genesis/9.htm",
+    "https://biblehub.com/bsb/hebrews/11.htm",
+    "https://biblehub.com/bsb/leviticus/17.htm",
+    "https://biblehub.com/bsb/luke/3.htm",
+    "https://www.biblegateway.com/passage/?search=Genesis+9%3A27&version=NET"
+  ],
+  "limitations": [
+    "Human theological review remains pending.",
+    "This record approves only the dedicated Genesis 9–12 verse notes at the recorded hashes, not legacy chapter essays.",
+    "No app edit, package, deployment or visitor-time AI request was introduced by this review.",
+    "The local exact-span overlap check is not a comprehensive plagiarism assessment."
+  ],
+  "structuralCheckDetails": {
+    "localChapterCommentaryFilesCompared": 1190,
+    "normalizedTwelveWordMatches": 0,
+    "repeatedFullParagraphs": 0
+  }
+}

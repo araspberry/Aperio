@@ -1,0 +1,208 @@
+{
+  "date": "2026-11-09",
+  "writer": "AI drafting agent /root/genesis13_14",
+  "status": "draft-awaiting-independent-review",
+  "humanTheologicalReview": "pending",
+  "drafts": [
+    {
+      "file": "genesis-13.json",
+      "bookIndex": 0,
+      "chapter": 13,
+      "writer": "AI drafting agent /root/genesis13_14",
+      "sha256": "1de24d063c8c58344f2d61d723ecfb29af51840107f3362876e758cfa3a51a49",
+      "sections": 13,
+      "expectedVerses": 18,
+      "coveredVerses": 18,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1274,
+      "reviewedRanges": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          14,
+          15
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          17,
+          17
+        ],
+        [
+          18,
+          18
+        ]
+      ]
+    },
+    {
+      "file": "genesis-14.json",
+      "bookIndex": 0,
+      "chapter": 14,
+      "writer": "AI drafting agent /root/genesis13_14",
+      "sha256": "045a5f9916dd1e3984700e97177f8036d64e0cbd2e961c1aa81d5603da640ead",
+      "sections": 16,
+      "expectedVerses": 24,
+      "coveredVerses": 24,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1550,
+      "reviewedRanges": [
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          14,
+          14
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          17,
+          17
+        ],
+        [
+          18,
+          18
+        ],
+        [
+          19,
+          19
+        ],
+        [
+          20,
+          20
+        ],
+        [
+          21,
+          21
+        ],
+        [
+          22,
+          23
+        ],
+        [
+          24,
+          24
+        ]
+      ]
+    }
+  ],
+  "actualWriterChecks": [
+    "Read the continuation editorial rule and Genesis12 close-reading example; checked the scratch directory before writing and found no existing Genesis13–14 drafts.",
+    "Read every verse of Genesis13–14 from the bundled Berean Standard Bible before drafting; every verse is covered exactly once, in canonical order, in 29 distinct close-reading units.",
+    "Checked the exact family relationship in Genesis11:27–31, altar/land/wealth setting in Genesis12, Lot’s residence in Genesis14:12, the childless tension and star imagery in Genesis15:2–5, the outcry in Genesis18:20–21, the attempted violence and judgment in Genesis19, and Sarah’s burial purchase in Genesis23.",
+    "Read actual NET Genesis13 translator notes on the accessible classic.net.bible.org page. Checked kaved in the Hebrew text of Genesis13:2, brothers as extended kin at13:8, and hithallekh as walking about at13:17. No ritual land-ownership claim or hidden root theology is asserted.",
+    "Genesis13:14–15 follows the repetition of looking within this chapter, then explicitly identifies Hebrews11:9–13 as a later reflection on Abraham living as a stranger while awaiting the promise. It does not turn the land promise into a modern political directive.",
+    "Read actual NET Genesis14 notes on the accessible classic.net.bible.org page. Checked the repeated pits noun and BSB’s rendering without asserting the king of Sodom died. The draft gives the twelve/thirteen/fourteen-year sequence only within the narrative, without invented absolute dates or disputed king identifications.",
+    "Read Psalm76:2, Psalm110:4, and Hebrews7 directly. The Melchizedek unit argues from the canonical pattern and likeness language for a royal-priest portrait anticipating Christ; it does not claim that Genesis identifies him as Jesus or Shem. Bread and wine are not recast as an explicit sacrament.",
+    "Read Brown–Driver–Briggs H5945 for Elyon as Most High and H7069 for the creating sense atGenesis14:19,22, alongside NET14’s Creator/possessor discussion. The title is connected to Abram’s explicit naming of the LORD in14:22.",
+    "Checked Hebrews7:1–4 for the direction of the tenth and its identification as plunder. Genesis14 is not made into a direct universal modern tithing rule.",
+    "Ran scripts/verse_study.py validate against both drafts using actual bundled canon: no coverage, source-ID, empty prose, duplication, or length/grouping flags. Genesis13 has13units/18verses/1274paragraphwords; Genesis14 has16units/24verses/1550paragraphwords.",
+    "Compared normalized twelve-word windows of every drafted paragraph with all local chapter-essay JSON exceptindex.json. No matching windows found. This checks only local exact-span overlap and is not comprehensive plagiarism certification.",
+    "Only parent scratch files were written. No app integration, UI test, archive, deployment, visitor-time generation, or translation change was performed."
+  ],
+  "checkedWebSources": [
+    "https://classic.net.bible.org/bible.php?book=Gen&chapter=13",
+    "https://classic.net.bible.org/bible.php?book=Gen&chapter=14",
+    "https://biblehub.com/text/genesis/13-2.htm",
+    "https://biblehub.com/bdb/5945.htm",
+    "https://biblehub.com/bdb/7069.htm",
+    "https://biblehub.com/bsb/psalms/76.htm",
+    "https://biblehub.com/bsb/psalms/110.htm",
+    "https://biblehub.com/bsb/hebrews/7.htm"
+  ],
+  "bundledScriptureChecked": [
+    "Genesis11:27–31",
+    "Genesis12",
+    "Genesis13",
+    "Genesis14",
+    "Genesis15:1–7",
+    "Genesis18:20–21",
+    "Genesis19:1,4–11,24–29",
+    "Genesis23:1–4,19–20",
+    "Hebrews11:8–10,13"
+  ],
+  "accessLimits": [
+    "The legacy bible.org Genesis13/14 notes endpoints were inaccessible in the web tool; the full official notes were read through the classic.NET chapter endpoints used in the drafts. A local direct URL fetch also failed DNS; no source reading is claimed from that failed call.",
+    "BibleHub Genesis14:19 Hebrew-text page timed out; qoneh claim is supported instead by the successfully read BDB7069 and NET14 sources.",
+    "BibleHub generated chapter summaries were not used as sources."
+  ],
+  "limitations": [
+    "Independent AI review has not yet been recorded by this writer.",
+    "Human theological review remains pending."
+  ],
+  "parentProseCorrections": [
+    {
+      "passage": "Genesis13:1–2",
+      "correction": "Replaced together again with back in the Negev; no unsupported separation/reunion is implied."
+    },
+    {
+      "passage": "Genesis14:4",
+      "correction": "Replaced an imagined misconception about unrelated kings with a direct explanation of rule and submission."
+    }
+  ]
+}

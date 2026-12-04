@@ -1,0 +1,367 @@
+{
+  "reviewer": "Independent AI reviewer /root/genesis6_evidence",
+  "updatedAt": "2026-11-10T23:01:56.957453+00:00",
+  "status": "completed-independent-review",
+  "humanTheologicalReview": "pending",
+  "instructionsRead": [
+    "aperio-ios/docs/VERSE-COMMENTARY-CONTINUATION.md",
+    "aperio-ios/docs/VERSE-COMMENTARY-PROGRESS.md"
+  ],
+  "bundledPrimaryReads": [
+    "Genesis 47:1–31",
+    "Genesis 48:1–22",
+    "Genesis 12:1–3",
+    "Genesis 15:13–21",
+    "Genesis 24:1–9",
+    "Genesis 28:10–22",
+    "Genesis 31:10–13",
+    "Genesis 32:24–32",
+    "Genesis 33:18–20",
+    "Genesis 34:25–31",
+    "Genesis 35:9–20",
+    "Genesis 49:5–7,29–33",
+    "Genesis 50:1–14,22–26",
+    "Hebrews 11:8–22",
+    "Joshua 24:29–33",
+    "Exodus 13:17–19",
+    "Genesis41:33–36",
+    "Genesis25:7–11",
+    "Genesis35:27–29",
+    "1Chronicles5:1–2",
+    "Exodus1:1–14",
+    "Psalm23:1–6",
+    "John10:7–18",
+    "Genesis27:1–29",
+    "Joshua14:1–5",
+    "Hosea11:1–7",
+    "John4:4–6",
+    "Genesis41:50–52",
+    "Leviticus25:23–28",
+    "Genesis23:16–20",
+    "Genesis45:16–20",
+    "Genesis46:1–4,28–34",
+    "Genesis35:1–8",
+    "Genesis45:9–20"
+  ],
+  "webSourcesRead": [
+    {
+      "url": "https://classic.net.bible.org/bible.php?book=Gen&chapter=47&mode=print",
+      "scope": "Full primary text and 56 translator notes",
+      "checks": "Sojourning and painful years; Egyptian famine policy; cities/servitude textual variant; kindness and faithfulness; bed/staff reading. NET slavery-best/primary-solution generalization is not adopted."
+    },
+    {
+      "url": "https://classic.net.bible.org/bible.php?book=Gen&chapter=48",
+      "scope": "Full primary text and 40 translator notes",
+      "checks": "Adoption, blindness, crossed hands, God/angel blessing, redemption, fullness of nations, plural family return versus singular Joseph portion, Shechem/sword-and-bow uncertainty."
+    },
+    {
+      "url": "https://biblehub.com/sep/genesis/47.htm",
+      "scope": "Full Brenton chapter",
+      "checks": "Greek tradition uses bondage in 21 and staff in 31; confirmed against the Hebrew and Hebrews."
+    },
+    {
+      "url": "https://biblehub.com/text/hebrews/11-21.htm",
+      "scope": "Complete verse and Greek analysis",
+      "checks": "Staff explicitly present with dying Jacob blessing Joseph’s sons and worshiping."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/47-21.htm",
+      "scope": "Actual verse Hebrew and morphology",
+      "checks": "Masoretic removed to cities reading"
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/47-31.htm",
+      "scope": "Actual verse Hebrew and morphology",
+      "checks": "Masoretic bed reading"
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/48-15.htm",
+      "scope": "Actual verse Hebrew and morphology",
+      "checks": "God shepherding Jacob"
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/48-16.htm",
+      "scope": "Actual verse Hebrew and morphology",
+      "checks": "Angel/redeemer and singular bless"
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/48-19.htm",
+      "scope": "Actual verse Hebrew and morphology",
+      "checks": "Fullness of nations"
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/48-21.htm",
+      "scope": "Actual verse Hebrew and morphology",
+      "checks": "Plural family addressees for God’s presence and return"
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/48-22.htm",
+      "scope": "Actual verse Hebrew and morphology",
+      "checks": "Singular Joseph, shekhem portion, sword and bow"
+    },
+    {
+      "url": "https://biblehub.com/bdb/1350.htm",
+      "scope": "Substantive named Brown–Driver–Briggs lexical entry",
+      "checks": "Redeem/kinsman range; divine rescue in Genesis 48:16 expressly cited"
+    },
+    {
+      "url": "https://biblehub.com/bdb/7926.htm",
+      "scope": "Substantive named Brown–Driver–Briggs lexical entry",
+      "checks": "Shoulder and location/portion wordplay in Genesis 48:22"
+    },
+    {
+      "url": "https://biblehub.com/bdb/4393.htm",
+      "scope": "Substantive named Brown–Driver–Briggs lexical entry",
+      "checks": "Fullness/multitude of nations with explicit Genesis 48:19 citation"
+    },
+    {
+      "url": "https://biblehub.com/bdb/7462.htm",
+      "scope": "Substantive named Brown–Driver–Briggs lexical entry",
+      "checks": "Shepherd/tend verb, figurative divine shepherding with explicit Genesis 48:15 citation"
+    },
+    {
+      "url": "https://biblehub.com/bdb/4033.htm",
+      "scope": "Substantive named BDB entry",
+      "checks": "Sojourning-place/dwelling-place/sojourning with express lifetime use in47:9."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/47-9.htm",
+      "scope": "Actual Hebrew verse and morphology",
+      "checks": "Sojournings and few/hard years."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/47-29.htm",
+      "scope": "Actual Hebrew verse and morphology",
+      "checks": "Thigh oath request and hesed/emet pair."
+    },
+    {
+      "url": "https://biblehub.com/bdb/571.htm",
+      "scope": "Substantive named BDB entry",
+      "checks": "Reliability/faithfulness; kindness-and-faithfulness phrase explicitly cites47:29."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/48-5.htm",
+      "scope": "Actual Hebrew and morphology",
+      "checks": "Egyptian-born sons reckoned as Jacob’s alongside Reuben/Simeon."
+    },
+    {
+      "url": "https://biblehub.com/bdb/2617.htm",
+      "scope": "Substantive named BDB entry",
+      "checks": "Kindness and hesed/emet phrase explicitly cites47:29"
+    },
+    {
+      "url": "https://biblehub.com/bdb/4296.htm",
+      "scope": "Substantive named BDB entry",
+      "checks": "Mittah bed/couch including47:31"
+    },
+    {
+      "url": "https://biblehub.com/bdb/4294.htm",
+      "scope": "Substantive named BDB entry",
+      "checks": "Matteh staff/rod; consonants compared with mittah"
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/47-7.htm",
+      "scope": "Actual Hebrew and morphology",
+      "checks": "Piel blessing of Pharaoh; NET supplies greeting/blessing semantic qualification."
+    }
+  ],
+  "accessLimits": [
+    {
+      "url": "https://classic.net.bible.org/bible.php?book=Gen&chapter=48&mode=print",
+      "result": "Failed; complete ordinary chapter page read instead."
+    }
+  ],
+  "interpretiveLimits": [
+    "No fixed Pharaoh dynasty or date from Rameses naming.",
+    "Do not turn famine-era acquisition into a general endorsement of slavery; distinguish narrative description and the people’s survival response.",
+    "Keep cities/servitude and bed/staff readings transparent without invented physical harmonization.",
+    "The God/angel association supports divine rescue in context; no unqualified identification of the angel as the preincarnate Christ.",
+    "Shechem, the purchased plot, the sons’ violence and later burial are separate textual witnesses; the sword/bow statement is not fully explained by an invented reconquest.",
+    "Do not equate fullness of nations mechanically with a later text or a modern ethnic theory."
+  ],
+  "draftReview": {
+    "genesis48": {
+      "status": "Complete independent content/source reading and final revisions accepted; complete writer record read; exact frozen bytes validated. No unresolved required correction. Human theological review pending.",
+      "sha256AtRead": "c18ac60be0307e9fb834607f719b472a1ead5f44bf97ff791e29c7f4cf68d4d2",
+      "unitsRead": 14,
+      "paragraphsRead": 28,
+      "sourceEntriesRead": 30,
+      "rangesRead": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          12,
+          14
+        ],
+        [
+          15,
+          15
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          17,
+          18
+        ],
+        [
+          19,
+          19
+        ],
+        [
+          20,
+          20
+        ],
+        [
+          21,
+          21
+        ],
+        [
+          22,
+          22
+        ]
+      ],
+      "requiredCorrections": [],
+      "findings": [
+        "Narrative sequence, adoption, Rachel memory, failing eyesight and crossed hands checked against actual primary text, with no invented age or extra child assertion.",
+        "Birthright/double-tribe connection checked in1Chron5:1–2 andJosh14:1–5; no exact equal acreage inference.",
+        "Shepherding and redemption senses checked in named BDB and actual48:15–16, withPsalm23/John10 andGen31:11–13 treated as contextual/later connections.",
+        "Fullness wording/national horizon checked in actual48:19/BDB4393 andHosea11:1–7; no automatic modern ancestry or Romans11 identification.",
+        "Plural48:21 family return checked against actual morphology,Gen50andEx13.",
+        "Portion/Shechem wordplay and unresolved sword/bow acquisition checked againstGen33,34,49,Josh24andJohn4.",
+        "Reread and accepted final48:22 heading and broadened gen47/gen35 source labels; additionally read35:1–8 to verify Luz/Bethel35:6. Paragraphs unchanged."
+      ]
+    },
+    "genesis47": {
+      "status": "Complete independent content/source reading and final revisions accepted; complete writer record read; exact frozen bytes validated. No unresolved required correction. Human theological review pending.",
+      "sha256AtRead": "0cf040323ecb1939279ee953e3b38240689f1968f23333aeaf415233fcad4d4c",
+      "unitsRead": 17,
+      "paragraphsRead": 34,
+      "sourceEntriesRead": 25,
+      "rangesRead": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          13,
+          15
+        ],
+        [
+          16,
+          17
+        ],
+        [
+          18,
+          19
+        ],
+        [
+          20,
+          21
+        ],
+        [
+          22,
+          22
+        ],
+        [
+          23,
+          24
+        ],
+        [
+          25,
+          26
+        ],
+        [
+          27,
+          27
+        ],
+        [
+          28,
+          28
+        ],
+        [
+          29,
+          30
+        ],
+        [
+          31,
+          31
+        ]
+      ],
+      "requiredCorrections": [],
+      "findings": [
+        "Court audience follows45–46; no invented reason for five chosen brothers or universal Egyptian shepherd hostility.",
+        "Blessing greeting range and sojourning language checked in actualHebrew/NET/BDB; ancestral lifespans checked25and35; Rameses date remains qualified.",
+        "All famine steps, property transfer, priest exception, seed allocation and continuing fifth checked against primary wording; relief and lost independence both preserved without universal slavery endorsement.",
+        "Masoretic47:21 cities and Greek servitude directly read; Samaritan support correctly described as reported in NET, not an independently collated manuscript.",
+        "Later Leviticus25 land redemption is distinguished by covenant context; Exodus1 growth/oppression connection not confused with current Pharaoh.",
+        "130+17=147 arithmetic and reunion statement checked; hesed/emet/thigh-oath/familyburial sources support actual claims.",
+        "Bed/staff same-consonant distinction checked in Hebrew/BDB/Brenton, actualGreekHeb11:21; no invented posture harmonization.",
+        "Reread and accepted final gen45 label broadened to45:9–20, after actual reread of Joseph’s promised Goshen/provision as well as Pharaoh’s invitation. No prose changed."
+      ]
+    }
+  },
+  "scope": "Read-only research and scratch evidence. No app changes, integration, build or release.",
+  "completeWriterRecordsRead": [
+    47,
+    48
+  ],
+  "writerRecordChecks": {
+    "48": {
+      "sha256": "07cc55e31f1e5682fb39b6476da8bfd913e66dd45ff3050e3c748cf1f0546bb4",
+      "result": "Complete record read; actual sources, coverage, limited overlap and interpretive limits agree with independent checks. Historical pending-freeze status retained until separate authorization."
+    },
+    "47": {
+      "sha256": "34c2b6d52a5679f87792c319509117dffc588c0b8c967dda9d192d254413a68d",
+      "result": "Complete record read; actual sources, coverage, famine-policy limits, textual-variant limits and local overlap agree with independent checks. Historical pending-freeze language retained; separate authorization required."
+    }
+  },
+  "finalHashes": {
+    "47": "0cf040323ecb1939279ee953e3b38240689f1968f23333aeaf415233fcad4d4c",
+    "48": "915c82b747fdb16079c1cf47237740f7b4a62daf428e55b51ae02ae5ccd5b0af"
+  },
+  "freeze": "Parent and both writers confirmed full final freeze. Both complete writer records, every final heading/source-label change, exact draft/record bytes, coverage, source resolution and limited local overlap checked before atomic seal."
+}

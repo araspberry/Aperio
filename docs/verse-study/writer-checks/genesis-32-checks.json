@@ -1,0 +1,181 @@
+{
+  "checkedAt": "2026-11-10T07:36:25.045800+00:00",
+  "writer": "AI drafting agent /root/genesis15_16",
+  "status": "editorial-draft",
+  "humanTheologicalReview": "pending",
+  "independentReview": "Parent has read every unit and requested no corrections. The independent reviewer is checking the draft; exact-hash approval is separate and pending. This record documents writer checks only.",
+  "drafts": [
+    {
+      "file": "genesis-32.json",
+      "bookIndex": 0,
+      "chapter": 32,
+      "writer": "AI drafting agent /root/genesis15_16",
+      "sha256": "52c775c931912197e7e25cd640797fa622c05d15b10fc2dca0f9d3ac2d108a14",
+      "sections": 16,
+      "expectedVerses": 32,
+      "coveredVerses": 32,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1703,
+      "editorialFlags": []
+    }
+  ],
+  "unitLengths": [
+    {
+      "start": 1,
+      "end": 2,
+      "words": 106
+    },
+    {
+      "start": 3,
+      "end": 5,
+      "words": 103
+    },
+    {
+      "start": 6,
+      "end": 8,
+      "words": 111
+    },
+    {
+      "start": 9,
+      "end": 10,
+      "words": 108
+    },
+    {
+      "start": 11,
+      "end": 12,
+      "words": 106
+    },
+    {
+      "start": 13,
+      "end": 15,
+      "words": 101
+    },
+    {
+      "start": 16,
+      "end": 18,
+      "words": 105
+    },
+    {
+      "start": 19,
+      "end": 21,
+      "words": 105
+    },
+    {
+      "start": 22,
+      "end": 23,
+      "words": 108
+    },
+    {
+      "start": 24,
+      "end": 24,
+      "words": 98
+    },
+    {
+      "start": 25,
+      "end": 26,
+      "words": 112
+    },
+    {
+      "start": 27,
+      "end": 27,
+      "words": 105
+    },
+    {
+      "start": 28,
+      "end": 28,
+      "words": 112
+    },
+    {
+      "start": 29,
+      "end": 29,
+      "words": 105
+    },
+    {
+      "start": 30,
+      "end": 30,
+      "words": 112
+    },
+    {
+      "start": 31,
+      "end": 32,
+      "words": 106
+    }
+  ],
+  "legacyOverlap": {
+    "normalizedConsecutiveWords": 12,
+    "legacyChapterFilesRead": 1190,
+    "matchingWindows": 0,
+    "matches": []
+  },
+  "actualChecks": [
+    "Read the native VERSE-COMMENTARY-CONTINUATION.md at the checkpoint through Genesis 30 and checked the assigned scratch directory before writing. Read all 32 bundled BSB verses of Genesis 32. Wrote 16 fresh units, each with two substantive paragraphs, exact ordered coverage and no duplicate paragraphs. Native validate() passes, all source IDs resolve, no source is unused, and there are no editorial flags.",
+    "Kept canonical BSB/English numbering for all unit boundaries. BDB cites this material with Hebrew verse numbering, generally one verse later: its Genesis 32:3 Mahanaim entry corresponds to English 32:2, and its 32:29 Israel entry to English 32:28. Actual Hebrew text pages display the English references and matching text; these were checked rather than silently shifting the draft’s verses.",
+    "Read Genesis 28:10–22 and 31:1–3,36–55 against the opening return scene. Read BDB H4266 and actual Hebrew 32:2 for Mahanaim/two camps. The proposed divine camp alongside Jacob’s own is qualified as probable; no exact angelic encampment arrangement or army deployment is invented. The opening angel scene is connected to Bethel and the later fear-driven two-camp division without claiming that Jacob’s fear had already disappeared.",
+    "Read Genesis 27:18–29,35–36,41–45 and all Genesis 33. Jacob’s lord/servant language is set beside the earlier blessing and unresolved threat. The four hundred men are distinguished from Jacob’s fear of what they might do; the draft does not assert a hostile purpose that the messengers never report. Genesis 33’s actual welcome is a later revelation, not information Jacob already possesses during the prayer.",
+    "Read Hebrew 32:10, Genesis 22:15–18 and Genesis 28:10–22. The prayer’s staff/two-camps contrast expresses gratitude and vulnerability; the sand comparison is traced to the promise to Abraham in 22:17, with Jacob’s own dust-of-earth promise in 28:14 distinguished. The prayer appeals to God’s commitment without implying a universal promise of immunity from fear or injury.",
+    "Read the complete accessible NET Genesis 32 text and translator notes. The gift list, separate herds and repeated servant instructions are explained as a concrete approach to reconciliation. No exact animal total is claimed, avoiding ambiguity over the camel young, and no unreported motive is assigned to Esau. Prayer and practical preparation are described together without making either automatically evidence of faithlessness.",
+    "Read actual Hebrew 32:20 and BDB H3722. The repeated face expressions and appease/pacify meaning are verified directly. The lifting of Jacob’s face is explained as acceptance within this exchange. NET note 43 incorrectly inserts maqel in its note about thought; the actual Hebrew is amar, and that copy error is not adopted. No sacrificial system or mechanism of buying divine forgiveness is imported into the gift to Esau.",
+    "Read Hebrew 32:22 and Genesis 35:16–26. The eleven sons are located before Benjamin’s later birth. The draft follows the household crossing and Jacob being left alone without inventing how often he recrossed, excluding Dinah from the family, or assigning secret motives for the nighttime transfer. The ford is the actual Jabbok crossing, not an invented river location.",
+    "Read BDB H79 and actual Hebrew 32:22,24. The sound association among Ya‘aqov, Yabboq and vayye’aveq is presented as literary wordplay, not a shared etymology. Standardized the wrestling transliteration from vaye’aveq to vayye’aveq after rereading the actual form and NET transcription. The narrator’s unnamed man is retained in the initial description.",
+    "Read Hebrew 32:25 and NET note 59 for touch/strike and hip dislocation. The note preserves the narrated contrast between the prolonged struggle and the opponent’s ability to injure Jacob. It does not manufacture a medical diagnosis, claim that God is powerless, or assert NET’s unsupported exact sequence of private recognition and a complete cessation of fighting before the request for blessing.",
+    "Read all bundled Hosea 12, actual Hebrew Hosea 12:4 and the accessible NET Hosea 12 page, particularly notes 3–12 and the surrounding prophetic argument. The third-person weeping/pleading subject is not explicitly renamed in Hebrew; the draft qualifies Jacob as the most natural subject. Hosea’s appeal to return to God supplies context for the later reading, and its treatment is not presented as a transcript of unreported details from the Genesis night. The textual issue with us/with him at Bethel was read but is not needed for a claim in this unit.",
+    "Read Genesis 25:24–26 and 27:18–29,35–36 for Jacob’s heel association, Esau’s accusation and the earlier false identification as Esau. The name-answer contrast is narrated clearly without asserting an unrecorded private confession. Read BDB H8280/H3478 and Hebrew 32:28. The story’s sarita/Israel wordplay is distinguished from debated exact name derivation; God strives/God perseveres are proposals rather than a settled doctrinal etymology. Read 35:9–15 for the explicit later renaming and covenant promises.",
+    "Read Judges 13:8–25 for the closely parallel name question, divine messenger, recognition and fear after seeing God. The comparison is explicitly a later biblical parallel, not a claim that both narratives identify the same named figure. No unsupported theory that Jacob sought a magical name for control is presented.",
+    "Read Hebrew 32:30, BDB H6439, all Hosea 12 and Genesis 33:1–20. The strongest contextual reading is a divine encounter through a messenger appearing as a man, accounting for the Genesis description, divine blessing/name, Jacob’s God-face interpretation and Hosea’s angel language together. No incarnation or pre-incarnate Christ identification is asserted as explicit text. Jacob’s later comparison of Esau’s welcome with God’s face is treated as a comparison, not a claim that Esau is divine.",
+    "Checked BDB H6439 for Peniel/Penuel as variant forms and reread the closing injury/dietary explanation. The draft explains the ancestral memory in the narrator’s statement without imposing a universal new food rule, claiming a precise contemporary anatomical identification or specifying the date of authorship from to this day. No effortless triumph or guaranteed worldly success is extracted from the blessing.",
+    "Reread all units against the primary chapter and actual consulted sources for natural prose, clear people and events, substantive verse coverage, contextual parallels and appropriate uncertainty. Compared normalized twelve-word windows from all paragraphs against the native legacy chapter-commentary JSON strings except index.json; no matches were found. This is a limited exact-overlap check, not comprehensive plagiarism certification.",
+    "Wrote only the assigned scratch commentary and writer record as deliverables. No app or Site integration, simulator build, archive, package, version change, store submission, deployment or visitor-time content generation occurred. Independent final exact-hash review, parent integration and all release decisions remain separate."
+  ],
+  "webSourcesActuallyRead": [
+    "https://classic.net.bible.org/bible.php?book=Gen&chapter=32&mode=print",
+    "https://classic.net.bible.org/bible.php?book=Hos&chapter=12 (primary text and relevant notes, especially 3–12)",
+    "https://biblehub.com/bdb/4266.htm",
+    "https://biblehub.com/bdb/79.htm",
+    "https://biblehub.com/bdb/8280.htm",
+    "https://biblehub.com/bdb/3478.htm",
+    "https://biblehub.com/bdb/6439.htm",
+    "https://biblehub.com/bdb/3722.htm",
+    "https://biblehub.com/text/genesis/32-2.htm",
+    "https://biblehub.com/text/genesis/32-10.htm",
+    "https://biblehub.com/text/genesis/32-20.htm",
+    "https://biblehub.com/text/genesis/32-22.htm",
+    "https://biblehub.com/text/genesis/32-24.htm",
+    "https://biblehub.com/text/genesis/32-25.htm",
+    "https://biblehub.com/text/genesis/32-28.htm",
+    "https://biblehub.com/text/genesis/32-30.htm",
+    "https://biblehub.com/text/hosea/12-4.htm"
+  ],
+  "localScriptureActuallyRead": [
+    "Genesis 32:1–32",
+    "Hosea 12:1–14",
+    "Genesis 28:10–22",
+    "Genesis 31:1–3,36–55",
+    "Genesis 27:18–29,35–36,41–45",
+    "Genesis 33:1–20",
+    "Genesis 35:9–26",
+    "Genesis 22:15–18",
+    "Genesis 25:24–26",
+    "Judges 13:8–25",
+    "Genesis 24:26–27"
+  ],
+  "resolvedWriterRefinements": [
+    {
+      "unit": "32:24",
+      "change": "Standardized the checked wrestling verb transliteration to vayye’aveq."
+    },
+    {
+      "unit": "32:25–26;32:30",
+      "change": "Added actually read NET Hosea 12 and actual Hebrew 32:25,30 sources after the successful final source reads; explanatory meaning unchanged."
+    }
+  ],
+  "limitations": [
+    "Human theological review remains pending. Writer checks are separate from independent exact-hash approval.",
+    "No rendering, simulator build, integration or release verification is claimed.",
+    "The NET Hosea print and passage endpoints were inaccessible. The same book/chapter endpoint without mode=print succeeded; its primary text and relevant notes were actually read.",
+    "BibleHub BDB H6994 was headed qaton but returned a qodesh/sacredness entry. That mismatched entry was excluded and is not a cited source. No etymology claim from it was used.",
+    "NET Genesis 32 note 43 contains an apparent maqel/amar copy error; note 67 makes the name derivation more definite than BDB; notes 63,69,72 include speculative private motives, sequencing or universal success. Those claims were not imported as narrated facts.",
+    "Public BSB URLs identify Scripture read in the bundled text, not separate web fetches. BibleHub generated topical or homiletical additions were not used.",
+    "Hosea’s weeping subject and Israel’s exact etymology are appropriately qualified; neither lexical comparison nor later canonical interpretation is represented as proof of details the primary narrative leaves unstated."
+  ]
+}

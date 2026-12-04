@@ -1,0 +1,9 @@
+{
+  "checkedAt": "2026-11-10T20:58:56.715545+00:00",
+  "status": "passed",
+  "preexistingUIAndSiteFilesUnchanged": 14,
+  "previouslyReviewedChaptersUnchanged": 44,
+  "baseline": "preintegration-preservation-hashes.json",
+  "chapterBaseline": "preintegration-existing-chapter-hashes.json",
+  "scope": "Current baseline preserves approved olive/frameless popup and all preexisting tracked native/Site edits; all44 prior chapter files unchanged."
+}

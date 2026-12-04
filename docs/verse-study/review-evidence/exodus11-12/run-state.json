@@ -1,0 +1,53 @@
+{
+  "startedAt": "2026-11-11T02:13:15.970285+00:00",
+  "status": "completed-local-preview",
+  "assignedChapters": [
+    11,
+    12
+  ],
+  "reasonForSmallerBatch": "Difficult firstborn judgment and Passover interpretation",
+  "beforeCoverage": {
+    "targetBooks": 66,
+    "targetChapters": 1189,
+    "targetVerses": 31102,
+    "reviewedChapters": 62,
+    "reviewedVerses": 1879,
+    "reviewedUnits": 1017,
+    "remainingChapters": 1127,
+    "completedBooks": [
+      "Genesis"
+    ]
+  },
+  "releaseHold": true,
+  "updatedAt": "2026-11-11T20:57:09.373625+00:00",
+  "savedDrafts": [
+    "exodus-11.json",
+    "exodus-12.json"
+  ],
+  "writerEvidence": "exodus-11-12-checks.json",
+  "parentFreeze": "parent-final-freeze.json",
+  "independentChecks": "Final independent review sealed and exact hashes integrated.",
+  "nextAction": "Resume missing Exodus 13\u201316 after checking saved drafts and active agents.",
+  "coverage": {
+    "targetBooks": 66,
+    "targetChapters": 1189,
+    "targetVerses": 31102,
+    "reviewedChapters": 64,
+    "reviewedVerses": 1940,
+    "reviewedUnits": 1046,
+    "remainingChapters": 1125,
+    "completedBooks": [
+      "Genesis"
+    ]
+  },
+  "checks": {
+    "exactReviewIntegration": "passed",
+    "corpusAudit": "passed",
+    "pipelineTests": "10 passed",
+    "swiftInitialAttempt": "filesystem cache permission denied; elevated retry pending",
+    "simulator": "install and launch passed; process 52096; no fresh visual inspection claimed",
+    "swiftTests": "8 passed",
+    "debugBuild": "passed",
+    "compiledResources": "64 hashes verified; 14 protected and 62 earlier files unchanged"
+  }
+}

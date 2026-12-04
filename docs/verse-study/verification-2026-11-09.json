@@ -1,0 +1,113 @@
+{
+  "date": "2026-11-09",
+  "scope": "Whole-Bible close-reading expansion; first three Genesis batches integrated into native local preview",
+  "coverage": {
+    "targetBooks": 66,
+    "targetChapters": 1189,
+    "targetVerses": 31102,
+    "reviewedChapters": 14,
+    "reviewedVerses": 391,
+    "reviewedUnits": 220,
+    "remainingChapters": 1175,
+    "completedBooks": []
+  },
+  "exactManifestSha256": "0e968e2ec19917215af63f716b7d54a5f4d202621c2a416a9a9641670e49cb8e",
+  "independentReviewRecords": [
+    "docs/verse-study-review-2026-11-08/independent-review.json",
+    "docs/verse-study/reviews/genesis-1-4-independent-review.json",
+    "docs/verse-study/reviews/genesis-5-8-independent-review.json",
+    "docs/verse-study/reviews/genesis-9-12-independent-review.json"
+  ],
+  "checks": [
+    {
+      "check": "Content pipeline regression tests",
+      "result": "passed",
+      "tests": 10,
+      "failures": 0,
+      "includes": [
+        "coverage gaps and overlaps",
+        "unresolved source IDs",
+        "stale review hashes",
+        "overwrite protection",
+        "duplicate paragraphs",
+        "review identity",
+        "idempotence",
+        "changed scratch files after validation"
+      ]
+    },
+    {
+      "check": "Swift VerseStudyTests",
+      "result": "passed",
+      "tests": 8,
+      "failures": 0,
+      "time": "2026-11-09 08:49 EST",
+      "scope": "All 14 saved chapters; exact verse coverage and once-only layout; combined/omitted translation rows; overview fallback"
+    },
+    {
+      "check": "Data audit",
+      "result": "passed",
+      "scope": "All bundled close-reading files match independent review hashes; every unit sourceId resolves; exact canonical coverage and no duplicate full paragraphs"
+    },
+    {
+      "check": "Xcode Debug iPhone simulator build",
+      "result": "passed",
+      "log": "/tmp/aperio-verse-expansion-final-build.log"
+    },
+    {
+      "check": "Compiled resource comparison",
+      "result": "passed",
+      "scope": "Built manifest matches source bytes; all 14 compiled chapter files match their independently reviewed SHA-256 hashes"
+    },
+    {
+      "check": "Simulator installation and normal profile launch",
+      "result": "passed",
+      "device": "F94E7BC9-8147-43D1-A576-8784BE142410",
+      "version": "2.0.2",
+      "build": "33"
+    },
+    {
+      "check": "git diff --check",
+      "result": "passed"
+    },
+    {
+      "check": "Visual simulator inspection",
+      "result": "not completed",
+      "reason": "The Mac is locked; computer-use tool could not unlock it. No new screenshot or visual pass is claimed."
+    }
+  ],
+  "environmentNote": "The initial restricted Swift run could not write its normal compiler cache. The authorized rerun using normal Xcode access passed. This was an environment failure, not a content-test failure.",
+  "publication": "Local preview only. No archive, store upload, submission, web deployment, or Android change.",
+  "humanTheologicalReview": "pending",
+  "automation": "No recurring continuation was enabled in this run; the owner has an unanswered preference question about between-chat batches.",
+  "nextChapters": [
+    {
+      "bookIndex": 0,
+      "book": "Genesis",
+      "chapter": 13,
+      "verses": 18
+    },
+    {
+      "bookIndex": 0,
+      "book": "Genesis",
+      "chapter": 14,
+      "verses": 24
+    },
+    {
+      "bookIndex": 0,
+      "book": "Genesis",
+      "chapter": 15,
+      "verses": 21
+    },
+    {
+      "bookIndex": 0,
+      "book": "Genesis",
+      "chapter": 16,
+      "verses": 16
+    }
+  ],
+  "knownOlderEssayFollowups": [
+    "docs/verse-study/writer-checks/older-genesis-6-essay-followup.json",
+    "docs/verse-study/writer-checks/older-genesis-9-essay-followup.json"
+  ],
+  "notes": "The older chapter essays are a distinct collection. Newly identified issues in those essays are recorded separately and were not changed or represented as corrected in this expansion."
+}

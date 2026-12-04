@@ -1,0 +1,10 @@
+{
+  "startingPoints": [
+    "https://classic.net.bible.org/bible.php?book=Exo&chapter=7",
+    "https://classic.net.bible.org/bible.php?book=Exo&chapter=8",
+    "https://classic.net.bible.org/bible.php?book=Exo&chapter=9",
+    "https://classic.net.bible.org/bible.php?book=Exo&chapter=10"
+  ],
+  "priorEvidence": "../exodus3-6/exodus-3-6-reviewer-source-research.json",
+  "note": "Locators only, not evidence of reading."
+}

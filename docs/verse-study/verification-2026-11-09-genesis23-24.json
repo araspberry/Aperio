@@ -1,0 +1,143 @@
+{
+  "date": "2026-11-09",
+  "verifiedAt": "2026-11-09T22:38:54.506978-05:00",
+  "triggeredAt": "2026-11-10T03:23:11.585Z",
+  "scope": "Genesis 23–24 close-reading commentary, local iOS preview only",
+  "batchSizing": "Two chapters totaling 87 verses; the long Genesis 24 narrative required careful attention to repeated speech, Rebekah’s willingness and uncertain details.",
+  "coverage": {
+    "targetBooks": 66,
+    "targetChapters": 1189,
+    "targetVerses": 31102,
+    "reviewedChapters": 26,
+    "reviewedVerses": 731,
+    "reviewedUnits": 413,
+    "remainingChapters": 1163,
+    "completedBooks": []
+  },
+  "exactManifestSha256": "06cebd5334aa56df85a49ef6527290c4e993e919a04464bd59e3d5f6a11890de",
+  "batch": {
+    "chapters": 2,
+    "units": 39,
+    "verses": 87,
+    "paragraphs": 78,
+    "paragraphWords": 3947
+  },
+  "independentReviewRecords": [
+    "docs/verse-study/reviews/genesis-23-24-sealed-independent-review.json"
+  ],
+  "checks": [
+    {
+      "check": "Independent AI content review",
+      "result": "passed",
+      "scope": "Every one of the 39 units and 78 paragraphs, actual biblical and lexical sources, final correction and exact chapter hashes. Human theological review remains pending."
+    },
+    {
+      "check": "Parent content reading",
+      "result": "passed",
+      "scope": "Read all 39 units, source lists and final Genesis 24:64–65 refinement; all 87 bundled Genesis 23–24 verses; Genesis 12:1–7, 15:1–8, 17:15–21, 22:17–24, 25:7–11 and 20, 35:8, 47:27–31, 49:29–32, 50:12–14 and Hebrews 11:8–16. Read both complete NET chapter notes, BDB ger/toshav/sheqel and Leviticus 25:23 Hebrew/text. Additional lexical checks are documented by the independent reviewer."
+    },
+    {
+      "check": "Exact-byte integration and corpus audit",
+      "result": "passed",
+      "scope": "All 26 chapters match independent-review hashes, ordered complete coverage and source IDs validate, and no full paragraphs are duplicated. Final chapter and writer-check files match frozen scratch bytes. Final sealed review matches its source exactly."
+    },
+    {
+      "check": "Integration pipeline regression tests",
+      "result": "passed",
+      "tests": 10,
+      "failures": 0
+    },
+    {
+      "check": "Swift VerseStudyTests",
+      "result": "passed",
+      "tests": 8,
+      "failures": 0,
+      "log": "/tmp/aperio-genesis23-24-content-tests.log"
+    },
+    {
+      "check": "Debug simulator build",
+      "result": "passed",
+      "log": "/tmp/aperio-genesis23-24-preview-build.log",
+      "note": "Rebuilt once after the manifest was pointed at the final sealed review."
+    },
+    {
+      "check": "Compiled resource comparison",
+      "result": "passed",
+      "scope": "Built manifest equals source and all 26 compiled chapters match reviewed hashes."
+    },
+    {
+      "check": "Simulator installation and normal-profile launch",
+      "result": "passed",
+      "device": "F94E7BC9-8147-43D1-A576-8784BE142410",
+      "launchPID": 68086,
+      "version": "2.0.2",
+      "build": "33"
+    },
+    {
+      "check": "Whitespace diff checks",
+      "result": "passed",
+      "scope": "Native and Site checkouts; no Site edits made this run."
+    },
+    {
+      "check": "Visual UI inspection",
+      "result": "not rerun",
+      "reason": "Content-only batch; no new visual inspection or full UI-suite pass claimed."
+    }
+  ],
+  "resolvedCheckIssues": [
+    {
+      "check": "Scratch-to-integrated review byte comparison",
+      "initialResult": "failed",
+      "cause": "The reviewer finalized reference spacing and the NET note label after the first passed review had been integrated. All approved chapter hashes and substantive checks were unchanged.",
+      "resolution": "Preserved the earlier record, stored the sealed final review under a distinct filename through the integrator, verified its exact bytes, refreshed the manifest and rebuilt the preview. No commentary content was overwritten."
+    }
+  ],
+  "parentSourcesRead": [
+    "https://classic.net.bible.org/bible.php?book=Gen&chapter=23&mode=print",
+    "https://classic.net.bible.org/bible.php?book=Gen&chapter=24&mode=print",
+    "https://biblehub.com/bdb/1616.htm",
+    "https://biblehub.com/bdb/8453.htm",
+    "https://biblehub.com/bdb/8255.htm",
+    "https://biblehub.com/text/leviticus/25-23.htm"
+  ],
+  "sourceAccessLimits": "No parent source fetch failures this run. The reviewer records the non-substantive BDB H7742 endpoint and the successful Strong’s/NAS and NET sources used instead.",
+  "reviewEvidenceDirectory": "docs/verse-study/review-evidence/genesis23-24",
+  "nextChapters": [
+    {
+      "bookIndex": 0,
+      "book": "Genesis",
+      "chapter": 25,
+      "verses": 34
+    },
+    {
+      "bookIndex": 0,
+      "book": "Genesis",
+      "chapter": 26,
+      "verses": 35
+    },
+    {
+      "bookIndex": 0,
+      "book": "Genesis",
+      "chapter": 27,
+      "verses": 46
+    },
+    {
+      "bookIndex": 0,
+      "book": "Genesis",
+      "chapter": 28,
+      "verses": 22
+    }
+  ],
+  "publication": "Local preview only; no archive, version bump, store upload, submission, public Site deployment, audience change or Android release.",
+  "humanTheologicalReview": "pending",
+  "automation": {
+    "id": "continue-aperio-commentary",
+    "name": "Continue Aperio verse commentary",
+    "status": "ACTIVE",
+    "rrule": "FREQ=HOURLY;INTERVAL=1",
+    "persistedSettingsCheckedAt": "2026-11-09T22:38:54.506978-05:00",
+    "promptSha256": "fed17f34056a013f3d37bd6dc9e20a404d9058df60d1bb1c09b520cc43172a93",
+    "changedThisRun": false
+  },
+  "legacyEssayFollowups": "Older Genesis 6/9 essay issues remain separate; no legacy essays changed."
+}

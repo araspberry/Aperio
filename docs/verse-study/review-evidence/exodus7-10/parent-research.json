@@ -1,0 +1,89 @@
+{
+  "checkedAt": "2026-11-11T00:07:49.725651+00:00",
+  "reviewer": "primary-task",
+  "stage": "all-final-independent-evidence-read-and-hashes-verified",
+  "canonicalReadings": [
+    "Exodus 7:1–25;8:1–32;9:1–35;10:1–29 (all 121 primary BSB verses)",
+    "Exodus 4:10–17,21–23;11:1–10;12:29–36;31:12–18;Luke11:14–23;Matthew12:22–32;Romans9:14–24;Psalm78:1–8",
+    "Exodus1:8–22;3:16–22;5:1–9;6:6–13,28–30;Deuteronomy7:6–11;Psalm24:1–10;Exodus12:21–28,37–42;14:15–31;Genesis1:1–5;2Corinthians4:1–6"
+  ],
+  "webReadings": [
+    {
+      "url": "https://classic.net.bible.org/bible.php?book=Exo&chapter=7&mode=print",
+      "scope": "Chapter text plus notes1–25; focused authority, qashah, tannin, unspecified magic mechanism, hardening syntax"
+    },
+    {
+      "url": "https://classic.net.bible.org/bible.php?book=Exo&chapter=8",
+      "scope": "Chapter text1–29; notes17–62, especially kinnim uncertainty, finger imagery, arov swarm, explicit Goshen boundary and pedut textual difficulty"
+    },
+    {
+      "url": "https://classic.net.bible.org/bible.php?book=Exo&chapter=9",
+      "scope": "Chapter text1–30; notes4–35, especially livestock scope, boils without modern diagnosis, hardening and heemadtikha preserved/raised interpretation"
+    },
+    {
+      "url": "https://classic.net.bible.org/bible.php?book=Exo&chapter=10",
+      "scope": "Full chapter text; notes1–2,21–29,65–82; intergenerational memory, darkness without asserted mechanism, household/livestock restrictions and audience idiom"
+    },
+    {
+      "url": "https://biblehub.com/bdb/5975.htm",
+      "scope": "Hiphil sense2 with Exodus9:16: maintaining rather than overthrowing; surrounding entry located"
+    },
+    {
+      "url": "https://biblehub.com/text/exodus/9-16.htm",
+      "scope": "Full verse Hebrew analysis: actual heemadtikha, Hiphil perfect1cs/2ms"
+    },
+    {
+      "url": "https://biblehub.com/bdb/3654.htm",
+      "scope": "Full entry, uncertain gnats/lice, Hebrew numbering"
+    },
+    {
+      "url": "https://biblehub.com/bdb/6157.htm",
+      "scope": "Full entry, probably swarm/stinging flies"
+    },
+    {
+      "url": "https://biblehub.com/bdb/7185.htm",
+      "scope": "Hiphil obstinacy sense and explicit Exodus7:3 divine subject"
+    },
+    {
+      "url": "https://biblehub.com/bdb/2388.htm",
+      "scope": "Qal perversity/hard heart sense with Exodus7:13,22"
+    },
+    {
+      "url": "https://biblehub.com/bdb/8577.htm",
+      "scope": "Entry opening and serpent sense citing Exodus7:9,10,12"
+    },
+    {
+      "url": "https://classic.net.bible.org/bible.php?book=Exo&chapter=10",
+      "scope": "Additional notes30–33 read: scornful wish and ambiguous evil/trouble wording; deity speculation excluded"
+    }
+  ],
+  "limits": [
+    "Focused source scopes only, not every NET note. No comprehensive historical or theological approval is implied.",
+    "Independent final review and integration remain pending."
+  ],
+  "humanTheologicalReview": "pending",
+  "parentDraftReading": {
+    "units": 59,
+    "paragraphs": 118,
+    "sourceEntries": 46,
+    "writerRecords": [
+      "exodus-7-8-checks.json",
+      "exodus-9-10-checks.json"
+    ],
+    "scope": "All prose, titles, source entries and writer records read. A short truncated 10:16–17 passage was separately extracted and read in full. No source-reading claim rests on unavailable/truncated output.",
+    "requiredCorrections": [],
+    "editorialFindings": [
+      "Human and divine hardening both retained; no strict human-then-divine sequence.",
+      "Tannin and insect uncertainty accurately qualified; no disease/deity inventions.",
+      "Livestock and crop scope, Egyptian officials’ differing responses, and later summons explicitly considered.",
+      "Spirit link through Luke11/Matthew12 and creation/light connection through2Cor4 distinguished from explicit Exodus wording."
+    ],
+    "finalDeltasRead": [
+      "8:10–11 frog survival wording",
+      "8:18–19 testimony replaces objection",
+      "9:12 title clarifies actual hardening versus earlier forecasts",
+      "Both updated writer resolvedChanges and draft metadata"
+    ]
+  },
+  "independentFinalRead": "Full final review, source scopes, 59 unit checks, corrections and validation read; frozen source and writer hashes verified."
+}

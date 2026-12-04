@@ -1,0 +1,230 @@
+{
+  "reviewDate": "2026-11-10",
+  "reviewedAt": "2026-11-10T10:55:25.436912+00:00",
+  "reviewer": "Independent AI reviewer /root/genesis6_evidence",
+  "status": "editorial-draft",
+  "humanTheologicalReview": "pending",
+  "decision": "passed-independent-ai-review-for-preview",
+  "scope": "Every unit, paragraph and source entry independently read. Final Genesis 39 refinements reread; both complete frozen writer records read. Exact-byte approval is limited to local preview integration. Parent and both writers confirmed full-batch freeze before atomic sealing.",
+  "drafts": [
+    {
+      "file": "genesis-39.json",
+      "filename": "genesis-39.json",
+      "bookIndex": 0,
+      "chapter": 39,
+      "writer": "AI drafting agent /root/genesis13_14",
+      "sha256": "94b607d7cabe5d7a87810abb9e11608229709020e57819bc07737be7fdb385c6",
+      "sections": 13,
+      "expectedVerses": 23,
+      "coveredVerses": 23,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1422,
+      "wordCountMethod": "Whitespace-delimited paragraph words; titles and metadata excluded.",
+      "reviewedRanges": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          13,
+          15
+        ],
+        [
+          16,
+          18
+        ],
+        [
+          19,
+          20
+        ],
+        [
+          21,
+          21
+        ],
+        [
+          22,
+          23
+        ]
+      ],
+      "editorialFlags": [],
+      "sourceCount": 16
+    },
+    {
+      "file": "genesis-40.json",
+      "filename": "genesis-40.json",
+      "bookIndex": 0,
+      "chapter": 40,
+      "writer": "AI drafting agent /root/genesis15_16",
+      "sha256": "560b1e9cfac698efad0a824668f2acee0e51065046e144758123ace0b2f07a6b",
+      "sections": 11,
+      "expectedVerses": 23,
+      "coveredVerses": 23,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1128,
+      "wordCountMethod": "Whitespace-delimited paragraph words; titles and metadata excluded.",
+      "reviewedRanges": [
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          14,
+          15
+        ],
+        [
+          16,
+          17
+        ],
+        [
+          18,
+          19
+        ],
+        [
+          20,
+          22
+        ],
+        [
+          23,
+          23
+        ]
+      ],
+      "editorialFlags": [],
+      "sourceCount": 16
+    }
+  ],
+  "totals": {
+    "chapters": 2,
+    "units": 24,
+    "verses": 46,
+    "paragraphs": 48,
+    "paragraphWords": 2550
+  },
+  "requiredCorrections": [],
+  "resolvedCorrections": [
+    {
+      "location": "Genesis39:3–4",
+      "change": "Replaced editorial-direction echo about being relatable with direct explanation of meaningful faithfulness within limited choices. Reviewer reread and accepted."
+    },
+    {
+      "location": "Genesis39:13–15",
+      "change": "Writer replaced a generalized testimony caveat with direct comparison of the accusation and narrated events. Reviewer reread and accepted."
+    }
+  ],
+  "actualChecks": [
+    "Read the current native continuation, including the November 10 scholarly, relatable and scripturally grounded voice refinement and release hold. Read all 46 primary verses, all 24 units/48 paragraphs and 32 source entries. Explanations remain passage-specific and distinguish the immediate story, later biblical connections and application.",
+    "Genesis 39:1–5: checked the return from the Genesis 37 sale, Joseph’s actual enslaved status, success within servitude, Potiphar’s observation and entrusting of the household, and blessing reaching an Egyptian household. Actual 39:2 and BDB6743 support matsliach; no transfer of the separate rushing-upon sense is made. Genesis 12:1–3, 45:4–8 and Acts 7:9–16 support the explicitly identified wider connections.",
+    "Genesis 39:6–12: checked the literal food exception, appearance, direct demand, unequal power, explicit grounds for refusal, repeated pressure, absence of servants, seizure and escape. Actual 39:9 supports great evil and sin against God. The explanation does not blame Joseph for coercion, invent private motives or promise that integrity prevents suffering.",
+    "Genesis 39:13–20: compared both accusations with the narrated events and the garment’s role with Genesis 37:31–36. The account establishes this particular false allegation without generalizing about accusers. Actual 39:19 leaves the object of Potiphar’s anger unstated; no hidden belief in Joseph’s innocence, unreported trial or precise legal reconstruction is claimed. Genesis 40:14–15 supplies the later appeal against confinement.",
+    "Genesis 39:21–23: actual 39:21 and substantive BDB2617 support hesed as kindness or loyal love. Hebrews 13:1–8 was read for the later connection between solidarity with prisoners and trust in God’s non-abandonment. The chapter’s repeated presence and continuing confinement are both retained. Genesis 41:37–40, its actual Hebrew 41:38 and the exact NET verse endpoint support the later Pharaoh speech about God’s Spirit, explicitly distinguished from chapter 39’s wording.",
+    "Genesis 40:1–8: checked the unspecified offenses, custody, Joseph’s service, simultaneous distinct dreams and attention to distressed faces. Actual 40:8 and BDB6623 support dream interpretation. Daniel 2:17–30 supplies the later contextual parallel of God’s revelation and the interpreter’s refusal to claim superior personal wisdom. No universal dream-decoding method or unreported psychological diagnosis is supplied.",
+    "Genesis 40:9–15: checked the three branches, swift growth, restored cup service, three-day interpretation and request for remembrance and release. Actual 40:13 gives the lifting-head wording in its restoration context. Actual 40:14 and 39:21 plus BDB2617 verify the shared hesed noun; actual 40:15 and BDB1589 support emphatic kidnapping. Divine help and human advocacy are held together without guaranteeing immediate cooperation.",
+    "Genesis 40:16–22: checked the three baskets, uncertain khori description, birds, added from-upon-you wording in actual 40:19, execution/exposure and third-day outcomes. Distinct dreams receive distinct outcomes despite shared numbers. The basket rendering remains uncertain, and the baker’s unreported guilt or exact technical execution procedure is not invented. The later Spirit connection is attributed to Pharaoh in Genesis 41, not inserted into chapter 40.",
+    "Genesis 40:23: read 41:1–16 for the two full years and eventual recollection, and Psalm 105:16–22 for its retrospective account of Joseph sent ahead of the famine. The explanation preserves the delay and injustice alongside divine purpose without supplying Joseph’s unreported emotional response or a general timetable for deliverance.",
+    "Full NET chapter notes were read critically; excluded assertions of deserved imprisonment, fixed private motives, precise duration and uncertain prison architecture. BDB5375 returned an Aramaic entry and was excluded; head-lifting rests on actual Hebrew and NET. Malformed incidental BDB references were checked against the actual passages.",
+    "Native validate() passes both frozen files with zero editorial flags. Independently verified exact-once ordered coverage of all 46 verses, two nonblank paragraphs per unit, every source ID resolving and every defined source used, exact SHA-256 agreement with both writer records, and 2,550 paragraph words. No duplicate paragraphs within the batch or against 40 saved chapters, and no matching consecutive 12-word windows against 1,190 local legacy files."
+  ],
+  "checkedSources": [
+    "https://classic.net.bible.org/bible.php?book=Gen&chapter=39",
+    "https://classic.net.bible.org/bible.php?book=Gen&chapter=40&mode=print",
+    "https://classic.net.bible.org/verse.php?book=Gen&chapter=41&verse=38",
+    "https://biblehub.com/text/genesis/39-2.htm",
+    "https://biblehub.com/text/genesis/39-21.htm",
+    "https://biblehub.com/text/genesis/40-8.htm",
+    "https://biblehub.com/text/genesis/40-13.htm",
+    "https://biblehub.com/text/genesis/40-19.htm",
+    "https://biblehub.com/text/genesis/40-14.htm",
+    "https://biblehub.com/text/genesis/39-6.htm",
+    "https://biblehub.com/text/genesis/29-17.htm",
+    "https://biblehub.com/text/genesis/40-15.htm",
+    "https://biblehub.com/text/genesis/39-9.htm",
+    "https://biblehub.com/text/genesis/39-19.htm",
+    "https://biblehub.com/bdb/6743.htm",
+    "https://biblehub.com/bdb/2617.htm",
+    "https://biblehub.com/bdb/6623.htm",
+    "https://biblehub.com/bdb/1589.htm",
+    "https://biblehub.com/bdb/953.htm",
+    "https://biblehub.com/text/genesis/40-16.htm",
+    "https://biblehub.com/text/genesis/41-38.htm"
+  ],
+  "checkedBundledScripture": {
+    "file": "aperio-ios/Aperio/Content/data/bible.json",
+    "passages": [
+      "Genesis39:1–23",
+      "Genesis40:1–23",
+      "Genesis12:1–3",
+      "Genesis29:17–18",
+      "Genesis37:31–36",
+      "Genesis41:1–16,37–40",
+      "Genesis45:4–8",
+      "Genesis50:15–21",
+      "Psalm105:16–22",
+      "Acts7:9–16",
+      "Daniel1:8–9;2:17–30",
+      "1Peter2:19–25",
+      "1Corinthians6:18–20",
+      "John14:16–18",
+      "Hebrews13:1–8"
+    ],
+    "method": "Read the actual bundled BSB text; public URLs are not claimed fetched merely because a draft cites them."
+  },
+  "sourceResearchRecord": "genesis-39-40-reviewer-source-research.json",
+  "validationRecord": "genesis-39-40-reviewer-validation.json",
+  "limitations": [
+    "Independent AI review is a limited editorial check; human theological review remains pending.",
+    "Primary canonical cross-references were read in the bundled BSB text; this does not claim every public BSB URL was fetched. Named lexical entries and translator notes were used, not generated topical essays.",
+    "Potiphar’s private judgment, the officials’ particular offenses, Joseph’s unreported emotions, and the baker’s precise basket description retain their actual limits. Later Spirit-language is attributed to Pharaoh’s speech without asserting a complete later Christian formulation in his understanding.",
+    "NET39 print access failed, but the ordinary endpoint supplied the complete notes. BDB5375 was excluded because it returned the Aramaic entry; incidental malformed references in other lexical pages were controlled by the primary text.",
+    "Local paragraph and twelve-word overlap checks are limited safeguards, not comprehensive plagiarism certification.",
+    "No app integration, simulator build, package, upload, release, Site deployment or audience change was performed by this reviewer."
+  ]
+}

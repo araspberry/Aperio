@@ -1,0 +1,91 @@
+{
+  "date": "2026-11-09",
+  "timeZone": "America/New_York",
+  "writer": "AI drafting agent /root/genesis13_14",
+  "status": "draft-awaiting-independent-review",
+  "humanTheologicalReview": "pending",
+  "drafts": [
+    {
+      "file": "genesis-25.json",
+      "bookIndex": 0,
+      "chapter": 25,
+      "writer": "AI drafting agent /root/genesis13_14",
+      "sha256": "4e75ca5d0468a066f93fa64b04b6f0d615eb92bd3950897963e2371b49126131",
+      "sections": 19,
+      "expectedVerses": 34,
+      "coveredVerses": 34,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1887,
+      "reviewedRanges": [[1,4],[5,6],[7,8],[9,10],[11,11],[12,16],[17,17],[18,18],[19,20],[21,21],[22,22],[23,23],[24,25],[26,26],[27,27],[28,28],[29,30],[31,33],[34,34]]
+    }
+  ],
+  "actualWriterChecks": [
+    "Read the current native continuation document and Scripture-interpreting-Scripture direction. Checked the assigned scratch location before drafting; the directory and Genesis 25 draft did not exist, so no earlier draft was overwritten.",
+    "Read all 34 verses of Genesis 25 in the actual bundled Berean Standard Bible. The fresh draft covers every verse exactly once in order through 19 units, with two substantive paragraphs in each unit.",
+    "Read the official NET Genesis 25 translator/study notes. Used the chronology and lexical observations selectively after checking them against the chapter and primary lexical sources; the source limits below identify claims that were not adopted.",
+    "Compared Genesis 25:1–6 with 1 Chronicles 1:28–34. Preserved the different wife/concubine descriptions of Keturah and left the exact date of her marriage unstated. Compared Isaac's distinct inheritance with Genesis 17:19–21 without treating the other family branches as absent from God's concern.",
+    "Checked Abraham's age of 175, the promise of peaceful old age in Genesis 15:15, and BDB H622 for being gathered to one's people. Read Genesis 49:29–33 and 50:12–14 to distinguish the gathering formula from the later physical burial without making a complete doctrine of the afterlife depend on the phrase.",
+    "Read Genesis 23:17–20 for the purchased burial field and Genesis 25:9–10 for Isaac and Ishmael's participation. The draft identifies the joint burial without inventing a full reconciliation between the brothers.",
+    "Read Genesis 16:11–14 and 24:62,66–67 for Beer-lahai-roi, Hagar's encounter, and Isaac's connection with the place. Read Genesis 17:20 and 21:12–13,20–21 for the twelve-ruler promise and Ishmael's future.",
+    "Read the actual Hebrew text of Genesis 25:18 and 16:12, alongside NET's note about the difficult closing expression. Preserved geographical and hostile-relations possibilities and explained the preference for hostility from the earlier oracle's explicit conflict language. The discussion is limited to the ancient narrative's family relations.",
+    "Checked the chronology directly: Genesis 21:5 gives Abraham's age of 100 at Isaac's birth; Genesis 25 gives Abraham's death at 175, Isaac's marriage at 40, and the twins' birth when Isaac was 60. Isaac was therefore 75 and the twins 15 at Abraham's death. The return to Isaac's marriage is explicitly presented as an earlier period.",
+    "Read Genesis 21:1–2 for Sarah's fulfilled promise and Genesis 24:10,15,24,29 for Rebekah's family context. The twenty-year interval before the twins' birth is distinguished from any unrecorded duration of Isaac's praying. Rebekah's inquiry is described without an invented prophet, ritual, or sacrifice.",
+    "Read Genesis 36:1,8–9 and 2 Samuel 8:13–14 for Esau/Edom and Edom's later subjection. Read Romans 9:6–16 and kept Paul's later argument about election distinct from the immediate oracle's brothers-and-nations setting; no complete account of either individual's eternal destiny is inferred from the oracle alone.",
+    "Read BDB H6119 and NET's name note for the heel/Jacob wordplay. Read Genesis 27:1–17,35–40 for Esau's hair, the blessing deception, and Esau's later accusation about Jacob's name. The draft distinguishes the birth-scene wordplay from the later moral accusation and supplies no certain derivation of Esau's name.",
+    "Read BDB H8535, the Hebrew of Genesis 25:27, and Job 1:1 for tam. The quieter settled portrait is explained in its immediate context while preserving the word's broader soundness/integrity associations; Jacob's later behavior remains open to judgment by his actions.",
+    "Read the Hebrew of Genesis 25:30 and BDB H123 for repeated adom and the Edom wordplay. The explanation stays with Esau's immediate appetite, without assigning a negative character to later ethnic populations or importing speculative cooking-as-trapping meanings.",
+    "Read BDB H1062 for the firstborn's right and compared Genesis 25:31–34 with 27:36 to distinguish the birthright sale from the blessing deception. Read Hebrews 12:14–17 and Genesis 27:35–40 for the later canonical warning and the tears over the blessing; the draft does not make a claim that God refuses sincere repentance.",
+    "Ran the native scripts/verse_study.py validator against the bundled canon on the final draft bytes. It returned 19 sections, 34 verses, 1,887 paragraph words, and no editorial flags. Verified draft/human-review-pending status, resolved source IDs, complete ordered coverage, and exactly two paragraphs in every unit.",
+    "Compared normalized twelve-word spans from the draft paragraphs with all 1,190 local chapter-essay JSON files excluding index.json; no matching spans were found. Compared normalized full paragraphs with existing saved verse-study notes; no duplicates were found. This is a limited local exact-overlap check, not comprehensive plagiarism certification.",
+    "Read all final units and sources after the parent's prose pass. Applied the requested removal of an unsupported age description for Esau. The independent reviewer reported no required corrections in the provisional draft and will record review of the final frozen hash separately. Only the assigned scratch draft and this check record were written."
+  ],
+  "checkedWebSources": [
+    "https://classic.net.bible.org/bible.php?book=Gen&chapter=25",
+    "https://biblehub.com/bdb/622.htm",
+    "https://biblehub.com/bdb/8535.htm",
+    "https://biblehub.com/bdb/6119.htm",
+    "https://biblehub.com/bdb/1062.htm",
+    "https://biblehub.com/bdb/123.htm",
+    "https://biblehub.com/text/genesis/25-18.htm",
+    "https://biblehub.com/text/genesis/16-12.htm",
+    "https://biblehub.com/text/genesis/25-27.htm",
+    "https://biblehub.com/text/genesis/25-30.htm"
+  ],
+  "bundledScriptureChecked": [
+    "Genesis 12:4",
+    "Genesis 15:15",
+    "Genesis 16:11–14",
+    "Genesis 17:19–21",
+    "Genesis 21:1–2,5,12–13,20–21",
+    "Genesis 23:17–20",
+    "Genesis 24:10,15,24,29,62,66–67",
+    "Genesis 25",
+    "Genesis 27:1–17,35–40",
+    "Genesis 36:1,8–9",
+    "Genesis 49:29–33",
+    "Genesis 50:12–14",
+    "2 Samuel 8:13–14",
+    "1 Chronicles 1:28–34",
+    "Job 1:1",
+    "Malachi 1:2–5",
+    "Romans 9:6–16",
+    "Hebrews 12:14–17"
+  ],
+  "sourceCorrectionsAndLimits": [
+    "NET's Genesis 25:11 fertility discussion could be read as placing the twins' birth after Abraham's death. The explicit ages establish the opposite sequence; the draft identifies the narrative's chronological return at 25:19–20.",
+    "NET's suggested prophet or oracle procedure for Rebekah's inquiry is not stated in Genesis and is not supplied in the draft.",
+    "NET's proposed cooking/hunting sound-play was not converted into a lexical meaning or an asserted hidden trap. Its broad negative description of Edomite character was not adopted.",
+    "BDB's H1062 display contains a Genesis 23:34 cross-reference where the relevant narrative is Genesis 25:34. The actual Scripture reference is used in the draft. BDB's speculative condiment or older deity explanations of Edom were not used.",
+    "BibleHub generated overview material was not used; consulted material was BDB and the actual Hebrew text. Exact wording of public-domain Scripture was checked in the bundled Bible rather than inferred from surrounding commentary."
+  ],
+  "resolvedProseCorrections": [
+    "At 25:29–30, changed 'this hungry young man' to 'Esau in his hunger' because the passage gives no age for Esau at the exchange.",
+    "Expanded the Genesis 21 source label to include verses 1–2 supporting the paragraph about Sarah's fulfilled promise."
+  ],
+  "limitations": [
+    "This writer record is not independent approval; the separate reviewer records final exact-hash checks.",
+    "Human theological review remains pending.",
+    "No app integration, simulator, archive, packaging, upload, or publication was performed by this writer."
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "checkedAt": "2026-11-10T10:55:25.436528+00:00",
+  "reviewer": "Independent AI reviewer /root/genesis6_evidence",
+  "status": "completed-independent-review",
+  "instructionsRead": "aperio-ios/docs/VERSE-COMMENTARY-CONTINUATION.md, including November10 voice direction and release hold",
+  "bundledScripture": {
+    "file": "aperio-ios/Aperio/Content/data/bible.json",
+    "passages": [
+      "Genesis39:1–23",
+      "Genesis40:1–23",
+      "Genesis12:1–3",
+      "Genesis29:17–18",
+      "Genesis37:31–36",
+      "Genesis41:1–16,37–40",
+      "Genesis45:4–8",
+      "Genesis50:15–21",
+      "Psalm105:16–22",
+      "Acts7:9–16",
+      "Daniel1:8–9;2:17–30",
+      "1Peter2:19–25",
+      "1Corinthians6:18–20",
+      "John14:16–18",
+      "Hebrews13:1–8"
+    ],
+    "method": "Read the actual bundled BSB text; public URLs are not claimed fetched merely because a draft cites them."
+  },
+  "sources": [
+    {
+      "url": "https://classic.net.bible.org/bible.php?book=Gen&chapter=39",
+      "status": "read",
+      "checked": "Full chapter and all 54 translator/study notes read, including the ending via overlapping open. Notes evaluated critically, with unreported motives, duration and architecture excluded."
+    },
+    {
+      "url": "https://classic.net.bible.org/bible.php?book=Gen&chapter=40&mode=print",
+      "status": "read",
+      "checked": "Full chapter and all 33 translator/study notes read. Head-lifting, interpretation and uncertain baskets checked; claims about deserved imprisonment and private encouragement excluded."
+    },
+    {
+      "url": "https://classic.net.bible.org/bible.php?book=Gen&chapter=39&mode=print",
+      "status": "failed",
+      "checked": "Print endpoint failed; ordinary chapter endpoint successfully supplied the complete notes."
+    },
+    {
+      "url": "https://classic.net.bible.org/verse.php?book=Gen&chapter=41&verse=38",
+      "status": "read",
+      "checked": "Read actual verse and both NET notes; Pharaoh speaks about divine Spirit in Joseph at later appointment, distinct from chapter 39 presence wording."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/39-2.htm",
+      "status": "read",
+      "checked": "matsliach and divine presence"
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/39-21.htm",
+      "status": "read",
+      "checked": "hesed kindness and favor with warden"
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/40-8.htm",
+      "status": "read",
+      "checked": "interpretations belong to God"
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/40-13.htm",
+      "status": "read",
+      "checked": "lifting the head and restoring office"
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/40-19.htm",
+      "status": "read",
+      "checked": "lifting the head from upon you, hanging and birds"
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/40-14.htm",
+      "status": "read",
+      "checked": "remember/make mention and hesed kindness"
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/39-6.htm",
+      "status": "read",
+      "checked": "food exception and handsome form/appearance"
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/29-17.htm",
+      "status": "read",
+      "checked": "Rachel parallel form/appearance in feminine forms"
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/40-15.htm",
+      "status": "read",
+      "checked": "emphatic Pual stolen/kidnapped and bor pit/dungeon"
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/39-9.htm",
+      "status": "read",
+      "checked": "great evil and sin against God"
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/39-19.htm",
+      "status": "read",
+      "checked": "anger stated without an explicit object"
+    },
+    {
+      "url": "https://biblehub.com/bdb/6743.htm",
+      "status": "read",
+      "checked": "Hifil success in Genesis39; not confused with the separate rush sense"
+    },
+    {
+      "url": "https://biblehub.com/bdb/2617.htm",
+      "status": "read",
+      "checked": "divine kindness in39:21 and requested human kindness in40:14"
+    },
+    {
+      "url": "https://biblehub.com/bdb/6623.htm",
+      "status": "read",
+      "checked": "dream interpretation; malformed incidental Genesis40:41 link not relied upon"
+    },
+    {
+      "url": "https://biblehub.com/bdb/1589.htm",
+      "status": "read",
+      "checked": "Pual stolen away, actual40:15 explicitly listed"
+    },
+    {
+      "url": "https://biblehub.com/bdb/953.htm",
+      "status": "read",
+      "checked": "pit/cistern and dungeon range; incidental40:13 citation controlled against actual40:15"
+    },
+    {
+      "url": "https://biblehub.com/bdb/5375.htm",
+      "status": "not-used",
+      "checked": "Page returned Aramaic entry rather than the Hebrew head-lifting material; excluded as support for the proposed wordplay. Actual Hebrew verses and NET notes supply evidence."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/40-16.htm",
+      "status": "read",
+      "checked": "Actual khori form and the baker’s three baskets; NET explains translation uncertainty."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/41-38.htm",
+      "status": "read",
+      "checked": "Ruach elohim in Pharaoh’s later recognition of Joseph; contextual connection is explicit rather than retroactively calling chapter39 a Spirit statement."
+    }
+  ],
+  "draftReadings": {
+    "Genesis39": "All 13 units, 26 paragraphs and 16 source entries read. Reread and accepted final direct explanation at3–4 and event-focused false-accusation paragraph at13–15. No outstanding required corrections.",
+    "Genesis40": "All 11 units, 22 paragraphs and 16 source entries read, including full canonical context and lexical details. No required corrections."
+  },
+  "sourceLimits": [
+    "NET study notes contain inferences exceeding narrative facts; those were not adopted as facts.",
+    "BDB5375 routed to an Aramaic entry and is excluded. BDB6623 and953 contain malformed incidental references; actual Scripture controls.",
+    "No human theological approval, manuscript collation, app edits or release."
+  ],
+  "resolvedCorrections": [
+    {
+      "location": "Genesis39:3–4",
+      "change": "Replaced editorial-direction echo about being relatable with direct explanation of meaningful faithfulness within limited choices. Reviewer reread and accepted."
+    },
+    {
+      "location": "Genesis39:13–15",
+      "change": "Writer replaced a generalized testimony caveat with direct comparison of the accusation and narrated events. Reviewer reread and accepted."
+    }
+  ],
+  "finalHashes": {
+    "39": "94b607d7cabe5d7a87810abb9e11608229709020e57819bc07737be7fdb385c6",
+    "40": "560b1e9cfac698efad0a824668f2acee0e51065046e144758123ace0b2f07a6b"
+  },
+  "freeze": "Parent and both writers confirmed final draft and writer-record freeze. Reviewer read both complete writer records, revalidated exact bytes and all ordered coverage, source IDs, paragraph counts and limited local overlap checks."
+}

@@ -1,0 +1,344 @@
+{
+  "reviewDate": "2026-11-10",
+  "reviewedAt": "2026-11-10T19:55:04.813585+00:00",
+  "reviewer": "Independent AI reviewer /root/genesis6_evidence",
+  "status": "editorial-draft",
+  "humanTheologicalReview": "pending",
+  "decision": "passed-independent-ai-review-for-preview",
+  "scope": "Every unit, paragraph and source entry independently read. Final revisions and both complete writer records reread. Exact-byte approval is for local preview integration only. Parent and both writers confirmed full-batch freeze before atomic sealing.",
+  "drafts": [
+    {
+      "file": "genesis-41.json",
+      "filename": "genesis-41.json",
+      "bookIndex": 0,
+      "chapter": 41,
+      "writer": "AI drafting agent /root/genesis13_14",
+      "sha256": "77885125945ffce4664070bd0395069db4bba9fcf01c179cd444829d8b625c44",
+      "sections": 30,
+      "expectedVerses": 57,
+      "coveredVerses": 57,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 3195,
+      "wordCountMethod": "Whitespace-delimited paragraph words; titles and metadata excluded.",
+      "reviewedRanges": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          14,
+          14
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          17,
+          19
+        ],
+        [
+          20,
+          21
+        ],
+        [
+          22,
+          24
+        ],
+        [
+          25,
+          27
+        ],
+        [
+          28,
+          29
+        ],
+        [
+          30,
+          31
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          33,
+          34
+        ],
+        [
+          35,
+          36
+        ],
+        [
+          37,
+          38
+        ],
+        [
+          39,
+          40
+        ],
+        [
+          41,
+          42
+        ],
+        [
+          43,
+          44
+        ],
+        [
+          45,
+          45
+        ],
+        [
+          46,
+          46
+        ],
+        [
+          47,
+          48
+        ],
+        [
+          49,
+          49
+        ],
+        [
+          50,
+          51
+        ],
+        [
+          52,
+          52
+        ],
+        [
+          53,
+          54
+        ],
+        [
+          55,
+          56
+        ],
+        [
+          57,
+          57
+        ]
+      ],
+      "editorialFlags": [],
+      "sourceCount": 24
+    },
+    {
+      "file": "genesis-42.json",
+      "filename": "genesis-42.json",
+      "bookIndex": 0,
+      "chapter": 42,
+      "writer": "AI drafting agent /root/genesis15_16",
+      "sha256": "9740bbaeecbd274049c0e361d2ae6b89407fcbae14d41e668d84a00218c08cdb",
+      "sections": 18,
+      "expectedVerses": 38,
+      "coveredVerses": 38,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1923,
+      "wordCountMethod": "Whitespace-delimited paragraph words; titles and metadata excluded.",
+      "reviewedRanges": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          9,
+          12
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          15,
+          17
+        ],
+        [
+          18,
+          20
+        ],
+        [
+          21,
+          22
+        ],
+        [
+          23,
+          24
+        ],
+        [
+          25,
+          26
+        ],
+        [
+          27,
+          28
+        ],
+        [
+          29,
+          32
+        ],
+        [
+          33,
+          34
+        ],
+        [
+          35,
+          35
+        ],
+        [
+          36,
+          36
+        ],
+        [
+          37,
+          37
+        ],
+        [
+          38,
+          38
+        ]
+      ],
+      "editorialFlags": [],
+      "sourceCount": 16
+    }
+  ],
+  "totals": {
+    "chapters": 2,
+    "units": 48,
+    "verses": 95,
+    "paragraphs": 96,
+    "paragraphWords": 5118
+  },
+  "requiredCorrections": [],
+  "resolvedCorrections": [
+    {
+      "location": "Genesis41:1",
+      "change": "Corrected the earlier interpretation from helping cause the cupbearer’s restoration to foretelling it. Reviewer reread and accepted."
+    },
+    {
+      "location": "Genesis41:12–13,43–44,45,46,49,52,55–56",
+      "change": "Reread the writer’s final direct-prose refinements. Unnecessary contrasts were removed; Egyptian-name/abrek uncertainty and chronological limits remain. The speculative claim about where Joseph would have chosen to live was replaced with his narrated arrival as a slave."
+    },
+    {
+      "location": "Genesis42:5–6",
+      "change": "Distinguished the responsible brothers from Jacob’s household and attached the already-read Genesis45:4–5 source for Joseph’s explicit statement about being sold. Reviewer reread the prose and verified the source addition."
+    },
+    {
+      "location": "Genesis42:37",
+      "change": "Replaced a claim about Reuben’s private willingness with the actual difference between the proposed costs: Reuben’s sons versus Judah himself. Reviewer reread and accepted."
+    }
+  ],
+  "actualChecks": [
+    "Read the current native continuation and progress checkpoint, including the November 10 scholarly/relatable voice, newer popup work and release hold. Read all 95 primary verses and all 48 units / 96 paragraphs / 40 source entries. Every passage receives specific explanation; later canonical connections and application are distinguished from immediate narration.",
+    "Genesis41:1–16: checked the two-year delay, both dream sequences, court specialists’ failure, cupbearer’s report, summons and Joseph’s attribution to God. Genesis40 establishes prediction rather than causation of the cupbearer’s restoration. Actual Hebrew41:16 supports shalom as a welfare/peace answer without promising only pleasant news. Daniel2:1–3,26–30 supports the clearly identified later court-and-revelation comparison.",
+    "Genesis41:17–32: compared the retold dreams and added details with the initial narration, seven good and seven famine years, unchanged thin cows, unity of the message and doubled dream’s certainty. No general dream-symbol dictionary or automatic rule for all repeated dreams is claimed. Divine determination and subsequent responsible preparation are both retained.",
+    "Genesis41:33–40: checked the proposed administrator, fifth of the abundant harvests, officials, storage and preservation purpose. Genesis39 provides the prior entrusted-responsibility pattern; Proverbs6:6–11 supports the contextual preparation comparison. Actual Hebrew41:38 and Exodus31:3 share ruach Elohim, and substantive BDB7307 identifies the relevant administrative/skill contexts. The later Christian reflection is identified as such; Pharaoh’s full beliefs or later theological formulation are not assumed. Acts7:9–16 was read for the retrospective favor/wisdom connection.",
+    "Genesis41:41–49: checked signet, linen, chain, second chariot, proclaimed authority, Egyptian name/marriage, age 30 and implementation of grain storage. Actual41:43 and BDB86 support preserving abrek’s uncertainty. Egyptian name meaning remains uncertain, with no fixed dynasty, precise office or unreported conversion asserted. Genesis37 and39 support the clothing contrast and ages 17 to 30 chronology; the thirteen-year interval is not assigned wholly to imprisonment.",
+    "Genesis41:50–57: actual Hebrew41:51–52 and named BDB5382/6509 support making-forget/making-fruitful wordplay. Recognition and tears in42–43 control any inference of literal amnesia; no certain double-fruitfulness etymology is asserted. Genesis48:1–6 supports the sons’ later place among Jacob’s heirs. Abundance, ensuing famine, actual grain sales and wide demand retain their narrative force. Genesis45:5–8 and50:15–21 supply the later preserving-life explanation without excusing wrongdoing or claiming a modern global famine survey.",
+    "Genesis42:1–14: checked grain availability, ten travelers, Benjamin’s retention, Rachel’s family context, bowing/sheaves correspondence, recognition and concealed identity, accusations and the missing-brother expression. Actual42:7 and substantive BDB5234 support recognizing/acting-as-stranger language. Genesis35:16–20,37,44:18–34 and45:4–5 supply the stated connections. No complete private test strategy or full fulfillment of every dream detail is invented.",
+    "Genesis42:15–22: distinguished the initial one-traveler plan from the revised one-detainee arrangement, three days, Pharaoh oath and explicit fear of God. Actual42:21, BDB818 and the primary narrative support guilt, recalled pleading and repeated distress. Actual42:22 and9:5 verify the shared requiring-account verb in different forms and contexts. Blood accountability remains Reuben’s fearful interpretation while Joseph is alive; coercive detention is not presented as a universal reconciliation method.",
+    "Genesis42:23–28: checked the interpreter, Joseph’s understanding and tears, Simeon’s binding, grain/provisions/returned silver orders and lodging discovery. The text does not identify the reason for choosing Simeon or the full purpose of returning the money. Genesis43:23 and45:1–15 supply later reassurance/reunion. The brothers’ question about God is distinguished from the narrated human order and from a complete divine explanation.",
+    "Genesis42:29–38: compared the retelling with the encounter, including omitted binding/death threat and reported future release/trading; checked the home discovery and Jacob’s fear. Genesis43:9,12 and44:33 ground the money-return plan and Judah/Reuben pledge comparison. Actual narrative facts and later45:5–8 illuminate Jacob’s limited view without dismissing grief. BDB7585’s relevant Genesis37:35/42:38 examples support the narrow Sheol gloss, not an entire later afterlife doctrine.",
+    "Read both full NET chapters and all 109 / 80 notes critically. Excluded NET42’s refusal-to-ignore typo, asserted private motives, assumed manner of Simeon’s arrest and overconfident physical dream-fulfillment claim. Preserved abrek uncertainty against NET41’s more confident gloss. Malformed incidental BDB cross-references/glyphs were controlled by actual Hebrew and primary passages.",
+    "Native validate() passes both frozen files with zero editorial flags. Independently verified all 95 verses exactly once in order, two nonblank paragraphs per unit, every source ID resolving/every defined source used, and exact agreement with writer-record draft hashes. Total paragraph words: 5118. No duplicate paragraphs within the batch or against 42 saved chapters, and no consecutive 12-word matches against 1190 local legacy files."
+  ],
+  "checkedSources": [
+    "https://classic.net.bible.org/bible.php?book=Gen&chapter=41&mode=print",
+    "https://classic.net.bible.org/bible.php?book=Gen&chapter=42&mode=print",
+    "https://biblehub.com/text/genesis/41-16.htm",
+    "https://biblehub.com/text/genesis/41-38.htm",
+    "https://biblehub.com/text/genesis/41-51.htm",
+    "https://biblehub.com/text/genesis/41-52.htm",
+    "https://biblehub.com/text/genesis/42-7.htm",
+    "https://biblehub.com/text/genesis/42-9.htm",
+    "https://biblehub.com/text/genesis/42-18.htm",
+    "https://biblehub.com/text/genesis/42-21.htm",
+    "https://biblehub.com/bdb/86.htm",
+    "https://biblehub.com/bdb/6847.htm",
+    "https://biblehub.com/bdb/4519.htm",
+    "https://biblehub.com/bdb/669.htm",
+    "https://biblehub.com/text/genesis/42-22.htm",
+    "https://biblehub.com/bdb/5234.htm",
+    "https://biblehub.com/bdb/818.htm",
+    "https://biblehub.com/bdb/6869.htm",
+    "https://biblehub.com/text/genesis/9-5.htm",
+    "https://biblehub.com/bdb/7585.htm",
+    "https://biblehub.com/bdb/7307.htm",
+    "https://biblehub.com/bdb/5382.htm",
+    "https://biblehub.com/bdb/6509.htm",
+    "https://biblehub.com/text/genesis/41-43.htm",
+    "https://biblehub.com/text/exodus/31-3.htm"
+  ],
+  "checkedBundledScripture": {
+    "file": "aperio-ios/Aperio/Content/data/bible.json",
+    "passages": [
+      "Genesis41:1–57",
+      "Genesis42:1–38",
+      "Genesis12:1–3",
+      "Genesis37:2–11,18–35",
+      "Genesis40:1–23",
+      "Genesis43:1–23,26–34",
+      "Genesis44:18–34",
+      "Genesis45:1–15",
+      "Genesis50:15–21",
+      "Psalm105:16–22",
+      "Exodus31:1–5",
+      "Daniel2:27–30",
+      "Acts7:9–16",
+      "Genesis9:1–7",
+      "Genesis35:16–20",
+      "Genesis37:35–36",
+      "Genesis39:1–23",
+      "Genesis48:1–6",
+      "Daniel2:1–3,26–30",
+      "Proverbs6:6–11"
+    ],
+    "method": "Direct reading of actual bundled BSB; corresponding public URLs not asserted fetched."
+  },
+  "sourceResearchRecord": "genesis-41-42-reviewer-source-research.json",
+  "validationRecord": "genesis-41-42-reviewer-validation.json",
+  "limitations": [
+    "Independent AI review is a limited editorial check; human theological review remains pending.",
+    "Primary canonical passages were read in the bundled BSB; this does not claim every cited public BSB URL was separately fetched. Named lexical entries and translator notes were used rather than generated topical essays.",
+    "The meaning of abrek and Joseph’s Egyptian name, precise royal dating/rank, Pharaoh’s complete beliefs and Joseph’s unreported private motives remain uncertain. Later canonical and Christian readings are distinguished from explicit narration.",
+    "NET notes contain identified interpretive overreach and a listen/ignore error. BDB7585/6869 include malformed incidental references, and BDB6509 has malformed copied glyphs; only relevant meanings and directly verified primary forms were used.",
+    "Local paragraph and twelve-word overlap checks are limited safeguards, not comprehensive plagiarism certification.",
+    "No app integration, popup/UI modification, simulator build, package, upload, store release, Site deployment or audience change was performed by this reviewer."
+  ]
+}

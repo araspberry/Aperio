@@ -1,0 +1,404 @@
+{
+  "reviewDate": "2026-11-09",
+  "reviewedAt": "2026-11-10T01:08:33.411318+00:00",
+  "reviewer": "Independent AI reviewer /root/genesis6_evidence",
+  "status": "editorial-draft",
+  "humanTheologicalReview": "pending",
+  "decision": "passed-independent-ai-review-for-preview",
+  "scope": "All 53 close-reading units and 106 paragraphs of the four frozen Genesis 13–16 files were independently read, including their later biblical connections and original-language explanations. This is a content review for local preview, not a release approval or human theological approval.",
+  "drafts": [
+    {
+      "file": "genesis-13.json",
+      "filename": "genesis-13.json",
+      "bookIndex": 0,
+      "chapter": 13,
+      "writer": "AI drafting agent /root/genesis13_14",
+      "sha256": "1de24d063c8c58344f2d61d723ecfb29af51840107f3362876e758cfa3a51a49",
+      "sections": 13,
+      "expectedVerses": 18,
+      "coveredVerses": 18,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1274,
+      "wordCountMethod": "Whitespace-delimited paragraph words; titles, references, and metadata excluded.",
+      "reviewedRanges": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          14,
+          15
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          17,
+          17
+        ],
+        [
+          18,
+          18
+        ]
+      ]
+    },
+    {
+      "file": "genesis-14.json",
+      "filename": "genesis-14.json",
+      "bookIndex": 0,
+      "chapter": 14,
+      "writer": "AI drafting agent /root/genesis13_14",
+      "sha256": "045a5f9916dd1e3984700e97177f8036d64e0cbd2e961c1aa81d5603da640ead",
+      "sections": 16,
+      "expectedVerses": 24,
+      "coveredVerses": 24,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1550,
+      "wordCountMethod": "Whitespace-delimited paragraph words; titles, references, and metadata excluded.",
+      "reviewedRanges": [
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          14,
+          14
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          17,
+          17
+        ],
+        [
+          18,
+          18
+        ],
+        [
+          19,
+          19
+        ],
+        [
+          20,
+          20
+        ],
+        [
+          21,
+          21
+        ],
+        [
+          22,
+          23
+        ],
+        [
+          24,
+          24
+        ]
+      ]
+    },
+    {
+      "file": "genesis-15.json",
+      "filename": "genesis-15.json",
+      "bookIndex": 0,
+      "chapter": 15,
+      "writer": "AI drafting agent /root/genesis15_16",
+      "sha256": "a24fb1fe0011b26d3c5db8573ad749241256e52d2605aec27e2c3a1063fb1892",
+      "sections": 13,
+      "expectedVerses": 21,
+      "coveredVerses": 21,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1259,
+      "wordCountMethod": "Whitespace-delimited paragraph words; titles, references, and metadata excluded.",
+      "reviewedRanges": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          15,
+          15
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          17,
+          17
+        ],
+        [
+          18,
+          21
+        ]
+      ]
+    },
+    {
+      "file": "genesis-16.json",
+      "filename": "genesis-16.json",
+      "bookIndex": 0,
+      "chapter": 16,
+      "writer": "AI drafting agent /root/genesis15_16",
+      "sha256": "487fc23f2a8c72df7aa8d70522c508b1d2dc3cf747a739270788c30ec139d256",
+      "sections": 11,
+      "expectedVerses": 16,
+      "coveredVerses": 16,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1167,
+      "wordCountMethod": "Whitespace-delimited paragraph words; titles, references, and metadata excluded.",
+      "reviewedRanges": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          15,
+          16
+        ]
+      ]
+    }
+  ],
+  "totals": {
+    "chapters": 4,
+    "units": 53,
+    "verses": 79,
+    "paragraphs": 106,
+    "paragraphWords": 5250
+  },
+  "requiredCorrections": [],
+  "resolvedCorrections": [
+    {
+      "passage": "Genesis 13:1–2",
+      "origin": "Parent editorial check; confirmed by independent reviewer",
+      "resolution": "Back in the Negev replaces together again, removing an unsupported implication of a family reunion."
+    },
+    {
+      "passage": "Genesis 14:4",
+      "origin": "Parent editorial check; confirmed by independent reviewer",
+      "resolution": "Direct wording about rule and submission replaces an unnecessary contrast with unrelated kings."
+    },
+    {
+      "passage": "Genesis 15:1",
+      "origin": "Parent and independent reviewer clarity observation",
+      "resolution": "Removed concern concerns repetition; final wording is Abram’s deepest concern is the promised family."
+    },
+    {
+      "passage": "Genesis 15:2–3",
+      "origin": "Parent editorial check; confirmed by independent reviewer",
+      "resolution": "A promised family still unseen replaces the potentially misleading empty-household title."
+    },
+    {
+      "passage": "Genesis 15:17",
+      "origin": "Parent editorial check; confirmed by independent reviewer",
+      "resolution": "An unnecessary hidden-meaning caveat was replaced with a direct explanation of the canonical parallels and solemn pledge."
+    },
+    {
+      "passage": "Genesis 16:5–6",
+      "origin": "Parent editorial check; confirmed by independent reviewer",
+      "resolution": "The opening paragraph directly follows blame, delegated authority, mistreatment, and flight without an invented contrast."
+    }
+  ],
+  "actualChecks": [
+    "Read the continuation editorial requirements and independently read every final unit in canonical order. All four drafts have specific close reading rather than recycled whole-chapter essays. Biblical names are used naturally; a chapter’s observation is distinguished from later Scripture and present-day implications.",
+    "Read the actual Scripture text of all Genesis 13–16 verses. Also read relevant cross-references directly from the bundled Berean Standard Bible as enumerated below. BibleHub generated summaries were not used as evidence.",
+    "Genesis 13:1–9: verified the return from Egypt, wealth and shared-pasture conflict, prior Bethel altar, occupied land, uncle/nephew relationship, and generous separation against Genesis 11:27–31, 12, and 13. Checked kaved at Hebrew Genesis 13:2 and NET 13 notes; the heavy/wealthy sense is contextually explained, not made a hidden spiritual code.",
+    "Genesis 13:10–18: verified the within-chapter looking contrast, eastward movement, residence near Sodom, divine moral assessment, dust comparison, walk-about command, and Mamre setting. Read Genesis 14:12, 15:2–5, 18:20–33, 19:1–29, 23, and Hebrews 11:9–13 for the stated later connections. Eastward travel is not made a universal moral compass; prosperity is not treated as divine approval. NET 13 supports hithallekh as walking about; no automatic ritual ownership or present-day geopolitical directive is asserted.",
+    "Genesis 14:1–17: checked the four/five kings, twelve/thirteen/fourteen-year sequence, campaign, tar pits, Lot’s capture, treaty allies, 318 household men, night attack, and recovery against the full chapter. NET 14 confirms the emphatic repeated pits noun; BSB’s rendering and the later living king are kept together without inventing his death. No unsupported identification of Amraphel with Hammurabi, precise absolute date, or army-size arithmetic is added.",
+    "Genesis 14:18–20: read Psalm 76:2, Psalm 110, and Hebrews 7 in context. Salem/Zion supports the customary Jerusalem identification; Melchizedek’s royal-priest portrait is treated as anticipating Christ through the later canonical pattern and likeness language, not as a proven angel or preincarnate Christ. Genealogical silence is not converted into biological fact. Bread and wine are not asserted to be an explicit Eucharist. Hebrews 7:1–4 confirms the direction of the gift and its identification as plunder.",
+    "Genesis 14:19,22–24: read BDB H5945 and H7069 plus NET 14. Elyon means Most High; qoneh’s creation sense in 14:19,22 is explicitly recognized by BDB while its wider acquiring/possessing range remains visible. Abram’s LORD identification, oath, refusal of Sodom’s goods, consumed provisions, and allies’ shares follow the text. This particular tenth is not made into a universal mandatory modern giving rule.",
+    "Genesis 15:1–8: checked the immediate narrative context and earlier dust/star promises. Read BDB H539 and NET 15 for aman in its actual Hiphil trust/believe use. Independently read Romans 4, Galatians 3, and James 2:14–26; the note accurately distinguishes Paul’s faith/wages and nations arguments from James’s faith expressed through Isaac episode. It does not import every dictionary sense into the verse or claim that Genesis develops every later doctrinal question.",
+    "Genesis 15:9–17: read Jeremiah 34:8–22 for divided animals, covenant passage, and the stated penalty; this supplies an actual biblical parallel for the oath interpretation. God’s commitment through smoke/fire is described as an interpretation connected to 15:18; Abram is not said to pass through. Exodus 13:17–22 is explicitly a later parallel. Birds of prey and darkness are read within the sequence without invented object-by-object allegory.",
+    "Genesis 15:13–21: directly checked Exodus 1:8–14, 12:29–42, Genesis 25:7–18, and the chapter’s own words about the Amorites. The four hundred years and fourth generation are retained without fabricated harmonization, a modern fixed generation length, or an asserted exact identification of the river of Egypt. All ten peoples are accounted for. NET 15 supports the literal cut-a-covenant idiom.",
+    "Genesis 16:1–6: checked Sarai’s childlessness, the ten-year marker, Hagar’s status and unrecorded wishes, conception, contempt, delegated authority, harshness, and flight in the text. BDB H6031 explicitly supports the shared affliction root in Genesis 16:6, 15:13, and Exodus 1:11. The close verbal connection is relevant to the Egyptian woman’s treatment without inventing consent or an unrecorded event.",
+    "Genesis 16:7–10: read BDB H4397, NET 16, the Hebrew of 16:9, and Judges 6:11–24. Malak is messenger; Genesis and Judges shift between messenger and LORD speech. Representative-angel and Christian preincarnate-Christ interpretations remain distinguished, with the identity honestly debated. The return command uses Hitpael of anah. Genesis 21:1–21 contextualizes that specific instruction without turning it into advice to return to abuse or excusing mistreatment.",
+    "Genesis 16:10–16: read Genesis 17:15–27, 21:1–21, 25:7–18, Job 39:5–8, BDB H7210, NET 16, and BSB footnotes. Ishmael’s hearing-name, promised descendants, distinction from Isaac’s covenant line, and the later hearing of the boy are supported. Job’s free-ranging wild donkey image supports independence alongside the conflict stated in Genesis. The opposite/alongside versus hostility rendering is recognized; no modern ethnic or religious stereotype is inferred. El Roi and the well name are explained while the difficult exact exclamation remains qualified.",
+    "Ran scripts/verse_study.py validate independently against the actual bundled canon for all final files: complete ordered coverage of 18, 24, 21, and 16 verses respectively; 13, 16, 13, and 11 units; all source IDs resolve; nonblank prose; no duplicate paragraph within a chapter; no length or grouping flags. Recorded final SHA-256 hashes after writers froze their files and matched all four writer-reported frozen hashes.",
+    "Compared all 106 normalized draft paragraphs against one another and the 14 already saved close-reading chapter files. No duplicate complete paragraph was found. Independently compared normalized twelve-word windows with string values in all 1,190 local chapter-commentary JSON files excluding index.json; no matching windows were found. This is limited exact-span checking, not comprehensive plagiarism certification.",
+    "Validated this review through scripts/verse_study.py review_entries. Only scratch validation and review records were written by this reviewer; no app edits, translation changes, runtime generation, UI verification, packaging, deployment, or publication were performed."
+  ],
+  "checkedSources": [
+    "https://biblehub.com/bsb/genesis/13.htm",
+    "https://biblehub.com/bsb/genesis/14.htm",
+    "https://biblehub.com/bsb/genesis/15.htm",
+    "https://biblehub.com/bsb/genesis/16.htm",
+    "https://classic.net.bible.org/passage.php?passage=gen+13",
+    "https://classic.net.bible.org/bible.php?book=Gen&chapter=14",
+    "https://bible.org/sites/bible.org/resources/netbible/gen15_notes.htm",
+    "https://bible.org/sites/bible.org/resources/netbible/gen16_notes.htm",
+    "https://biblehub.com/text/genesis/13-2.htm",
+    "https://biblehub.com/bdb/5945.htm",
+    "https://biblehub.com/bdb/7069.htm",
+    "https://biblehub.com/bdb/539.htm",
+    "https://biblehub.com/bdb/6031.htm",
+    "https://biblehub.com/bdb/4397.htm",
+    "https://biblehub.com/bdb/7210.htm",
+    "https://biblehub.com/text/genesis/16-9.htm"
+  ],
+  "checkedBundledScripture": {
+    "file": "/Users/alexanderraspberry/Documents/Codex/2026-09-29/ok/aperio-ios/Aperio/Content/data/bible.json",
+    "passages": [
+      "Genesis 11:27–31",
+      "Genesis 12",
+      "Genesis 17:15–27",
+      "Genesis 18:20–33",
+      "Genesis 19:1–29",
+      "Genesis 21:1–21",
+      "Genesis 23",
+      "Genesis 25:7–18",
+      "Exodus 1:8–14",
+      "Exodus 12:29–42",
+      "Exodus 13:17–22",
+      "Judges 6:11–24",
+      "Job 39:5–8",
+      "Psalm 76",
+      "Psalm 110",
+      "Jeremiah 34:8–22",
+      "Romans 4",
+      "Galatians 3",
+      "Hebrews 7",
+      "Hebrews 11:8–19",
+      "James 2:14–26"
+    ],
+    "method": "Actual bundled Scripture text read directly, not a claim that every corresponding web URL was independently fetched."
+  },
+  "validationRecord": "genesis-13-16-reviewer-validation.json",
+  "accessLimits": [
+    "The legacy NET Genesis 13 and 14 notes endpoints did not return usable content; the corresponding full official NET Scripture/notes were read through the accessible classic.NET endpoints listed above. No successful reading is claimed for failed requests."
+  ],
+  "limitations": [
+    "Independent AI review is not human theological approval; human review remains pending.",
+    "Canonical connections include reasoned interpretation and do not establish unanimous scholarly agreement on disputed passages.",
+    "The overlap check covers exact normalized spans in the local corpus only.",
+    "This record approves the exact listed bytes for local preview integration only; no package or public release is claimed."
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "checkedAt": "2026-11-10T09:42:31.755198+00:00",
+  "writer": "AI drafting agent /root/genesis15_16",
+  "status": "editorial-draft",
+  "humanTheologicalReview": "pending",
+  "independentReview": "Parent and the independent reviewer have each read all 19 units, 38 paragraphs and the source list and reported no required corrections. The independent reviewer also checked primary, lexical and canonical claims. This writer record does not replace the separate independent exact-hash batch review.",
+  "drafts": [
+    {
+      "file": "genesis-36.json",
+      "bookIndex": 0,
+      "chapter": 36,
+      "writer": "AI drafting agent /root/genesis15_16",
+      "sha256": "dceaf0148ad32890cef320b6264f8e49e97d5cbb78357b515959613cb9777353",
+      "sections": 19,
+      "expectedVerses": 43,
+      "coveredVerses": 43,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1954,
+      "editorialFlags": []
+    }
+  ],
+  "unitLengths": [
+    {
+      "start": 1,
+      "end": 1,
+      "words": 100
+    },
+    {
+      "start": 2,
+      "end": 3,
+      "words": 107
+    },
+    {
+      "start": 4,
+      "end": 5,
+      "words": 95
+    },
+    {
+      "start": 6,
+      "end": 8,
+      "words": 105
+    },
+    {
+      "start": 9,
+      "end": 12,
+      "words": 107
+    },
+    {
+      "start": 13,
+      "end": 14,
+      "words": 94
+    },
+    {
+      "start": 15,
+      "end": 16,
+      "words": 108
+    },
+    {
+      "start": 17,
+      "end": 19,
+      "words": 99
+    },
+    {
+      "start": 20,
+      "end": 21,
+      "words": 103
+    },
+    {
+      "start": 22,
+      "end": 23,
+      "words": 96
+    },
+    {
+      "start": 24,
+      "end": 24,
+      "words": 110
+    },
+    {
+      "start": 25,
+      "end": 26,
+      "words": 106
+    },
+    {
+      "start": 27,
+      "end": 30,
+      "words": 107
+    },
+    {
+      "start": 31,
+      "end": 31,
+      "words": 106
+    },
+    {
+      "start": 32,
+      "end": 34,
+      "words": 110
+    },
+    {
+      "start": 35,
+      "end": 35,
+      "words": 98
+    },
+    {
+      "start": 36,
+      "end": 38,
+      "words": 97
+    },
+    {
+      "start": 39,
+      "end": 39,
+      "words": 104
+    },
+    {
+      "start": 40,
+      "end": 43,
+      "words": 102
+    }
+  ],
+  "legacyOverlap": {
+    "normalizedConsecutiveWords": 12,
+    "legacyChapterFilesRead": 1190,
+    "matchingWindows": 0,
+    "matches": []
+  },
+  "actualChecks": [
+    "Read the native VERSE-COMMENTARY-CONTINUATION.md at the checkpoint through Genesis 34 and checked the assigned scratch directory before writing; no saved Genesis 36 draft existed. Read all 43 bundled BSB verses of Genesis 36. Wrote 19 fresh units with two paragraphs each and specific explanations of genealogy structure, named people, relationships, places and succession. Native validate() passes. Exact ordered coverage, no duplicate paragraphs, all source IDs used and resolved, and no editorial flags were confirmed.",
+    "Read all Genesis 26 and 28, Genesis 25:21–34, and the full Genesis 36 primary text side by side. The note identifies the actual wife-name differences without supplying an unverified alternate-name story or declaring additional wives as the settled explanation. The three maternal branches within chapter 36 are kept clear. The earlier twin-nations and Edom/red-stew passages are used in their own narrated context.",
+    "Read actual Hebrew Genesis 36:2 and 25 together with 36:24 and NET notes 3,10,21. The repeated daughter wording at 36:2 is distinguished from the contextual granddaughter rendering. Anah’s parentage and Oholibamah’s inclusion among his children are explained without inheriting the online morphology’s inconsistent proper-name gender label or inventing a universal ancestry rule. The Hivite/Horite difference is acknowledged rather than silently harmonized.",
+    "Read Genesis 13:1–12, Genesis 33:1–17 and all Deuteronomy 2. The livestock explanation for Esau’s separation is compared with Abraham and Lot, while Genesis 33’s earlier Seir residence prevents treating chapter 36 as a tightly dated sequence following Isaac’s death. Deuteronomy 2:4–5 supplies the explicit later recognition of Esau’s land; 2:12,22 supplies the account of Horite dispossession. No detailed timetable or ethnic superiority claim is added.",
+    "Read all 1 Chronicles 1, especially 1:35–54, against the genealogy and king list. The same five direct sons and the Eliphaz/Reuel branches are distinguished from later generations and clan lists. The draft describes the shared outline without claiming that every spelling and every detail is identical in the Hebrew traditions.",
+    "Read Exodus 17:8–16 for the later Amalekite conflict. The note identifies a later canonical significance of the ancestral name without making Timna’s concubine status a causal explanation for later hostility, assigning hereditary moral guilt, or inventing an incident involving Amalek in Genesis 36.",
+    "Read BDB H441 and actual Hebrew 36:15,40. Alluph in this setting is a tribal or clan leader and is distinguished from kings later in the chapter. Its other lexical senses are not imported into these titles. The repeated maternal branch lists and chiefs are explained as the record’s family and local political structure, without assuming all names are direct sons or successive kings.",
+    "Read NET note 13 and compared Genesis 36:11,15–18 with 1 Chronicles 1:36. Korah’s occurrence in the Eliphaz chief list, absence from the earlier Eliphaz sons, and occurrence in Oholibamah’s branch are stated accurately; the Samaritan omission is attributed to the checked NET textual note. No new father-son reconciliation is invented.",
+    "Read the complete Horite family list, Deuteronomy 2:12,22, and 1 Chronicles 1:38–42. The seven main Horite names are counted and their later repetition as chiefs is explained. Timna’s connection between the two genealogies is described as the most natural identification, not a separate explicit statement naming her as both in one verse. The draft does not identify Horites definitively with Hurrians or attach unsupported etymologies to the names.",
+    "Read BDB H3222, actual Hebrew 36:24, NET note 20 and the KJV rendering displayed alongside the Hebrew. Yemim is an uncertain term occurring only here; hot springs is a plausible reading with ancient-version support, not a settled lexical certainty. The KJV mules rendering is identified without deriving an invented first mule-breeding event from it. Anah’s repeated name in differing generational positions is handled without a forced identification.",
+    "Read actual Hebrew 36:31, Genesis 35:9–12 and 1 Chronicles 1:43. The note follows the familiar reading that Edom’s royal sequence precedes Israelite kingship and compares the explicit promise of kings to Jacob. It does not claim reign lengths, calendar dates, a settled composition date, or the NET introductory note’s unsupported blanket contrast between worldly and righteous progress. NET’s alternative interpretation of the royal comparison was read but not used to construct additional claims.",
+    "Checked all eight royal entries against Genesis 36 and 1 Chronicles 1. Different places and parentage are recorded without identifying Jobab with Job, Bela with Balaam, Kenaz with Caleb’s ancestry, Shaul with Israel’s Saul, or Hadad with unrelated later figures. The succession formula does not explicitly state father-to-son transition; the note makes no claim of a proven elective constitution or a universal absence of kinship.",
+    "Read the Hadad/Midian/Moab notice in Genesis 36:35 and 1 Chronicles 1:46. The opponent, setting and Avith association are retained without adding a cause, battle details, date, campaign equivalence or geographical reconstruction. The surrounding brief biographies are explained in terms of their actual identifying details rather than filled with generic devotional applications.",
+    "Read NET note 24 for the River in 36:37. The common Euphrates interpretation is kept qualified because its identification here is uncertain; no precise location for Rehoboth or additional imperial geography is inferred. The named succession from Samlah through Shaul to Baal-hanan is checked against the primary verse order.",
+    "Read actual Hebrew 36:39, NET notes 25–26 and 1 Chronicles 1:50–51. Hadar in the Masoretic text and Hadad in other witnesses/Chronicles are distinguished from the BSB choice of Hadad. Mehetabel, Matred and Me-zahab are described without an unsupported gender genealogy. Chronicles records the final king’s death while Genesis does not; that literary difference is not made proof of authorship date or contemporary eyewitness status.",
+    "Counted the final chief list at eleven entries and read actual Hebrew 36:40 with the closing settlement wording. Families, places and settlements explain the list’s territorial emphasis; it is not automatically appended to the royal sequence as eleven chronological reigns. Read Genesis 37:1–3 for the actual narrative return to Jacob in Canaan.",
+    "Reread all 19 units against the primary text and actually consulted sources for natural accessible prose, substantive coverage, warranted connections and accurate uncertainty. Compared normalized twelve-word windows from every commentary paragraph against all native legacy commentary JSON strings except index.json; zero matches were found. This is a limited local exact-overlap check, not comprehensive plagiarism certification.",
+    "Only the assigned scratch draft and writer record were created as deliverables. No app or Site integration, build, archive, package, version change, store submission, deployment, live-audience change or visitor-time content generation occurred. Final independent exact-hash review, parent integration and any release decisions remain separate."
+  ],
+  "webSourcesActuallyRead": [
+    "https://classic.net.bible.org/bible.php?book=Gen&chapter=36&mode=print",
+    "https://biblehub.com/bdb/441.htm",
+    "https://biblehub.com/bdb/3222.htm",
+    "https://biblehub.com/text/genesis/36-2.htm",
+    "https://biblehub.com/text/genesis/36-15.htm",
+    "https://biblehub.com/text/genesis/36-24.htm",
+    "https://biblehub.com/text/genesis/36-25.htm",
+    "https://biblehub.com/text/genesis/36-31.htm",
+    "https://biblehub.com/text/genesis/36-39.htm",
+    "https://biblehub.com/text/genesis/36-40.htm"
+  ],
+  "localScriptureActuallyRead": [
+    "Genesis 36:1–43",
+    "Genesis 26:1–35",
+    "Genesis 28:1–22",
+    "Deuteronomy 2:1–37",
+    "1 Chronicles 1:1–54",
+    "Genesis 13:1–12",
+    "Genesis 25:21–34",
+    "Genesis 33:1–17",
+    "Genesis 35:9–12",
+    "Genesis 37:1–3",
+    "Exodus 17:8–16"
+  ],
+  "resolvedWriterRefinements": [],
+  "limitations": [
+    "Human theological review remains pending. Parent and independent AI content readings are separate from human approval and the final independent exact-hash seal.",
+    "No integration, simulator rendering, build or release verification is claimed.",
+    "Public BSB URLs identify primary Scripture read in the bundled text, not separate web fetches. Online generated topical or homiletical additions were not used.",
+    "The wife-name differences, repeated Anah entries and Hivite/Horite labels are not resolved beyond what the primary passages support. Unreported alternate-name stories and family reconstructions are not supplied as fact.",
+    "The meaning of yemim and the identification of the River remain uncertain. The chief title is contextual; it does not establish a detailed constitutional structure.",
+    "NET Genesis 36’s introductory worldly-versus-righteous generalization is not a narrator judgment and was not adopted. Its alternative interpretation of the royal comparison and its spelling/textual notes were read; none is used to assert ungrounded reign dates or a certain authorship date.",
+    "The Samaritan omission of Korah and Hadar/Hadad witness information were checked through NET’s translator/textual notes, not through direct manuscript inspection."
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "recordedAt": "2026-11-09T13:31:40.158105+00:00",
+  "status": "follow-up only; existing essays not changed",
+  "issues": [
+    {
+      "file": "/Users/alexanderraspberry/Documents/Codex/2026-09-29/ok/aperio-ios/Aperio/Content/data/commentary/genesis-6.json",
+      "jsonPath": "modes.devotional.overview[1]",
+      "exactExcerpt": "the sons of God (believers, it seems)",
+      "issue": "An initially tentative Sethite identification becomes an asserted basis for modern believer/unbeliever application in the following paragraph; identify major readings fairly.",
+      "checkedReferences": [
+        "https://bible.org/sites/bible.org/resources/netbible/gen6_notes.htm"
+      ]
+    },
+    {
+      "file": "/Users/alexanderraspberry/Documents/Codex/2026-09-29/ok/aperio-ios/Aperio/Content/data/commentary/genesis-6.json",
+      "jsonPath": "modes.devotional.overview[3]",
+      "exactExcerpt": "He limits human lifespan",
+      "issue": "States one disputed reading of the 120 years as settled, while prophetic track asserts the countdown reading. Qualify alternatives consistently.",
+      "checkedReferences": [
+        "https://bible.org/sites/bible.org/resources/netbible/gen6_notes.htm"
+      ]
+    },
+    {
+      "file": "/Users/alexanderraspberry/Documents/Codex/2026-09-29/ok/aperio-ios/Aperio/Content/data/commentary/genesis-6.json",
+      "jsonPath": "modes.scholarly.overview[2]",
+      "exactExcerpt": "experienced עִצָּבוֹן (*itstsabon*, \"sorrow\") in his heart—the same term used for human toil in 3:16–17",
+      "issue": "Genesis 6:6 uses a hitpael verb from atsav H6087; the toil noun in Genesis 3 is related, not the same form. Revise grammatical and lexical claim.",
+      "checkedReferences": [
+        "https://biblehub.com/bdb/6087.htm",
+        "https://bible.org/sites/bible.org/resources/netbible/gen6_notes.htm"
+      ]
+    },
+    {
+      "file": "/Users/alexanderraspberry/Documents/Codex/2026-09-29/ok/aperio-ios/Aperio/Content/data/commentary/genesis-6.json",
+      "jsonPath": "modes.prophetic.overview[0]",
+      "exactExcerpt": "occurring approximately 2,400 years before Abraham",
+      "issue": "Fixed dates and spacing unsupported by supplied sources; set aside for a documented chronology review rather than repeat as fact.",
+      "checkedReferences": [
+        "https://biblehub.com/bsb/genesis/5.htm",
+        "https://biblehub.com/bsb/genesis/11.htm"
+      ]
+    }
+  ]
+}

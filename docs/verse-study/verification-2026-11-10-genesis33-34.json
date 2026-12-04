@@ -1,0 +1,183 @@
+{
+  "date": "2026-11-10",
+  "verifiedAt": "2026-11-10T08:47:54.538319+00:00",
+  "triggeredAt": "2026-11-10T08:25:45.147Z",
+  "scope": "Genesis 33–34 close-reading commentary, local iOS preview only",
+  "batchSizing": "Two chapters for careful treatment of Esau’s welcome and the account of Dinah’s violation, deceptive negotiations and collective revenge, with actual Hebrew parallels and later canonical judgment distinguished from narration.",
+  "coverage": {
+    "targetBooks": 66,
+    "targetChapters": 1189,
+    "targetVerses": 31102,
+    "reviewedChapters": 36,
+    "reviewedVerses": 1084,
+    "reviewedUnits": 601,
+    "remainingChapters": 1153,
+    "completedBooks": []
+  },
+  "exactManifestSha256": "12422519058a9edcc1c8c0c9185a7f1cb84ddccf58d762f151a15012f0928dd9",
+  "batch": {
+    "chapters": 2,
+    "units": 29,
+    "verses": 51,
+    "paragraphs": 58,
+    "paragraphWords": 2986
+  },
+  "independentReviewRecords": [
+    "docs/verse-study/reviews/genesis-33-34-independent-review.json"
+  ],
+  "sealedReviewSha256": "cba365ca96621f31b3946f4ab6714165a6f3a0ae7eb0520a273d468340b2172f",
+  "checks": [
+    {
+      "check": "Independent AI content review",
+      "result": "passed",
+      "scope": "All 29 units and 58 paragraphs read; biblical and lexical claims checked; final wording refinements reread. Exact frozen hashes and atomically sealed review verified. Human theological review remains pending."
+    },
+    {
+      "check": "Parent content reading",
+      "result": "passed",
+      "scope": "Read all 29 units, source lists, both primary chapters, writer checks and the complete sealed review. Read relevant canonical passages, complete NET Genesis 33/34 notes and selected actual Hebrew/BDB evidence. Final revisions reread. Actual source inventory and limitations are retained in evidence."
+    },
+    {
+      "check": "Exact-byte integration and corpus audit",
+      "result": "passed",
+      "scope": "All 36 chapters match independent review hashes, with complete ordered coverage and valid source IDs. No duplicated paragraphs. New chapters, sealed review, writer checks and evidence equal frozen scratch bytes."
+    },
+    {
+      "check": "Integration pipeline regression tests",
+      "result": "passed",
+      "tests": 10,
+      "failures": 0,
+      "log": "/tmp/aperio-genesis33-34-pipeline-tests.log"
+    },
+    {
+      "check": "Swift VerseStudyTests",
+      "result": "passed",
+      "tests": 8,
+      "failures": 0,
+      "log": "/tmp/aperio-genesis33-34-content-tests.log"
+    },
+    {
+      "check": "Debug simulator build",
+      "result": "passed",
+      "log": "/tmp/aperio-genesis33-34-preview-build.log"
+    },
+    {
+      "check": "Compiled resource comparison",
+      "result": "passed",
+      "scope": "Built manifest equals source, and all 36 compiled chapter files match reviewed source hashes."
+    },
+    {
+      "check": "Simulator installation and normal-profile launch",
+      "result": "passed",
+      "device": "F94E7BC9-8147-43D1-A576-8784BE142410",
+      "launchPID": 87328,
+      "version": "2.0.2",
+      "build": "33",
+      "note": "Installation exit success confirmed before launch. Existing user profile preserved; no UI automation."
+    },
+    {
+      "check": "Whitespace diff checks",
+      "result": "passed",
+      "scope": "Native and Site checkouts; no Site files changed this run."
+    },
+    {
+      "check": "Visual UI inspection",
+      "result": "not rerun",
+      "reason": "Content-only batch; no fresh visual or complete UI-suite pass claimed."
+    }
+  ],
+  "parentSourcesRead": [
+    "https://classic.net.bible.org/bible.php?book=Gen&chapter=33",
+    "https://classic.net.bible.org/bible.php?book=Gen&chapter=34&mode=print",
+    "https://biblehub.com/bdb/6031.htm",
+    "https://biblehub.com/bdb/5039.htm",
+    "https://biblehub.com/text/genesis/34-2.htm",
+    "https://biblehub.com/text/genesis/33-11.htm",
+    "https://biblehub.com/text/genesis/33-18.htm",
+    "https://biblehub.com/bdb/8003.htm",
+    "https://biblehub.com/text/genesis/34-7.htm",
+    "https://biblehub.com/text/2_samuel/13-12.htm",
+    "https://biblehub.com/text/genesis/33-10.htm",
+    "https://biblehub.com/text/genesis/33-20.htm",
+    "https://biblehub.com/bdb/4119.htm",
+    "https://biblehub.com/text/genesis/34-13.htm",
+    "https://biblehub.com/bdb/1293.htm",
+    "https://biblehub.com/bdb/5521.htm",
+    "https://biblehub.com/bdb/7192.htm",
+    "https://biblehub.com/text/genesis/33-17.htm",
+    "https://biblehub.com/bdb/2930.htm",
+    "https://biblehub.com/text/genesis/34-5.htm",
+    "https://biblehub.com/text/genesis/34-27.htm",
+    "https://biblehub.com/text/genesis/34-29.htm"
+  ],
+  "parentBundledPassagesRead": [
+    "Genesis 33:1–20",
+    "Genesis 34:1–31",
+    "Genesis 32:9–32",
+    "Genesis 49:1–12",
+    "Genesis 35:1–15",
+    "Genesis 17:9–14",
+    "Genesis 12:1–9",
+    "2 Samuel 13:10–22",
+    "Genesis 27:27–41",
+    "Genesis 28:10–22",
+    "Genesis 29:31–35",
+    "Genesis 30:20–21",
+    "Joshua 24:29–33",
+    "John 4:4–6",
+    "Genesis 29:30",
+    "Genesis 31:1–5",
+    "Genesis 31:17–24",
+    "Genesis 31:42–55",
+    "Ruth 4:1–12"
+  ],
+  "sourceAccessLimits": [
+    "NET Genesis 33 print endpoint inaccessible; ordinary chapter endpoint succeeded.",
+    "BibleHub BDB URL5523 returned H5522 Sikkuth, an unrelated deity entry; excluded, no claim derived from it.",
+    "NET33 note3 treats the family feeling expendable as certain, and note34 supplies definite private motives/deceit for the different route; those assertions exceed explicit narration.",
+    "NET34 note10 assigns Jacob indifference/confusion and a generalized leadership lesson beyond the stated silence.",
+    "NET34:27 translation says sons killed them whereas note56 records came upon the slain; exact membership of the looting group remains interpretive. Plural violated in verse27 does not establish that every townsman assaulted Dinah.",
+    "The lexical range of anah depends on context; no blanket equation of every occurrence with rape.",
+    "No external works cited within translator notes independently read. Bundled Scripture read directly; corresponding online Bible links are not claimed as separately fetched."
+  ],
+  "reviewEvidenceDirectory": "docs/verse-study/review-evidence/genesis33-34",
+  "nextChapters": [
+    {
+      "bookIndex": 0,
+      "book": "Genesis",
+      "chapter": 35,
+      "verses": 29
+    },
+    {
+      "bookIndex": 0,
+      "book": "Genesis",
+      "chapter": 36,
+      "verses": 43
+    },
+    {
+      "bookIndex": 0,
+      "book": "Genesis",
+      "chapter": 37,
+      "verses": 36
+    },
+    {
+      "bookIndex": 0,
+      "book": "Genesis",
+      "chapter": 38,
+      "verses": 30
+    }
+  ],
+  "publication": "Local preview only; no archive, version bump, store upload, submission, public Site deployment, audience change or Android release.",
+  "humanTheologicalReview": "pending",
+  "automation": {
+    "id": "continue-aperio-commentary",
+    "name": "Continue Aperio verse commentary",
+    "status": "ACTIVE",
+    "rrule": "FREQ=HOURLY;INTERVAL=1",
+    "persistedSettingsCheckedAt": "2026-11-10T08:45:33.678874+00:00",
+    "promptSha256": "fed17f34056a013f3d37bd6dc9e20a404d9058df60d1bb1c09b520cc43172a93",
+    "changedThisRun": false
+  },
+  "legacyEssayFollowups": "Older Genesis 6/9 chapter-essay issues remain separate; no legacy essays changed.",
+  "resolvedOperationalIssues": []
+}

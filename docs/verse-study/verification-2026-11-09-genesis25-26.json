@@ -1,0 +1,178 @@
+{
+  "date": "2026-11-09",
+  "verifiedAt": "2026-11-09T23:33:49.830405-05:00",
+  "triggeredAt": "2026-11-10T04:19:42.236Z",
+  "scope": "Genesis 25–26 close-reading commentary, local iOS preview only",
+  "batchSizing": "Two chapters, allowing careful treatment of the family chronology, the twins’ oracle and birthright, and Isaac’s famine, wells and treaty.",
+  "coverage": {
+    "targetBooks": 66,
+    "targetChapters": 1189,
+    "targetVerses": 31102,
+    "reviewedChapters": 28,
+    "reviewedVerses": 800,
+    "reviewedUnits": 450,
+    "remainingChapters": 1161,
+    "completedBooks": []
+  },
+  "exactManifestSha256": "6fa2059cd28b90b73191e5093cd9709410f35bd1a4fc2d4e9bb71bdd24095839",
+  "batch": {
+    "chapters": 2,
+    "units": 37,
+    "verses": 69,
+    "paragraphs": 74,
+    "paragraphWords": 3632
+  },
+  "independentReviewRecords": [
+    "docs/verse-study/reviews/genesis-25-26-independent-review.json"
+  ],
+  "checks": [
+    {
+      "check": "Independent AI content review",
+      "result": "passed",
+      "scope": "All 37 units and 74 paragraphs, biblical and lexical sources, final age-neutral wording refinement, and exact final hashes. Human theological review remains pending."
+    },
+    {
+      "check": "Parent content reading",
+      "result": "passed",
+      "scope": "Read all 37 units, source lists and final Genesis 25:29–30 refinement against both full bundled chapters and the actual cross-references. Read the full NET 25/26 translator notes and selected primary Hebrew/BDB sources. Complete actual-read inventory and source limitations are preserved in the evidence directory."
+    },
+    {
+      "check": "Exact-byte integration and corpus audit",
+      "result": "passed",
+      "scope": "All 28 chapters match independent-review hashes; full ordered coverage and source IDs validate, with no duplicated full paragraphs. Integrated chapter bytes, sealed review and writer checks match frozen scratch records."
+    },
+    {
+      "check": "Integration pipeline regression tests",
+      "result": "passed",
+      "tests": 10,
+      "failures": 0,
+      "log": "/tmp/aperio-genesis25-26-pipeline-tests.log"
+    },
+    {
+      "check": "Swift VerseStudyTests",
+      "result": "passed",
+      "tests": 8,
+      "failures": 0,
+      "log": "/tmp/aperio-genesis25-26-content-tests.log"
+    },
+    {
+      "check": "Debug simulator build",
+      "result": "passed",
+      "log": "/tmp/aperio-genesis25-26-preview-build.log"
+    },
+    {
+      "check": "Compiled resource comparison",
+      "result": "passed",
+      "scope": "Built manifest equals source and all 28 compiled chapters match reviewed hashes."
+    },
+    {
+      "check": "Simulator installation and normal-profile launch",
+      "result": "passed",
+      "device": "F94E7BC9-8147-43D1-A576-8784BE142410",
+      "launchPID": 71346,
+      "version": "2.0.2",
+      "build": "33",
+      "note": "Final normal-profile launch was repeated after installation exit success was confirmed; no profile reset or UI automation."
+    },
+    {
+      "check": "Whitespace diff checks",
+      "result": "passed",
+      "scope": "Native and Site checkouts; no Site files changed this run."
+    },
+    {
+      "check": "Visual UI inspection",
+      "result": "not rerun",
+      "reason": "Content-only batch; no new visual inspection or full UI-suite pass claimed."
+    }
+  ],
+  "parentSourcesRead": [
+    "https://classic.net.bible.org/bible.php?book=Gen&chapter=25&mode=print",
+    "https://classic.net.bible.org/bible.php?book=Gen&chapter=26&mode=print",
+    "https://biblehub.com/bdb/8535.htm",
+    "https://biblehub.com/bdb/1062.htm",
+    "https://biblehub.com/text/genesis/25-18.htm",
+    "https://biblehub.com/text/genesis/16-12.htm",
+    "https://biblehub.com/bdb/6711.htm",
+    "https://biblehub.com/text/genesis/26-8.htm",
+    "https://biblehub.com/bdb/7656.htm",
+    "https://biblehub.com/text/genesis/26-33.htm"
+  ],
+  "parentBundledPassagesRead": [
+    "Genesis 25:1–34",
+    "Genesis 26:1–35",
+    "Genesis 17:18–21",
+    "Genesis 21:1–7",
+    "Genesis 21:22–34",
+    "Genesis 15:13–16",
+    "Genesis 22:15–18",
+    "Genesis 24:1–9",
+    "Genesis 27:35–40",
+    "Genesis 28:1–9",
+    "Genesis 36:1–3",
+    "Romans 9:6–18",
+    "Hebrews 12:14–17",
+    "1 Chronicles 1:28–34",
+    "1 Chronicles 5:1–2",
+    "Deuteronomy 21:15–17",
+    "Job 1:1–3",
+    "Genesis 12:10–20",
+    "Genesis 20:1–18",
+    "Genesis 17:1–14",
+    "Genesis 13:5–18",
+    "Exodus 1:8–14",
+    "Genesis 49:29–33",
+    "Numbers 20:23–29",
+    "Genesis 27:41–46",
+    "Deuteronomy 11:1–7",
+    "2 Samuel 8:13–14",
+    "Genesis 36:8–9",
+    "Genesis 50:12–14",
+    "Genesis 27:11–23"
+  ],
+  "sourceAccessLimits": [
+    "BDB 7373 request failed; no successful reading claimed.",
+    "BDB 7847 request returned entry 7846 set, not the desired well-name evidence; not used.",
+    "NET Genesis 25 note 12 appears to connect blessing after Abraham’s death with twenty years of childlessness; primary chronology shows the twins were already fifteen when Abraham died. Writer and reviewer were alerted.",
+    "NET Genesis 25 note 49 offers a sweeping moral characterization of Edomites; the requested commentary should stay with the actual Esau narrative rather than repeat that characterization.",
+    "No external articles cited in translator notes were independently read."
+  ],
+  "reviewEvidenceDirectory": "docs/verse-study/review-evidence/genesis25-26",
+  "nextChapters": [
+    {
+      "bookIndex": 0,
+      "book": "Genesis",
+      "chapter": 27,
+      "verses": 46
+    },
+    {
+      "bookIndex": 0,
+      "book": "Genesis",
+      "chapter": 28,
+      "verses": 22
+    },
+    {
+      "bookIndex": 0,
+      "book": "Genesis",
+      "chapter": 29,
+      "verses": 35
+    },
+    {
+      "bookIndex": 0,
+      "book": "Genesis",
+      "chapter": 30,
+      "verses": 43
+    }
+  ],
+  "publication": "Local preview only; no archive, version bump, store upload, submission, public Site deployment, audience change or Android release.",
+  "humanTheologicalReview": "pending",
+  "automation": {
+    "id": "continue-aperio-commentary",
+    "name": "Continue Aperio verse commentary",
+    "status": "ACTIVE",
+    "rrule": "FREQ=HOURLY;INTERVAL=1",
+    "persistedSettingsCheckedAt": "2026-11-09T23:33:49.830405-05:00",
+    "promptSha256": "fed17f34056a013f3d37bd6dc9e20a404d9058df60d1bb1c09b520cc43172a93",
+    "changedThisRun": false
+  },
+  "legacyEssayFollowups": "Older Genesis 6/9 chapter-essay issues remain separate; no legacy essays changed."
+}

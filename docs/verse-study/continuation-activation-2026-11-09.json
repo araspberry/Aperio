@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-09",
+  "verifiedAt": "2026-11-09T20:25:55.711196-05:00",
+  "automationId": "continue-aperio-commentary",
+  "name": "Continue Aperio verse commentary",
+  "kind": "heartbeat",
+  "status": "ACTIVE",
+  "frequency": "hourly",
+  "targetThreadId": "01a0ef48-aba6-7360-811b-c096c068f573",
+  "scope": "Dedicated saved verse-level close-reading commentary for all remaining canonical chapters; preserve existing completed notes and imported chapter essays.",
+  "evidence": [
+    "automation_update returned mode update and status ACTIVE",
+    "Read persisted matching automation.toml and confirmed new prompt, name, ACTIVE status, hourly recurrence, and same thread."
+  ],
+  "release": "Local preview only; existing packaging/publication hold preserved.",
+  "completion": "Pause when all 1189 chapters / 31102 verses have saved complete notes, recorded independent checks and passing validation, or user asks to pause/stop.",
+  "resumeVerification": {
+    "verifiedAt": "2026-11-09T20:53:36.588996-05:00",
+    "status": "ACTIVE",
+    "name": "Continue Aperio verse commentary",
+    "rrule": "FREQ=HOURLY;INTERVAL=1",
+    "scopeRepair": "On resuming after usage limits, stale chapter-essay prompt was found. Correct verse-note scope, name, cadence and ACTIVE status restored through automation_update and separately reread from persisted settings.",
+    "promptSha256": "fed17f34056a013f3d37bd6dc9e20a404d9058df60d1bb1c09b520cc43172a93"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "startedAt": "2026-11-10T23:25:02Z",
+  "scope": "User-authorized four-chapter benchmark, same quality and independent review. No standing speed or release-policy change.",
+  "batch": [
+    "Genesis49",
+    "Genesis50",
+    "Exodus1",
+    "Exodus2"
+  ],
+  "verses": 106,
+  "baselineCoverage": {
+    "targetBooks": 66,
+    "targetChapters": 1189,
+    "targetVerses": 31102,
+    "reviewedChapters": 50,
+    "reviewedVerses": 1546,
+    "reviewedUnits": 844,
+    "remainingChapters": 1139,
+    "completedBooks": []
+  },
+  "phase": "complete: allfourreviewedchapters integrated, validated and simulator refreshed; benchmark recorded",
+  "assignments": {
+    "genesis49-50": "/root/genesis13_14",
+    "exodus1-2": "/root/genesis15_16",
+    "independentReview": "/root/genesis6_evidence"
+  },
+  "release": "Local preview only; no archive/package/version bump/store/public deployment/Android release.",
+  "humanTheologicalReview": "pending",
+  "usageMeasurement": "Account-wide whole-percent weekly meter. Record same-window before/after; concurrent work, rounding and lag limit attribution. Paid credits currently0. No credit purchase authorized.",
+  "completedAt": "2026-11-10T23:39:57Z",
+  "finalCoverage": {
+    "chapters": 54,
+    "verses": 1652,
+    "units": 905,
+    "remainingChapters": 1135,
+    "completedBooks": [
+      "Genesis"
+    ]
+  },
+  "next": [
+    "Exodus3",
+    "Exodus4",
+    "Exodus5",
+    "Exodus6"
+  ],
+  "usageBenchmark": "usage-benchmark.json",
+  "unfinishedDrafts": []
+}

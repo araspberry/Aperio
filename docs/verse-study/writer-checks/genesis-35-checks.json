@@ -1,0 +1,164 @@
+{
+  "date": "2026-11-10",
+  "timeZone": "America/New_York",
+  "writer": "AI drafting agent /root/genesis13_14",
+  "status": "frozen-writer-checks-complete",
+  "humanTheologicalReview": "pending",
+  "drafts": [
+    {
+      "file": "genesis-35.json",
+      "bookIndex": 0,
+      "chapter": 35,
+      "writer": "AI drafting agent /root/genesis13_14",
+      "sha256": "8ea10baa76c1ffe9586edf8780f4fed35a289d67167612ecdde6709cb513103f",
+      "sections": 15,
+      "expectedVerses": 29,
+      "coveredVerses": 29,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1553,
+      "reviewedRanges": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          13,
+          15
+        ],
+        [
+          16,
+          17
+        ],
+        [
+          18,
+          18
+        ],
+        [
+          19,
+          20
+        ],
+        [
+          21,
+          22
+        ],
+        [
+          23,
+          26
+        ],
+        [
+          27,
+          27
+        ],
+        [
+          28,
+          29
+        ]
+      ]
+    }
+  ],
+  "actualWriterChecks": [
+    "Read the current native continuation and progress direction, including the Scripture-interpreting-Scripture rule, exact coverage, fresh prose, human-review status and release hold. Checked scratch before saving: no Genesis 35 draft existed. Used the prior chapter schema without changing app files.",
+    "Read all 29 verses of Genesis 35 in the actual bundled Berean Standard Bible, then reread the whole chapter alongside the completed draft. Read every saved unit and paragraph in the final prose pass. All 29 verses appear exactly once in 15 ordered units, with two substantive paragraphs each.",
+    "Read the complete official NET Genesis 35 chapter and 50 translator/study notes. Checked the notes against the actual narrative and retained uncertainty where the notes reconstruct private motives, ages or ritual details beyond the text.",
+    "Read Genesis 28:1–5,10–22 for Isaac’s blessing, Jacob’s flight, the divine appearance, promise of return, stone and oil, naming of Bethel, and vow. Compared these with 35:1–3,6–7,13–15,27. Read Genesis 34:25–31 for the preceding violence and Jacob’s fear of pursuit. The return is explained through those actual narrative connections.",
+    "Read Genesis 31:19,32 for Rachel’s theft of the household gods and Jacob’s unknowing declaration. Genesis 35:2–4 is treated as the whole household’s surrender; the draft does not identify every object’s owner, assert a particular source for the earrings, or claim Rachel’s later death was caused by Jacob’s declaration.",
+    "Read Genesis 49:1–10, especially the condemnation of Simeon and Levi’s anger in 49:5–7. Compared this with the protection from pursuit in 35:5 and the killings in chapter 34. The draft distinguishes preservation of the family from moral approval of the massacre.",
+    "Read actual Hebrew Genesis 35:7 and BDB H1008 for Bethel and El-bethel. The names are explained as house of God and God of Bethel in their narrative setting. The plural form noted by NET is not used to invent a distinct divine or angelic scene. Pillar and drink-offering language follows the text without identifying the offering’s unreported liquid.",
+    "Read Genesis 24:59–61 for Rebekah’s accompanying nurse, actual Hebrew 35:8 and BDB H439 for Allon-bacuth. Deborah’s age, the timing of her move to Jacob’s household, and additional service history remain unstated. The oak-of-weeping explanation follows the actual name and mourning notice.",
+    "Read Genesis 32:24–32 for the earlier Israel naming, and compared the continued use of Jacob and Israel within chapter 35. Read Genesis 17:1–8, 28:3–4 and 48:3–7 for the promise and later recollection. Read BDB H7706 and actual Hebrew 35:11: El Shaddai is given its traditional rendering without declaring a settled etymology.",
+    "Read Genesis 30:22–24 for Rachel’s request for another son and Genesis 48:7 for Jacob’s later recollection of her death. Compared the midwife’s words, difficult labor, death, roadside burial and pillar in 35:16–20. The draft holds birth and bereavement together without presenting suffering as a universal formula or inventing a cause beyond the narrated childbirth.",
+    "Read actual Hebrew 35:18, BDB H1126, H1144 and the complete H3225 right-hand entry. Ben-oni is explained as son of my sorrow or suffering, and Benjamin as son of the right hand. The wider associations of strength or favor are distinguished from Jacob’s unreported reason for the name. No metaphysical system is inferred from the dying idiom.",
+    "Read actual Hebrew 35:22, Genesis 49:3–4 and 1 Chronicles 5:1–2 for Reuben’s act and the loss of birthright. Read 2 Samuel 16:20–22 for the later Absalom analogy. This illuminates the potential challenge to a father’s authority without asserting Reuben’s private motive or inventing Bilhah’s response or consent.",
+    "Read actual Hebrew 35:26 and checked the whole twelve-son list against the births and location stated earlier in this chapter. The Paddan-aram line is treated as a family summary with Benjamin’s explicitly narrated Canaan birth preserved as an exception. Reuben’s firstborn position is distinguished from the later loss of birthright.",
+    "Read Genesis 25:7–11,24–26 for Abraham’s death, Isaac and Ishmael’s burial duty, and Isaac’s age at the twins’ birth. Checked the parallel burial by Esau and Jacob in 35:29 and distinguished gathered-to-his-people language from the separate burial notice.",
+    "Checked the chronology in the actual bundled Genesis 25:26; 35:28; all of 37; 39:1; 41:46–54; 45:5–6; and 47:8–9. Isaac’s death at 180 places Jacob at 120. Joseph is about 39 when Jacob arrives in Egypt at 130, after his appointment at 30, seven abundant years and two famine years. Thus Isaac’s death belongs during Joseph’s earlier Egyptian years, after the sale narrated when Joseph was 17. The reader note states the overlapping narrative chronology briefly rather than making the chapter order a strict date sequence.",
+    "Ran native scripts/verse_study.py validation against the actual bundled canon: 15 units, 29 verses, 1553 paragraph words and no editorial flags. Independently checked exact ordered coverage, two paragraphs in each unit, editorial-draft/human-pending status, and resolution and use of all 30 source IDs.",
+    "Compared normalized twelve-word spans in all draft paragraphs with 1190 local legacy chapter-essay JSON files excluding index.json: no matches. Compared normalized whole paragraphs against 36 existing verse-study chapters: no duplicates. This is a limited local exact-overlap check, not a comprehensive plagiarism certification.",
+    "The parent and independent reviewer each reported reading all 15 units and sources with no required prose corrections. The parent requested a clearer Genesis 35 source label; it was corrected, and the Genesis 37 source label was expanded to reflect the full chapter check. The parent reread both labels and approved freeze; the reviewer cleared the content and requested completion of these checks before freeze. Reader prose has not changed since the provisional save. Independent approval is recorded separately by the reviewer."
+  ],
+  "checkedWebSources": [
+    "https://classic.net.bible.org/bible.php?book=Gen&chapter=35",
+    "https://biblehub.com/bdb/1008.htm",
+    "https://biblehub.com/bdb/439.htm",
+    "https://biblehub.com/bdb/7706.htm",
+    "https://biblehub.com/bdb/1126.htm",
+    "https://biblehub.com/bdb/1144.htm",
+    "https://biblehub.com/bdb/3225.htm",
+    "https://biblehub.com/text/genesis/35-7.htm",
+    "https://biblehub.com/text/genesis/35-8.htm",
+    "https://biblehub.com/text/genesis/35-11.htm",
+    "https://biblehub.com/text/genesis/35-18.htm",
+    "https://biblehub.com/text/genesis/35-22.htm",
+    "https://biblehub.com/text/genesis/35-26.htm"
+  ],
+  "bundledScriptureChecked": [
+    "Genesis 17:1–8",
+    "Genesis 24:59–61",
+    "Genesis 25:7–11,24–26",
+    "Genesis 28:1–5,10–22",
+    "Genesis 30:22–24",
+    "Genesis 31:19,32",
+    "Genesis 32:24–32",
+    "Genesis 34:25–31",
+    "Genesis 35",
+    "Genesis 37",
+    "Genesis 39:1",
+    "Genesis 41:46–54",
+    "Genesis 45:5–6",
+    "Genesis 47:8–9",
+    "Genesis 48:3–7",
+    "Genesis 49:1–10",
+    "2 Samuel 16:20–22",
+    "1 Chronicles 5:1–2"
+  ],
+  "sourceCorrectionsAndLimits": [
+    "NET note 20’s estimate that Deborah was about 180 is not established by the actual passages and was not adopted.",
+    "NET note 39’s reconstruction of Jacob’s private motive for the name Benjamin and note 44’s explanation of Reuben’s motives were not stated as narrative facts. The draft distinguishes the name’s meaning, a later political analogy, and the actions actually narrated.",
+    "NET’s proposed account of the earrings’ origin, an angelic explanation of plural niglu in 35:7, and a definite identification of the drink offering’s contents were not needed for the explanation and were not adopted.",
+    "Benjamin’s Canaan birth is explicit in 35:16–19 and must qualify the Paddan-aram family summary in 35:26. Isaac’s death notice is a narrative closure whose placement is not a claim that all later Joseph episodes occurred afterward.",
+    "BDB’s Shaddai entry records uncertain derivation; the draft gives the traditional translation and contextual promise rather than a claimed literal etymology. Right-hand associations are checked in BDB and are not asserted as Jacob’s stated thought.",
+    "Scripture was checked in the actual bundled BSB; corresponding chapter URLs are supplied for readers. BibleHub generated overview prose was not used. No legacy essay, competitor study note or copyrighted commentary paragraph was copied."
+  ],
+  "resolvedProseCorrections": [
+    {
+      "range": "sources/gen35",
+      "request": "Parent requested an explicit Genesis 35 source label.",
+      "resolution": "Changed the label to Genesis 35 · Berean Standard Bible. Parent reread and accepted it."
+    },
+    {
+      "range": "sources/gen37",
+      "request": "Writer made the label accurately reflect the full chapter reread for chronology and the sale to Egypt.",
+      "resolution": "Changed the label to Genesis 37 · Joseph’s age and arrival in Egypt. Parent reread and accepted it."
+    }
+  ],
+  "limitations": [
+    "Human theological review remains pending. Independent AI reading is a limited review, not human theological approval.",
+    "This record documents the writer’s checks; the independent reviewer records their own approval and final exact-hash review separately.",
+    "No app source, manifest, build, package, store submission, Site deployment, audience setting or other chapter was changed. Only the assigned scratch draft and writer-check record were saved."
+  ]
+}

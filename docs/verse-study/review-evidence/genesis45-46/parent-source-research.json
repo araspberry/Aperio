@@ -1,0 +1,215 @@
+{
+  "checkedAt": "2026-11-10T21:53:35.666060+00:00",
+  "checker": "Primary task /root",
+  "scope": "Genesis45–46 complete parent prose, sources, writer records and final independent evidence read; approved for exact-byte integration.",
+  "bundledScripture": {
+    "file": "aperio-ios/Aperio/Content/data/bible.json",
+    "passages": [
+      "Genesis45:1–28",
+      "Genesis46:1–34",
+      "Genesis12:1–3",
+      "Genesis15:13–16",
+      "Genesis26:1–5,23–25",
+      "Genesis28:13–15",
+      "Genesis35:9–20",
+      "Genesis37:18–36",
+      "Genesis38:6–30",
+      "Genesis41:25–45,50–52",
+      "Genesis42:1–24",
+      "Genesis43:26–34",
+      "Genesis44:18–34",
+      "Genesis47:1–6,27–31",
+      "Genesis49:1–33",
+      "Genesis50:1–21",
+      "Exodus1:1–14",
+      "Exodus3:7–10",
+      "Exodus6:14–20",
+      "Exodus15:11–18",
+      "Numbers26:1–65",
+      "Deuteronomy10:20–22",
+      "Proverbs29:8–11",
+      "Acts7:9–17"
+    ],
+    "method": "Actual bundled BSB read; corresponding public text URLs not all fetched separately."
+  },
+  "webSourcesRead": [
+    {
+      "url": "https://classic.net.bible.org/bible.php?book=Gen&chapter=45&mode=print",
+      "status": "read",
+      "checked": "Full chapter and all34 translator notes."
+    },
+    {
+      "url": "https://classic.net.bible.org/bible.php?book=Gen&chapter=46",
+      "status": "read",
+      "checked": "Full chapter and all29 translator notes via overlapping opens; print endpoint failed."
+    },
+    {
+      "url": "https://biblehub.com/sep/genesis/46.htm",
+      "status": "read",
+      "checked": "Full Brenton English translation of Greek genealogy: expanded/rearranged descendants and75; not an independent Greek manuscript collation."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/45-5.htm",
+      "status": "read",
+      "checked": "Human sale and divine sending for preservation remain explicit together."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/45-7.htm",
+      "status": "read",
+      "checked": "Actual remnant/survival and sending wording."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/45-8.htm",
+      "status": "read",
+      "checked": "Actual father-to-Pharaoh and delegated authority wording."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/45-24.htm",
+      "status": "read",
+      "checked": "Actual ragaz form and journey context."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/45-27.htm",
+      "status": "read",
+      "checked": "Jacob’s human spirit revives on hearing words and seeing wagons."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/46-3.htm",
+      "status": "read",
+      "checked": "Great nation there, reassurance and descent."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/46-4.htm",
+      "status": "read",
+      "checked": "Emphatic bringing up, repeated I and Joseph’s hand on eyes."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/46-15.htm",
+      "status": "read",
+      "checked": "Actual Leah/Dinah/subtotal33 wording; Jacob inclusion is an inference."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/46-23.htm",
+      "status": "read",
+      "checked": "Plural sons heading with one Hushim named."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/46-26.htm",
+      "status": "read",
+      "checked": "Descendants, sons’ wives excluded, sixty-six."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/46-27.htm",
+      "status": "read",
+      "checked": "Two sons born to Joseph in Egypt, household seventy."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/46-34.htm",
+      "status": "read",
+      "checked": "Livestock work, Goshen and Egyptian aversion."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/43-32.htm",
+      "status": "read",
+      "checked": "Actual same to’evah lexeme as46:34, different syntactic form."
+    },
+    {
+      "url": "https://biblehub.com/text/proverbs/29-9.htm",
+      "status": "read",
+      "checked": "Actual ragaz in the context of dispute/rage."
+    },
+    {
+      "url": "https://biblehub.com/text/exodus/15-14.htm",
+      "status": "read",
+      "checked": "Actual ragaz in the context of nations’ terror."
+    },
+    {
+      "url": "https://biblehub.com/text/acts/7-14.htm",
+      "status": "read",
+      "checked": "Actual Greek hebdomekonta pente, seventy-five; displayed textual editions agree."
+    },
+    {
+      "url": "https://biblehub.com/bdb/1.htm",
+      "status": "read",
+      "checked": "Relevant respect/honor and counselor sense with explicit45:8 citation, read via second open."
+    },
+    {
+      "url": "https://biblehub.com/bdb/7611.htm",
+      "status": "read",
+      "checked": "Substantive BDB remnant entry; specific descendant sense45:7 distinguished from later prophetic remnant contexts."
+    },
+    {
+      "url": "https://biblehub.com/bdb/7264.htm",
+      "status": "read",
+      "checked": "Substantive BDB agitation entry including45:24 in fear/awe and Proverbs29:9 in anger."
+    },
+    {
+      "url": "https://biblehub.com/bdb/7307.htm",
+      "status": "read",
+      "checked": "Relevant human vigor/courage section, explicit45:27, read via second open. Does not identify the Holy Spirit in this verse."
+    },
+    {
+      "url": "https://biblehub.com/bdb/5315.htm",
+      "status": "read",
+      "checked": "Relevant person/enumeration senses including all Genesis46 totals, not a general theology of soul."
+    },
+    {
+      "url": "https://biblehub.com/bdb/8441.htm",
+      "status": "read",
+      "checked": "Substantive entry including Egyptian social judgments43:32/46:34, distinguished from judgments attributed to God."
+    }
+  ],
+  "draftReading": {
+    "genesis45": {
+      "units": 16,
+      "paragraphs": 32,
+      "sourceEntries": 23,
+      "status": "All read; final45:3 voice refinement,45:16–18 direct phrasing and broadened Genesis42 source label reread."
+    },
+    "genesis46": {
+      "units": 19,
+      "paragraphs": 38,
+      "sourceEntries": 30,
+      "status": "All read; final46:33–34 heading, added Genesis49 source/citation for46:30 and expanded Genesis38 source label reread."
+    }
+  },
+  "limits": [
+    "NET45 universal reconciliation claim is not adopted as a condition imposed on harmed people. Joseph’s story does not guarantee every sufferer his timetable or reunion.",
+    "NET45 private fear/revenge suggestions are not narrated facts; real ragaz translation range retained.",
+    "NET46 hypothetical Benjamin age and economic/ethnic motivation reconstruction not asserted as established history.",
+    "Brenton’s English Septuagint translation is distinguished from actual Greek Acts7:14; no comprehensive manuscript survey claimed.",
+    "The suggested Jacob-inclusive Leah subtotal explains the arithmetic but remains an inference, not an explicit rule given in46:15.",
+    "Named genealogical arrangements are not forced into invented birth dates or travelers.",
+    "Human theological review and public release remain pending."
+  ],
+  "resolvedParentCorrections": [
+    "46:33–34 heading requested to remove unfamiliar: Egyptians themselves have livestock. Paragraphs already qualify the social picture."
+  ],
+  "writerRecordsReadInFull": [
+    "genesis-45-checks.json",
+    "genesis-46-checks.json"
+  ],
+  "finalEvidenceReadInFull": [
+    "genesis-45-46-independent-review.json",
+    "genesis-45-46-reviewer-validation.json",
+    "genesis-45-46-reviewer-source-research.json"
+  ],
+  "finalWriterRefinementsRead": [
+    "45:3 now asks about Jacob openly as his son.",
+    "45:16–18 removes unnecessary invasion/burden contrast.",
+    "45 source label includes initial Genesis42 grain journey.",
+    "46:33–34 removes unfamiliar from occupation heading.",
+    "46:30 adds Genesis49 for later blessings; parent read49:1–33.",
+    "46 source label broadens Genesis38 to Tamar’s full narrative."
+  ],
+  "freezeAuthorizedAt": "2026-11-10T21:55:58.292216+00:00",
+  "frozenFiles": {
+    "genesis-45.json": "8d46a4790b9f1f88b1424dcac2817ff5392a0069fe716c25d66e086806e676a9",
+    "genesis-46.json": "82b5bbfcba4aa161e8226eced229067a041fd441dbb0e24eec383a6034a08d52",
+    "genesis-45-checks.json": "30f528f903e5a3e2cc6fb208b7b578919c17e92f3196d5c0afba5ae19ad38d2c",
+    "genesis-46-checks.json": "2bb73dcf979f235b8af9b1d7c217d53405d91dc093440b0b7ee2ab2a187116d3",
+    "genesis-45-46-independent-review.json": "6d4725446da650dc058ace07c8ac1088632790ea645d405fd6a37697b3df12b6",
+    "genesis-45-46-reviewer-validation.json": "ba5f840abe9db6a2832bc6f18ec854bd1b8dffaccadc70910b70cbeeb68318b4"
+  },
+  "independentFinalSeal": "Accepted after full parent reading; all six frozen hashes verified."
+}
