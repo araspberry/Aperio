@@ -40,6 +40,10 @@ struct PersonalData: Codable {
     var activePlan: String?
     /// Days (yyyy-MM-dd) the daily quiz was finished.
     var quizDays: [String]?
+    /// Chapters opened most recently, newest first (for the passage picker).
+    var recentPassages: [Passage]?
+    /// Chapters read to the end, as "book:chapter".
+    var chaptersRead: [String]?
 }
 @MainActor final class PersonalStore: ObservableObject {
     @Published private(set) var data = PersonalData()

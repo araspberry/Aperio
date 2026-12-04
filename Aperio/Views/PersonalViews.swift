@@ -146,8 +146,12 @@ struct SearchView: View {
     @EnvironmentObject var navigation: NavigationState
     @EnvironmentObject var personal: PersonalStore
     @Environment(\.dismiss) var dismiss
-    @State private var query = ""
+    @State private var query: String
     @State private var results = [SearchResult]()
+    init(library: ContentLibrary, initialQuery: String = "") {
+        self.library = library
+        _query = State(initialValue:initialQuery)
+    }
     @State private var searching = false
     var body: some View {
         NavigationStack {

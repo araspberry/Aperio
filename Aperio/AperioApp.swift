@@ -40,6 +40,8 @@ import SwiftUI
     @Published var study = false
     @Published var selectedVerse: Int?
     @Published var wordSelection: ReaderWordSelection?
+    /// Words the passage picker hands to Search Scripture.
+    @Published var searchRequest: String?
     func read(_ passage: Passage) { self.passage = passage; selectedVerse = nil; wordSelection = nil; study = false; tab = 1 }
 }
 struct AppShell: View {
@@ -113,8 +115,9 @@ struct AppShell: View {
                 openNotification()
             }
             .onChange(of:notificationRouter.destination?.id) { _,_ in openNotification() }
-            .onChange(of:navigation.passage) { _,new in personal.update { $0.passage = new } }
-            .sheet(isPresented:$search) { SearchView(library:library).environmentObject(navigation) }
+            .onChange(of:navigation.passage) { _,new in personal.update { $0.passage = new }; personal.recordRecent(new) }
+            .onChange(of:navigation.searchRequest) { _,request in if request != nil { search = true } }
+            .sheet(isPresented:$search,onDismiss:{ navigation.searchRequest = nil }) { SearchView(library:library,initialQuery:navigation.searchRequest ?? "").environmentObject(navigation) }
             .sheet(isPresented:$settings) { SettingsView(notifications:notifications) }
             .sheet(isPresented:$subscribe) { VerseSubscriptionView(store:newsletter,notifications:notifications) }
             .alert("Couldn’t save",isPresented:Binding(get:{personal.error != nil},set:{if !$0 { personal.error = nil }})) { Button("OK",role:.cancel) {} } message:{ Text(personal.error ?? "") }

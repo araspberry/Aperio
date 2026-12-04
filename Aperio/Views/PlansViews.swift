@@ -32,6 +32,10 @@ extension PersonalStore {
             all[plan.id] = progress
             data.planProgress = all
             data.activePlan = progress.finished == nil ? plan.id : data.activePlan == plan.id ? nil : data.activePlan
+            // Plan readings count toward the chapters you've read.
+            var read = data.chaptersRead ?? []
+            for reading in plan.days[day].readings { if let p = library.passage(reading), !read.contains("\(p.book):\(p.chapter)") { read.append("\(p.book):\(p.chapter)") } }
+            data.chaptersRead = read
             if !note.isEmpty, let first = plan.days[day].readings.first, let passage = library.passage(first) {
                 let entry = "\(plan.title), day \(day+1) · \(note)"
                 if let index = data.annotations.firstIndex(where: { $0.passage == passage }) {
