@@ -735,9 +735,10 @@ final class AperioUITests: XCTestCase {
         XCTAssertTrue(app.buttons["tab.journal"].isSelected)
         shot("31-capsule-journal")
         app.buttons["tab.bible"].tap(); sleep(1)
-        let dock = app.otherElements["reader.dock"].exists ? app.otherElements["reader.dock"] : app.descendants(matching:.any)["reader.dock"].firstMatch
-        XCTAssertTrue(dock.waitForExistence(timeout:10))
-        XCTAssertLessThanOrEqual(dock.frame.maxY,app.buttons["tab.bible"].frame.minY,"Dock sits above the capsule")
+        let study = app.buttons["reader.study"]
+        XCTAssertTrue(study.waitForExistence(timeout:10))
+        XCTAssertEqual(study.frame.midY,app.buttons["tab.bible"].frame.midY,accuracy:2,"Study sits inside the capsule")
+        XCTAssertFalse(app.descendants(matching:.any)["reader.dock"].exists,"No separate dark Study bar")
         shot("32-capsule-reader")
         app.buttons["tab.today"].tap()
         app.buttons["header.appearance"].tap()
@@ -745,6 +746,41 @@ final class AperioUITests: XCTestCase {
         shot("33-capsule-night")
         app.buttons["tab.journal"].tap(); sleep(1)
         shot("34-capsule-journal-night")
+        app.buttons["header.appearance"].tap()
+        if app.buttons["Automatic"].waitForExistence(timeout:5) { app.buttons["Automatic"].tap() }
+    }
+
+    func testReaderCapsule() {
+        continueAfterFailure = false
+        let folder = ProcessInfo.processInfo.environment["UX_SCREENS_DIR"]
+        let app = XCUIApplication()
+        func shot(_ name:String) {
+            sleep(1)
+            let image = app.screenshot()
+            let attachment = XCTAttachment(screenshot:image); attachment.name = name; attachment.lifetime = .keepAlways; add(attachment)
+            if let folder { try? image.pngRepresentation.write(to:URL(fileURLWithPath:folder).appendingPathComponent(name+".png")) }
+        }
+        app.launchEnvironment["APERIO_UI_TEST"] = "1"
+        app.launchEnvironment["APERIO_UI_TEST_RESET"] = "1"
+        app.launch()
+        app.open(URL(string:"aperio://reader/#James/1/1")!)
+        let study = app.buttons["reader.study"]
+        XCTAssertTrue(study.waitForExistence(timeout:20))
+        XCTAssertEqual(study.frame.midY,app.buttons["tab.bible"].frame.midY,accuracy:2)
+        shot("76-reader-capsule")
+        let reader = app.scrollViews["reader.scroll"]
+        reader.swipeUp(velocity:.slow)
+        XCTAssertTrue(study.waitForNonExistence(timeout:3),"Capsule tucks away while reading on")
+        shot("77-reader-capsule-hidden")
+        reader.swipeDown(velocity:.slow)
+        XCTAssertTrue(study.waitForExistence(timeout:3),"Capsule returns when scrolling back")
+        study.tap()
+        XCTAssertTrue(app.buttons["Close Study Center"].waitForExistence(timeout:5))
+        app.buttons["Close Study Center"].tap()
+        app.buttons["header.appearance"].tap()
+        XCTAssertTrue(app.buttons["Night"].waitForExistence(timeout:5)); app.buttons["Night"].tap()
+        XCTAssertTrue(study.waitForExistence(timeout:5))
+        shot("78-reader-capsule-night")
         app.buttons["header.appearance"].tap()
         if app.buttons["Automatic"].waitForExistence(timeout:5) { app.buttons["Automatic"].tap() }
     }

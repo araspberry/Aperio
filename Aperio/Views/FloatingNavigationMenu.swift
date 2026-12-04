@@ -1,5 +1,13 @@
 import SwiftUI
 
+/// Switches for the reader's bottom chrome, so each part can be turned off on its own.
+enum ReaderChrome {
+    /// Study lives inside the floating tab capsule instead of a separate dark bar.
+    static let studyInTabBar = true
+    /// The capsule tucks away while reading down a chapter (never with VoiceOver on).
+    static let hidesWhileReading = true
+}
+
 /// The app's four destinations, in a small frosted capsule floating above the
 /// bottom edge. Prayer and Saved share Journal (tabs 2 and 3); Account and
 /// Give share You (tabs 4 and 5).
@@ -10,8 +18,13 @@ struct AperioTabBar: View {
     /// Room content must leave at the bottom so the capsule never covers it.
     static let clearance: CGFloat = height + lift
     @EnvironmentObject var navigation: NavigationState
+    @EnvironmentObject var personal: PersonalStore
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @Namespace private var pill
+    /// On the Bible tab with a chapter open, Study joins the capsule.
+    private var showsStudy: Bool {
+        ReaderChrome.studyInTabBar && navigation.tab == 1 && navigation.passage.chapter > 0 && personal.data.activeJourney == nil
+    }
     private struct Item { let title: String; let icon: String; let tabs: [Int] }
     private let items = [
         Item(title:"Today",icon:"sun.horizon",tabs:[0]),
@@ -33,7 +46,7 @@ struct AperioTabBar: View {
                 } label: {
                     HStack(spacing:7) {
                         Image(systemName:selected ? item.icon + ".fill" : item.icon).font(.system(size:19,weight:.medium))
-                        if selected { Text(item.title).font(.subheadline.weight(.semibold)).lineLimit(1).fixedSize() }
+                        if selected && !(showsStudy && item.tabs == [1]) { Text(item.title).font(.subheadline.weight(.semibold)).lineLimit(1).fixedSize() }
                     }
                     .foregroundStyle(selected ? Theme.paper : Theme.muted)
                     .padding(.horizontal,selected ? 16 : 0)
@@ -47,7 +60,20 @@ struct AperioTabBar: View {
                     .accessibilityAddTraits(selected ? [.isSelected,.isButton] : .isButton)
                     .accessibilityIdentifier("tab.\(item.title.lowercased())")
             }
-        }.padding(6).frame(height:Self.height)
+            if showsStudy {
+                Rectangle().fill(Theme.line).frame(width:1,height:24).padding(.horizontal,6).accessibilityHidden(true)
+                Button { navigation.study = true } label: {
+                    HStack(spacing:6) {
+                        Image(systemName:"books.vertical").font(.system(size:16,weight:.semibold))
+                        Text("Study").font(.subheadline.weight(.semibold)).lineLimit(1).fixedSize()
+                    }.foregroundStyle(Theme.olive).padding(.horizontal,14).frame(minHeight:46)
+                        .background(Theme.olive.opacity(Theme.isNight ? 0.22 : 0.12),in:Capsule())
+                        .contentShape(Capsule())
+                }.buttonStyle(.plain).transition(.opacity.combined(with:.scale(scale:0.9)))
+                    .accessibilityLabel("Open Study Center").accessibilityIdentifier("reader.study")
+            }
+        }.animation(reduceMotion ? nil : .spring(response:0.32,dampingFraction:0.82),value:showsStudy)
+        .padding(6).frame(height:Self.height)
             .modifier(FloatingGlass())
             .padding(.bottom,Self.lift)
             .accessibilityElement(children:.contain)

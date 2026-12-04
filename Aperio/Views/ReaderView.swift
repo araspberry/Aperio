@@ -279,6 +279,8 @@ struct ReaderView: View {
     /// Called while the reader drags the page: true when reading on (down), false going back up.
     private func readingScroll(_ hide:Bool) {
         guard !navigation.study, !(hide && actionVerse != nil) else { return }
+        // VoiceOver users always keep the capsule within reach.
+        if hide && (!ReaderChrome.hidesWhileReading || UIAccessibility.isVoiceOverRunning) { return }
         if navigation.chromeHidden != hide { navigation.chromeHidden = hide }
     }
 
@@ -305,7 +307,7 @@ struct ReaderView: View {
             }
             if let verse = actionVerse.flatMap({ v in scripture.verses(passage,library:library).first { $0.v == v } }) {
                 actionBar(verse).transition(bottomTransition)
-            } else if !navigation.chromeHidden {
+            } else if !navigation.chromeHidden && (journey != nil || !ReaderChrome.studyInTabBar) {
                 dock.transition(bottomTransition)
             }
         }.frame(maxWidth:560)
@@ -503,6 +505,7 @@ private struct ReaderVerticalScrollGuard: UIViewRepresentable {
         }()
         private var reported: Bool?
         private weak var attached: UIScrollView?
+        private var offsetWatch: NSKeyValueObservation?
         private lazy var swipeLeft: UISwipeGestureRecognizer = {
             let swipe = UISwipeGestureRecognizer(target:self,action:#selector(swiped(_:)))
             swipe.direction = .left; swipe.delegate = self; return swipe
@@ -528,6 +531,12 @@ private struct ReaderVerticalScrollGuard: UIViewRepresentable {
                         scroll.addGestureRecognizer(swipeLeft); scroll.addGestureRecognizer(swipeRight); scroll.addGestureRecognizer(hold)
                         scroll.panGestureRecognizer.addTarget(self,action:#selector(panned(_:)))
                         attached = scroll
+                        // A fling that coasts to the end of the chapter brings the capsule back too.
+                        offsetWatch = scroll.observe(\.contentOffset,options:[.new]) { [weak self] scroll,_ in
+                            guard scroll.contentSize.height > scroll.bounds.height,
+                                  scroll.contentOffset.y + scroll.bounds.height >= scroll.contentSize.height - 140 else { return }
+                            DispatchQueue.main.async { self?.report(false) }
+                        }
                     }
                     return
                 }
@@ -546,7 +555,9 @@ private struct ReaderVerticalScrollGuard: UIViewRepresentable {
             case .began: reported = nil
             case .changed:
                 let travel = pan.translation(in:scroll).y
-                if scroll.contentOffset.y < 60 { report(false) }
+                // Near the top or the end of the chapter, bring the capsule back.
+                let nearEnd = scroll.contentOffset.y + scroll.bounds.height >= scroll.contentSize.height - 140
+                if scroll.contentOffset.y < 60 || nearEnd { report(false) }
                 else if travel < -36 { report(true) }
                 else if travel > 36 { report(false) }
             default: break
