@@ -351,7 +351,7 @@ final class AperioUITests: XCTestCase {
         app.buttons["reader.passagePicker"].tap()
         let search = app.textFields["picker.search"]
         XCTAssertTrue(search.waitForExistence(timeout:5))
-        XCTAssertTrue(app.buttons["picker.book.0"].exists)
+        XCTAssertTrue(app.otherElements["picker.dial"].exists || app.descendants(matching:.any)["picker.dial"].exists)
         capture("preview-02-books")
         // Typing a reference goes straight there.
         search.tap(); search.typeText("rom 1 24")
@@ -792,9 +792,73 @@ final class AperioUITests: XCTestCase {
     /// A chapter tile in the open book of the passage picker, scrolled into reach.
     private func pickerChapter(_ app: XCUIApplication, _ chapter: Int) -> XCUIElement {
         let tile = app.buttons["picker.chapter.\(chapter)"]
+        _ = app.textFields["picker.search"].waitForExistence(timeout:5)
+        for _ in 0..<6 where !(tile.exists && tile.isHittable) { app.scrollViews["picker.content"].swipeUp(velocity:.slow) }
         XCTAssertTrue(tile.waitForExistence(timeout:5))
-        for _ in 0..<4 where !tile.isHittable { app.scrollViews["picker.content"].swipeUp(velocity:.slow) }
         return tile
+    }
+
+    /// The book dial: drag the dot around the ring; the book shows in the middle.
+    func testBookDial() {
+        continueAfterFailure = false
+        let folder = ProcessInfo.processInfo.environment["UX_SCREENS_DIR"]
+        let app = XCUIApplication()
+        func shot(_ name:String) {
+            sleep(1)
+            let image = app.screenshot()
+            let attachment = XCTAttachment(screenshot:image); attachment.name = name; attachment.lifetime = .keepAlways; add(attachment)
+            if let folder { try? image.pngRepresentation.write(to:URL(fileURLWithPath:folder).appendingPathComponent(name+".png")) }
+        }
+        app.launchEnvironment["APERIO_UI_TEST"] = "1"
+        app.launchEnvironment["APERIO_UI_TEST_RESET"] = "1"
+        app.launch()
+        app.open(URL(string:"aperio://reader/#John/3/1")!)
+        let picker = app.buttons["reader.passagePicker"]
+        XCTAssertTrue(picker.waitForExistence(timeout:20)); sleep(1)
+        picker.tap()
+        let dial = app.descendants(matching:.any)["picker.dial"]
+        XCTAssertTrue(dial.waitForExistence(timeout:5))
+        if app.buttons["Dial"].exists && !app.buttons["Dial"].isSelected { app.buttons["Dial"].tap() }
+        XCTAssertTrue((dial.value as? String ?? "").contains("John"))
+        shot("85-dial-open")
+        // Drag the dot from John round to the Psalms.
+        func spot(_ book: Double) -> XCUICoordinate {
+            let frame = dial.frame
+            let side = min(frame.width,340), radius = side/2 - 22
+            let center = CGPoint(x:frame.midX,y:frame.minY + side/2)
+            let a = CGFloat((135 + 270 * book / 65) * Double.pi / 180)
+            return app.coordinate(withNormalizedOffset:.zero).withOffset(CGVector(dx:center.x + CGFloat(cos(Double(a))) * radius,dy:center.y + CGFloat(sin(Double(a))) * radius))
+        }
+        spot(42).press(forDuration:0.2,thenDragTo:spot(18),withVelocity:.slow,thenHoldForDuration:0.3)
+        XCTAssertTrue((dial.value as? String ?? "").contains("Poetry & Wisdom"),"Dial moved to \(dial.value ?? "")")
+        let chapter = app.buttons["picker.chapter.1"]
+        XCTAssertTrue(chapter.waitForExistence(timeout:5),"Letting go shows the book's chapters")
+        shot("86-dial-psalms-chapters")
+        sleep(1)
+        // A tap on the ring jumps straight there.
+        spot(57).tap()
+        let chosen = (dial.value as? String ?? "").components(separatedBy:",").first ?? ""
+        XCTAssertTrue((dial.value as? String ?? "").contains("Letters"),"Tapped near Hebrews, got \(chosen)")
+        pickerChapter(app,1).tap()
+        XCTAssertTrue(picker.waitForExistence(timeout:5))
+        XCTAssertTrue(picker.label.contains("\(chosen) 1,"),"\(picker.label) should be \(chosen) 1")
+        // The grid is still there for anyone who prefers it.
+        picker.tap()
+        XCTAssertTrue(app.buttons["Grid"].waitForExistence(timeout:5)); app.buttons["Grid"].tap()
+        XCTAssertTrue(app.buttons["picker.book.0"].waitForExistence(timeout:5))
+        app.buttons["Dial"].tap()
+        XCTAssertTrue(dial.waitForExistence(timeout:5))
+        app.buttons["picker.close"].tap()
+        for (theme,name) in [("Night","87-dial-night"),("Sepia","88-dial-sepia")] {
+            app.buttons["header.appearance"].tap()
+            XCTAssertTrue(app.buttons[theme].waitForExistence(timeout:5)); app.buttons[theme].tap()
+            XCTAssertTrue(picker.waitForExistence(timeout:5)); picker.tap()
+            XCTAssertTrue(dial.waitForExistence(timeout:5))
+            shot(name)
+            app.buttons["picker.close"].tap()
+        }
+        app.buttons["header.appearance"].tap()
+        if app.buttons["Automatic"].waitForExistence(timeout:5) { app.buttons["Automatic"].tap() }
     }
 
     /// The redesigned "Go to" picker: type anything, or tap a book then a chapter.
@@ -822,7 +886,7 @@ final class AperioUITests: XCTestCase {
         let search = app.textFields["picker.search"]
         XCTAssertTrue(search.waitForExistence(timeout:5))
         XCTAssertTrue(app.buttons["picker.recent.0"].exists || app.buttons["picker.recent.1"].exists,"Recent chapters show up top")
-        XCTAssertTrue(app.buttons["picker.book.42"].isSelected,"The current book opens with its chapters showing")
+        XCTAssertTrue((app.descendants(matching:.any)["picker.dial"].value as? String ?? "").contains("John"),"The dial starts on the current book")
         shot("79-picker-open")
         search.tap(); search.typeText("jn 3 16")
         let best = app.buttons["picker.best"]

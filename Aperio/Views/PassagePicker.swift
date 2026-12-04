@@ -36,7 +36,11 @@ struct PassagePicker: View {
     @Environment(\.dismiss) private var dismiss
     @Environment(\.dynamicTypeSize) private var typeSize
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
-    @AppStorage("picker.alphabetical") private var alphabetical = false
+    /// "dial" (the ring), "grid" (books by section) or "az".
+    @AppStorage("picker.layout") private var layout = "dial"
+    private var alphabetical: Bool { layout == "az" }
+    @State private var dialBook: Int
+    @State private var dialScroll = 0
     @State private var query = ""
     @State private var expanded: Int?
     @State private var chooseVerse = false
@@ -48,6 +52,7 @@ struct PassagePicker: View {
         self.library = library
         current = passage
         _expanded = State(initialValue:passage.book)
+        _dialBook = State(initialValue:passage.book)
     }
 
     var body: some View {
@@ -60,14 +65,20 @@ struct PassagePicker: View {
                         if query.trimmingCharacters(in:.whitespaces).isEmpty {
                             continueRow
                             booksHeader
-                            if alphabetical { alphabeticalGrid } else { sectionedGrid }
+                            if layout == "dial" { dialSection } else if alphabetical { alphabeticalGrid } else { sectionedGrid }
                         } else {
                             searchResults
                         }
                     }.padding(.horizontal,20).padding(.top,6).padding(.bottom,40)
                 }.scrollDismissesKeyboard(.interactively).accessibilityIdentifier("picker.content")
+                    .onChange(of:dialScroll) { _,_ in
+                        DispatchQueue.main.asyncAfter(deadline:.now()+0.05) {
+                            withAnimation(reduceMotion ? nil : .easeInOut(duration:0.35)) { proxy.scrollTo("dial",anchor:.top) }
+                        }
+                    }
                     .onChange(of:expanded) { _,book in
                         guard let book else { return }
+                        if layout == "dial" { dialBook = book; dialScroll += 1; return }
                         DispatchQueue.main.asyncAfter(deadline:.now()+0.05) {
                             withAnimation(reduceMotion ? nil : .easeInOut(duration:0.25)) { proxy.scrollTo("book.\(book)",anchor:.top) }
                         }
@@ -236,10 +247,30 @@ struct PassagePicker: View {
         HStack {
             Eyebrow(text:"Books")
             Spacer()
-            Picker("Order",selection:$alphabetical) {
-                Text("Bible order").tag(false)
-                Text("A–Z").tag(true)
+            Picker("Show books as",selection:$layout) {
+                Text("Dial").tag("dial")
+                Text("Grid").tag("grid")
+                Text("A–Z").tag("az")
             }.pickerStyle(.segmented).fixedSize().accessibilityIdentifier("picker.order")
+        }
+    }
+
+    /// The ring from the sketch: drag the dot to a book, let go to see its chapters.
+    private var dialSection: some View {
+        VStack(spacing:14) {
+            BookDial(library:library,book:$dialBook,current:current.book,read:{ book in
+                let total = library.books[book].chapters.count
+                return (1...total).filter { personal.readChapters.contains("\(book):\($0)") }.count
+            }) { book in
+                withAnimation(reduceMotion ? nil : .spring(response:0.32,dampingFraction:0.86)) {
+                    verseChapter = nil
+                    if expanded == book { dialScroll += 1 } else { expanded = book }
+                }
+            }.id("dial")
+            if let open = expanded {
+                chapterPanel(open).opacity(open == dialBook ? 1 : 0.35)
+                    .animation(reduceMotion ? nil : .easeInOut(duration:0.2),value:dialBook)
+            }
         }
     }
 
@@ -418,5 +449,192 @@ struct PassagePicker: View {
     private func searchScripture(_ text: String) {
         dismiss()
         DispatchQueue.main.asyncAfter(deadline:.now()+0.45) { navigation.searchRequest = text }
+    }
+}
+
+// MARK: Book dial
+
+/// A ring open at the bottom, like a gauge: Genesis at the lower left, Revelation at
+/// the lower right. Drag the dot around it; the book under the dot shows in the middle.
+struct BookDial: View {
+    let library: ContentLibrary
+    @Binding var book: Int
+    let current: Int
+    var read: (Int) -> Int
+    var onChoose: (Int) -> Void
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @State private var dragging = false
+    @State private var sectionTick = 0
+
+    static let start = 135.0, sweep = 270.0
+    private var last: Int { library.books.count - 1 }
+    private func angle(_ index: Int) -> Double { Self.start + Self.sweep * Double(index) / Double(max(1,last)) }
+
+    var body: some View {
+        GeometryReader { geo in
+            let side = Double(min(geo.size.width,340))
+            let radius = side/2 - 22, ring = 20.0
+            let center = CGPoint(x:geo.size.width/2,y:side/2)
+            ZStack {
+                track(radius:radius,ring:ring,center:center)
+                ticks(radius:radius - ring/2 - 7,center:center)
+                knob.position(point(angle(book),radius,center))
+                    .animation(reduceMotion ? nil : .spring(response:0.22,dampingFraction:0.8),value:book)
+                endLabel("Old Testament",angle:Self.start,radius:radius,center:center)
+                endLabel("New Testament",angle:Self.start + Self.sweep,radius:radius,center:center)
+                // A tap anywhere on the ring jumps there; only the dot itself drags,
+                // so scrolling the sheet over the ring never turns it by accident.
+                Color.clear
+                    .contentShape(Ring(center:center,inner:radius - ring/2 - 22,outer:radius + ring/2 + 22),eoFill:true)
+                    .onTapGesture(coordinateSpace:.named("dial")) { location in
+                        move(to:index(at:location,center:center)); onChoose(book)
+                    }
+                    .accessibilityElement()
+                    .accessibilityLabel("Book dial")
+                    .accessibilityValue("\(library.books[book].name), \(BibleCanon.section(of:book).title)")
+                    .accessibilityHint("Swipe up or down to change the book. Its chapters appear below.")
+                    .accessibilityAdjustableAction { direction in
+                        switch direction {
+                        case .increment: move(to:min(last,book + 1)); onChoose(book)
+                        case .decrement: move(to:max(0,book - 1)); onChoose(book)
+                        @unknown default: break
+                        }
+                    }
+                    .accessibilityIdentifier("picker.dial")
+                centre.frame(width:radius * 1.35).position(x:center.x,y:center.y + 4)
+                Circle().fill(Color.clear).frame(width:64,height:64).contentShape(Circle())
+                    .position(point(angle(book),radius,center))
+                    .gesture(drag(center:center))
+                    .accessibilityHidden(true)
+            }.coordinateSpace(.named("dial"))
+        }
+        .frame(height:350)
+        .sensoryFeedback(.selection,trigger:book)
+        .sensoryFeedback(.impact(weight:.medium,intensity:0.8),trigger:sectionTick)
+    }
+
+    // MARK: Parts
+
+    private func track(radius: Double, ring: Double, center: CGPoint) -> some View {
+        let half = Self.sweep / Double(last) / 2, gap = 1.4
+        return ForEach(BibleCanon.sections) { section in
+            let from = angle(section.books.lowerBound) - half + gap/2
+            let to = angle(section.books.upperBound) + half - gap/2
+            let on = section.books.contains(book)
+            Circle().trim(from:0,to:max(0.002,(to - from) / 360))
+                .stroke(tint(section).opacity(Theme.isNight ? (on ? 0.75 : 0.32) : (on ? 0.85 : 0.38)),
+                        style:StrokeStyle(lineWidth:ring,lineCap:.butt))
+                .rotationEffect(.degrees(from))
+                .frame(width:radius * 2,height:radius * 2)
+                .position(center)
+        }
+    }
+
+    private func ticks(radius: Double, center: CGPoint) -> some View {
+        Canvas { context, _ in
+            for index in 0...last {
+                let major = BibleCanon.sections.contains { $0.books.lowerBound == index }
+                let a = angle(index) * .pi / 180
+                let length = major ? 7.0 : 3.5
+                var line = Path()
+                line.move(to:CGPoint(x:center.x + cos(a) * radius,y:center.y + sin(a) * radius))
+                line.addLine(to:CGPoint(x:center.x + cos(a) * (radius - length),y:center.y + sin(a) * (radius - length)))
+                let color = index == book ? Theme.olive : index == current ? Theme.olive.opacity(0.7) : Theme.muted.opacity(major ? 0.6 : 0.3)
+                context.stroke(line,with:.color(color),lineWidth:index == book || major ? 1.6 : 1)
+            }
+        }.allowsHitTesting(false).accessibilityHidden(true)
+    }
+
+    private var knob: some View {
+        Circle().fill(Theme.olive).frame(width:dragging ? 40 : 34,height:dragging ? 40 : 34)
+            .overlay { Circle().strokeBorder(Theme.paper,lineWidth:3) }
+            .overlay { Circle().fill(Theme.paper).frame(width:8,height:8) }
+            .shadow(color:.black.opacity(Theme.isNight ? 0.5 : 0.18),radius:dragging ? 10 : 5,y:2)
+            .animation(reduceMotion ? nil : .easeOut(duration:0.15),value:dragging)
+            .allowsHitTesting(false).accessibilityHidden(true)
+    }
+
+    private var centre: some View {
+        let section = BibleCanon.section(of:book)
+        let chapters = library.books[book].chapters.count
+        let done = read(book)
+        return VStack(spacing:6) {
+            Eyebrow(text:section.title)
+            Text(library.books[book].name).font(Theme.serif(40)).tracking(-0.8)
+                .lineLimit(2).minimumScaleFactor(0.45).multilineTextAlignment(.center)
+                .contentTransition(reduceMotion ? .identity : .opacity)
+            Text("\(chapters) \(chapters == 1 ? "chapter" : "chapters") · Book \(book + 1) of \(last + 1)")
+                .font(.caption).foregroundStyle(Theme.muted).lineLimit(1).minimumScaleFactor(0.7)
+            if done > 0 {
+                Text(done == chapters ? "All read" : "\(done) read").font(.caption2.weight(.semibold)).foregroundStyle(Theme.olive)
+            }
+            Button { onChoose(book) } label: {
+                Label("Chapters",systemImage:"chevron.down").font(.subheadline.weight(.semibold))
+                    .padding(.horizontal,16).frame(minHeight:40)
+                    .foregroundStyle(Theme.isNight ? Theme.paper : Color.white)
+                    .background(Theme.olive,in:Capsule())
+            }.buttonStyle(.plain).padding(.top,6)
+                .accessibilityLabel("Show chapters of \(library.books[book].name)")
+                .accessibilityIdentifier("picker.dialChoose")
+        }.foregroundStyle(Theme.ink)
+    }
+
+    private func endLabel(_ text: String, angle: Double, radius: Double, center: CGPoint) -> some View {
+        let p = point(angle,radius,center)
+        return Text(text).font(.caption2.weight(.semibold)).foregroundStyle(Theme.muted)
+            .fixedSize().position(x:p.x,y:p.y + 30).accessibilityHidden(true)
+    }
+
+    // MARK: Dragging
+
+    private func drag(center: CGPoint) -> some Gesture {
+        DragGesture(minimumDistance:0,coordinateSpace:.named("dial"))
+            .onChanged { value in
+                let index = self.index(at:value.location,center:center)
+                // Sliding through the gap at the bottom never jumps Revelation ↔ Genesis.
+                if dragging, abs(index - book) > last / 2 { return }
+                dragging = true
+                move(to:index)
+            }
+            .onEnded { _ in dragging = false; onChoose(book) }
+    }
+
+    private func move(to index: Int) {
+        guard index != book else { return }
+        if BibleCanon.section(of:index).id != BibleCanon.section(of:book).id { sectionTick += 1 }
+        book = index
+    }
+
+    private func index(at location: CGPoint, center: CGPoint) -> Int {
+        var degrees = Double(atan2(location.y - center.y,location.x - center.x)) * 180 / Double.pi
+        if degrees < 0 { degrees += 360 }
+        var along = degrees - Self.start
+        if along < 0 { along += 360 }
+        if along > Self.sweep { along = along > Self.sweep + (360 - Self.sweep) / 2 ? 0 : Self.sweep }
+        return Int((along / Self.sweep * Double(last)).rounded())
+    }
+
+    private func point(_ degrees: Double, _ radius: Double, _ center: CGPoint) -> CGPoint {
+        let a = degrees * .pi / 180
+        return CGPoint(x:center.x + CGFloat(cos(a) * radius),y:center.y + CGFloat(sin(a) * radius))
+    }
+
+    private func tint(_ section: BibleCanon.Section) -> Color {
+        let hex: UInt32 = switch section.id {
+        case "law": 0xC9A66B; case "history": 0xB98A6E; case "wisdom": 0x8FA37A; case "prophets": 0x7F93A8
+        case "gospels": 0x7E9B62; case "letters": 0x8E8AA6; default: 0xA77F8F
+        }
+        return Color(hex:hex)
+    }
+}
+
+/// The band the dial answers touches in, so the middle and outside still scroll.
+private struct Ring: Shape {
+    let center: CGPoint; let inner: Double; let outer: Double
+    func path(in rect: CGRect) -> Path {
+        var path = Path()
+        path.addEllipse(in:CGRect(x:center.x - outer,y:center.y - outer,width:outer * 2,height:outer * 2))
+        path.addEllipse(in:CGRect(x:center.x - inner,y:center.y - inner,width:inner * 2,height:inner * 2))
+        return path
     }
 }
