@@ -24,6 +24,8 @@ struct PersonalData: Codable {
     var appearance: String?
     /// True when Scripture is shown as running paragraphs instead of verse by verse.
     var paragraphLayout: Bool?
+    /// Days (yyyy-MM-dd) the reader finished Begin today or marked as read.
+    var rhythmDays: [String]?
 }
 @MainActor final class PersonalStore: ObservableObject {
     @Published private(set) var data = PersonalData()

@@ -947,25 +947,67 @@ final class AperioUITests: XCTestCase {
     /// Home's morning-light wash at four times of day, saved like the tour.
     func testUXHomeTimesOfDay() {
         let folder = ProcessInfo.processInfo.environment["UX_SCREENS_DIR"]
-        for (hour,name) in [(8,"morning"),(14,"midday"),(19,"evening"),(22,"night")] {
+        func save(_ app:XCUIApplication,_ name:String) {
+            let image = app.screenshot()
+            let attachment = XCTAttachment(screenshot:image); attachment.name = name; attachment.lifetime = .keepAlways; add(attachment)
+            if let folder { try? image.pngRepresentation.write(to:URL(fileURLWithPath:folder).appendingPathComponent(name+".png")) }
+        }
+        for (hour,name) in [(7,"35-today-dawn"),(13,"36-today-midday"),(19,"37-today-dusk"),(23,"38-today-night")] {
             let app = XCUIApplication()
             app.launchEnvironment["APERIO_UI_TEST"] = "1"
             app.launchEnvironment["APERIO_UI_TEST_RESET"] = "1"
             app.launchEnvironment["APERIO_HOME_HOUR"] = "\(hour)"
             app.launch()
             XCTAssertTrue(app.staticTexts["home.verse"].waitForExistence(timeout:20))
-            XCTAssertTrue(app.buttons["home.readInContext"].exists && app.buttons["home.reflect"].exists)
-            app.swipeDown(); sleep(2)
-            let image = app.screenshot()
-            if let folder { try? image.pngRepresentation.write(to:URL(fileURLWithPath:folder).appendingPathComponent("home-\(hour < 10 ? "0" : "")\(hour)-\(name).png")) }
-            if hour == 8 {
-                app.swipeUp(); sleep(2)
-                if let folder { try? app.screenshot().pngRepresentation.write(to:URL(fileURLWithPath:folder).appendingPathComponent("home-08-morning-scrolled.png")) }
-                app.swipeDown()
-                app.buttons["home.reflect"].tap()
-                XCTAssertTrue(app.buttons["Close Study Center"].waitForExistence(timeout:5),"Reflect opens Study Center")
+            XCTAssertTrue(app.buttons["home.begin"].exists && app.buttons["home.readInContext"].exists)
+            // Ephesians 2:8 ends mid-sentence: the verse runs on to 2:9.
+            if app.staticTexts["home.reference"].label.hasPrefix("Ephesians") {
+                XCTAssertTrue(app.staticTexts["home.reference"].label.contains("2:8–9"),app.staticTexts["home.reference"].label)
             }
+            sleep(2)
+            XCTAssertTrue(app.buttons["home.continue"].isHittable,"Continue reading is on the first screen")
+            save(app,name)
             app.terminate()
         }
+    }
+
+    func testBeginTodayRitual() {
+        continueAfterFailure = false
+        let folder = ProcessInfo.processInfo.environment["UX_SCREENS_DIR"]
+        let app = XCUIApplication()
+        func shot(_ name:String) {
+            let image = app.screenshot()
+            let attachment = XCTAttachment(screenshot:image); attachment.name = name; attachment.lifetime = .keepAlways; add(attachment)
+            if let folder { try? image.pngRepresentation.write(to:URL(fileURLWithPath:folder).appendingPathComponent(name+".png")) }
+        }
+        app.launchEnvironment["APERIO_UI_TEST"] = "1"
+        app.launchEnvironment["APERIO_UI_TEST_RESET"] = "1"
+        app.launchEnvironment["APERIO_HOME_HOUR"] = "8"
+        app.launch()
+        XCTAssertTrue(app.buttons["home.begin"].waitForExistence(timeout:20))
+        XCTAssertNotEqual(app.buttons["home.week.today"].value as? String,"done")
+        app.buttons["home.begin"].tap()
+        XCTAssertTrue(app.staticTexts["ritual.verse"].waitForExistence(timeout:5)); sleep(1)
+        shot("39-ritual-read")
+        app.buttons["ritual.next"].tap(); sleep(1)
+        let reflection = app.textViews["ritual.reflection"]
+        XCTAssertTrue(reflection.waitForExistence(timeout:5))
+        reflection.tap(); reflection.typeText("I keep trying to earn what was given.")
+        shot("40-ritual-reflect")
+        app.buttons["ritual.next"].tap(); sleep(1)
+        let prayer = app.textViews["ritual.prayer"]
+        XCTAssertTrue(prayer.waitForExistence(timeout:5))
+        prayer.tap(); prayer.typeText("Help me rest in your grace today.")
+        shot("41-ritual-pray")
+        app.buttons["ritual.next"].tap()
+        XCTAssertTrue(app.staticTexts["ritual.doneTitle"].waitForExistence(timeout:5))
+        XCTAssertEqual(app.staticTexts["ritual.doneTitle"].label,"Saved to your Journal")
+        sleep(1); shot("42-ritual-saved")
+        app.buttons["ritual.done"].tap(); sleep(1)
+        XCTAssertEqual(app.buttons["home.week.today"].value as? String,"done")
+        XCTAssertTrue(app.buttons["home.begin"].label.contains("Done today"))
+        shot("43-today-after")
+        app.buttons["tab.journal"].tap()
+        XCTAssertTrue(app.staticTexts["Help me rest in your grace today."].waitForExistence(timeout:5) || app.descendants(matching:.any).matching(NSPredicate(format:"label CONTAINS %@","rest in your grace")).firstMatch.exists)
     }
 }
