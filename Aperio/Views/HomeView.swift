@@ -1,18 +1,53 @@
 import SwiftUI
 import AVKit
 
+/// The four washes behind the verse of the day, following the time of day.
+enum MorningLight {
+    case morning, midday, evening, night
+    init(hour: Int) {
+        switch hour { case 5..<11: self = .morning; case 11..<17: self = .midday; case 17..<21: self = .evening; default: self = .night }
+    }
+    var colors: [Color] {
+        switch self {
+        case .morning: [Color(hex:0xF4EBD9),Color(hex:0xEEE7D2),Color(hex:0xE4E8D6)]
+        case .midday: [Color(hex:0xFAF9F6),Color(hex:0xEEF0E6)]
+        case .evening: [Color(hex:0xEBDCCB),Color(hex:0xD9CFC4)]
+        case .night: [Color(hex:0x303536),Color(hex:0x1D2120)]
+        }
+    }
+    var dark: Bool { self == .night }
+    var ink: Color { dark ? Color(hex:0xECEDE8) : Color(hex:0x252826) }
+    var muted: Color { dark ? Color(hex:0xB3B7AE) : Color(hex:0x5E625B) }
+    var accent: Color { dark ? Color(hex:0xCDD6B8) : Color(hex:0x536143) }
+    var question: Color { dark ? Color(hex:0xD6D8D0) : Color(hex:0x4C5047) }
+}
+
 struct HomeView: View {
     let library: ContentLibrary
+    var onSearch: () -> Void = {}
+    var onDailyVerse: () -> Void = {}
     @EnvironmentObject var personal: PersonalStore
     @EnvironmentObject var navigation: NavigationState
     @State private var allThreads = false
     @State private var quiz = false
     private var daily: DailyReading { library.daily() }
-    private var greeting: String {
-        let hour = Calendar.current.component(.hour,from:Date())
-        let salutation = hour < 12 ? "Good morning" : hour < 18 ? "Good afternoon" : "Good evening"
-        return salutation + (personal.data.name.isEmpty ? "." : ", \(personal.data.name).")
+    /// The hour used for the greeting and the wash. Debug builds accept
+    /// APERIO_HOME_HOUR so every wash can be previewed and screenshotted.
+    private var hour: Int {
+        #if DEBUG
+        if let forced = ProcessInfo.processInfo.environment["APERIO_HOME_HOUR"].flatMap(Int.init) { return forced }
+        #endif
+        return Calendar.current.component(.hour,from:Date())
     }
+    private var greeting: String {
+        let salutation = hour < 12 ? "Good morning" : hour < 18 ? "Good afternoon" : "Good evening"
+        let weekday = Date().formatted(.dateTime.weekday(.wide))
+        return salutation + (personal.data.name.isEmpty ? "" : ", \(personal.data.name)") + " · " + weekday
+    }
+    /// Night appearance keeps the night wash at any hour, so Home is never a bright panel in the dark.
+    private var light: MorningLight { Theme.isNight ? .night : MorningLight(hour:hour) }
+    private var verseText: String { library.verses(daily.passage).first { $0.v == daily.verse }?.t ?? "" }
+    private var verseReference: String { library.name(daily.passage,verse:true) + " · BSB" }
     /// Featured threads first, then the rest, for the horizontal row.
     private var journeys: [Journey] {
         let featured = ["wisdom","prayer","mercy"]
@@ -21,100 +56,204 @@ struct HomeView: View {
     }
     private var activeJourney: Journey? { library.home.journeys.first { $0.id == personal.data.activeJourney } }
     var body: some View {
-        ScrollView {
-            VStack(alignment:.leading,spacing:26) {
-                VStack(alignment:.leading,spacing:8) {
-                    Text(Date(),format:.dateTime.weekday(.wide).month(.wide).day()).font(.caption).textCase(.uppercase).tracking(1.4).foregroundStyle(Theme.muted)
-                    Text(greeting).font(Theme.serif(35)).tracking(-1)
-                }.padding(.top,14)
-                continueCard
-                VStack(alignment:.leading,spacing:16) {
-                    HStack { Eyebrow(text:"Scripture of the day"); Spacer(); Image(systemName:"sun.horizon").foregroundStyle(Theme.olive) }
-                    Text(daily.theme).font(Theme.serif(27))
-                    ReadingText(text:library.verses(daily.passage).first { $0.v == daily.verse }?.t ?? "",size:22)
-                    Text(daily.reference + " · BSB").font(.caption.weight(.semibold)).foregroundStyle(Theme.olive)
-                    Text(daily.reflection).font(.subheadline).lineSpacing(5).foregroundStyle(Theme.muted)
-                    Button { personal.update { $0.activeJourney = nil }; navigation.read(daily.passage) } label:{ Label("Read in context",systemImage:"arrow.right").labelStyle(.titleAndIcon) }.buttonStyle(AperioButton())
-                }.padding(22).frame(maxWidth:.infinity,alignment:.leading).background(Theme.card.opacity(0.75),in:RoundedRectangle(cornerRadius:22)).overlay { RoundedRectangle(cornerRadius:22).stroke(Theme.line,lineWidth:1) }
-                VStack(alignment:.leading,spacing:14) {
-                    HStack(alignment:.firstTextBaseline) {
-                        Text("Follow a thread.").font(Theme.serif(27)).tracking(-0.7)
-                        Spacer()
-                        Button("All threads") { allThreads = true }.font(.subheadline.weight(.semibold)).frame(minHeight:44)
-                            .accessibilityIdentifier("home.allThreads")
-                    }
-                    ScrollView(.horizontal,showsIndicators:false) {
-                        LazyHStack(spacing:12) {
-                            ForEach(journeys) { journey in
-                                Button { start(journey) } label: { ThreadCover(journey:journey,library:library,compact:true) }.buttonStyle(.plain)
-                            }
-                        }.padding(.horizontal,23)
-                    }.padding(.horizontal,-23).frame(height:250)
+        GeometryReader { outer in
+            ScrollView {
+                VStack(alignment:.leading,spacing:0) {
+                    verseOfTheDay(top:outer.safeAreaInsets.top)
+                    continueCard.padding(.horizontal,20).padding(.top,18)
+                    threads.padding(.top,24)
+                    tiles.padding(.horizontal,20).padding(.top,22)
+                }.padding(.bottom,AperioTabBar.height+30)
+            }.ignoresSafeArea(.container,edges:.top)
+                .overlay(alignment:.top) {
+                    // Keeps the clock and battery readable when the page scrolls beneath them.
+                    light.colors[0].frame(height:outer.safeAreaInsets.top)
+                        .ignoresSafeArea(.container,edges:.top).allowsHitTesting(false)
                 }
-                QuizInvitation(count:daily.questions.count,passage:"\(daily.book) \(daily.chapter)") { quiz = true }
-                VStack(alignment:.leading,spacing:14) {
-                    Eyebrow(text:"A quiet space")
-                    Text("Bring what’s on your heart.").font(Theme.serif(28))
-                    Text(daily.prayerPrompt).font(Theme.serif(20)).lineSpacing(5)
-                    Button("Open your prayer journal") { navigation.tab = 2 }.font(.subheadline.weight(.semibold)).padding(.vertical,8)
-                }.padding(.vertical,12)
-            }.padding(.horizontal,23).padding(.bottom,AperioTabBar.height+30)
-        }.sheet(isPresented:$quiz) { QuizView(daily:daily,library:library).environmentObject(navigation) }
-            .sheet(isPresented:$allThreads) {
-                NavigationStack {
-                    ScrollView {
-                        LazyVStack(spacing:18) {
-                            ForEach(library.home.journeys) { journey in
-                                Button { allThreads = false; start(journey) } label: { ThreadCover(journey:journey,library:library,compact:false) }.buttonStyle(.plain)
-                            }
-                        }.padding(20)
-                    }.background(Theme.paper).navigationTitle("All threads").navigationBarTitleDisplayMode(.inline)
-                        .toolbar { ToolbarItem(placement:.confirmationAction) { Button("Done") { allThreads = false } } }
-                }.tint(Theme.olive)
-            }
+        }
+        .onAppear { HomeStatusBar.set(dark:!light.dark) }
+        .onChange(of:light.dark) { _,dark in HomeStatusBar.set(dark:!dark) }
+        .onDisappear { HomeStatusBar.set(dark:false) }
+        .sheet(isPresented:$quiz) { QuizView(daily:daily,library:library).environmentObject(navigation) }
+        .sheet(isPresented:$allThreads) {
+            NavigationStack {
+                ScrollView {
+                    LazyVStack(spacing:18) {
+                        ForEach(library.home.journeys) { journey in
+                            Button { allThreads = false; start(journey) } label: { ThreadCover(journey:journey,library:library,compact:false) }.buttonStyle(.plain)
+                        }
+                    }.padding(20)
+                }.background(Theme.paper).navigationTitle("All threads").navigationBarTitleDisplayMode(.inline)
+                    .toolbar { ToolbarItem(placement:.confirmationAction) { Button("Done") { allThreads = false } } }
+            }.tint(Theme.olive)
+        }
     }
+
+    // MARK: Morning light
+
+    private func verseOfTheDay(top:CGFloat) -> some View {
+        let light = self.light
+        return VStack(alignment:.leading,spacing:0) {
+            HStack(alignment:.firstTextBaseline) {
+                (Text("aperio").foregroundStyle(light.ink) + Text(".").foregroundStyle(Theme.ribbon))
+                    .font(Theme.serif(27)).tracking(-1.4).accessibilityLabel("Aperio Study Bible")
+                Spacer()
+                Button(action:onSearch) { Image(systemName:"magnifyingglass").font(.title3).frame(width:44,height:44) }
+                    .accessibilityLabel("Search Scripture")
+                Button(action:onDailyVerse) { Image(systemName:"sun.max").font(.title3).frame(width:44,height:44) }
+                    .accessibilityLabel("Verse of the Day options").accessibilityIdentifier("header.subscribe")
+            }.foregroundStyle(light.ink.opacity(0.85))
+            Text(greeting).font(.caption.weight(.semibold)).textCase(.uppercase).tracking(1.4)
+                .foregroundStyle(light.muted).padding(.top,14)
+            Text(daily.theme).font(.caption.weight(.bold)).textCase(.uppercase).tracking(1.6)
+                .foregroundStyle(light.accent).padding(.top,22)
+            Text(verseText).font(Theme.serif(30)).lineSpacing(6).tracking(-0.3)
+                .foregroundStyle(light.ink).fixedSize(horizontal:false,vertical:true).padding(.top,12)
+                .accessibilityIdentifier("home.verse")
+            Text(verseReference).font(.footnote.weight(.semibold)).foregroundStyle(light.accent).padding(.top,14)
+            Text(daily.reflection).font(Theme.serif(17).italic()).lineSpacing(4)
+                .foregroundStyle(light.question).padding(.top,14).fixedSize(horizontal:false,vertical:true)
+            HStack(spacing:22) {
+                Button { personal.update { $0.activeJourney = nil }; navigation.read(daily.passage) } label: {
+                    HStack(spacing:5) { Text("Read in context"); Image(systemName:"arrow.right") }.foregroundStyle(light.ink)
+                }.accessibilityIdentifier("home.readInContext")
+                Button { reflect() } label: { Text("Reflect").foregroundStyle(light.accent) }
+                    .accessibilityHint("Opens Study Center at this verse").accessibilityIdentifier("home.reflect")
+                ShareLink(item:"\(verseText)\n\(verseReference)\nhttps://aperiobible.com/#\(library.books[daily.passage.book].name.addingPercentEncoding(withAllowedCharacters:.urlPathAllowed) ?? "")/\(daily.passage.chapter)/\(daily.verse)") {
+                    Text("Share").foregroundStyle(light.accent)
+                }.accessibilityIdentifier("home.share")
+            }.font(.subheadline.weight(.semibold)).buttonStyle(.plain).frame(minHeight:44).padding(.top,14)
+        }
+        .padding(.horizontal,22).padding(.top,top+4).padding(.bottom,34)
+        .frame(maxWidth:.infinity,alignment:.leading)
+        .background { MorningLightWash(light:light) }
+    }
+    private func reflect() {
+        personal.update { $0.activeJourney = nil }
+        navigation.read(daily.passage)
+        navigation.selectedVerse = daily.verse
+        navigation.study = true
+    }
+
+    // MARK: Continue, threads, tiles
+
     @ViewBuilder private var continueCard: some View {
         if let journey = activeJourney {
             let done = min(personal.data.journeyProgress[journey.id] ?? 0,journey.steps.count)
+            let step = journey.steps[min(done,journey.steps.count-1)]
             Button { start(journey) } label: {
-                continueLayout(eyebrow:"Continue your thread",title:journey.title,
-                               detail:"Reading \(min(done+1,journey.steps.count)) of \(journey.steps.count)",
+                continueLayout(eyebrow:"Continue · " + journey.title,
+                               title:"\(step.book) \(step.chapter) · Reading \(min(done+1,journey.steps.count)) of \(journey.steps.count)",
                                progress:Double(done)/Double(max(1,journey.steps.count)))
             }.buttonStyle(.plain).accessibilityIdentifier("home.continue")
         } else {
             let place = personal.data.passage
             let chapters = library.valid(place) ? library.books[place.book].chapters.count : 1
             Button { navigation.read(place) } label: {
-                continueLayout(eyebrow:"Your place in the Word",title:library.name(place),
-                               detail:"Continue reading",
+                continueLayout(eyebrow:"Continue reading",title:library.name(place),
                                progress:Double(max(0,place.chapter))/Double(max(1,chapters)))
             }.buttonStyle(.plain).accessibilityIdentifier("home.continue")
         }
     }
-    private func continueLayout(eyebrow:String,title:String,detail:String,progress:Double) -> some View {
-        VStack(alignment:.leading,spacing:12) {
-            Eyebrow(text:eyebrow,light:true)
-            HStack { Text(title).font(Theme.serif(27)).lineLimit(2); Spacer(); Image(systemName:"arrow.up.right").font(.title3) }
-            HStack(spacing:12) {
-                Text(detail).font(.subheadline).foregroundStyle(Theme.sage)
-                Spacer()
-                Text(progress,format:.percent.precision(.fractionLength(0))).font(.caption.weight(.semibold)).foregroundStyle(Theme.sage)
+    private func continueLayout(eyebrow:String,title:String,progress:Double) -> some View {
+        HStack(spacing:14) {
+            VStack(alignment:.leading,spacing:5) {
+                Text(eyebrow).font(.caption2.weight(.bold)).textCase(.uppercase).tracking(1.3).foregroundStyle(Color(hex:0xCDD6B8)).lineLimit(1)
+                Text(title).font(Theme.serif(19)).lineLimit(2)
+                ProgressLine(progress:progress,track:Color.white.opacity(0.18),fill:Color(hex:0xCDD6B8)).padding(.top,4)
             }
-            GeometryReader { bar in
-                ZStack(alignment:.leading) {
-                    Capsule().fill(Theme.onDark.opacity(0.18))
-                    Capsule().fill(Theme.sage).frame(width:max(6,bar.size.width*min(1,progress)))
-                }
-            }.frame(height:5).accessibilityHidden(true)
-        }.padding(22).frame(maxWidth:.infinity,alignment:.leading).foregroundStyle(Theme.onDark).background(Theme.graphite,in:RoundedRectangle(cornerRadius:20))
+            Image(systemName:"chevron.right").font(.subheadline.weight(.bold)).foregroundStyle(Color(hex:0x303536))
+                .frame(width:40,height:40).background(Color(hex:0xCDD6B8),in:Circle())
+        }.padding(16).foregroundStyle(Color(hex:0xFAF9F6))
+            .background(Color(hex:0x303536),in:RoundedRectangle(cornerRadius:18))
+            .overlay { RoundedRectangle(cornerRadius:18).strokeBorder(Color.white.opacity(Theme.isNight ? 0.1 : 0),lineWidth:1) }
             .accessibilityElement(children:.combine)
             .accessibilityValue(Text(progress,format:.percent.precision(.fractionLength(0))) + Text(" complete"))
+    }
+    private var threads: some View {
+        VStack(alignment:.leading,spacing:10) {
+            HStack(alignment:.firstTextBaseline) {
+                Text("Threads").font(.caption.weight(.bold)).textCase(.uppercase).tracking(1.5).foregroundStyle(Theme.muted)
+                Spacer()
+                Button("All threads") { allThreads = true }.font(.subheadline.weight(.semibold)).foregroundStyle(Theme.olive).frame(minHeight:44)
+                    .accessibilityIdentifier("home.allThreads")
+            }.padding(.horizontal,20)
+            ScrollView(.horizontal,showsIndicators:false) {
+                LazyHStack(spacing:10) {
+                    ForEach(journeys) { journey in
+                        Button { start(journey) } label: { ThreadCover(journey:journey,library:library,compact:true) }.buttonStyle(.plain)
+                    }
+                }.padding(.horizontal,20)
+            }.frame(height:200)
+        }
+    }
+    private var tiles: some View {
+        HStack(spacing:10) {
+            tile(title:"Today’s quiz",detail:"\(daily.questions.count) questions · \(daily.book) \(daily.chapter)",icon:"sparkles",id:"home.quiz") { quiz = true }
+            tile(title:"Prayer",detail:"Bring what’s on your heart",icon:"hands.sparkles",id:"home.prayer") { navigation.tab = 2 }
+        }
+    }
+    private func tile(title:String,detail:String,icon:String,id:String,action:@escaping ()->Void) -> some View {
+        Button(action:action) {
+            VStack(alignment:.leading,spacing:6) {
+                Image(systemName:icon).font(.subheadline).foregroundStyle(Theme.olive)
+                Text(title).font(Theme.serif(18)).foregroundStyle(Theme.ink)
+                Text(detail).font(.caption).foregroundStyle(Theme.muted).lineLimit(2).fixedSize(horizontal:false,vertical:true)
+            }.padding(14).frame(maxWidth:.infinity,minHeight:104,alignment:.topLeading)
+                .background(Theme.isNight ? Theme.card : Theme.sage.opacity(0.22),in:RoundedRectangle(cornerRadius:16))
+                .contentShape(RoundedRectangle(cornerRadius:16))
+        }.buttonStyle(.plain).accessibilityIdentifier(id)
     }
     private func start(_ journey: Journey) {
         let index = min(personal.data.journeyProgress[journey.id] ?? 0,journey.steps.count-1)
         let step = journey.steps[index]
         personal.update { $0.activeJourney = journey.id }
         if let p = library.passage(book:step.book,chapter:step.chapter,verse:step.verse) { navigation.read(p) }
+    }
+}
+
+/// The app shows light status-bar text over its graphite header. On Home's
+/// light washes the clock and battery switch to dark text.
+private enum HomeStatusBar {
+    @available(iOS, deprecated: 9.0)
+    static func set(dark: Bool) {
+        UIApplication.shared.setStatusBarStyle(dark ? .darkContent : .lightContent,animated:true)
+    }
+}
+
+/// The soft wash, faint sun glow and low olive hill behind the verse.
+private struct MorningLightWash: View {
+    let light: MorningLight
+    var body: some View {
+        ZStack {
+            LinearGradient(colors:light.colors,startPoint:.top,endPoint:.bottom)
+            if light == .morning || light == .midday {
+                RadialGradient(colors:[Color(hex:0xFFECBE).opacity(light == .morning ? 0.95 : 0.45),Color(hex:0xFFECBE).opacity(0)],
+                               center:UnitPoint(x:0.92,y:0.02),startRadius:0,endRadius:220)
+            } else if light == .evening {
+                RadialGradient(colors:[Color(hex:0xF3C9A0).opacity(0.5),Color(hex:0xF3C9A0).opacity(0)],
+                               center:UnitPoint(x:0.9,y:0.12),startRadius:0,endRadius:200)
+            }
+            GeometryReader { geometry in
+                Ellipse().fill(Color(hex:light.dark ? 0xCDD6B8 : 0x536143).opacity(light.dark ? 0.06 : 0.10))
+                    .frame(width:geometry.size.width*1.3,height:110)
+                    .position(x:geometry.size.width/2,y:geometry.size.height+22)
+            }
+        }.clipped().accessibilityHidden(true)
+    }
+}
+
+private struct ProgressLine: View {
+    let progress: Double
+    let track: Color
+    let fill: Color
+    var body: some View {
+        GeometryReader { bar in
+            ZStack(alignment:.leading) {
+                Capsule().fill(track)
+                Capsule().fill(fill).frame(width:max(progress > 0 ? 4 : 0,bar.size.width*min(1,progress)))
+            }
+        }.frame(height:3).accessibilityHidden(true)
     }
 }
 
@@ -125,21 +264,29 @@ struct ThreadCover: View {
     let compact: Bool
     @EnvironmentObject var personal: PersonalStore
     var body: some View {
-        let height: CGFloat = compact ? 250 : 300
+        let height: CGFloat = compact ? 200 : 300
+        let width: CGFloat? = compact ? 156 : nil
+        let done = personal.data.journeyProgress[journey.id] ?? 0
         ZStack(alignment:.bottomLeading) {
-            MotionCover(url:library.root.appendingPathComponent(journey.video),poster:library.root.appendingPathComponent(journey.poster)).frame(width:compact ? 210 : nil,height:height).frame(maxWidth:compact ? 210 : .infinity).clipped()
+            MotionCover(url:library.root.appendingPathComponent(journey.video),poster:library.root.appendingPathComponent(journey.poster)).frame(width:width,height:height).frame(maxWidth:compact ? width : .infinity).clipped()
             LinearGradient(colors:[.clear,Color(hex:0x303536).opacity(0.3),Color(hex:0x303536).opacity(0.98)],startPoint:.top,endPoint:.bottom)
-            VStack(alignment:.leading,spacing:compact ? 6 : 10) {
+            VStack(alignment:.leading,spacing:compact ? 5 : 10) {
                 Eyebrow(text:journey.tag,light:true)
-                Text(journey.title).font(Theme.serif(compact ? 22 : 29)).tracking(-0.5).lineLimit(compact ? 2 : nil)
+                Text(journey.title).font(Theme.serif(compact ? 18 : 29)).tracking(-0.4).lineLimit(compact ? 3 : nil)
                 if !compact { Text(journey.description).font(.subheadline).lineSpacing(3) }
-                HStack { Text((personal.data.journeyProgress[journey.id] ?? 0) > 0 ? "Keep following" : "Explore").font(.caption.weight(.bold)); Spacer(); Image(systemName:"arrow.right") }
-                    .foregroundStyle(Color(hex:0xCDD6B8)).padding(.top,compact ? 2 : 6)
-            }.padding(compact ? 16 : 23).foregroundStyle(.white)
-        }.frame(width:compact ? 210 : nil,height:height).frame(maxWidth:compact ? 210 : .infinity).clipShape(RoundedRectangle(cornerRadius:20))
+                if compact {
+                    ProgressLine(progress:Double(done)/Double(max(1,journey.steps.count)),track:Color.white.opacity(0.25),fill:.white).padding(.top,4)
+                } else {
+                    HStack { Text(done > 0 ? "Keep following" : "Explore this thread").font(.caption.weight(.bold)); Spacer(); Image(systemName:"arrow.right") }
+                        .foregroundStyle(Color(hex:0xCDD6B8)).padding(.top,6)
+                }
+            }.padding(compact ? 13 : 23).foregroundStyle(.white)
+        }.frame(width:width,height:height).frame(maxWidth:compact ? width : .infinity).clipShape(RoundedRectangle(cornerRadius:compact ? 16 : 20))
             .accessibilityElement(children:.combine).accessibilityAddTraits(.isButton)
+            .accessibilityValue(done > 0 ? "\(min(done,journey.steps.count)) of \(journey.steps.count) readings done" : "")
     }
 }
+
 struct MotionCover: View {
     let url: URL; let poster: URL
     @Environment(\.accessibilityReduceMotion) var reduceMotion
@@ -181,38 +328,6 @@ private enum QuizColors {
     static let page = Color(hex:0xFAF9F6)
     static func accent(_ index:Int) -> Color { [terracotta,teal,gold][index % 3] }
     static func wash(_ index:Int) -> Color { [peach,mint,cream][index % 3] }
-}
-
-private struct QuizInvitation: View {
-    let count:Int
-    let passage:String
-    let start:() -> Void
-    var body: some View {
-        VStack(alignment:.leading,spacing:18) {
-            VStack(alignment:.leading,spacing:8) {
-                Label("A LITTLE DISCOVERY",systemImage:"sparkles")
-                    .font(.caption2.weight(.bold)).tracking(1.2).foregroundStyle(QuizColors.terracotta)
-                Text("\(count) questions · No rush").font(.caption).foregroundStyle(QuizColors.ink.opacity(0.75))
-            }
-            Text("Look a little closer.").font(Theme.serif(30)).tracking(-0.7).foregroundStyle(QuizColors.ink)
-            Text("A fresh detail. A new connection. A little more to carry into your day.")
-                .font(.subheadline).lineSpacing(4).foregroundStyle(QuizColors.ink.opacity(0.78))
-            HStack(spacing:6) {
-                Image(systemName:"book.closed").foregroundStyle(QuizColors.teal)
-                Text(passage).foregroundStyle(QuizColors.teal)
-            }.font(.caption.weight(.semibold))
-            Button(action:start) {
-                HStack {
-                    Text("Try today’s quiz")
-                    Spacer(minLength:8)
-                    Image(systemName:"arrow.right")
-                }.font(.subheadline.weight(.semibold)).padding(17).frame(maxWidth:.infinity)
-                    .foregroundStyle(.white).background(QuizColors.teal,in:RoundedRectangle(cornerRadius:14))
-            }.buttonStyle(.plain).accessibilityIdentifier("home.quiz")
-        }.padding(24).frame(maxWidth:.infinity,alignment:.leading)
-            .background(LinearGradient(colors:[QuizColors.peach,QuizColors.cream,QuizColors.mint],startPoint:.topLeading,endPoint:.bottomTrailing),in:RoundedRectangle(cornerRadius:24))
-            .overlay { RoundedRectangle(cornerRadius:24).strokeBorder(QuizColors.terracotta.opacity(0.15),lineWidth:1) }
-    }
 }
 
 struct QuizView: View {

@@ -835,7 +835,7 @@ final class AperioUITests: XCTestCase {
 
         // A thread: the dock shows its title and Next.
         app.buttons["tab.today"].tap()
-        let firstThread = app.scrollViews.descendants(matching:.button).matching(NSPredicate(format:"label CONTAINS[c] 'Explore'")).firstMatch
+        let firstThread = app.scrollViews.descendants(matching:.button).matching(NSPredicate(format:"label CONTAINS[c] 'Wisdom'")).firstMatch
         if firstThread.waitForExistence(timeout:5) {
             firstThread.tap()
             XCTAssertTrue(app.buttons["reader.dock.next"].waitForExistence(timeout:10))
@@ -844,4 +844,29 @@ final class AperioUITests: XCTestCase {
         } else { XCTFail("No thread cover found on Home") }
     }
 
+
+    /// Home's morning-light wash at four times of day, saved like the tour.
+    func testUXHomeTimesOfDay() {
+        let folder = ProcessInfo.processInfo.environment["UX_SCREENS_DIR"]
+        for (hour,name) in [(8,"morning"),(14,"midday"),(19,"evening"),(22,"night")] {
+            let app = XCUIApplication()
+            app.launchEnvironment["APERIO_UI_TEST"] = "1"
+            app.launchEnvironment["APERIO_UI_TEST_RESET"] = "1"
+            app.launchEnvironment["APERIO_HOME_HOUR"] = "\(hour)"
+            app.launch()
+            XCTAssertTrue(app.staticTexts["home.verse"].waitForExistence(timeout:20))
+            XCTAssertTrue(app.buttons["home.readInContext"].exists && app.buttons["home.reflect"].exists)
+            app.swipeDown(); sleep(2)
+            let image = app.screenshot()
+            if let folder { try? image.pngRepresentation.write(to:URL(fileURLWithPath:folder).appendingPathComponent("home-\(hour < 10 ? "0" : "")\(hour)-\(name).png")) }
+            if hour == 8 {
+                app.swipeUp(); sleep(2)
+                if let folder { try? app.screenshot().pngRepresentation.write(to:URL(fileURLWithPath:folder).appendingPathComponent("home-08-morning-scrolled.png")) }
+                app.swipeDown()
+                app.buttons["home.reflect"].tap()
+                XCTAssertTrue(app.buttons["Close Study Center"].waitForExistence(timeout:5),"Reflect opens Study Center")
+            }
+            app.terminate()
+        }
+    }
 }

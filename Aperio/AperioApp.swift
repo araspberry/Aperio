@@ -72,16 +72,19 @@ struct AppShell: View {
     }
     var body: some View {
         VStack(spacing:0) {
+            // Home draws its own header inside the morning-light wash.
+            if navigation.tab != 0 {
             HStack {
                 Button { navigation.tab = 0 } label: { AperioWordmark() }.buttonStyle(.plain).accessibilityLabel("Aperio Study Bible, Home")
                 Spacer()
                 Button { search = true } label: { Image(systemName:"magnifyingglass").font(.title3).frame(width:44,height:44) }.accessibilityLabel("Search Scripture")
                 Button { subscribe = true } label: { Image(systemName:"sun.max").font(.title3).frame(width:44,height:44) }.accessibilityLabel("Verse of the Day options").accessibilityIdentifier("header.subscribe")
             }.foregroundStyle(Theme.onDark).padding(.horizontal,22).padding(.bottom,10).background(Theme.graphite)
+            }
             ZStack {
                 Theme.paper
                 switch navigation.tab {
-                case 0: HomeView(library:library)
+                case 0: HomeView(library:library,onSearch:{ search = true },onDailyVerse:{ subscribe = true })
                 case 1: ReaderView(library:library)
                 case 2,3: JournalView(library:library)
                 case 5:
