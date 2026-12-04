@@ -293,6 +293,10 @@ struct PlanDetailView: View {
                     if status.finished { recap(status) }
                     Text("Your path").font(.caption.weight(.bold)).textCase(.uppercase).tracking(1.5).foregroundStyle(Theme.muted).padding(.top,10)
                     path(status)
+                    if let credit = plan.photoCredit {
+                        Text("Photo: \(credit) / Unsplash").font(.caption2).foregroundStyle(Theme.muted.opacity(0.8))
+                            .frame(maxWidth:.infinity,alignment:.center).padding(.top,8).accessibilityIdentifier("plan.photoCredit")
+                    }
                 }.padding(.horizontal,20).padding(.top,20).padding(.bottom,40)
             }
         }.background(Theme.paper.ignoresSafeArea())

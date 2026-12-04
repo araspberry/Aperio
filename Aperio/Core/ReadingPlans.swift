@@ -97,7 +97,7 @@ enum PlanCatalog {
     static let authored: [ReadingPlan] = [
         ReadingPlan(id:"peace",title:"Anxious to at peace",subtitle:"Seven days of handing your worries to God.",
             about:"Anxiety tells you everything depends on you. Scripture tells a different story. Each day pairs one honest passage with one small step of trust.",
-            needs:["Anxiety","Rest"],minutes:8,cover:"images/threads/rest-color.webp",days:[
+            needs:["Anxiety","Rest"],minutes:8,cover:"images/plans/peace.jpg",days:[
             d("Bring it to God",[r("Philippians",4,4,9)],"Paul writes from prison, yet his letter is full of joy. He doesn’t tell us to stop feeling anxious. He shows us where to bring it.","What is one worry you can name to God right now, plainly and specifically?"),
             d("Look at the birds",[r("Matthew",6,25,34)],"Jesus points to ordinary things: birds, flowers, grass. Our Father notices them, and He notices you far more.","What does tomorrow’s worry look like when you hand it back to tomorrow?"),
             d("Be still",[r("Psalm",46)],"Written for a time when the ground itself seemed to shake. The psalm moves from chaos to a quiet command: be still, and know.","Where could you make two minutes of stillness today?"),
@@ -108,7 +108,7 @@ enum PlanCatalog {
         ]),
         ReadingPlan(id:"rest",title:"Rest for the weary",subtitle:"God’s care, an invitation, and a peace that stays.",
             about:"For seasons when you’re running on empty. Five readings about the God who restores, invites the tired, and keeps watch while you sleep.",
-            needs:["Rest","Anxiety"],minutes:7,cover:"images/threads/rest-motion-poster.jpg",video:"videos/threads/rest-motion.mp4",days:[
+            needs:["Rest","Anxiety"],minutes:7,cover:"images/plans/rest.jpg",days:[
             d("The care of God",[r("Psalm",23)],"The best-known psalm was written by a shepherd. Every line is about what the Shepherd does: leads, restores, prepares, follows.","Which line of this psalm do you most need to be true today?"),
             d("An invitation to rest",[r("Matthew",11,25,30)],"Jesus speaks to people worn out by religion that only added weight. His yoke is a partnership, not another burden.","What heavy thing are you carrying that Jesus never asked you to carry?"),
             d("My soul waits",[r("Psalm",62,1,8)],"David repeats himself on purpose: my soul rests in God alone. Rest here is trust, not just sleep.","What else have you been leaning on for rest?"),
@@ -117,7 +117,7 @@ enum PlanCatalog {
         ]),
         ReadingPlan(id:"grief",title:"When you’re grieving",subtitle:"Seven days with the God who stays close to the brokenhearted.",
             about:"Grief is not a lack of faith. These readings give words for sorrow, show Jesus weeping, and hold out a hope that doesn’t rush you.",
-            needs:["Grief","Hope"],minutes:9,cover:"images/threads/hope-color.webp",days:[
+            needs:["Grief","Hope"],minutes:9,cover:"images/plans/grief.jpg",days:[
             d("Near to the brokenhearted",[r("Psalm",34,15,22)],"David wrote this after a frightening escape. He doesn’t promise no trouble; he promises God’s nearness in it.","Can you tell God honestly where your heart feels broken?"),
             d("Jesus wept",[r("John",11,17,37)],"Jesus knew He was about to raise Lazarus. He wept anyway. Your tears are not foreign to Him.","What does it mean to you that Jesus cried at a graveside?"),
             d("Why so downcast?",[r("Psalm",42)],"A psalm that argues with itself, between sorrow and hope, and lets both be real.","Write your own ‘why’ to God. He can hold it."),
@@ -128,7 +128,7 @@ enum PlanCatalog {
         ]),
         ReadingPlan(id:"newfaith",title:"New to faith",subtitle:"A first week with Jesus: who He is and what He gives.",
             about:"Seven foundations for anyone starting out, or starting again. Who Jesus is, what grace means, how to pray, and the family you now belong to.",
-            needs:["New to faith","Gospels"],minutes:10,cover:"images/threads/beginnings-color.webp",days:[
+            needs:["New to faith","Gospels"],minutes:10,cover:"images/plans/newfaith.jpg",days:[
             d("Who Jesus is",[r("John",1,1,18)],"John begins before the beginning. The Word who made everything stepped into His own world.","What stands out to you about who Jesus is in these verses?"),
             d("Born again",[r("John",3,1,21)],"A religious teacher visits Jesus at night with questions. Jesus answers with the most famous verse in the Bible.","What does it mean to you that God ‘so loved the world’?"),
             d("Made right",[r("Romans",3,21,26)],"Paul has shown that everyone falls short. Then comes ‘But now.’ God makes us right through faith, as a gift.","How does it feel to be made right as a gift rather than as a reward?"),
@@ -139,11 +139,11 @@ enum PlanCatalog {
         ]),
         ReadingPlan(id:"john",title:"Meet Jesus in John",subtitle:"Walk through the Gospel, one chapter at a time.",
             about:"Twenty-one chapters, twenty-one days. John wrote so that you may believe. Each day opens with a little context so you know what to look for.",
-            needs:["Gospels","New to faith"],minutes:12,cover:"images/threads/john-motion-poster.jpg",video:"videos/threads/john-motion.mp4",
+            needs:["Gospels","New to faith"],minutes:12,cover:"images/plans/john.jpg",
             days:johnDays),
         ReadingPlan(id:"wisdom",title:"Wisdom for the everyday",subtitle:"Trust God, ask honestly, and put His words into practice.",
             about:"Wisdom in Scripture is practical: how to speak, decide, work and wait. Five readings to help you walk wisely this week.",
-            needs:["Wisdom"],minutes:7,cover:"images/threads/wisdom-motion-poster.jpg",video:"videos/threads/wisdom-motion.mp4",days:[
+            needs:["Wisdom"],minutes:7,cover:"images/plans/wisdom.jpg",days:[
             d("Trust beyond what you can see",[r("Proverbs",3,1,12)],"A father’s advice to a child. The center is verse 5: trust with all your heart, not only your understanding.","Where are you leaning on your own understanding?"),
             d("Ask for wisdom",[r("James",1,2,8)],"James says trials can grow us, and if we lack wisdom, we can simply ask. God gives generously and without scolding.","What decision do you need wisdom for? Ask now."),
             d("Words that heal",[r("James",3,1,12)],"A tiny spark can set a forest on fire. James is honest about how hard it is to tame the tongue.","Whose day could your words make better today?"),
@@ -152,7 +152,7 @@ enum PlanCatalog {
         ]),
         ReadingPlan(id:"prayer",title:"When words are hard",subtitle:"Learn to pray with honesty, trust and gratitude.",
             about:"For when you don’t know what to say. Five passages that teach us to pray: honest complaint, simple trust, thankful requests.",
-            needs:["Prayer","Anxiety"],minutes:7,cover:"images/threads/prayer-motion-poster.jpg",video:"videos/threads/prayer-motion.mp4",days:[
+            needs:["Prayer","Anxiety"],minutes:7,cover:"images/plans/prayer.jpg",days:[
             d("An honest cry",[r("Psalm",13)],"‘How long?’ four times. David doesn’t pretend. And by the end, he chooses to trust.","Tell God honestly what feels too long right now."),
             d("The prayer Jesus taught",[r("Matthew",6,5,15)],"Short, simple, and shared. Jesus gives words when ours run out.","Pray it phrase by phrase, adding your own words after each line."),
             d("Bring your requests to God",[r("Philippians",4,4,9)],"Paul joins prayer and thanksgiving, and promises a peace that guards the heart.","Write three requests and one thank-you."),
@@ -161,35 +161,35 @@ enum PlanCatalog {
         ]),
         ReadingPlan(id:"mercy",title:"The shape of mercy",subtitle:"See compassion, receive grace, and become a neighbor.",
             about:"Three stories and a charge. Mercy runs toward the hurting, welcomes the returning, and clothes us with compassion.",
-            needs:["Hope"],minutes:8,cover:"images/threads/mercy-motion-poster.jpg",video:"videos/threads/mercy-motion.mp4",days:[
+            needs:["Hope"],minutes:8,cover:"images/plans/mercy.jpg",days:[
             d("Who is my neighbor?",[r("Luke",10,25,37)],"A lawyer wants to limit his duty. Jesus answers with a story where the hero is the outsider.","Who is the neighbor God has put in your path?"),
             d("A father runs",[r("Luke",15,11,32)],"In that culture, fathers didn’t run. This one does, before his son can finish his speech.","Which son do you see yourself in today?"),
             d("Clothe yourselves with compassion",[r("Colossians",3,12,17)],"Paul pictures virtues as clothes we put on each morning, with love over everything.","What will you ‘put on’ today?"),
         ]),
         ReadingPlan(id:"hope",title:"Hope through the night",subtitle:"Follow the promise of God’s presence into a new morning.",
             about:"Three readings that move from the ruins to the new creation, holding on to the God whose mercies don’t run out.",
-            needs:["Hope","Grief"],minutes:8,cover:"images/threads/hope-motion-poster.jpg",video:"videos/threads/hope-motion.mp4",days:[
+            needs:["Hope","Grief"],minutes:8,cover:"images/plans/hope.jpg",days:[
             d("Mercies new every morning",[r("Lamentations",3,19,33)],"Written while the city lay in ruins. Hope here is a choice to remember who God is.","What do you choose to call to mind today?"),
             d("Hope in the middle of suffering",[r("Romans",8,18,39)],"Creation groans, we groan, the Spirit groans. And nothing can separate us from God’s love.","Which line in verses 38–39 do you need most?"),
             d("All things made new",[r("Revelation",21,1,7)],"The end of the story is a beginning: God dwelling with His people.","What would it change to live today in light of this ending?"),
         ]),
         ReadingPlan(id:"courage",title:"Courage for the next step",subtitle:"Walk through uncertainty with God’s presence in view.",
             about:"Courage in the Bible is rarely the absence of fear. It’s moving forward because God goes with you.",
-            needs:["Courage"],minutes:7,cover:"images/threads/courage-motion-poster.jpg",video:"videos/threads/courage-motion.mp4",days:[
+            needs:["Courage"],minutes:7,cover:"images/plans/courage.jpg",days:[
             d("Be strong and courageous",[r("Joshua",1,1,9)],"Moses is gone and Joshua must lead. Three times God says ‘be strong,’ and gives the reason: I will be with you.","What next step needs courage from you?"),
             d("The LORD is my light",[r("Psalm",27)],"David names his fears and then names his God. Wait for the LORD, he says, twice.","What are you waiting on God for?"),
             d("A prayer for boldness",[r("Acts",4,23,31)],"Threatened by the authorities, the believers don’t pray for safety. They pray for boldness.","Pray for boldness in one specific place this week."),
         ]),
         ReadingPlan(id:"abide",title:"Stay close to Jesus",subtitle:"Listen, remain, and learn the way of love.",
             about:"Three readings on the quiet center of faith: sitting at Jesus’ feet, remaining in Him, and loving as He loves.",
-            needs:["Prayer","New to faith"],minutes:7,cover:"images/threads/abide-motion-poster.jpg",video:"videos/threads/abide-motion.mp4",days:[
+            needs:["Prayer","New to faith"],minutes:7,cover:"images/plans/abide.jpg",days:[
             d("At the Lord’s feet",[r("Luke",10,38,42)],"Martha is busy serving; Mary sits and listens. Jesus says one thing is needed.","What distracts you from sitting with Jesus?"),
             d("Remain in the vine",[r("John",15,1,17)],"The night before the cross, Jesus uses a vineyard picture: fruit grows by staying connected.","What helps you stay connected to Jesus through the day?"),
             d("Love one another",[r("1 John",4,7,21)],"God is love, and love is how His people are known.","Who is hard for you to love right now? Pray for them by name."),
         ]),
         ReadingPlan(id:"beginnings",title:"Beginnings & promise",subtitle:"Creation, calling, and new life.",
             about:"Three beginnings that frame the whole Bible: a world made good, a family called, and the Word made flesh.",
-            needs:["New to faith","Hope"],minutes:9,cover:"images/threads/beginnings-motion-poster.jpg",video:"videos/threads/beginnings-motion.mp4",days:[
+            needs:["New to faith","Hope"],minutes:9,cover:"images/plans/beginnings.jpg",days:[
             d("In the beginning",[r("Genesis",1)],"Before anything else, God speaks, and it is good. The Bible opens with order, beauty and blessing.","Where do you see God’s goodness in creation today?"),
             d("The call of Abram",[r("Genesis",12,1,9)],"God calls one man to leave everything, with a promise to bless all nations through him.","What might God be calling you toward, or away from?"),
             d("The Word and the light",[r("John",1,1,18)],"John echoes Genesis: ‘In the beginning.’ Now the light has come into the world.","What does it mean that the light shines in the darkness?"),
@@ -244,7 +244,7 @@ enum PlanCatalog {
         }
         return ReadingPlan(id:"gospels",title:"The Gospels in 30 days",subtitle:"Matthew, Mark, Luke and John: the life of Jesus in a month.",
             about:"About three chapters a day. Four witnesses, one Jesus. By the end you’ll have walked with Him from the manger to the empty tomb.",
-            needs:["Gospels"],minutes:15,cover:"images/threads/galilee.webp",days:days)
+            needs:["Gospels"],minutes:15,cover:"images/plans/gospels.jpg",days:days)
     }
 
     /// A psalm and a proverb a day for a month.
@@ -256,7 +256,7 @@ enum PlanCatalog {
         }
         return ReadingPlan(id:"psalmsproverbs",title:"Psalms & Proverbs",subtitle:"A month of prayer and practical wisdom.",
             about:"One psalm and one chapter of Proverbs each day. The psalms teach you to pray; the proverbs teach you to walk.",
-            needs:["Wisdom","Prayer"],minutes:9,cover:"images/threads/wisdom-color.webp",days:days)
+            needs:["Wisdom","Prayer"],minutes:9,cover:"images/plans/psalmsproverbs.jpg",days:days)
     }
 
     /// Every chapter from Genesis to Revelation, spread over 365 days.
@@ -269,7 +269,7 @@ enum PlanCatalog {
         }
         return ReadingPlan(id:"year",title:"The whole Bible in a year",subtitle:"Genesis to Revelation, about three chapters a day.",
             about:"The whole story, in order. If you miss days, shift the plan and keep going. There is no falling behind here, only picking up where you left off.",
-            needs:["Whole Bible"],minutes:18,cover:"images/threads/promise.webp",days:days)
+            needs:["Whole Bible"],minutes:18,cover:"images/plans/year.jpg",days:days)
     }
 
     /// Splits items into `count` runs as evenly as possible.
@@ -280,4 +280,19 @@ enum PlanCatalog {
             return start < end ? Array(items[start..<end]) : nil
         }
     }
+}
+
+extension ReadingPlan {
+    /// The Unsplash photographer behind the plan's cover photo.
+    var photoCredit: String? { PlanCatalog.photoCredits[id] }
+}
+
+extension PlanCatalog {
+    /// Cover photos come from Unsplash (free licence); credits are listed in Content/ATTRIBUTION.txt too.
+    static let photoCredits: [String:String] = [
+        "peace":"Neil Thomas","rest":"Emily Campbell","grief":"Hannah Domsic","newfaith":"Carsten Stalljohann",
+        "john":"Chris Gallimore","gospels":"Jonny Gios","psalmsproverbs":"Liana S","year":"Harish Bharti",
+        "hope":"Artem Sapegin","prayer":"Erik van Dijk","abide":"Syuhei Inoue","mercy":"simon",
+        "courage":"Wei Liang","wisdom":"Rolf Schmidbauer","beginnings":"Sarah Mason",
+    ]
 }
