@@ -1,0 +1,194 @@
+{
+  "G4172": {
+    "summary": "A city or town; in some passages, the people who live there.",
+    "senses": [
+      {
+        "title": "A settled community",
+        "explanation": "A named place where people live. The word is not restricted to a large modern city: Matthew uses it for Nazareth.",
+        "example": {
+          "book": 39,
+          "chapter": 2,
+          "verse": 23
+        }
+      },
+      {
+        "title": "Its inhabitants",
+        "explanation": "A place can stand for its people. When the whole town comes to meet Jesus, the residents are meant.",
+        "example": {
+          "book": 39,
+          "chapter": 8,
+          "verse": 34
+        }
+      },
+      {
+        "title": "A city in God’s promise",
+        "explanation": "Hebrews uses this ordinary word in a larger vision of the city God prepares. That significance comes from the passage.",
+        "example": {
+          "book": 57,
+          "chapter": 11,
+          "verse": 10
+        }
+      }
+    ],
+    "contexts": {
+      "43:14:4": "Luke is describing Iconium. The form πόλεως means “of the city” in this phrase. The people are divided in their response to Paul and Barnabas; the city’s buildings are not the subject."
+    },
+    "caution": "A word’s range of uses does not mean every use carries all of those meanings.",
+    "sources": [
+      {
+        "id": "strongs",
+        "label": "Strong’s dictionary · Open Scriptures",
+        "url": "https://github.com/openscriptures/strongs"
+      },
+      {
+        "id": "thayer",
+        "label": "Thayer’s Greek Lexicon · 4172",
+        "url": "https://biblehub.com/greek/4172.htm"
+      }
+    ]
+  },
+  "G4128": {
+    "summary": "A large number of people or things; a crowd, company, or gathered assembly.",
+    "senses": [
+      {
+        "title": "A great number",
+        "explanation": "The word can describe quantity, including things rather than people. John uses it for the great number of fish in the net.",
+        "example": {
+          "book": 42,
+          "chapter": 21,
+          "verse": 6
+        }
+      },
+      {
+        "title": "A crowd of people",
+        "explanation": "Luke uses it for the people of Iconium. A crowd may be divided; the word itself does not imply agreement.",
+        "example": {
+          "book": 43,
+          "chapter": 14,
+          "verse": 4
+        }
+      },
+      {
+        "title": "The gathered assembly",
+        "explanation": "It can describe a group considered together, as when the assembly listens to Barnabas and Paul.",
+        "example": {
+          "book": 43,
+          "chapter": 15,
+          "verse": 12
+        }
+      }
+    ],
+    "contexts": {
+      "43:14:4": "Here πλῆθος is rendered “people” in the BSB. Together with “of the city,” it describes Iconium’s population as divided over the apostles’ message."
+    },
+    "caution": "“Multitude” emphasizes a group or number. It does not by itself tell us whether that group believes, agrees, or acts faithfully.",
+    "sources": [
+      {
+        "id": "strongs",
+        "label": "Strong’s dictionary · Open Scriptures",
+        "url": "https://github.com/openscriptures/strongs"
+      },
+      {
+        "id": "thayer",
+        "label": "Thayer’s Greek Lexicon · 4128",
+        "url": "https://biblehub.com/greek/4128.htm"
+      }
+    ]
+  },
+  "G818": {
+    "summary": "To dishonor someone or treat them with contempt; to insult or treat shamefully.",
+    "senses": [
+      {
+        "title": "Shameful treatment",
+        "explanation": "The dishonor can be expressed through actions. In Jesus’ parable, the tenants beat a servant and treat him shamefully.",
+        "example": {
+          "book": 41,
+          "chapter": 20,
+          "verse": 11
+        }
+      },
+      {
+        "title": "Disrespect in words",
+        "explanation": "Jesus uses the word when His opponents insult Him, contrasting their treatment of Him with His honor for the Father.",
+        "example": {
+          "book": 42,
+          "chapter": 8,
+          "verse": 49
+        }
+      },
+      {
+        "title": "Suffering disgrace",
+        "explanation": "A passive form can describe receiving dishonor. The apostles rejoice after being shamed for their allegiance to Jesus.",
+        "example": {
+          "book": 43,
+          "chapter": 5,
+          "verse": 41
+        }
+      }
+    ],
+    "contexts": {
+      "44:1:24": "Paul uses a passive form for bodies being dishonored. The surrounding passage links this dishonor with humanity’s exchange of God’s truth for a lie."
+    },
+    "caution": "Dishonor may describe wrongful treatment of others or disgrace someone suffers. The word alone does not make the person receiving it guilty.",
+    "sources": [
+      {
+        "id": "strongs",
+        "label": "Strong’s dictionary · Open Scriptures",
+        "url": "https://github.com/openscriptures/strongs"
+      },
+      {
+        "id": "thayer",
+        "label": "Thayer’s Greek Lexicon · 818",
+        "url": "https://biblehub.com/greek/818.htm"
+      }
+    ]
+  },
+  "H7462": {
+    "summary": "To tend or feed a flock; by extension, to shepherd or care for people.",
+    "senses": [
+      {
+        "title": "Caring for a flock",
+        "explanation": "The ordinary setting is the work of a shepherd. Rachel tends her father’s sheep.",
+        "example": {
+          "book": 0,
+          "chapter": 29,
+          "verse": 9
+        }
+      },
+      {
+        "title": "Leading a people",
+        "explanation": "Shepherding also pictures responsible leadership. David cares for Israel with integrity and skill.",
+        "example": {
+          "book": 18,
+          "chapter": 78,
+          "verse": 72
+        }
+      },
+      {
+        "title": "God’s personal care",
+        "explanation": "David calls the LORD his shepherd. The following verses unfold that picture through provision, guidance, and presence.",
+        "example": {
+          "book": 18,
+          "chapter": 23,
+          "verse": 1
+        }
+      }
+    ],
+    "contexts": {
+      "18:23:1": "The Hebrew form רֹעִי expresses “my shepherd.” David speaks personally: the LORD is the one who tends him. The next lines show what that care means."
+    },
+    "caution": "The literal work of tending a flock supplies the picture. Each passage shows how it applies to God, human leaders, or actual shepherds.",
+    "sources": [
+      {
+        "id": "strongs",
+        "label": "Strong’s dictionary · Open Scriptures",
+        "url": "https://github.com/openscriptures/strongs"
+      },
+      {
+        "id": "bdb",
+        "label": "Brown–Driver–Briggs · רָעָה",
+        "url": "https://biblehub.com/bdb/7462.htm"
+      }
+    ]
+  }
+}

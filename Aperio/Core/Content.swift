@@ -1,6 +1,16 @@
 import Foundation
 
-struct Verse: Codable, Identifiable, Sendable { let v: Int; let t: String; var id: Int { v } }
+struct Verse: Codable, Identifiable, Sendable {
+    let v: Int; let t: String
+    var end: Int? = nil
+    var headings: [String]? = nil
+    var notes: [String]? = nil
+    var omitted: Bool? = nil
+    var id: Int { v }
+    var number: String { end.map { "\(v)–\($0)" } ?? "\(v)" }
+    var displayText: String { omitted == true ? "This verse number is not in the NLT’s main text. See the notes on the surrounding verses." : t }
+    func contains(_ number:Int) -> Bool { (v...(end ?? v)).contains(number) }
+}
 struct BibleBook: Codable, Sendable { let name: String; let chapters: [[Verse]] }
 struct Passage: Codable, Hashable, Identifiable, Sendable {
     var book: Int; var chapter: Int; var verse: Int = 1
@@ -26,7 +36,20 @@ struct StudyWord: Codable, Identifiable {
     let start: Int?; let end: Int?
     var id: String { "\(g):\(o):\(start ?? -1)" }
 }
-struct Lexeme: Codable { let lemma: String; let xlit: String?; let translit: String?; let strongs_def: String?; let kjv_def: String? }
+struct Lexeme: Codable {
+    let lemma: String; let xlit: String?; let translit: String?; let strongs_def: String?; let kjv_def: String?
+    let derivation: String?; let pron: String?
+}
+/// Saved editorial explanations supplement, rather than rewrite, the dictionary.
+/// Context notes are keyed to an exact passage; other uses never inherit them.
+struct WordStudyDetail: Codable {
+    struct Sense: Codable { let title: String; let explanation: String; let example: Passage }
+    let summary: String
+    let senses: [Sense]
+    let contexts: [String:String]
+    let caution: String
+    let sources: [Source]
+}
 struct CrossReference: Codable, Identifiable {
     let book: String; let chapter: Int; let start: Int; let end: Int; let label: String; let note: String; let sourceVerse: Int
     var id: String { "\(sourceVerse):\(book):\(chapter):\(start):\(end)" }
@@ -74,6 +97,7 @@ final class ContentLibrary: @unchecked Sendable {
     func words(_ p: Passage) throws -> [String:[StudyWord]] { try load("data/study/\(p.book)/\(p.chapter).json") }
     func references(_ p: Passage) throws -> [CrossReference] { try load("data/crossrefs/\(p.book)/\(p.chapter).json") }
     func lexemes(_ language: String) throws -> [String:Lexeme] { try load("data/\(language == "Greek" ? "greek" : "hebrew").json") }
+    func wordStudyDetails() throws -> [String:WordStudyDetail] { try load("data/word-study-details.json") }
     func occurrences(_ strongs: String) throws -> [[Int]] { try load("data/occurrences/\(strongs).json") }
     func passage(book: String, chapter: Int, verse: Int = 1) -> Passage? {
         guard let b = books.firstIndex(where: { $0.name.caseInsensitiveCompare(book) == .orderedSame || (book == "Psalms" && $0.name == "Psalm") }) else { return nil }

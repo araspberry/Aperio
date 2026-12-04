@@ -3,20 +3,28 @@ import SwiftUI
 @main struct AperioApp: App {
     @UIApplicationDelegateAdaptor(AperioNotificationDelegate.self) private var notificationDelegate
     @StateObject private var personal: PersonalStore
+    @StateObject private var account: AccountStore
+    @StateObject private var scripture: ReaderScriptureStore
     init() {
+        let accountPersonal: PersonalStore
         #if DEBUG
         let testDirectory = ProcessInfo.processInfo.environment["APERIO_UI_TEST"] == "1" ? FileManager.default.temporaryDirectory.appendingPathComponent("AperioUITest") : nil
         if let testDirectory, ProcessInfo.processInfo.environment["APERIO_UI_TEST_RESET"] == "1" { try? FileManager.default.removeItem(at:testDirectory) }
-        _personal = StateObject(wrappedValue: PersonalStore(directory:testDirectory))
+        accountPersonal = PersonalStore(directory:testDirectory)
+        _personal = StateObject(wrappedValue: accountPersonal)
+        _scripture = StateObject(wrappedValue:ReaderScriptureStore(directory:testDirectory))
         #else
-        _personal = StateObject(wrappedValue: PersonalStore())
+        accountPersonal = PersonalStore()
+        _personal = StateObject(wrappedValue: accountPersonal)
+        _scripture = StateObject(wrappedValue:ReaderScriptureStore())
         #endif
+        _account = StateObject(wrappedValue:AccountStore(personal:accountPersonal,testing:ProcessInfo.processInfo.environment["APERIO_UI_TEST"] == "1"))
     }
     private let library: Result<ContentLibrary,Error> = Result { try ContentLibrary() }
     var body: some Scene {
         WindowGroup {
             switch library {
-            case .success(let content): AppShell(library:content).environmentObject(personal).preferredColorScheme(.light)
+            case .success(let content): AppShell(library:content).environmentObject(personal).environmentObject(account).environmentObject(scripture).preferredColorScheme(.light)
             case .failure: ContentUnavailableView("Aperio couldn’t open",systemImage:"book.closed",description:Text("The Scripture library could not be loaded. Please reinstall the app after backing up your personal data."))
             }
         }
@@ -27,11 +35,13 @@ import SwiftUI
     @Published var passage = Passage(book:18,chapter:23)
     @Published var study = false
     @Published var selectedVerse: Int?
-    func read(_ passage: Passage) { self.passage = passage; selectedVerse = nil; study = false; tab = 1 }
+    @Published var wordSelection: ReaderWordSelection?
+    func read(_ passage: Passage) { self.passage = passage; selectedVerse = nil; wordSelection = nil; study = false; tab = 1 }
 }
 struct AppShell: View {
     let library: ContentLibrary
     @EnvironmentObject var personal: PersonalStore
+    @EnvironmentObject var account: AccountStore
     @StateObject private var navigation = NavigationState()
     @State private var search = false
     @State private var settings = false
@@ -73,7 +83,7 @@ struct AppShell: View {
                 case 5:
                     if giving.available { GivingView(availability:giving).id(givingVisit) }
                     else { HomeView(library:library) }
-                default: AccountView()
+                default: AccountView(library:library)
                 }
             }.frame(maxWidth:.infinity,maxHeight:.infinity)
         }.background(Theme.graphite.ignoresSafeArea(edges:.top)).background(Theme.paper.ignoresSafeArea(edges:.bottom)).foregroundStyle(Theme.ink).tint(Theme.olive)
@@ -82,14 +92,24 @@ struct AppShell: View {
             }
             .overlay(alignment:.bottomTrailing) {
                 GeometryReader { geometry in
-                    FloatingNavigationMenu(open:$menuOpen,showGiving:giving.available,maximumHeight:max(100,geometry.size.height-90),onSearch:{ search = true },onSettings:{ settings = true }).environmentObject(navigation)
+                    if !navigation.study { FloatingNavigationMenu(open:$menuOpen,showGiving:giving.available,maximumHeight:max(100,geometry.size.height-90),onSearch:{ search = true },onSettings:{ settings = true }).environmentObject(navigation)
                         .padding(.trailing,20).padding(.bottom,12).frame(maxWidth:.infinity,maxHeight:.infinity,alignment:.bottomTrailing)
+                    }
+                }
+            }
+            .accessibilityHidden(navigation.wordSelection != nil)
+            .overlay {
+                if let selection = navigation.wordSelection {
+                    ReaderWordOverlay(selection:selection,library:library,
+                        onClose:{ navigation.wordSelection = nil },onRead:{ navigation.read($0) })
+                        .id(selection.id)
                 }
             }
             .environmentObject(navigation)
             .task { await giving.observe() }
             .task { await notifications.refresh() }
-            .onChange(of:scenePhase) { _,phase in if phase == .active { Task { await giving.refresh(); await notifications.refresh() } } }
+            .task { await account.prepare() }
+            .onChange(of:scenePhase) { _,phase in if phase == .active { Task { await giving.refresh(); await notifications.refresh(); await account.prepare() } } }
             .onChange(of:menuOpen) { _,open in if open { Task { await giving.refresh() } } }
             .onChange(of:giving.available) { _,available in if !available,navigation.tab == 5 { navigation.tab = 0 } }
             .onAppear {

@@ -1,8 +1,8 @@
 # Aperio for iOS
 
-## Current design preview — not for distribution
+## Submitted iOS release — 2.1.3 (38)
 
-The October 27 reader redesign is held for visual approval. See [the preview brief](docs/READER-PREVIEW.md). Do not package or upload it yet; use only local simulator/emulator previews.
+Build 38 was uploaded and submitted to Apple on November 25, 2026. The last observed status was Waiting for Review; this repository does not report live App Store status. See [the release record](docs/RELEASE-2.1.3-build38.md) and [backup and restore instructions](docs/BUILD38-BACKUP.md). The `ios-v2.1.3-build38` tag preserves the submitted source. Android and the hosted website/backend are separate projects.
 
 A fresh SwiftUI implementation of the Aperio reading experience. This branch contains only the new native app, its tests and build tooling, and the current website's saved content and artwork. The earlier Expo app is a reference, not a dependency.
 
@@ -25,9 +25,13 @@ The checked-in project has no third-party runtime packages. `scripts/create_proj
 - Direct verse-tap highlights, notes and bookmarks, without opening Study Center; prayer creation/editing/answered status; text-size preferences; Scripture search; backup export and merge restore.
 - Read-only migration of the previous app's local SQLite notes, highlights, bookmarks, prayers and reading position. The original database remains untouched.
 
-## Preview boundaries
+## Accounts and storage
 
-This is a native preview, not yet an App Store release. Saves are on-device. Website account sign-in and cross-device sync have not been connected. Existing cloud-only records are not imported; an installed legacy app's local database can be imported. Existing legacy database files are never deleted. The app explicitly explains its current storage behavior.
+Apple and Google sign-in are optional. Signed-in notes, highlights, and bookmarks sync with the Aperio website; offline edits sync on reconnection. Guest data remains separate and can be imported explicitly. Prayers, reading progress, quiz results, and settings remain on-device. Existing legacy database files are never deleted. Audio narration is deferred and excluded from build 38.
+
+## Historical release notes
+
+The notes below document earlier builds and their status at the time. For build 38, use the release record linked above.
 
 Version 2.0.1 adds the user-approved US App Store giving route, opening the existing Stripe website in an external browser after a current StoreKit storefront check. Non-US or unavailable storefronts do not show Give; no app benefits are sold or unlocked. Optional Verse of the Day signup saves email, optional name and explicit consent in the hosted database. Daily email delivery is still being prepared; the screen says so. Personal reading data remains on this device.
 

@@ -1,0 +1,72 @@
+{
+  "bookIndex": 16,
+  "chapter": 10,
+  "title": "Esther 10 — verse commentary",
+  "status": "editorial-draft",
+  "humanTheologicalReview": "pending",
+  "provenance": {
+    "kind": "owner-supplied-workbook",
+    "sourceSHA256": "525d26fa11bbd5a5a1dcbfe2f0041e0f48893ba6c3dce5c76cc627081b320a83",
+    "importMethod": "Verbatim cell text; existing chapters preserved"
+  },
+  "sections": [
+    {
+      "start": 1,
+      "end": 1,
+      "title": "Esther 10:1",
+      "paragraphs": [
+        "The book closes the way it opened, with the machinery of Xerxes' empire. Chapter 1 showed a king whose realm stretched across 127 provinces, and now he levies tribute from the land \"even to its farthest shores.\" Nothing seems to have changed, and that is the point. The Jews are not restored to their own throne, and the nations are not overthrown. The people of God are still scattered in a foreign kingdom, still under a pagan crown, still paying into a treasury that is not Zion's. Yet the deliverance was real. Haman once offered a vast sum of silver to buy Israel's destruction, and now the empire's wealth flows on while Israel lives.\n\nScripture often shows God working inside the ordinary affairs of empires. Proverbs 21:1 says the king's heart is in the Lord's hand like channels of water. Centuries later Luke 2:1 shows a decree from Caesar Augustus, a taxation order, carrying a woman to Bethlehem so that prophecy would be fulfilled. Xerxes taxes the coastlands without knowing he is a minor figure in a larger story. The \"farthest shores\" also anticipate Isaiah 42:4, where the coastlands wait for the Servant's law. Earthly kings extract tribute, but the true King will receive it freely (Psalm 72:10-11). God's silence in Esther is not absence."
+      ],
+      "sourceIds": [
+        "owner-workbook"
+      ],
+      "provenance": {
+        "kind": "owner-supplied-workbook",
+        "sheet": "Commentary",
+        "cell": "D12869",
+        "textSHA256": "6c7be0c5129c079a0d95aea660ed162bb1ac30552679c143df66ef565bc4d26c"
+      }
+    },
+    {
+      "start": 2,
+      "end": 2,
+      "title": "Esther 10:2",
+      "paragraphs": [
+        "The writer points to the royal chronicles of Media and Persia as a witness to Mordecai's greatness. This recalls the sleepless night when the king had the record read and discovered that Mordecai's loyalty had gone unrewarded (6:1-3). A forgotten deed, written down, became the hinge on which Israel's rescue turned. God had arranged for the record to be opened at the right page on the right night.\n\nThe Persian chronicles are lost to us now, and that is its own lesson. Human monuments fade, and the archives of great empires turn to dust. What endures is the account given in Scripture. Beyond every earthly record stands the heavenly one. Malachi 3:16 speaks of a book of remembrance written before the Lord for those who fear him, and Hebrews 6:10 assures us that God is not unjust to forget our work and love. Mordecai's elevation also repeats a pattern: Joseph rose from the pit to the palace, and Daniel from exile to counsel kings. Each time the humbled servant is lifted so that others might live. The pattern reaches its fullest form in Philippians 2:9, where the One who emptied himself is highly exalted. Mordecai's honor is genuine, but it is a shadow cast by a greater glory."
+      ],
+      "sourceIds": [
+        "owner-workbook"
+      ],
+      "provenance": {
+        "kind": "owner-supplied-workbook",
+        "sheet": "Commentary",
+        "cell": "D12870",
+        "textSHA256": "d012be4b5cba51ce0de19730961697166d3ab4bc56d69710cfafab9ea9d0b40b"
+      }
+    },
+    {
+      "start": 3,
+      "end": 3,
+      "title": "Esther 10:3",
+      "paragraphs": [
+        "The book ends with Mordecai's character rather than his rank. He was second only to the king, as Joseph was second to Pharaoh (Genesis 41:40-44), but the writer's praise is for how he used the position. He sought the good of his people and spoke peace to all his countrymen. Haman used power to destroy a whole people, while Mordecai used it to bless them. Power is measured by whom it serves.\n\nThe text says he was favored by \"many\" of his kinsmen, not all, and Scripture is honest about this. Even faithful leaders are not universally loved. His labor for the welfare of his people echoes Jeremiah 29:7, where exiles are told to seek the peace of the city where God has placed them. A Jew in a pagan court is given a vocation.\n\nYet Mordecai only points forward. The greater Mordecai is the One who stands at the right hand of the throne, who always lives to intercede (Hebrews 7:25), and who is called the Prince of Peace (Isaiah 9:6). Zechariah 9:10 promises that he will speak peace to the nations. Ephesians 2:17 says he came and preached peace to those far off and those near. Esther ends not with a throne regained but with an advocate in the palace, which is a promise that God has not abandoned his scattered people."
+      ],
+      "sourceIds": [
+        "owner-workbook"
+      ],
+      "provenance": {
+        "kind": "owner-supplied-workbook",
+        "sheet": "Commentary",
+        "cell": "D12871",
+        "textSHA256": "a5edf65e5e721a9ac87f5cf5f1af35b166b208569bd116b360ca5fb4bc76742a"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "owner-workbook",
+      "label": "Commentary supplied by Aperio — preserved verbatim",
+      "url": "urn:aperio:workbook:525d26fa11bbd5a5a1dcbfe2f0041e0f48893ba6c3dce5c76cc627081b320a83"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "bookIndex": 18,
+  "chapter": 117,
+  "title": "Psalm 117 — verse commentary",
+  "status": "editorial-draft",
+  "humanTheologicalReview": "pending",
+  "provenance": {
+    "kind": "owner-supplied-workbook",
+    "sourceSHA256": "525d26fa11bbd5a5a1dcbfe2f0041e0f48893ba6c3dce5c76cc627081b320a83",
+    "importMethod": "Verbatim cell text; existing chapters preserved"
+  },
+  "sections": [
+    {
+      "start": 1,
+      "end": 1,
+      "title": "Psalm 117:1",
+      "paragraphs": [
+        "This is the shortest chapter in the Psalter, and it carries one of the widest invitations in Scripture. The psalmist does not address Israel here. He turns to the nations, the peoples who stand outside the covenant, and summons them to worship the LORD by His covenant name. That is astonishing. The God who bound Himself to Abraham's family was never hoarding His glory. He had said at the beginning that in Abraham all the families of the earth would be blessed (Genesis 12:3), and this psalm is that promise breaking into song.\n\nThe doubled command, \"praise\" and \"extol,\" piles one word of worship on another, as if a single verb could not hold what the nations owe. Paul saw exactly where this verse was heading. In Romans 15, he cites it as evidence that Christ came so that Gentiles might glorify God for His mercy. What the psalmist saw dimly, the cross and resurrection made visible. Isaiah heard the same summons when he saw the peoples streaming to the mountain of the LORD (Isaiah 2:2-3), and John saw it fulfilled in a multitude from every nation, tribe, people, and language before the throne (Revelation 7:9).\n\nSo this verse is mission before it is ever a method. Worship is the goal of history, and the nations are not an afterthought in it. They are invited guests."
+      ],
+      "sourceIds": [
+        "owner-workbook"
+      ],
+      "provenance": {
+        "kind": "owner-supplied-workbook",
+        "sheet": "Commentary",
+        "cell": "D15870",
+        "textSHA256": "93b66a169f2f9e39cab0c125ea70044e0fd7d2e53542b6b5fefcc57aab08b350"
+      }
+    },
+    {
+      "start": 2,
+      "end": 2,
+      "title": "Psalm 117:2",
+      "paragraphs": [
+        "Here is the reason the nations are summoned: the LORD's loving devotion is great \"toward us.\" The \"us\" is Israel, and the nations are invited to praise God for what He has done among His people. Yet the invitation shows that Israel's story was never meant to end with Israel. The Hebrew behind \"great\" carries the sense of prevailing. God's covenant love has overcome us, outweighed our failures, and won out against our unfaithfulness.\n\nThe two words that follow, steadfast love and truth, echo the name God spoke over Moses in Exodus 34:6, where He proclaimed Himself abounding in both. John gathers them into one sentence about Jesus, who dwelt among us \"full of grace and truth\" (John 1:14). Every promise made to Israel was fulfilled in the Son, and because of that, the nations may share in the blessing.\n\nThen comes \"endures forever.\" God's faithfulness is not a mood that must be sustained from week to week. It does not wear out under pressure, and it does not wait on our performance. The kings, empires, and idols that the nations trusted all fell. Only His word stands.\n\nThe psalm ends with \"Hallelujah,\" which is the only fitting response. When the truth of God's unfailing love is seen clearly, praise is no longer optional. It is simply what remains."
+      ],
+      "sourceIds": [
+        "owner-workbook"
+      ],
+      "provenance": {
+        "kind": "owner-supplied-workbook",
+        "sheet": "Commentary",
+        "cell": "D15871",
+        "textSHA256": "12f4d109772a4439bffb45d3882af6a6f835255cbed9c0caf9910a605edbad05"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "owner-workbook",
+      "label": "Commentary supplied by Aperio — preserved verbatim",
+      "url": "urn:aperio:workbook:525d26fa11bbd5a5a1dcbfe2f0041e0f48893ba6c3dce5c76cc627081b320a83"
+    }
+  ]
+}

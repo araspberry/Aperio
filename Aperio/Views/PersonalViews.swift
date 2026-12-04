@@ -1,10 +1,12 @@
 import SwiftUI
 import UniformTypeIdentifiers
+import UIKit
 
 struct AnnotationEditor: View {
     let passage: Passage; let library: ContentLibrary
     @EnvironmentObject var personal: PersonalStore
     @EnvironmentObject var navigation: NavigationState
+    @EnvironmentObject var scripture: ReaderScriptureStore
     @Environment(\.dismiss) var dismiss
     @State private var note = ""
     @State private var color: String?
@@ -12,7 +14,7 @@ struct AnnotationEditor: View {
     var body: some View {
         NavigationStack {
             Form {
-                Section(library.name(passage,verse:true)) { Text(library.verses(passage).first { $0.v == passage.verse }?.t ?? "").font(Theme.serif(21)).lineSpacing(6) }
+                Section(library.name(passage,verse:true) + " · " + scripture.translation.rawValue) { Text(scripture.verses(passage,library:library).first { $0.contains(passage.verse) }?.displayText ?? "").font(Theme.serif(21)).lineSpacing(6) }
                 Section("Highlight") {
                     HStack(spacing:16) {
                         ForEach(["olive","gold","rose","blue"],id:\.self) { option in
@@ -47,7 +49,7 @@ struct SavedView: View {
             ForEach(entries) { entry in
                 Button { personal.update { $0.activeJourney = nil }; navigation.read(entry.passage) } label:{
                     VStack(alignment:.leading,spacing:12) {
-                        HStack { Text(library.name(entry.passage,verse:true)).font(.subheadline.weight(.semibold)).foregroundStyle(Theme.olive); Spacer(); if entry.bookmarked { Image(systemName:"bookmark.fill").foregroundStyle(Theme.olive) } }
+                        HStack { Text(library.name(entry.passage,verse:true) + " · BSB").font(.subheadline.weight(.semibold)).foregroundStyle(Theme.olive); Spacer(); if entry.bookmarked { Image(systemName:"bookmark.fill").foregroundStyle(Theme.olive) } }
                         Text(library.verses(entry.passage).first { $0.v == entry.passage.verse }?.t ?? "").font(Theme.serif(21)).lineSpacing(5)
                         if !entry.note.isEmpty { Divider(); Text(entry.note).font(.subheadline).lineSpacing(4).foregroundStyle(Theme.muted) }
                     }.padding(20).frame(maxWidth:.infinity,alignment:.leading).background(entry.color == nil ? .white : highlight(entry.color),in:RoundedRectangle(cornerRadius:16))
@@ -99,32 +101,55 @@ struct PrayerEditor: View {
     }
 }
 struct AccountView: View {
+    let library: ContentLibrary
     @EnvironmentObject var personal: PersonalStore
+    @EnvironmentObject var account: AccountStore
     @State private var name = ""
+    @State private var savedName: String?
+    @FocusState private var nameFocused: Bool
     @State private var backup: URL?
     @State private var importing = false
     @State private var message: String?
     var body: some View {
         ScrollView { VStack(alignment:.leading,spacing:25) {
-            Eyebrow(text:"Your Aperio")
-            Text("Room to grow.").font(Theme.serif(35))
+            AccountSignInView(library:library)
+            Divider()
             VStack(alignment:.leading,spacing:14) {
-                Text("What should we call you?").font(Theme.serif(23))
-                TextField("Your first name",text:$name).textContentType(.givenName).padding(14).background(.white,in:RoundedRectangle(cornerRadius:10))
-                Button("Save name") { personal.update { $0.name = String(name.trimmingCharacters(in:.whitespacesAndNewlines).prefix(50)) } }.buttonStyle(AperioButton())
+                Text("Your name on this device").font(Theme.serif(23))
+                TextField("Your first name",text:$name).textContentType(.givenName).focused($nameFocused)
+                    .padding(14).background(.white,in:RoundedRectangle(cornerRadius:10))
+                    .accessibilityIdentifier("account.name")
+                Button {
+                    savedName = nil
+                    let trimmedName = String(name.trimmingCharacters(in:.whitespacesAndNewlines).prefix(50))
+                    personal.update { $0.name = trimmedName }
+                    if personal.error == nil {
+                        name = trimmedName
+                        savedName = trimmedName
+                        nameFocused = false
+                        UIAccessibility.post(notification:.announcement,argument:"Name saved")
+                    }
+                } label: {
+                    HStack(spacing:8) {
+                        if savedName == name { Image(systemName:"checkmark").accessibilityHidden(true) }
+                        Text(savedName == name ? "Name saved" : "Save name")
+                    }
+                }.buttonStyle(AperioButton()).accessibilityIdentifier("account.saveName")
             }
             Divider()
-            Text("Private, on your device.").font(Theme.serif(25))
-            Text("Scripture and study work offline. Your prayers, notes, highlights, and reading progress are saved on this device. This native preview does not yet sync with your website account.").font(.subheadline).lineSpacing(5).foregroundStyle(Theme.muted)
+            Text("Your personal backup").font(Theme.serif(25))
+            Text("BSB Scripture and study work offline. NLT requires an internet connection. Back up your personal study whenever you like. Prayer journal, reading progress, and quiz results currently stay on this device.").font(.subheadline).lineSpacing(5).foregroundStyle(Theme.muted)
             Button { do { backup = try personal.exportURL() } catch { message = "We couldn’t prepare your backup." } } label:{ Label("Prepare a personal backup",systemImage:"square.and.arrow.up") }.buttonStyle(AperioButton())
             if let backup { ShareLink("Save or share backup",item:backup).font(.subheadline.weight(.semibold)); Text("The backup contains your private prayers and notes. Save it somewhere you trust.").font(.caption).foregroundStyle(Theme.muted) }
             Button { importing = true } label:{ Label("Restore an Aperio backup",systemImage:"square.and.arrow.down") }.padding(.vertical,10)
             Divider()
             Text("About Aperio").font(Theme.serif(25))
             Text("Read. Understand. Live.\nBerean Standard Bible (public domain). Original-language data from the Berean translation tables and Open Scriptures Strong’s dictionaries. Commentary and introductions are saved editorial content.").font(.subheadline).lineSpacing(5).foregroundStyle(Theme.muted)
+            Text(ScriptureTranslation.nlt.copyright).font(.caption).foregroundStyle(Theme.muted)
             Link("Privacy policy",destination:URL(string:"https://aperiobible.com/#privacy")!)
-            Text("iOS preview · 2.0.0").font(.caption).foregroundStyle(Theme.muted)
-        }.padding(24).padding(.bottom,90) }.onAppear { name = personal.data.name }
+            Text("Aperio · " + (Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String ?? "")).font(.caption).foregroundStyle(Theme.muted)
+        }.frame(maxWidth:540,alignment:.leading).padding(24).padding(.bottom,90).frame(maxWidth:.infinity) }.onAppear { name = personal.data.name; savedName = nil }
+            .onChange(of:account.signedIn) { _,_ in name = personal.data.name; savedName = nil }
             .fileImporter(isPresented:$importing,allowedContentTypes:[.json]) { result in
                 do { try personal.importBackup(result.get()); message = "Your backup was merged. Existing entries were preserved." } catch { message = "This file couldn’t be restored. Please select an Aperio personal backup." }
             }.alert("Backup",isPresented:Binding(get:{message != nil},set:{if !$0 { message = nil }})) { Button("OK",role:.cancel) {} } message:{Text(message ?? "")}
@@ -164,6 +189,7 @@ struct SearchView: View {
     var body: some View {
         NavigationStack {
             List {
+                Text("Search uses BSB wording. Passages open in your selected translation.").font(.caption).foregroundStyle(Theme.muted)
                 if query.count < 2 {
                     Section {
                         Text("Start with the words you remember, a topic, or a passage reference. You don’t need the exact wording.").foregroundStyle(Theme.muted)
@@ -175,7 +201,7 @@ struct SearchView: View {
                 else if results.isEmpty { Text("No close matches yet. Try the main words you remember, like ‘work fire’, or enter a reference such as ‘1 Cor 3:13’.").foregroundStyle(Theme.muted) }
                 ForEach(results) { result in
                     Button { personal.update { $0.activeJourney = nil }; navigation.read(result.passage); dismiss() } label:{ VStack(alignment:.leading,spacing:8) {
-                        HStack { Text(result.reference).font(.caption.weight(.semibold)).foregroundStyle(Theme.olive); Spacer(); Text(result.match).font(.caption2).foregroundStyle(Theme.muted) }
+                        HStack { Text(result.reference + " · BSB").font(.caption.weight(.semibold)).foregroundStyle(Theme.olive); Spacer(); Text(result.match).font(.caption2).foregroundStyle(Theme.muted) }
                         Text(result.text).font(Theme.serif(19)).lineSpacing(4).foregroundStyle(Theme.ink)
                         Label("Read in context",systemImage:"arrow.right").font(.caption).foregroundStyle(Theme.olive)
                     }.padding(.vertical,8) }.accessibilityIdentifier("search.result.\(result.passage.id)")

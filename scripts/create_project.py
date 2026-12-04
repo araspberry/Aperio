@@ -24,7 +24,7 @@ sources=obj('sources','PBXSourcesBuildPhase',f'buildActionMask = 2147483647; fil
 resources=obj('resources','PBXResourcesBuildPhase',f'buildActionMask = 2147483647; files = ({resourceBuild},{assetBuild},{privacyBuild},); runOnlyForDeploymentPostprocessing = 0;')
 frameworks=obj('frameworks','PBXFrameworksBuildPhase','buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;')
 base='CLANG_ENABLE_MODULES = YES; SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SWIFT_VERSION = 5.0; ENABLE_USER_SCRIPT_SANDBOXING = YES;'
-app='PRODUCT_NAME = Aperio; PRODUCT_BUNDLE_IDENTIFIER = com.aperio.bible; INFOPLIST_FILE = Aperio/Info.plist; GENERATE_INFOPLIST_FILE = NO; CODE_SIGN_STYLE = Automatic; DEVELOPMENT_TEAM = JYTDLQ3GAT; TARGETED_DEVICE_FAMILY = "1,2"; MARKETING_VERSION = 2.0.2; CURRENT_PROJECT_VERSION = 33; ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; OTHER_LDFLAGS = "-lsqlite3"; SWIFT_EMIT_LOC_STRINGS = YES;'
+app='PRODUCT_NAME = Aperio; PRODUCT_BUNDLE_IDENTIFIER = com.aperio.bible; INFOPLIST_FILE = Aperio/Info.plist; GENERATE_INFOPLIST_FILE = NO; CODE_SIGN_STYLE = Automatic; CODE_SIGN_ENTITLEMENTS = Aperio/Aperio.entitlements; DEVELOPMENT_TEAM = JYTDLQ3GAT; TARGETED_DEVICE_FAMILY = "1,2"; MARKETING_VERSION = 2.1.3; CURRENT_PROJECT_VERSION = 38; ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; OTHER_LDFLAGS = "-lsqlite3"; SWIFT_EMIT_LOC_STRINGS = YES;'
 configlists={}
 for target,extra in [('project',base),('app',app)]:
  cs=[]
@@ -54,6 +54,9 @@ info={'UIViewControllerBasedStatusBarAppearance':False,'UIStatusBarStyle':'UISta
 # Optional first-party updates use the subscriber's saved identity and preferences.
 # Keep generation consistent with the maintained privacy declaration.
 privacy={'NSPrivacyTracking':False,'NSPrivacyTrackingDomains':[],'NSPrivacyCollectedDataTypes':[{'NSPrivacyCollectedDataType':kind,'NSPrivacyCollectedDataTypeLinked':True,'NSPrivacyCollectedDataTypeTracking':False,'NSPrivacyCollectedDataTypePurposes':['NSPrivacyCollectedDataTypePurposeAppFunctionality','NSPrivacyCollectedDataTypePurposeDeveloperAdvertising']} for kind in ['NSPrivacyCollectedDataTypeEmailAddress','NSPrivacyCollectedDataTypeName','NSPrivacyCollectedDataTypeUserID','NSPrivacyCollectedDataTypeOtherDataTypes']],'NSPrivacyAccessedAPITypes':[]}
+# Optional account sync transmits user-authored notes and their Scripture context.
+for kind in ['NSPrivacyCollectedDataTypeOtherUserContent','NSPrivacyCollectedDataTypeSensitiveInfo']:
+ privacy['NSPrivacyCollectedDataTypes'].append({'NSPrivacyCollectedDataType':kind,'NSPrivacyCollectedDataTypeLinked':True,'NSPrivacyCollectedDataTypeTracking':False,'NSPrivacyCollectedDataTypePurposes':['NSPrivacyCollectedDataTypePurposeAppFunctionality']})
 (root/'Aperio/PrivacyInfo.xcprivacy').write_bytes(plistlib.dumps(privacy))
 assetsDir=root/'Aperio/Assets.xcassets';assetsDir.mkdir(exist_ok=True)
 (assetsDir/'Contents.json').write_text('{"info":{"author":"xcode","version":1}}')

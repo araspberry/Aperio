@@ -1,0 +1,22 @@
+# iOS 2.1.3 (38) — November 25, 2026
+
+Prepared Apple and Google sign-in for the native app, with account-scoped notes, highlights, and bookmarks syncing to the Aperio website. Existing local study is preserved separately and can be imported explicitly. Offline edits remain queued; conflicting edits retain both versions for the reader to choose. Optional account deletion includes server-side Apple authorization revocation.
+
+The native account screen now follows the website's welcome design. Sign-in is first, provider buttons have matching dimensions and official branding, local study import is explained, and a retry is available when account services cannot be reached. Personalization updates after switching between guest and account data. Prayers, reading progress, quiz results, and settings remain local on iOS.
+
+Reader highlights now follow individual wrapped lines with translucent, uneven marker edges on iOS 18 and later. iOS 17 uses a brushed background fallback. Existing highlight colors/data and word-study links are preserved. The same treatment is live on the website, Sites version 60. Simulator and mobile/desktop web views inspected.
+
+## Validation
+
+- 48 core tests pass, including offline merge, deletion, account isolation, and import safeguards.
+- Signed simulator build succeeds and is installed on iPhone 17 Pro F94E7BC9-8147-43D1-A576-8784BE142410. Native account layout inspected; Google sign-in completed successfully, with the signed-in account and sync-success status observed. The owner also confirmed it works.
+- Owner confirmed both Apple and Google authentication work on the website after Sites version 59 fixed unsupported Worker redirect mode.
+- Native Google note round trip verified: a website note and olive highlight appeared in the app; an app edit returned to the website. The sample is Psalm 23:6, note “Sync test.” A bookmark was also saved and retained in the app. Native Apple sign-in completed: owner confirmed success, and the signed-in Apple account with “Notes, highlights, and bookmarks are synced” was observed in the simulator.
+- Release archive succeeds at artifacts/Aperio-2.1.3-38-marker.xcarchive. Archived identifiers checked: com.aperio.bible, 2.1.3 (38), Apple sign-in Default entitlement, no background audio mode.
+- All 18,650 recorded release inputs match the archive source snapshot. Hashes: artifacts/release-38-marker-inputs.json. Relative to build 37, only account-related source, marker-highlight presentation, entitlements, privacy information, and project settings differ; Scripture and commentary inputs are unchanged.
+
+## Distribution
+
+Export succeeded and packaged version/build verified: artifacts/export-38-marker/Aperio.ipa, 2.1.3 (38). The previous export at artifacts/export-38/Aperio.ipa predates the marker update and is superseded. Uploaded the refreshed marker archive successfully on November 25, 2026 at 00:37:17 America/New_York. Apple accepted the package and began processing; upload log artifacts/upload-38.log, options artifacts/UploadOptions38.plist. On November 25, 2026, replaced the queued 2.1.2 (37) submission with 2.1.3 (38) at the owner’s request. Updated the description, release notes, and reviewer instructions for optional Apple/Google sign-in, study sync, and marker highlights, retaining the current screenshots and automatic-release setting. The owner completed the final Submit action. App Store Connect visibly confirmed 2.1.3 Waiting for Review with build 38 attached. Native Apple and Google sign-in checks are complete; Google note round-trip sync is verified. App Store Connect privacy disclosures published November 25, 2026: Name, Email Address, User ID, Other Data Types, Other User Content, and Sensitive Info; all linked to identity, none used for tracking. Account/contact and email-subscription data disclose App Functionality and Developer Advertising or Marketing; study content and sensitive religious content disclose App Functionality only. Removed the old Email Address Analytics purpose. Verified the product-page preview has no unlinked-data or tracking section. Evidence: /private/tmp/aperio-privacy-published.jpg. Audio remains deferred.
+
+Prepared release copy: Sign in with Apple or Google to keep your notes, highlights, and bookmarks together across the Aperio app and website. Keep studying offline, with changes syncing when you reconnect. A refreshed account screen makes sign-in, backups, and account management easier to find.

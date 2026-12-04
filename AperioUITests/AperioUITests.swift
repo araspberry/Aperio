@@ -2,6 +2,327 @@ import XCTest
 import UIKit
 
 final class AperioUITests: XCTestCase {
+    func testIPadLandscapeStudySidebar() throws {
+        try XCTSkipUnless(UIDevice.current.userInterfaceIdiom == .pad)
+        continueAfterFailure = false
+        XCUIDevice.shared.orientation = .landscapeLeft
+        defer { XCUIDevice.shared.orientation = .portrait }
+        let app = XCUIApplication()
+        app.launchEnvironment["APERIO_UI_TEST"] = "1"
+        app.launchEnvironment["APERIO_UI_TEST_RESET"] = "1"
+        app.launch()
+        app.open(URL(string:"aperio://reader/#Psalm/23/1")!)
+        let launch = app.buttons["reader.study"]
+        XCTAssertTrue(launch.waitForExistence(timeout:20))
+        launch.tap()
+        let divider = app.otherElements["study.sidebarResize"]
+        XCTAssertTrue(divider.waitForExistence(timeout:10))
+        divider.doubleTap()
+        let reader = app.scrollViews["reader.scroll"]
+        let study = app.scrollViews["study.content"]
+        XCTAssertGreaterThan(study.frame.minX,reader.frame.minX)
+        XCTAssertLessThanOrEqual(reader.frame.maxX,study.frame.minX+1)
+        XCTAssertTrue(app.buttons["verse.annotate.1"].isHittable)
+        XCTAssertFalse(app.otherElements["study.resize"].exists)
+        let picker = app.buttons["reader.passagePicker"]
+        XCTAssertEqual(picker.frame.midX,reader.frame.midX,accuracy:2)
+        let before = study.frame.width
+        let start = divider.coordinate(withNormalizedOffset:CGVector(dx:0.5,dy:0.5))
+        start.press(forDuration:0.1,thenDragTo:start.withOffset(CGVector(dx:-80,dy:0)))
+        XCTAssertGreaterThan(study.frame.width,before+35)
+        XCTAssertLessThanOrEqual(reader.frame.maxX,study.frame.minX+1)
+        let resized = study.frame.width
+        app.buttons["Close Study Center"].tap()
+        XCTAssertTrue(launch.waitForExistence(timeout:5)); launch.tap()
+        XCTAssertTrue(divider.waitForExistence(timeout:5))
+        XCTAssertEqual(study.frame.width,resized,accuracy:2)
+        app.buttons["study.Insight"].tap()
+        XCTAssertTrue(app.staticTexts["study.overviewTitle"].waitForExistence(timeout:5))
+        let landscape = XCTAttachment(screenshot:app.screenshot())
+        landscape.name = "iPad landscape – Scripture and adjustable Study Center"; landscape.lifetime = .keepAlways; add(landscape)
+        XCUIDevice.shared.orientation = .portrait
+        XCTAssertTrue(app.otherElements["study.resize"].waitForExistence(timeout:10))
+        XCTAssertFalse(divider.exists)
+        XCTAssertTrue(app.buttons["study.Insight"].isSelected)
+        XCUIDevice.shared.orientation = .landscapeRight
+        XCTAssertTrue(divider.waitForExistence(timeout:10))
+        XCTAssertTrue(app.buttons["study.Insight"].isSelected)
+        XCTAssertTrue(app.buttons["verse.annotate.1"].isHittable)
+        app.buttons["study.Commentary"].tap()
+        app.buttons["verse.annotate.2"].tap()
+        XCTAssertTrue(study.otherElements["verses.group.2"].waitForExistence(timeout:5))
+        XCTAssertTrue(study.otherElements["verses.group.2"].isHittable)
+        picker.tap()
+        XCTAssertTrue(app.buttons["picker.close"].waitForExistence(timeout:5))
+        app.buttons["picker.close"].tap()
+        XCTAssertTrue(divider.waitForExistence(timeout:5))
+        app.buttons["Close Study Center"].tap()
+        XCTAssertTrue(launch.waitForExistence(timeout:5))
+        XCTAssertGreaterThan(reader.frame.width,900)
+        XCTAssertFalse(app.buttons["reader.audioToggle"].exists)
+    }
+
+    func testReaderWithoutNarration() {
+        continueAfterFailure = false
+        let app = XCUIApplication()
+        app.launchEnvironment["APERIO_UI_TEST"] = "1"
+        app.launch()
+        app.open(URL(string:"aperio://reader/#Psalm/117/1")!)
+        XCTAssertTrue(app.buttons["reader.passagePicker"].waitForExistence(timeout:20))
+        XCTAssertFalse(app.buttons["reader.audioToggle"].exists)
+        XCTAssertFalse(app.buttons["audio.play"].exists)
+        XCTAssertTrue(app.buttons["reader.study"].exists)
+        app.buttons["reader.study"].tap()
+        XCTAssertTrue(app.buttons["Close Study Center"].waitForExistence(timeout:10))
+        app.buttons["Close Study Center"].tap()
+        app.open(URL(string:"aperio://reader/#John/14/1")!)
+        XCTAssertTrue(app.buttons["reader.passagePicker"].waitForExistence(timeout:10))
+        XCTAssertFalse(app.buttons["reader.audioToggle"].exists)
+        let shot = XCTAttachment(screenshot:app.screenshot())
+        shot.name = "Build 35 reader without narration"; shot.lifetime = .keepAlways; add(shot)
+    }
+
+    func testExpandedWordStudyPreview() {
+        continueAfterFailure = false
+        let app = XCUIApplication()
+        app.launchEnvironment["APERIO_UI_TEST"] = "1"
+        app.launchEnvironment["APERIO_UI_TEST_RESET"] = "1"
+        app.launch()
+        app.open(URL(string:"aperio://reader/#Acts/14/4")!)
+        let city = app.otherElements["verse.4"].links["city"]
+        XCTAssertTrue(city.waitForExistence(timeout:20))
+        city.tap()
+        XCTAssertTrue(app.staticTexts["wordStudy.strong.G4172"].waitForExistence(timeout:5))
+        assertStudyCoversBottom(app.screenshot(),expectedChannels:[250,250,250])
+        let initial = XCTAttachment(screenshot:app.screenshot()); initial.name = "Crisp word study – city"; initial.lifetime = .keepAlways; add(initial)
+        let content = app.scrollViews["wordStudy.content"]
+        func reveal(_ element:XCUIElement) {
+            for _ in 0..<18 {
+                if element.isHittable { return }
+                let up = element.frame.midY > content.frame.midY
+                let start = content.coordinate(withNormalizedOffset:CGVector(dx:0.8,dy:up ? 0.75 : 0.3))
+                let end = content.coordinate(withNormalizedOffset:CGVector(dx:0.8,dy:up ? 0.35 : 0.7))
+                start.press(forDuration:0.05,thenDragTo:end,withVelocity:.slow,thenHoldForDuration:0.1)
+            }
+        }
+        // All definitions remain reachable while the drawer is partly open.
+        let usage = app.buttons.matching(NSPredicate(format:"label CONTAINS %@","Meaning & usage")).firstMatch
+        reveal(usage); XCTAssertTrue(usage.isHittable,app.debugDescription); usage.tap()
+        let example = app.buttons["wordStudy.example.G4172.0"]
+        reveal(example); XCTAssertTrue(example.isHittable)
+        example.tap()
+        XCTAssertTrue(app.buttons["reader.passagePicker"].label.contains("Matthew 2:23"))
+        XCTAssertFalse(app.buttons["wordStudy.close"].exists)
+        app.open(URL(string:"aperio://reader/#Acts/14/4")!)
+        let people = app.otherElements["verse.4"].links["people"]
+        XCTAssertTrue(people.waitForExistence(timeout:10)); people.tap()
+        XCTAssertTrue(app.staticTexts["wordStudy.strong.G4128"].waitForExistence(timeout:5))
+        app.otherElements["wordStudy.resize"].doubleTap()
+        XCTAssertTrue(app.staticTexts["wordStudy.definition.G4128"].label.contains("assembly"))
+        let meaning = app.buttons.matching(NSPredicate(format:"label CONTAINS %@","Meaning & usage")).firstMatch
+        reveal(meaning); meaning.tap()
+        let first = app.buttons["wordStudy.example.G4128.0"]
+        reveal(first); XCTAssertTrue(first.isHittable)
+        let expanded = XCTAttachment(screenshot:app.screenshot()); expanded.name = "Expanded meanings – multitude"; expanded.lifetime = .keepAlways; add(expanded)
+        let sources = app.buttons.matching(NSPredicate(format:"label == %@","Sources")).firstMatch
+        reveal(sources); XCTAssertTrue(sources.isHittable)
+        assertStudyCoversBottom(app.screenshot(),expectedChannels:[250,250,250])
+        app.buttons["wordStudy.close"].tap()
+    }
+
+    func testInlineWordStudyPreview() {
+        continueAfterFailure = false
+        let app = XCUIApplication()
+        app.launchEnvironment["APERIO_UI_TEST"] = "1"
+        app.launchEnvironment["APERIO_UI_TEST_RESET"] = "1"
+        app.launch()
+        app.open(URL(string:"aperio://reader/#Romans/1/24")!)
+        let link = app.links["dishonoring"]
+        XCTAssertTrue(link.waitForExistence(timeout:20),app.debugDescription)
+        link.tap()
+        XCTAssertTrue(app.staticTexts["wordStudy.strong.G818"].waitForExistence(timeout:5))
+        XCTAssertTrue(app.staticTexts["wordStudy.original"].label.contains("ἀτιμάζεσθαι"))
+        XCTAssertFalse(app.otherElements["study.resize"].exists)
+        XCTAssertFalse(app.textViews["note.editor"].exists)
+        assertStudyCoversBottom(app.screenshot(),expectedChannels:[250,250,250])
+        let greek = XCTAttachment(screenshot:app.screenshot()); greek.name = "Inline Greek word study"; greek.lifetime = .keepAlways; add(greek)
+        app.scrollViews["wordStudy.content"].swipeUp()
+        XCTAssertTrue(app.staticTexts["wordStudy.definition.G818"].exists)
+        app.buttons["wordStudy.close"].tap()
+        XCTAssertTrue(link.isHittable,"Closing the popup preserves the passage position")
+        app.buttons["verse.annotate.24"].tap()
+        XCTAssertTrue(app.textViews["note.editor"].waitForExistence(timeout:5))
+        app.buttons["Cancel"].tap()
+        app.open(URL(string:"aperio://reader/#Psalm/23/1")!)
+        let hebrewLink = app.links["is my shepherd"]
+        XCTAssertTrue(hebrewLink.waitForExistence(timeout:10)); hebrewLink.tap()
+        XCTAssertTrue(app.staticTexts["wordStudy.strong.H7462"].waitForExistence(timeout:5))
+        assertStudyCoversBottom(app.screenshot(),expectedChannels:[250,250,250])
+        let hebrew = XCTAttachment(screenshot:app.screenshot()); hebrew.name = "Inline Hebrew phrase study"; hebrew.lifetime = .keepAlways; add(hebrew)
+        app.buttons["wordStudy.close"].tap()
+    }
+
+    func testVerseByVersePreview() {
+        continueAfterFailure = false
+        let app = XCUIApplication()
+        app.launchEnvironment["APERIO_UI_TEST"] = "1"
+        app.launchEnvironment["APERIO_UI_TEST_RESET"] = "1"
+        app.launch()
+        app.open(URL(string:"aperio://reader/#Romans/1/24")!)
+        XCTAssertTrue(app.buttons["reader.study"].waitForExistence(timeout:20))
+        app.buttons["reader.study"].tap(); app.buttons["study.Commentary"].tap()
+        let content = app.scrollViews["study.content"]
+        let group = content.otherElements["verses.group.24"]
+        XCTAssertTrue(group.waitForExistence(timeout:5))
+        XCTAssertTrue(group.isHittable,"Verses should start at the selected passage")
+        app.otherElements["study.resize"].doubleTap()
+        XCTAssertTrue(content.staticTexts["Handed over, and bodies dishonored"].isHittable)
+        XCTAssertEqual(content.otherElements.matching(identifier:"verses.note.24").count,1)
+        let shot = XCTAttachment(screenshot:app.screenshot()); shot.name = "Romans 1 verse commentary"; shot.lifetime = .keepAlways; add(shot)
+        assertStudyCoversBottom(app.screenshot())
+        // Independent scrolling still reaches the last note at half height.
+        app.otherElements["study.resize"].doubleTap()
+        for _ in 0..<14 {
+            if content.buttons["verses.read.32"].isHittable { break }
+            content.swipeUp()
+        }
+        XCTAssertTrue(content.buttons["verses.read.32"].isHittable)
+        content.buttons["verses.read.32"].tap()
+        XCTAssertTrue(app.buttons["reader.passagePicker"].label.contains("Romans 1:32"))
+        app.open(URL(string:"aperio://reader/#1%20Corinthians/14/33")!)
+        app.buttons["reader.study"].tap(); app.buttons["study.Commentary"].tap()
+        app.otherElements["study.resize"].doubleTap()
+        XCTAssertTrue(content.staticTexts["The God of peace"].waitForExistence(timeout:5))
+        XCTAssertTrue(content.staticTexts["The God of peace"].isHittable)
+        let corinthians = XCTAttachment(screenshot:app.screenshot()); corinthians.name = "1 Corinthians 14 verse commentary"; corinthians.lifetime = .keepAlways; add(corinthians)
+        app.buttons["Close Study Center"].tap()
+        app.open(URL(string:"aperio://reader/#Romans/2/1")!)
+        app.buttons["reader.study"].tap(); app.buttons["study.Commentary"].tap()
+        app.otherElements["study.resize"].doubleTap()
+        let note = content.otherElements["verses.note.1"]
+        XCTAssertTrue(note.staticTexts["Romans 2:1"].exists)
+        app.buttons["Close Study Center"].tap()
+    }
+
+    func testCommentaryFollowsTheNewPassageAcrossBooks() {
+        continueAfterFailure = false
+        let app = XCUIApplication()
+        app.launchEnvironment["APERIO_UI_TEST"] = "1"
+        app.launchEnvironment["APERIO_UI_TEST_RESET"] = "1"
+        app.launch()
+
+        app.open(URL(string:"aperio://reader/#Exodus/2/2")!)
+        let picker = app.buttons["reader.passagePicker"]
+        XCTAssertTrue(picker.waitForExistence(timeout:20))
+        XCTAssertTrue(picker.label.contains("Exodus 2:2"))
+        app.buttons["reader.study"].tap()
+        let content = app.scrollViews["study.content"]
+        XCTAssertTrue(content.otherElements["verses.group.1"].waitForExistence(timeout:5))
+
+        picker.tap()
+        let search = app.textFields["picker.bookSearch"]
+        XCTAssertTrue(search.waitForExistence(timeout:5))
+        search.tap(); search.typeText("2 Samuel")
+        app.buttons["picker.book.9"].tap()
+        let chapter = app.buttons["picker.chapter.19"]
+        for _ in 0..<3 where !chapter.isHittable { app.scrollViews["picker.content"].swipeUp() }
+        chapter.tap()
+        let read = app.buttons["picker.read"]
+        XCTAssertTrue(read.label.contains("2 Samuel 19:1"))
+        read.tap()
+
+        XCTAssertTrue(picker.label.contains("2 Samuel 19:1"))
+        app.buttons["reader.study"].tap()
+        let first = content.otherElements["verses.group.1"]
+        XCTAssertTrue(first.waitForExistence(timeout:5))
+        XCTAssertTrue(first.staticTexts["Selected passage"].isHittable,"Commentary should open at 2 Samuel 19:1.")
+    }
+
+    func testReaderStaysWithinScreenWhileScrolling() {
+        continueAfterFailure = false
+        let app = XCUIApplication()
+        app.launchEnvironment["APERIO_UI_TEST"] = "1"
+        app.launchEnvironment["APERIO_UI_TEST_RESET"] = "1"
+        app.launch()
+        app.open(URL(string:"aperio://reader/#1%20Corinthians/14/3")!)
+        let verse = app.descendants(matching:.any).matching(identifier:"verse.3").firstMatch
+        XCTAssertTrue(verse.waitForExistence(timeout:20))
+        let reader = app.scrollViews["reader.scroll"]
+        XCTAssertTrue(reader.exists)
+        func assertFits(_ element:XCUIElement,file:StaticString = #filePath,line:UInt = #line) {
+            XCTAssertGreaterThanOrEqual(element.frame.minX,reader.frame.minX,file:file,line:line)
+            XCTAssertLessThanOrEqual(element.frame.maxX,reader.frame.maxX+1,file:file,line:line)
+        }
+        assertFits(verse)
+        let originalX = verse.frame.minX
+        reader.swipeLeft(); XCTAssertEqual(verse.frame.minX,originalX,accuracy:1)
+        XCTAssertFalse(app.textViews["note.editor"].exists,"A sideways drag must not open notes")
+        reader.swipeRight(); XCTAssertEqual(verse.frame.minX,originalX,accuracy:1)
+        XCTAssertFalse(app.textViews["note.editor"].exists,"A sideways drag must not open notes")
+        let beforeScroll = verse.frame.minY
+        let from = reader.coordinate(withNormalizedOffset:CGVector(dx:0.5,dy:0.6))
+        from.press(forDuration:0.05,thenDragTo:reader.coordinate(withNormalizedOffset:CGVector(dx:0.65,dy:0.4)))
+        XCTAssertLessThan(verse.frame.minY,beforeScroll-25,"Diagonal vertical swipes must still advance Scripture")
+        XCTAssertEqual(verse.frame.minX,originalX,accuracy:1)
+        app.open(URL(string:"aperio://reader/#Psalm/119/100")!)
+        let threeDigits = app.descendants(matching:.any).matching(identifier:"verse.100").firstMatch
+        XCTAssertTrue(threeDigits.waitForExistence(timeout:10)); assertFits(threeDigits)
+        let portrait = XCTAttachment(screenshot:app.screenshot()); portrait.name = "Reader horizontal lock portrait"; portrait.lifetime = .keepAlways; add(portrait)
+        XCUIDevice.shared.orientation = .landscapeLeft
+        XCTAssertTrue(threeDigits.waitForExistence(timeout:5)); assertFits(threeDigits)
+        reader.swipeLeft(); assertFits(threeDigits)
+        XCUIDevice.shared.orientation = .portrait
+        app.buttons["reader.study"].tap()
+        let handle = app.otherElements["study.resize"]
+        XCTAssertTrue(handle.waitForExistence(timeout:5)); handle.doubleTap()
+        app.buttons["study.Lexicon"].tap()
+        XCTAssertTrue(app.staticTexts["The words behind the Word."].waitForExistence(timeout:5))
+        app.buttons["Close Study Center"].tap()
+        app.open(URL(string:"aperio://reader/#1%20Corinthians/14/3")!)
+        XCTAssertTrue(verse.waitForExistence(timeout:10)); assertFits(verse)
+        app.buttons["verse.annotate.3"].tap()
+        XCTAssertTrue(app.textViews["note.editor"].waitForExistence(timeout:5),"Direct verse notes must remain usable")
+        app.buttons["Cancel"].tap()
+    }
+
+    // Explicit live-service smoke check; never charges or changes user records.
+    func testNLTOnlineReaderPreview() {
+        continueAfterFailure = false
+        let app = XCUIApplication()
+        app.launchEnvironment["APERIO_UI_TEST"] = "1"
+        app.launchEnvironment["APERIO_UI_TEST_RESET"] = "1"
+        app.launch()
+        app.open(URL(string:"aperio://reader/#Psalm/23/1")!)
+        XCTAssertTrue(app.buttons["reader.passagePicker"].waitForExistence(timeout:20))
+        app.buttons["reader.passagePicker"].tap()
+        app.buttons["picker.translation"].tap()
+        app.buttons["picker.translation.NLT"].tap()
+        let pickerShot = XCTAttachment(screenshot:app.screenshot()); pickerShot.name = "nlt-translation-picker"; pickerShot.lifetime = .keepAlways; add(pickerShot)
+        // Closing a staged translation change must leave BSB selected.
+        app.buttons["picker.close"].tap()
+        XCTAssertTrue(app.buttons["reader.passagePicker"].label.contains("BSB"))
+        app.buttons["reader.passagePicker"].tap(); app.buttons["picker.translation"].tap(); app.buttons["picker.translation.NLT"].tap()
+        app.buttons["picker.read"].tap()
+        XCTAssertTrue(app.buttons["verse.1"].waitForExistence(timeout:30))
+        XCTAssertTrue(app.buttons["reader.passagePicker"].label.contains("NLT"))
+        XCTAssertTrue(app.buttons["verse.1"].label.contains("I have all that I need"))
+        let readerShot = XCTAttachment(screenshot:app.screenshot()); readerShot.name = "nlt-psalm23-reader"; readerShot.lifetime = .keepAlways; add(readerShot)
+        app.buttons["verse.1"].tap()
+        XCTAssertTrue(app.staticTexts.containing(NSPredicate(format:"label CONTAINS %@", "I have all that I need")).firstMatch.waitForExistence(timeout:5))
+        app.buttons["Cancel"].tap()
+        app.buttons["reader.study"].tap(); app.buttons["study.Commentary"].tap()
+        XCTAssertTrue(app.staticTexts.containing(NSPredicate(format:"label CONTAINS %@", "I have all that I need")).firstMatch.exists)
+        app.buttons["study.Lexicon"].tap()
+        XCTAssertTrue(app.staticTexts.containing(NSPredicate(format:"label CONTAINS %@", "BSB wording")).firstMatch.exists)
+        app.buttons["Close Study Center"].tap()
+        app.terminate(); app.launchEnvironment["APERIO_UI_TEST_RESET"] = "0"; app.launch()
+        app.open(URL(string:"aperio://reader/#Psalm/23/1")!)
+        XCTAssertTrue(app.buttons["verse.1"].waitForExistence(timeout:30))
+        XCTAssertTrue(app.buttons["reader.passagePicker"].label.contains("NLT"))
+        app.buttons["reader.passagePicker"].tap(); app.buttons["picker.translation"].tap(); app.buttons["picker.translation.BSB"].tap(); app.buttons["picker.read"].tap()
+        XCTAssertTrue(app.links["is my shepherd"].waitForExistence(timeout:5))
+    }
+
     func testUnifiedPassagePickerPreview() {
         continueAfterFailure = false
         let app = XCUIApplication()
@@ -30,7 +351,7 @@ final class AperioUITests: XCTestCase {
         capture("preview-03-verses")
         app.buttons["picker.read"].tap()
         XCTAssertTrue(app.buttons["reader.passagePicker"].label.contains("Romans 1:24"))
-        XCTAssertTrue(app.buttons["verse.24"].isHittable)
+        XCTAssertTrue(app.buttons["verse.annotate.24"].isHittable)
         capture("preview-04-romans")
         // Cancel leaves the reader at the committed passage.
         app.buttons["reader.passagePicker"].tap(); app.buttons["picker.chapters"].tap()
@@ -46,7 +367,7 @@ final class AperioUITests: XCTestCase {
         XCTAssertFalse(app.buttons["picker.verse.24"].exists)
         XCTAssertTrue(app.buttons["picker.read"].label.contains("Obadiah 1:1"))
         app.buttons["picker.read"].tap()
-        XCTAssertTrue(app.buttons["verse.1"].isHittable)
+        XCTAssertTrue(app.buttons["verse.annotate.1"].isHittable)
         app.buttons["reader.study"].tap()
         XCTAssertTrue(app.otherElements["study.resize"].waitForExistence(timeout:5))
         assertStudyCoversBottom(app.screenshot())
@@ -79,10 +400,13 @@ final class AperioUITests: XCTestCase {
             XCTAssertTrue(field.waitForExistence(timeout:5)); field.tap(); field.typeText(query)
             let result = app.buttons["search.result."+resultID]
             XCTAssertTrue(result.waitForExistence(timeout:10)); result.tap()
-            let number = app.staticTexts["verse.number.\(verse)"]
+            let number = app.buttons["verse.annotate.\(verse)"]
             XCTAssertTrue(number.waitForExistence(timeout:5))
-            XCTAssertEqual(number.label,String(verse))
-            XCTAssertLessThan(number.frame.height,25,"Verse digits must share a single baseline")
+            XCTAssertEqual(number.label,"Verse \(verse), highlight or add a note")
+            // Linked-word reading exposes the number as a 44-point annotation button.
+            let glyphWidth = (String(verse) as NSString).size(withAttributes:[.font:UIFont.monospacedDigitSystemFont(ofSize:12,weight:.regular)]).width
+            XCTAssertGreaterThanOrEqual(number.frame.width,glyphWidth,"The number target must fit every digit horizontally")
+            XCTAssertLessThanOrEqual(number.frame.height,45,"Verse numbers retain one 44-point tap target")
             let shot = XCTAttachment(screenshot:app.screenshot()); shot.name = query+" verse number"; shot.lifetime = .keepAlways; add(shot)
         }
     }
@@ -174,6 +498,7 @@ final class AperioUITests: XCTestCase {
         let handle = app.otherElements["study.resize"]
         XCTAssertTrue(handle.waitForExistence(timeout:5))
         let scroll = app.scrollViews["study.content"]
+        app.buttons["study.Insight"].tap()
         func reachLastSection() {
             scroll.swipeUp(velocity:.fast) // Also lets a preceding resize animation settle.
             let y = handle.frame.midY
@@ -185,10 +510,10 @@ final class AperioUITests: XCTestCase {
             XCTAssertTrue(sources.isHittable,"The final study section must remain reachable at this height")
             XCTAssertEqual(handle.frame.midY,y,accuracy:4,"Scrolling study content must not resize the panel")
             for _ in 0..<25 {
-                if app.buttons["Devotional"].isHittable { break }
+                if app.staticTexts["study.overviewTitle"].isHittable { break }
                 scroll.swipeDown(velocity:.fast)
             }
-            XCTAssertTrue(app.buttons["Devotional"].isHittable,"The start of the study must remain reachable")
+            XCTAssertTrue(app.staticTexts["study.overviewTitle"].isHittable,"The start of the study must remain reachable")
         }
         reachLastSection()
         let start = handle.coordinate(withNormalizedOffset:CGVector(dx:0.5,dy:0.5))
@@ -215,7 +540,7 @@ final class AperioUITests: XCTestCase {
         result.tap()
         XCTAssertTrue(app.buttons["reader.passagePicker"].waitForExistence(timeout:5))
         XCTAssertTrue(app.buttons["reader.passagePicker"].label.contains("1 Corinthians"))
-        XCTAssertTrue(app.buttons["verse.13"].isHittable)
+        XCTAssertTrue(app.buttons["verse.annotate.13"].isHittable)
     }
 
     func testMobileUpdatesAndResizableStudy() {
@@ -272,7 +597,7 @@ final class AperioUITests: XCTestCase {
         XCTAssertTrue(handle.waitForExistence(timeout:5))
         XCTAssertEqual(handle.frame.midY,initialY,accuracy:5)
         handle.doubleTap()
-        XCTAssertTrue(app.buttons["navigation.menu"].isHittable)
+        XCTAssertFalse(app.buttons["navigation.menu"].exists,"Global navigation stays hidden while studying to avoid covering content")
         assertStudyCoversBottom(app.screenshot())
         app.terminate()
         app.launchEnvironment["APERIO_TEST_STOREFRONT"] = "GBR"
@@ -332,12 +657,10 @@ final class AperioUITests: XCTestCase {
         app.buttons["reader.study"].tap()
         XCTAssertTrue(app.buttons["study.Lexicon"].waitForExistence(timeout:5))
         app.otherElements["study.resize"].doubleTap()
-        XCTAssertTrue(app.buttons["navigation.menu"].isHittable,"Floating navigation must remain usable in Study Center")
-        XCTAssertFalse(app.buttons["verse.5"].exists,"Covered Scripture must not remain exposed to VoiceOver")
+        XCTAssertFalse(app.buttons["navigation.menu"].exists,"Global navigation stays hidden while studying to avoid covering content")
+        XCTAssertEqual(app.otherElements["study.resize"].value as? String,"100 percent expanded")
+        XCTAssertTrue(app.buttons["verse.annotate.5"].waitForNonExistence(timeout:3),"Covered Scripture must not remain exposed to VoiceOver")
         assertStudyCoversBottom(app.screenshot())
-        app.buttons["navigation.menu"].tap()
-        XCTAssertTrue(app.buttons["tab.home"].isHittable)
-        app.buttons["navigation.menu"].tap()
         app.buttons["study.Lexicon"].tap()
         XCTAssertTrue(app.staticTexts["The words behind the Word."].exists)
         let firstPhrase = app.buttons.containing(.staticText,identifier:"A Psalm").firstMatch
@@ -348,7 +671,7 @@ final class AperioUITests: XCTestCase {
         assertStudyCoversBottom(app.screenshot())
         app.buttons["Back to Lexicon"].tap()
         app.buttons["Close Study Center"].tap()
-        app.buttons["verse.1"].tap()
+        app.buttons["verse.annotate.1"].tap()
         let note = app.textViews["note.editor"]
         XCTAssertTrue(note.waitForExistence(timeout:5)); note.tap(); note.typeText("A quiet reminder from the native test.")
         app.buttons["olive highlight"].tap()
@@ -367,18 +690,18 @@ final class AperioUITests: XCTestCase {
         XCTAssertTrue(app.staticTexts.containing(NSPredicate(format:"label CONTAINS %@","A quiet reminder")).firstMatch.waitForExistence(timeout:5))
         app.buttons["navigation.menu"].tap(); app.buttons["tab.bible"].tap()
         app.buttons["reader.passagePicker"].tap()
-        let genesis = app.buttons.containing(.staticText,identifier:"Genesis").firstMatch
+        let genesis = app.buttons["picker.book.0"]
         XCTAssertTrue(genesis.waitForExistence(timeout:5)); genesis.tap()
-        app.buttons["Introduction to Genesis"].tap(); app.buttons["picker.read"].tap()
+        app.buttons["picker.introduction"].tap(); app.buttons["picker.read"].tap()
         XCTAssertTrue(app.staticTexts["A Beginning Larger Than One Family"].waitForExistence(timeout:5))
         XCTAssertTrue(app.buttons["navigation.menu"].isHittable)
         let intro = XCTAttachment(screenshot:app.screenshot()); intro.name = "Book introduction"; intro.lifetime = .keepAlways; add(intro)
     }
 
-    private func assertStudyCoversBottom(_ screenshot:XCUIScreenshot,file:StaticString = #filePath,line:UInt = #line) {
+    private func assertStudyCoversBottom(_ screenshot:XCUIScreenshot,expectedChannels:[Int] = [48,53,54],file:StaticString = #filePath,line:UInt = #line) {
         guard let image = screenshot.image.cgImage else { return XCTFail("Missing screenshot",file:file,line:line) }
         // Sample the bottom safe area away from the home indicator. The reported
-        // regression left a white strip with Scripture visible in this band.
+        // regression left Scripture visible in this band. Word study now has a light surface.
         for fraction in [0.08,0.25,0.75,0.92] {
             let rect = CGRect(x:Int(Double(image.width)*fraction),y:image.height-8,width:1,height:1)
             guard let pixel = image.cropping(to:rect) else { return XCTFail("Missing bottom pixel",file:file,line:line) }
@@ -388,7 +711,7 @@ final class AperioUITests: XCTestCase {
                 context.draw(pixel,in:CGRect(x:0,y:0,width:1,height:1)); return true
             }
             XCTAssertTrue(rendered,file:file,line:line)
-            XCTAssertTrue(rgba.prefix(3).allSatisfy { (40...68).contains(Int($0)) },"Study Center must cover the screen's bottom edge with graphite; found \(rgba)",file:file,line:line)
+            XCTAssertTrue(zip(rgba.prefix(3),expectedChannels).allSatisfy { abs(Int($0.0)-$0.1) <= 10 },"Drawer must cover the screen's bottom edge with its opaque surface; found \(rgba)",file:file,line:line)
         }
     }
 }

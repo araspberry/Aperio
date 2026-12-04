@@ -61,12 +61,7 @@ struct HomeView: View {
                         }.frame(height:300).clipShape(RoundedRectangle(cornerRadius:20))
                     }.buttonStyle(.plain)
                 }
-                VStack(alignment:.leading,spacing:15) {
-                    Eyebrow(text:"A little discovery")
-                    Text("Look a little closer.").font(Theme.serif(28))
-                    Text("Three questions, a fresh detail, and something to carry into your day.").font(.subheadline).lineSpacing(4).foregroundStyle(Theme.muted)
-                    Button("Try today’s quiz") { quiz = true }.buttonStyle(AperioButton())
-                }.padding(24).frame(maxWidth:.infinity,alignment:.leading).background(Theme.sage.opacity(0.23),in:RoundedRectangle(cornerRadius:20))
+                QuizInvitation(count:daily.questions.count,passage:"\(daily.book) \(daily.chapter)") { quiz = true }
                 VStack(alignment:.leading,spacing:14) {
                     Eyebrow(text:"A quiet space")
                     Text("Bring what’s on your heart.").font(Theme.serif(28))
@@ -111,33 +106,128 @@ struct MovieLayer: UIViewRepresentable {
     func makeUIView(context:Context)->PlayerView { let view = PlayerView(); view.playerLayer.videoGravity = .resizeAspectFill; view.playerLayer.player = player; view.isUserInteractionEnabled = false; return view }
     func updateUIView(_ view:PlayerView,context:Context) { view.playerLayer.player = player }
 }
+private enum QuizColors {
+    static let terracotta = Color(hex:0x91482F)
+    static let teal = Color(hex:0x285D5B)
+    static let gold = Color(hex:0x735717)
+    static let peach = Color(hex:0xFAE3D3)
+    static let mint = Color(hex:0xDFECE4)
+    static let cream = Color(hex:0xFBF1D9)
+    static func accent(_ index:Int) -> Color { [terracotta,teal,gold][index % 3] }
+    static func wash(_ index:Int) -> Color { [peach,mint,cream][index % 3] }
+}
+
+private struct QuizInvitation: View {
+    let count:Int
+    let passage:String
+    let start:() -> Void
+    var body: some View {
+        VStack(alignment:.leading,spacing:18) {
+            VStack(alignment:.leading,spacing:8) {
+                Label("A LITTLE DISCOVERY",systemImage:"sparkles")
+                    .font(.caption2.weight(.bold)).tracking(1.2).foregroundStyle(QuizColors.terracotta)
+                Text("\(count) questions · No rush").font(.caption).foregroundStyle(Theme.ink.opacity(0.75))
+            }
+            Text("Look a little closer.").font(Theme.serif(30)).tracking(-0.7).foregroundStyle(Theme.ink)
+            Text("A fresh detail. A new connection. A little more to carry into your day.")
+                .font(.subheadline).lineSpacing(4).foregroundStyle(Theme.ink.opacity(0.78))
+            HStack(spacing:6) {
+                Image(systemName:"book.closed").foregroundStyle(QuizColors.teal)
+                Text(passage).foregroundStyle(QuizColors.teal)
+            }.font(.caption.weight(.semibold))
+            Button(action:start) {
+                HStack {
+                    Text("Try today’s quiz")
+                    Spacer(minLength:8)
+                    Image(systemName:"arrow.right")
+                }.font(.subheadline.weight(.semibold)).padding(17).frame(maxWidth:.infinity)
+                    .foregroundStyle(.white).background(QuizColors.teal,in:RoundedRectangle(cornerRadius:14))
+            }.buttonStyle(.plain).accessibilityIdentifier("home.quiz")
+        }.padding(24).frame(maxWidth:.infinity,alignment:.leading)
+            .background(LinearGradient(colors:[QuizColors.peach,QuizColors.cream,QuizColors.mint],startPoint:.topLeading,endPoint:.bottomTrailing),in:RoundedRectangle(cornerRadius:24))
+            .overlay { RoundedRectangle(cornerRadius:24).strokeBorder(QuizColors.terracotta.opacity(0.15),lineWidth:1) }
+    }
+}
+
 struct QuizView: View {
     let daily: DailyReading; let library: ContentLibrary
     @Environment(\.dismiss) var dismiss
     @EnvironmentObject var personal: PersonalStore
     @EnvironmentObject var navigation: NavigationState
     @State private var answers = [Int:Int]()
+    private var complete:Bool { answers.count == daily.questions.count }
     var body: some View {
         NavigationStack {
-            ScrollView { VStack(alignment:.leading,spacing:25) {
-                Eyebrow(text:daily.reference)
-                Text("Look a little closer.").font(Theme.serif(32))
+            ScrollView { VStack(alignment:.leading,spacing:22) {
+                VStack(alignment:.leading,spacing:16) {
+                    Label("YOUR DAILY DISCOVERY",systemImage:"sparkles")
+                        .font(.caption2.weight(.bold)).tracking(1.5).foregroundStyle(QuizColors.terracotta)
+                    Text("Look a little closer.").font(Theme.serif(32)).tracking(-0.7)
+                    Text("Take your time. Every answer opens up something to learn.").font(.subheadline).lineSpacing(4).foregroundStyle(Theme.muted)
+                    HStack {
+                        Text("\(daily.book) \(daily.chapter)").font(.caption.weight(.semibold)).foregroundStyle(QuizColors.teal)
+                        Spacer()
+                        Text("\(answers.count) of \(daily.questions.count) explored").font(.caption.weight(.semibold)).foregroundStyle(QuizColors.terracotta)
+                            .accessibilityIdentifier("quiz.progress")
+                    }
+                    HStack(spacing:6) {
+                        ForEach(daily.questions.indices,id:\.self) { index in
+                            Capsule().fill(answers[index] == nil ? .white.opacity(0.85) : QuizColors.accent(index)).frame(height:5)
+                        }
+                    }.accessibilityHidden(true)
+                }.padding(22).frame(maxWidth:.infinity,alignment:.leading)
+                    .background(LinearGradient(colors:[QuizColors.peach,QuizColors.cream],startPoint:.topLeading,endPoint:.bottomTrailing),in:RoundedRectangle(cornerRadius:22))
                 ForEach(Array(daily.questions.enumerated()),id:\.offset) { index,question in
-                    VStack(alignment:.leading,spacing:14) {
-                        Text("\(index+1). \(question.prompt)").font(Theme.serif(22))
+                    VStack(alignment:.leading,spacing:16) {
+                        HStack(spacing:10) {
+                            Text(String(format:"%02d",index+1)).font(.system(.subheadline,design:.rounded).weight(.bold))
+                                .frame(width:38,height:38).foregroundStyle(.white).background(QuizColors.accent(index),in:RoundedRectangle(cornerRadius:12))
+                            Text("QUESTION \(index+1)").font(.caption2.weight(.bold)).tracking(1.5).foregroundStyle(QuizColors.accent(index))
+                            Spacer()
+                            if answers[index] != nil { Image(systemName:"checkmark.seal.fill").foregroundStyle(QuizColors.accent(index)).accessibilityLabel("Question explored") }
+                        }
+                        Text(question.prompt).font(Theme.serif(23)).fixedSize(horizontal:false,vertical:true)
                         ForEach(question.options.indices,id:\.self) { option in
+                            let answered = answers[index] != nil
+                            let correct = answered && option == question.answer
+                            let selected = answers[index] == option
                             Button { guard answers[index] == nil else { return }; answers[index] = option
                                 if answers.count == daily.questions.count { personal.update { $0.quizScores[daily.id] = answers.filter { daily.questions[$0.key].answer == $0.value }.count } }
                             } label: {
-                                HStack { Text(question.options[option]).multilineTextAlignment(.leading); Spacer(); if answers[index] != nil && option == question.answer { Image(systemName:"checkmark.circle.fill") } }
-                                    .padding(15).frame(maxWidth:.infinity,alignment:.leading).background(answers[index] == option ? Theme.sage : .white,in:RoundedRectangle(cornerRadius:12))
-                            }.buttonStyle(.plain)
+                                HStack(alignment:.top,spacing:12) {
+                                    Text(String(UnicodeScalar(65+option)!)).font(.caption.weight(.semibold))
+                                        .frame(width:25,height:25).foregroundStyle(QuizColors.accent(index)).background(QuizColors.wash(index),in:Circle()).accessibilityHidden(true)
+                                    Text(question.options[option]).font(.subheadline).lineSpacing(3).multilineTextAlignment(.leading).frame(maxWidth:.infinity,alignment:.leading)
+                                    if correct { Image(systemName:"checkmark.circle.fill").foregroundStyle(QuizColors.teal) }
+                                    else if selected { Image(systemName:"arrow.turn.down.right").foregroundStyle(QuizColors.terracotta) }
+                                }.padding(14).frame(maxWidth:.infinity,minHeight:52,alignment:.leading)
+                                    .foregroundStyle(Theme.ink)
+                                    .background(correct ? QuizColors.mint : selected ? QuizColors.peach : .white.opacity(0.8),in:RoundedRectangle(cornerRadius:14))
+                                    .overlay { RoundedRectangle(cornerRadius:14).strokeBorder(correct ? QuizColors.teal.opacity(0.65) : selected ? QuizColors.terracotta.opacity(0.55) : QuizColors.accent(index).opacity(0.16),lineWidth:correct || selected ? 1.5 : 1) }
+                            }.buttonStyle(.plain).accessibilityIdentifier("quiz.\(index).option.\(option)")
+                                .accessibilityValue(correct ? "Correct answer" : selected ? "Your answer" : "")
+                                .accessibilityAddTraits(selected ? .isSelected : [])
                         }
-                        if answers[index] != nil { Text(question.explanation).font(.subheadline).lineSpacing(5).foregroundStyle(Theme.muted) }
-                    }
+                        if let selected = answers[index] {
+                            VStack(alignment:.leading,spacing:8) {
+                                Label(selected == question.answer ? "That’s right." : "A detail to take with you.",systemImage:selected == question.answer ? "checkmark.circle" : "lightbulb")
+                                    .font(.subheadline.weight(.semibold)).foregroundStyle(QuizColors.teal)
+                                Text(question.explanation).font(.subheadline).lineSpacing(5).foregroundStyle(Theme.ink.opacity(0.85))
+                            }.padding(16).frame(maxWidth:.infinity,alignment:.leading).background(.white.opacity(0.65),in:RoundedRectangle(cornerRadius:14))
+                        }
+                    }.padding(20).frame(maxWidth:.infinity,alignment:.leading).background(QuizColors.wash(index).opacity(0.65),in:RoundedRectangle(cornerRadius:22))
+                        .overlay { RoundedRectangle(cornerRadius:22).strokeBorder(QuizColors.accent(index).opacity(0.14),lineWidth:1) }
                 }
-                Button("Return to the passage") { navigation.read(daily.passage); dismiss() }.buttonStyle(AperioButton())
-            }.padding(24) }.background(Theme.paper).navigationTitle("Today’s discovery").navigationBarTitleDisplayMode(.inline).toolbar { ToolbarItem(placement:.confirmationAction) { Button("Done") { dismiss() } } }
-        }.tint(Theme.olive)
+                if complete {
+                    VStack(alignment:.leading,spacing:10) {
+                        Label("A little wiser, one passage at a time.",systemImage:"sparkles").font(.headline).foregroundStyle(QuizColors.teal)
+                        Text("You explored all \(daily.questions.count) questions. Take these discoveries back into the passage.").font(.subheadline).lineSpacing(4).foregroundStyle(Theme.muted)
+                    }.padding(.vertical,8)
+                }
+                Button { navigation.read(daily.passage); dismiss() } label: {
+                    HStack { Text("Return to the passage"); Spacer(); Image(systemName:"arrow.right") }.frame(maxWidth:.infinity)
+                }.buttonStyle(AperioButton())
+            }.padding(20) }.background(Theme.paper).navigationTitle("Today’s discovery").navigationBarTitleDisplayMode(.inline).toolbar { ToolbarItem(placement:.confirmationAction) { Button("Done") { dismiss() } } }
+        }.tint(QuizColors.teal).foregroundStyle(Theme.ink)
     }
 }
