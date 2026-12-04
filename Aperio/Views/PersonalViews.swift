@@ -52,7 +52,7 @@ struct SavedView: View {
                         HStack { Text(library.name(entry.passage,verse:true) + " · BSB").font(.subheadline.weight(.semibold)).foregroundStyle(Theme.olive); Spacer(); if entry.bookmarked { Image(systemName:"bookmark.fill").foregroundStyle(Theme.olive) } }
                         Text(library.verses(entry.passage).first { $0.v == entry.passage.verse }?.t ?? "").font(Theme.serif(21)).lineSpacing(5)
                         if !entry.note.isEmpty { Divider(); Text(entry.note).font(.subheadline).lineSpacing(4).foregroundStyle(Theme.muted) }
-                    }.padding(20).frame(maxWidth:.infinity,alignment:.leading).background(entry.color == nil ? .white : highlight(entry.color),in:RoundedRectangle(cornerRadius:16))
+                    }.padding(20).frame(maxWidth:.infinity,alignment:.leading).background(entry.color == nil ? Theme.card : highlight(entry.color),in:RoundedRectangle(cornerRadius:16))
                 }.buttonStyle(.plain)
             }
         }.padding(24).padding(.bottom,90) }
@@ -76,7 +76,7 @@ struct PrayerView: View {
                     HStack { Text(prayer.title).font(Theme.serif(25)); Spacer(); if prayer.answered { Image(systemName:"checkmark.seal").foregroundStyle(Theme.olive) } }
                     Text(prayer.body).font(.subheadline).lineSpacing(5).foregroundStyle(Theme.muted)
                     Text(prayer.updated,format:.dateTime.month().day().year()).font(.caption).foregroundStyle(Theme.olive)
-                }.padding(22).frame(maxWidth:.infinity,alignment:.leading).background(.white,in:RoundedRectangle(cornerRadius:18)) }.buttonStyle(.plain)
+                }.padding(22).frame(maxWidth:.infinity,alignment:.leading).background(Theme.card,in:RoundedRectangle(cornerRadius:18)) }.buttonStyle(.plain)
             }
         }.padding(24).padding(.bottom,90) }.sheet(item:$editor) { prayer in PrayerEditor(prayer:prayer) }
     }
@@ -102,6 +102,8 @@ struct PrayerEditor: View {
 }
 struct AccountView: View {
     let library: ContentLibrary
+    /// Shown above the sign-in section, for the You tab's shortcuts.
+    var leading = AnyView(EmptyView())
     @EnvironmentObject var personal: PersonalStore
     @EnvironmentObject var account: AccountStore
     @State private var name = ""
@@ -112,12 +114,13 @@ struct AccountView: View {
     @State private var message: String?
     var body: some View {
         ScrollView { VStack(alignment:.leading,spacing:25) {
+            leading
             AccountSignInView(library:library)
             Divider()
             VStack(alignment:.leading,spacing:14) {
                 Text("Your name on this device").font(Theme.serif(23))
                 TextField("Your first name",text:$name).textContentType(.givenName).focused($nameFocused)
-                    .padding(14).background(.white,in:RoundedRectangle(cornerRadius:10))
+                    .padding(14).background(Theme.card,in:RoundedRectangle(cornerRadius:10))
                     .accessibilityIdentifier("account.name")
                 Button {
                     savedName = nil
@@ -166,6 +169,8 @@ struct SettingsView: View {
                     Slider(value:Binding(get:{personal.data.fontSize},set:{ value in personal.update { $0.fontSize = value } }),in:18...32,step:1).accessibilityLabel("Scripture text size")
                     Text("The LORD is my shepherd; I shall not want.").font(Theme.serif(personal.data.fontSize)).lineSpacing(7).padding(.vertical,14)
                 }
+                Section { AppearanceChooser().padding(.vertical,6) }
+                Section { LayoutChooser().padding(.vertical,6) }
                 Section("Daily Scripture") {
                     NavigationLink {
                         DailyNotificationPreferencesView(store:notifications).navigationTitle("Verse notifications").navigationBarTitleDisplayMode(.inline)
@@ -174,7 +179,7 @@ struct SettingsView: View {
                     }
                 }
                 Section("Accessibility") { Text("Aperio follows your iPhone’s text-size settings and Reduce Motion preference. VoiceOver labels are included for reading and study controls.").font(.subheadline) }
-            }.navigationTitle("Reading settings").navigationBarTitleDisplayMode(.inline).toolbar { ToolbarItem(placement:.confirmationAction) { Button("Done") { dismiss() } } }
+            }.scrollContentBackground(.hidden).background(Theme.paper).navigationTitle("Reading settings").navigationBarTitleDisplayMode(.inline).toolbar { ToolbarItem(placement:.confirmationAction) { Button("Done") { dismiss() } } }
         }.tint(Theme.olive)
     }
 }
@@ -216,5 +221,76 @@ struct SearchView: View {
                     guard !Task.isCancelled else { return }; results = found; searching = false
                 }
         }.tint(Theme.olive)
+    }
+}
+
+/// Prayer and Saved, side by side under one tab.
+struct JournalView: View {
+    let library: ContentLibrary
+    @EnvironmentObject var navigation: NavigationState
+    var body: some View {
+        VStack(spacing:0) {
+            Picker("Journal",selection:Binding(get:{ navigation.tab == 3 ? 3 : 2 },set:{ navigation.tab = $0 })) {
+                Text("Prayer").tag(2)
+                Text("Saved").tag(3)
+            }.pickerStyle(.segmented).padding(.horizontal,24).padding(.top,12).padding(.bottom,4)
+                .accessibilityIdentifier("journal.section")
+            if navigation.tab == 3 { SavedView(library:library) } else { PrayerView() }
+        }
+    }
+}
+
+/// Account, reading settings, Verse of the Day, giving and privacy.
+struct YouView: View {
+    let library: ContentLibrary
+    var showGiving = false
+    let onSettings: () -> Void
+    let onDailyVerse: () -> Void
+    @EnvironmentObject var navigation: NavigationState
+    var body: some View {
+        AccountView(library:library,leading:AnyView(shortcuts))
+    }
+    private var shortcuts: some View {
+        VStack(alignment:.leading,spacing:14) {
+            Eyebrow(text:"You")
+            VStack(spacing:0) {
+                row("Reading settings","textformat.size",id:"you.settings",action:onSettings)
+                Divider().overlay(Theme.line).padding(.leading,52)
+                row("Verse of the Day","sun.max",id:"you.dailyVerse",action:onDailyVerse)
+                if showGiving {
+                    Divider().overlay(Theme.line).padding(.leading,52)
+                    row("Give","heart",id:"you.give") { navigation.tab = 5 }
+                }
+                Divider().overlay(Theme.line).padding(.leading,52)
+                Link(destination:URL(string:"https://aperiobible.com/#privacy")!) { rowLabel("Privacy","hand.raised",external:true) }
+                    .accessibilityIdentifier("you.privacy")
+            }.background(Theme.card,in:RoundedRectangle(cornerRadius:16))
+                .overlay { RoundedRectangle(cornerRadius:16).strokeBorder(Theme.line,lineWidth:0.75) }
+            Divider().padding(.top,8)
+        }
+    }
+    private func row(_ title:String,_ icon:String,id:String,action:@escaping ()->Void) -> some View {
+        Button(action:action) { rowLabel(title,icon) }.buttonStyle(.plain).accessibilityIdentifier(id)
+    }
+    private func rowLabel(_ title:String,_ icon:String,external:Bool = false) -> some View {
+        HStack(spacing:14) {
+            Image(systemName:icon).font(.system(size:17)).foregroundStyle(Theme.olive).frame(width:24)
+            Text(title).font(.body).foregroundStyle(Theme.ink)
+            Spacer()
+            Image(systemName:external ? "arrow.up.right" : "chevron.right").font(.caption.weight(.semibold)).foregroundStyle(Theme.muted)
+        }.padding(.horizontal,14).frame(minHeight:52).contentShape(Rectangle())
+    }
+}
+
+/// Giving, opened from You, with a way back.
+struct GivingPage: View {
+    @ObservedObject var availability: GivingAvailability
+    @EnvironmentObject var navigation: NavigationState
+    var body: some View {
+        VStack(alignment:.leading,spacing:0) {
+            Button { navigation.tab = 4 } label: { Label("You",systemImage:"chevron.left").font(.subheadline.weight(.semibold)).frame(minHeight:44) }
+                .padding(.horizontal,20).accessibilityIdentifier("give.back")
+            GivingView(availability:availability)
+        }
     }
 }

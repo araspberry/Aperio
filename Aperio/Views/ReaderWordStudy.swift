@@ -1,4 +1,5 @@
 import SwiftUI
+import UIKit
 
 struct ReaderWordSelection: Identifiable {
     let passage: Passage
@@ -44,13 +45,13 @@ struct WordLinkedScripture: View {
 /// Colors are local to word study so the reader's established palette is unchanged.
 enum WordStudyStyle {
     // Owner-selected preview: Aperio olive, near-white, and no enclosing card.
-    static let accent = Theme.olive
-    static let background = Color(hex:0xFAFAFA)
-    static let ink = Color(hex:0x282D2B)
-    static let muted = Color(hex:0x717472)
-    static let accentText = Theme.olive
-    static let deepAccent = Theme.olive
-    static let badge = Theme.olive.opacity(0.12)
+    static var accent: Color { Theme.olive }
+    static var background: Color { Theme.paper }
+    static var ink: Color { Theme.ink }
+    static var muted: Color { Theme.muted }
+    static var accentText: Color { Theme.olive }
+    static var deepAccent: Color { Theme.olive }
+    static var badge: Color { Theme.olive.opacity(0.12) }
 }
 
 struct ReaderWordSheet: View {
@@ -302,4 +303,138 @@ extension View {
             }
         } else { self }
     }
+}
+
+/// A press-and-hold reported by the reader's scroll view.
+struct ReaderPress: Equatable {
+    let id = UUID()
+    let point: CGPoint
+}
+
+/// One verse (verse-by-verse layout) or several verses flowing as a paragraph.
+struct ScriptureSegment: Identifiable {
+    let verse: Int
+    let number: String
+    let text: String
+    let spans: [WordStudySpan]
+    let color: String?
+    let selected: Bool
+    var omitted = false
+    var id: Int { verse }
+}
+
+/// Scripture text that is tapped to select a verse and pressed and held on a
+/// word for its Hebrew or Greek. A TextKit copy of the same text, fonts and
+/// width finds the character under the finger.
+struct ScriptureTextBlock: View {
+    let segments: [ScriptureSegment]
+    let size: CGFloat
+    var inlineNumbers = false
+    /// The latest press-and-hold in the reader, in global coordinates.
+    var press: ReaderPress? = nil
+    let onTap: (Int) -> Void
+    let onLongPress: (Int, StudyWord?) -> Void
+    @State private var width: CGFloat = 0
+    @State private var lastLongPress = Date.distantPast
+
+    private struct Built {
+        var text = AttributedString()
+        var layout = NSMutableAttributedString()
+        var verses = [(verse:Int,range:NSRange)]()
+        var spans = [(verse:Int,span:WordStudySpan,range:NSRange)]()
+    }
+    private var numberSize: CGFloat { max(10,size*0.55) }
+    private var baseFont: UIFont {
+        UIFontMetrics(forTextStyle:.body).scaledFont(for:UIFont(name:"Georgia",size:size) ?? .systemFont(ofSize:size))
+    }
+    private func build() -> Built {
+        var built = Built()
+        let paragraph = NSMutableParagraphStyle(); paragraph.lineSpacing = 9
+        let font = baseFont
+        for (index,segment) in segments.enumerated() {
+            if inlineNumbers {
+                let label = (index == 0 ? "" : " ") + segment.number + "\u{2009}"
+                var number = AttributedString(label)
+                number.font = .system(size:numberSize,weight:.semibold)
+                number.baselineOffset = size*0.32
+                number.foregroundColor = Theme.olive
+                built.text += number
+                built.layout.append(NSAttributedString(string:label,attributes:[.font:UIFont.systemFont(ofSize:numberSize,weight:.semibold),.baselineOffset:size*0.32,.paragraphStyle:paragraph]))
+            }
+            let start = built.layout.length
+            var body = AttributedString(segment.text)
+            if segment.omitted { body.font = .subheadline.italic() }
+            if inlineNumbers, segment.color != nil { body.backgroundColor = highlight(segment.color) }
+            if segment.selected { body.underlineStyle = Text.LineStyle(pattern:.solid,color:Theme.olive) }
+            built.text += body
+            let bodyFont: UIFont = segment.omitted ? .italicSystemFont(ofSize:UIFont.preferredFont(forTextStyle:.subheadline).pointSize) : font
+            built.layout.append(NSAttributedString(string:segment.text,attributes:[.font:bodyFont,.paragraphStyle:paragraph]))
+            built.verses.append((segment.verse,NSRange(location:start,length:built.layout.length-start)))
+            for span in segment.spans {
+                built.spans.append((segment.verse,span,NSRange(location:start+span.range.location,length:span.range.length)))
+            }
+        }
+        return built
+    }
+    var body: some View {
+        let built = build()
+        Text(built.text).font(Theme.serif(size)).lineSpacing(9)
+            .modifier(SingleVerseMarker(color:!inlineNumbers && segments.count == 1 ? segments[0].color : nil))
+            .frame(maxWidth:.infinity,alignment:.leading)
+            .background(GeometryReader { geometry in
+                Color.clear.onAppear { width = geometry.size.width }
+                    .onChange(of:geometry.size.width) { _,new in width = new }
+            })
+            .contentShape(Rectangle())
+            .onTapGesture(coordinateSpace:.local) { location in
+                // A tap that ends a press-and-hold is not a second, separate tap.
+                guard Date().timeIntervalSince(lastLongPress) > 0.5 else { return }
+                let hit = index(at:location,in:built)
+                let verse = hit.flatMap { offset in built.verses.first { NSLocationInRange(offset,$0.range) || offset == NSMaxRange($0.range) }?.verse }
+                if let verse { onTap(verse) }
+                else if !inlineNumbers || segments.count == 1, let first = segments.first { onTap(first.verse) }
+            }
+            .background(GeometryReader { geometry in
+                // The press itself is recognised by the scroll view, so holding
+                // a word never blocks scrolling; each block checks if it was hit.
+                Color.clear.onChange(of:press) { _,press in
+                    guard let press else { return }
+                    let frame = geometry.frame(in:.global)
+                    guard frame.contains(press.point) else { return }
+                    lastLongPress = Date()
+                    let local = CGPoint(x:press.point.x-frame.minX,y:press.point.y-frame.minY)
+                    let hit = index(at:local,in:built)
+                    let verse = hit.flatMap { offset in built.verses.first { NSLocationInRange(offset,$0.range) }?.verse } ?? segments.first?.verse ?? 0
+                    let word = hit.flatMap { offset in built.spans.first { NSLocationInRange(offset,$0.range) }?.span.word }
+                    UIImpactFeedbackGenerator(style:.medium).impactOccurred()
+                    onLongPress(verse,word)
+                }
+            })
+            .accessibilityElement(children:.combine)
+            .accessibilityAddTraits(.isButton)
+            .accessibilityHint(segments.count == 1 ? "Highlight, add a note, copy, share or study this verse" : "")
+            .accessibilityActions {
+                ForEach(segments) { segment in
+                    Button(segments.count == 1 ? "Select verse" : "Select verse \(segment.number)") { onTap(segment.verse) }
+                }
+            }
+    }
+    private func index(at point:CGPoint,in built:Built) -> Int? {
+        guard width > 0, built.layout.length > 0 else { return nil }
+        let storage = NSTextStorage(attributedString:built.layout)
+        let manager = NSLayoutManager()
+        storage.addLayoutManager(manager)
+        let container = NSTextContainer(size:CGSize(width:width,height:.greatestFiniteMagnitude))
+        container.lineFragmentPadding = 0
+        manager.addTextContainer(container)
+        let glyph = manager.glyphIndex(for:point,in:container)
+        let rect = manager.boundingRect(forGlyphRange:NSRange(location:glyph,length:1),in:container)
+        guard rect.insetBy(dx:-6,dy:-8).contains(point) else { return nil }
+        return manager.characterIndexForGlyph(at:glyph)
+    }
+}
+
+private struct SingleVerseMarker: ViewModifier {
+    let color: String?
+    func body(content: Content) -> some View { content.markerHighlight(color) }
 }

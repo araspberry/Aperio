@@ -82,7 +82,7 @@ struct GivingView: View {
                     }.buttonStyle(AperioButton()).disabled(opening || !availability.available || selection == nil).accessibilityIdentifier("giving.continue")
                     Text("Continue straight to Aperio’s secure checkout in your browser. Your amount and frequency are already selected. No account sign-in is needed, and you can return to the app after paying.").font(.footnote).lineSpacing(3).foregroundStyle(Theme.muted)
                     Text("Giving is optional and does not unlock or change any app features.").font(.footnote).foregroundStyle(Theme.muted)
-                }.padding(23).background(.white,in:RoundedRectangle(cornerRadius:20))
+                }.padding(23).background(Theme.card,in:RoundedRectangle(cornerRadius:20))
                 Text("Support goes to Aperio’s development and operation. It is not presented as a tax-deductible charitable donation.").font(.footnote).lineSpacing(4).foregroundStyle(Theme.muted)
                 Button("Manage monthly giving") { launch(URL(string:"https://billing.stripe.com/p/login/aFa3co4rm6em0fmfwe2B200")!) }.font(.subheadline.weight(.semibold)).disabled(opening || !availability.available)
                 if let error { Text(error).font(.subheadline).foregroundStyle(Color(hex:0x9B3434)) }

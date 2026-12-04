@@ -714,4 +714,134 @@ final class AperioUITests: XCTestCase {
             XCTAssertTrue(zip(rgba.prefix(3),expectedChannels).allSatisfy { abs(Int($0.0)-$0.1) <= 10 },"Drawer must cover the screen's bottom edge with its opaque surface; found \(rgba)",file:file,line:line)
         }
     }
+
+    /// Walks through the design-review changes and saves screenshots to the
+    /// folder named by TEST_RUNNER_UX_SCREENS_DIR, when it is set.
+    func testUXReviewTour() {
+        continueAfterFailure = true
+        let folder = ProcessInfo.processInfo.environment["UX_SCREENS_DIR"]
+        let app = XCUIApplication()
+        func shot(_ name:String) {
+            let image = app.screenshot()
+            let attachment = XCTAttachment(screenshot:image); attachment.name = name; attachment.lifetime = .keepAlways; add(attachment)
+            if let folder { try? image.pngRepresentation.write(to:URL(fileURLWithPath:folder).appendingPathComponent(name+".png")) }
+        }
+        app.launchEnvironment["APERIO_UI_TEST"] = "1"
+        app.launchEnvironment["APERIO_UI_TEST_RESET"] = "1"
+        app.launch()
+        XCTAssertTrue(app.buttons["tab.today"].waitForExistence(timeout:20))
+        XCTAssertTrue(app.buttons["tab.bible"].exists && app.buttons["tab.journal"].exists && app.buttons["tab.you"].exists)
+        shot("01-home")
+        app.swipeUp(); sleep(1)
+        shot("02-home-threads")
+
+        app.open(URL(string:"aperio://reader/#Ephesians/2/8")!)
+        XCTAssertTrue(app.buttons["reader.study"].waitForExistence(timeout:15))
+        XCTAssertTrue(app.buttons["reader.passagePicker"].label.contains("Ephesians 2,"),app.buttons["reader.passagePicker"].label)
+        sleep(1)
+        shot("03-reader-dock")
+
+        // Tap a verse: the action bar replaces the dock.
+        let scroll = app.scrollViews["reader.scroll"]
+        let verse = app.otherElements["verse.8"]
+        XCTAssertTrue(verse.waitForExistence(timeout:5))
+        verse.coordinate(withNormalizedOffset:CGVector(dx:0.6,dy:0.5)).tap()
+        let gold = app.buttons["verse.highlight.gold"]
+        XCTAssertTrue(gold.waitForExistence(timeout:5))
+        gold.tap()
+        XCTAssertTrue(app.buttons["Remove gold highlight"].waitForExistence(timeout:5))
+        sleep(1)
+        shot("04-verse-actions")
+        // Tapping outside the verse text dismisses the bar.
+        // Between verse 8 and verse 9, where there is no text.
+        app.coordinate(withNormalizedOffset:.zero).withOffset(CGVector(dx:200,dy:(verse.frame.maxY+app.otherElements["verse.9"].frame.minY)/2)).tap()
+        XCTAssertTrue(app.buttons["reader.study"].waitForExistence(timeout:3),"Tap elsewhere should dismiss verse actions")
+        if app.buttons["Close verse actions"].exists { app.buttons["Close verse actions"].tap() }
+
+        // Press and hold a word for word study.
+        verse.coordinate(withNormalizedOffset:CGVector(dx:0.45,dy:0.3)).press(forDuration:0.9)
+        let drawer = app.buttons["wordStudy.close"]
+        if drawer.waitForExistence(timeout:5) { sleep(1); shot("05-word-study"); app.buttons["wordStudy.close"].tap() }
+        else { XCTFail("Long press did not open word study") }
+
+        // Swipe left for the next chapter, right to return.
+        scroll.swipeLeft()
+        XCTAssertTrue(app.buttons["reader.passagePicker"].label.contains("Ephesians 3,"),app.buttons["reader.passagePicker"].label)
+        scroll.swipeRight()
+        XCTAssertTrue(app.buttons["reader.passagePicker"].label.contains("Ephesians 2,"),app.buttons["reader.passagePicker"].label)
+
+        // Scrolling down hides the dock and the tab bar.
+        sleep(2)
+        scroll.swipeUp(velocity:.slow); sleep(1)
+        shot("06-reading-chrome-hidden")
+        XCTAssertFalse(app.buttons["tab.bible"].exists,"Tab bar should hide while reading")
+        scroll.swipeDown(); sleep(1)
+        XCTAssertTrue(app.buttons["tab.bible"].waitForExistence(timeout:3),"Tab bar returns on scroll up")
+
+        // The Aa sheet: Night and Paragraphs.
+        app.buttons["reader.readingOptions"].tap()
+        XCTAssertTrue(app.buttons["reading.appearance.night"].waitForExistence(timeout:5))
+        shot("07-aa-sheet")
+        app.buttons["reading.appearance.night"].tap()
+        app.buttons["Paragraphs"].tap()
+        sleep(1)
+        shot("08-aa-sheet-night")
+        app.buttons["Done"].tap(); sleep(1)
+        shot("09-night-reader-paragraphs")
+        // Tap a verse inside a paragraph.
+        let paragraph = app.scrollViews["reader.scroll"].coordinate(withNormalizedOffset:CGVector(dx:0.5,dy:0.55))
+        paragraph.tap()
+        if app.buttons["verse.highlight.gold"].waitForExistence(timeout:3) { shot("10-night-paragraph-verse-actions"); app.buttons["Close verse actions"].tap() }
+        app.buttons["reader.study"].tap()
+        XCTAssertTrue(app.buttons["study.Commentary"].waitForExistence(timeout:5))
+        XCTAssertEqual(app.buttons["study.Commentary"].label,"This verse")
+        sleep(1)
+        shot("11-night-study-center")
+        app.buttons["Close Study Center"].tap()
+        app.buttons["tab.today"].tap(); sleep(1)
+        shot("12-night-home")
+        app.buttons["tab.journal"].tap(); sleep(1)
+        shot("13-night-journal")
+
+        // Back to Sepia, then Paper through You > Reading settings.
+        app.buttons["tab.you"].tap()
+        XCTAssertTrue(app.buttons["you.settings"].waitForExistence(timeout:5))
+        app.buttons["you.settings"].tap()
+        XCTAssertTrue(app.buttons["reading.appearance.sepia"].waitForExistence(timeout:5))
+        app.buttons["reading.appearance.sepia"].tap()
+        app.buttons["Verse by verse"].tap()
+        app.buttons["Done"].tap()
+        app.buttons["tab.bible"].tap(); sleep(1)
+        shot("14-sepia-reader")
+        app.buttons["tab.you"].tap()
+        app.buttons["you.settings"].tap()
+        XCTAssertTrue(app.buttons["reading.appearance.paper"].waitForExistence(timeout:5))
+        app.buttons["reading.appearance.paper"].tap()
+        app.buttons["Done"].tap(); sleep(1)
+        shot("15-you")
+        app.buttons["tab.journal"].tap()
+        XCTAssertTrue(app.buttons["Saved"].waitForExistence(timeout:5))
+        app.buttons["Saved"].tap(); sleep(1)
+        shot("16-journal-saved")
+
+        // Topic search.
+        app.buttons["Search Scripture"].tap()
+        XCTAssertTrue(app.buttons["Peace when anxious"].waitForExistence(timeout:5))
+        app.buttons["Peace when anxious"].tap()
+        XCTAssertTrue(app.buttons["search.result.49:4:6"].waitForExistence(timeout:10))
+        sleep(1)
+        shot("17-search-topic")
+        app.buttons["Done"].tap()
+
+        // A thread: the dock shows its title and Next.
+        app.buttons["tab.today"].tap()
+        let firstThread = app.scrollViews.descendants(matching:.button).matching(NSPredicate(format:"label CONTAINS[c] 'Explore'")).firstMatch
+        if firstThread.waitForExistence(timeout:5) {
+            firstThread.tap()
+            XCTAssertTrue(app.buttons["reader.dock.next"].waitForExistence(timeout:10))
+            sleep(1)
+            shot("18-thread-dock")
+        } else { XCTFail("No thread cover found on Home") }
+    }
+
 }

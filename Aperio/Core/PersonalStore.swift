@@ -20,6 +20,10 @@ struct PersonalData: Codable {
     var quizScores = [String:Int]()
     var legacyImported = false
     var studySync: StudySyncState?
+    /// Reading appearance: automatic, paper, sepia or night. Nil means paper.
+    var appearance: String?
+    /// True when Scripture is shown as running paragraphs instead of verse by verse.
+    var paragraphLayout: Bool?
 }
 @MainActor final class PersonalStore: ObservableObject {
     @Published private(set) var data = PersonalData()

@@ -63,16 +63,16 @@ struct VerseSubscriptionView: View {
                         }
                         VStack(alignment:.leading,spacing:8) {
                             Text("First name (optional)").font(.subheadline.weight(.semibold))
-                            TextField("Your first name",text:$name).textContentType(.givenName).accessibilityIdentifier("subscribe.name").padding(15).background(.white,in:RoundedRectangle(cornerRadius:12))
+                            TextField("Your first name",text:$name).textContentType(.givenName).accessibilityIdentifier("subscribe.name").padding(15).background(Theme.card,in:RoundedRectangle(cornerRadius:12))
                             Text("Email address").font(.subheadline.weight(.semibold)).padding(.top,10)
-                            TextField("you@example.com",text:$email).keyboardType(.emailAddress).textContentType(.emailAddress).textInputAutocapitalization(.never).autocorrectionDisabled().accessibilityIdentifier("subscribe.email").padding(15).background(.white,in:RoundedRectangle(cornerRadius:12))
+                            TextField("you@example.com",text:$email).keyboardType(.emailAddress).textContentType(.emailAddress).textInputAutocapitalization(.never).autocorrectionDisabled().accessibilityIdentifier("subscribe.email").padding(15).background(Theme.card,in:RoundedRectangle(cornerRadius:12))
                         }
                         Text(store.deliveryDescription).font(.footnote).lineSpacing(4).foregroundStyle(Theme.muted).accessibilityIdentifier("subscribe.deliveryStatus")
                         Toggle(isOn:$consent) {
                             Text(preference == .verseOnly ? "I’m 13 or older and agree to receive only Verse of the Day emails. I can unsubscribe anytime." : "I’m 13 or older and agree to receive Verse of the Day, product updates, and occasional Aperio news. I can unsubscribe anytime.").font(.footnote).lineSpacing(3)
                         }.accessibilityIdentifier("subscribe.consent")
                         Button { Task { await store.subscribe(email:email,name:name,consent:consent,preference:preference) } } label: {
-                            HStack { if store.busy { ProgressView().tint(Theme.paper) }; Text(store.busy ? "Saving…" : "Subscribe") }.frame(maxWidth:.infinity)
+                            HStack { if store.busy { ProgressView().tint(Theme.onDark) }; Text(store.busy ? "Saving…" : "Subscribe") }.frame(maxWidth:.infinity)
                         }.buttonStyle(AperioButton()).disabled(store.busy || !store.signupAvailable || !consent || !VerseEmail.isValid(email)).accessibilityIdentifier("subscribe.submit")
                         if store.receipt != nil { Button("Remove pending request",role:.destructive) { confirmRemoval = true }.disabled(store.busy) }
                     }

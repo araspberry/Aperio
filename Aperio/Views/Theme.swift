@@ -1,8 +1,78 @@
 import SwiftUI
+import Observation
+
+/// The reader's chosen look. Automatic follows the iPhone's Light/Dark setting.
+enum ReadingAppearance: String, CaseIterable, Identifiable {
+    case automatic, paper, sepia, night
+    var id: String { rawValue }
+    var title: String { switch self { case .automatic: "Automatic"; case .paper: "Paper"; case .sepia: "Sepia"; case .night: "Night" } }
+    var icon: String { switch self { case .automatic: "circle.lefthalf.filled"; case .paper: "sun.max"; case .sepia: "cup.and.saucer"; case .night: "moon" } }
+    /// The palette actually shown, given the iPhone's current color scheme.
+    func resolved(system: ColorScheme) -> ReadingAppearance {
+        self == .automatic ? (system == .dark ? .night : .paper) : self
+    }
+    var colorScheme: ColorScheme? { switch self { case .automatic: nil; case .night: .dark; default: .light } }
+}
+
+struct ThemePalette: Equatable {
+    var paper, ink, graphite, olive, sage, muted, line, card, onDark: Color
+    var night = false
+    static let paper = ThemePalette(paper:Color(hex:0xFAF9F6),ink:Color(hex:0x252826),graphite:Color(hex:0x303536),
+        olive:Color(hex:0x536143),sage:Color(hex:0xCDD6B8),muted:Color(hex:0x676B63),line:Color(hex:0xDFDFD5),
+        card:.white,onDark:Color(hex:0xFAF9F6))
+    static let sepia = ThemePalette(paper:Color(hex:0xF3EAD7),ink:Color(hex:0x3B2E22),graphite:Color(hex:0x3D352B),
+        olive:Color(hex:0x5B6340),sage:Color(hex:0xD3D3AE),muted:Color(hex:0x77695A),line:Color(hex:0xDDCFB2),
+        card:Color(hex:0xFAF4E6),onDark:Color(hex:0xF6EFE0))
+    static let night = ThemePalette(paper:Color(hex:0x1D2120),ink:Color(hex:0xE4E3DC),graphite:Color(hex:0x2A302E),
+        olive:Color(hex:0xAEBC92),sage:Color(hex:0xC2CCA9),muted:Color(hex:0xA3A69C),line:Color(hex:0x3A403D),
+        card:Color(hex:0x262B2A),onDark:Color(hex:0xE4E3DC),night:true)
+    static func of(_ appearance: ReadingAppearance) -> ThemePalette {
+        switch appearance { case .sepia: .sepia; case .night: .night; default: .paper }
+    }
+}
+
+/// Views read colors through `Theme`; Observation re-renders any view that read
+/// a color when the palette changes, so state such as scroll position is kept.
+@Observable final class ThemeState {
+    static let shared = ThemeState()
+    var palette = ThemePalette.paper
+}
+
+extension PersonalData {
+    var readingAppearance: ReadingAppearance { appearance.flatMap(ReadingAppearance.init(rawValue:)) ?? .paper }
+}
+
+/// Applies the saved appearance to the whole app, sheets included.
+struct AppearanceRoot<Content: View>: View {
+    @EnvironmentObject var personal: PersonalStore
+    @Environment(\.colorScheme) private var system
+    @ViewBuilder let content: Content
+    var body: some View {
+        content.preferredColorScheme(personal.data.readingAppearance.colorScheme)
+            .onAppear(perform:apply)
+            .onChange(of:personal.data.appearance) { _,_ in apply() }
+            .onChange(of:system) { _,_ in apply() }
+    }
+    private func apply() {
+        let next = ThemePalette.of(personal.data.readingAppearance.resolved(system:system))
+        if ThemeState.shared.palette != next { ThemeState.shared.palette = next }
+    }
+}
 
 enum Theme {
-    static let paper = Color(hex:0xFAF9F6), ink = Color(hex:0x252826), graphite = Color(hex:0x303536)
-    static let olive = Color(hex:0x536143), sage = Color(hex:0xCDD6B8), muted = Color(hex:0x676B63), line = Color(hex:0xDFDFD5)
+    private static var palette: ThemePalette { ThemeState.shared.palette }
+    static var paper: Color { palette.paper }
+    static var ink: Color { palette.ink }
+    static var graphite: Color { palette.graphite }
+    static var olive: Color { palette.olive }
+    static var sage: Color { palette.sage }
+    static var muted: Color { palette.muted }
+    static var line: Color { palette.line }
+    /// Raised cards on the page (white on Paper).
+    static var card: Color { palette.card }
+    /// Text and icons on graphite surfaces (header, dock, Study Center).
+    static var onDark: Color { palette.onDark }
+    static var isNight: Bool { palette.night }
     static let ribbon = Color(hex:0xF52E24)
     static func serif(_ size: CGFloat) -> Font { .custom("Georgia",size:size,relativeTo:.body) }
 }
@@ -16,7 +86,7 @@ struct Eyebrow: View {
 struct AperioWordmark: View {
     var body: some View {
         HStack(alignment:.firstTextBaseline,spacing:8) {
-            (Text("aperio").foregroundStyle(Theme.paper) + Text(".").foregroundStyle(Theme.ribbon))
+            (Text("aperio").foregroundStyle(Theme.onDark) + Text(".").foregroundStyle(Theme.ribbon))
                 .font(Theme.serif(29)).tracking(-1.5)
             StudyBibleSubtitle()
         }.fixedSize().accessibilityElement(children:.ignore)
@@ -56,7 +126,7 @@ struct AperioButton: ButtonStyle {
     var light = false
     func makeBody(configuration: Configuration) -> some View {
         configuration.label.font(.system(.subheadline).weight(.semibold)).padding(.horizontal,20).padding(.vertical,15).frame(minHeight:48)
-            .foregroundStyle(light ? Theme.graphite : Theme.paper).background(light ? Theme.sage : Theme.graphite,in:RoundedRectangle(cornerRadius:12))
+            .foregroundStyle(light ? Theme.graphite : Theme.onDark).background(light ? Theme.sage : Theme.graphite,in:RoundedRectangle(cornerRadius:12))
             .opacity(configuration.isPressed ? 0.78 : 1)
     }
 }

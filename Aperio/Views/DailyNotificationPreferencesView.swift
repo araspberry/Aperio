@@ -24,7 +24,7 @@ struct DailyNotificationPreferencesView: View {
                     }),displayedComponents:.hourAndMinute).accessibilityIdentifier("notifications.time")
                     Text("Uses the local time on this device.").font(.footnote).foregroundStyle(Theme.muted)
                     Toggle("Notification sound",isOn:Binding(get:{store.preference.sound},set:{value in Task { await store.setSound(value) } })).accessibilityIdentifier("notifications.sound")
-                }.padding(20).background(.white,in:RoundedRectangle(cornerRadius:18)).overlay { RoundedRectangle(cornerRadius:18).strokeBorder(Theme.line) }.disabled(store.busy)
+                }.padding(20).background(Theme.card,in:RoundedRectangle(cornerRadius:18)).overlay { RoundedRectangle(cornerRadius:18).strokeBorder(Theme.line) }.disabled(store.busy)
                 if store.permission == .denied {
                     Text("Notifications are disabled in iPhone Settings. You can allow them there, then return to turn on your daily verse.").font(.subheadline).foregroundStyle(Theme.muted)
                     Button("Open notification settings") { openURL(URL(string:UIApplication.openNotificationSettingsURLString)!) }.buttonStyle(AperioButton()).accessibilityIdentifier("notifications.settings")

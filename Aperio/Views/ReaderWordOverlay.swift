@@ -74,7 +74,6 @@ struct ReaderWordOverlay: View {
             }.frame(width:geometry.size.width,height:geometry.size.height,alignment:.bottom)
         }
         .ignoresSafeArea(.container)
-        .environment(\.colorScheme,.light)
         .onChange(of:selection.id) { _,_ in settledFraction = nil }
     }
 
