@@ -1,10 +1,17 @@
 import SwiftUI
 
-/// The app's four destinations. Prayer and Saved share Journal (tabs 2 and 3);
-/// Account and Give share You (tabs 4 and 5).
+/// The app's four destinations, in a small frosted capsule floating above the
+/// bottom edge. Prayer and Saved share Journal (tabs 2 and 3); Account and
+/// Give share You (tabs 4 and 5).
 struct AperioTabBar: View {
-    static let height: CGFloat = 54
+    static let height: CGFloat = 58
+    /// Gap between the capsule and the bottom safe area.
+    static let lift: CGFloat = 12
+    /// Room content must leave at the bottom so the capsule never covers it.
+    static let clearance: CGFloat = height + lift
     @EnvironmentObject var navigation: NavigationState
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @Namespace private var pill
     private struct Item { let title: String; let icon: String; let tabs: [Int] }
     private let items = [
         Item(title:"Today",icon:"sun.horizon",tabs:[0]),
@@ -13,29 +20,55 @@ struct AperioTabBar: View {
         Item(title:"You",icon:"person.crop.circle",tabs:[4,5])
     ]
     var body: some View {
-        HStack(spacing:0) {
+        HStack(spacing:2) {
             ForEach(items,id:\.title) { item in
                 let selected = item.tabs.contains(navigation.tab)
                 Button {
-                    if item.tabs.contains(2) { navigation.tab = selected ? navigation.tab : navigation.journalTab }
-                    else if !selected { navigation.tab = item.tabs[0] }
+                    withAnimation(reduceMotion ? nil : .spring(response:0.32,dampingFraction:0.82)) {
+                        if item.tabs.contains(2) { navigation.tab = selected ? navigation.tab : navigation.journalTab }
+                        else if !selected { navigation.tab = item.tabs[0] }
+                    }
                     navigation.study = false
                     navigation.chromeHidden = false
                 } label: {
-                    VStack(spacing:3) {
-                        Image(systemName:selected ? item.icon + ".fill" : item.icon).font(.system(size:20)).frame(height:24)
-                        Text(item.title).font(.caption2.weight(.semibold))
-                    }.frame(maxWidth:.infinity,minHeight:48).contentShape(Rectangle())
-                        .foregroundStyle(selected ? Theme.olive : Theme.muted)
+                    HStack(spacing:7) {
+                        Image(systemName:selected ? item.icon + ".fill" : item.icon).font(.system(size:19,weight:.medium))
+                        if selected { Text(item.title).font(.subheadline.weight(.semibold)).lineLimit(1).fixedSize() }
+                    }
+                    .foregroundStyle(selected ? Theme.paper : Theme.muted)
+                    .padding(.horizontal,selected ? 16 : 0)
+                    .frame(minWidth:52,minHeight:46)
+                    .background {
+                        if selected { Capsule().fill(Theme.olive).matchedGeometryEffect(id:"pill",in:pill) }
+                    }
+                    .contentShape(Capsule())
                 }.buttonStyle(.plain)
                     .accessibilityLabel(item.title)
                     .accessibilityAddTraits(selected ? [.isSelected,.isButton] : .isButton)
                     .accessibilityIdentifier("tab.\(item.title.lowercased())")
             }
-        }.padding(.horizontal,8).frame(height:Self.height)
-            .background(Theme.paper.ignoresSafeArea(edges:.bottom))
-            .overlay(alignment:.top) { Rectangle().fill(Theme.line).frame(height:0.5) }
+        }.padding(6).frame(height:Self.height)
+            .modifier(FloatingGlass())
+            .padding(.bottom,Self.lift)
             .accessibilityElement(children:.contain)
+    }
+}
+
+/// Liquid Glass on iOS 26; frosted material before it. A hairline and soft
+/// shadow keep the capsule legible on Paper, Sepia and Night.
+private struct FloatingGlass: ViewModifier {
+    func body(content: Content) -> some View {
+        glass(content)
+            .overlay { Capsule().strokeBorder(Theme.isNight ? Color.white.opacity(0.10) : Theme.line,lineWidth:0.5) }
+            .compositingGroup()
+            .shadow(color:.black.opacity(Theme.isNight ? 0.35 : 0.12),radius:16,y:6)
+    }
+    @ViewBuilder private func glass(_ content: Content) -> some View {
+        if #available(iOS 26.0, *) {
+            content.glassEffect(.regular.tint(Theme.paper.opacity(0.35)),in:Capsule())
+        } else {
+            content.background(.ultraThinMaterial,in:Capsule())
+        }
     }
 }
 

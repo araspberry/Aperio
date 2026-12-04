@@ -77,7 +77,7 @@ struct ReaderView: View {
                      .onChange(of:passage) { _,new in proxy.scrollTo(new.chapter == 0 ? 0 : new.verse,anchor:.top) }.onAppear { proxy.scrollTo(passage.chapter == 0 ? 0 : passage.verse,anchor:.top) }
                 }.allowsHitTesting(sidebar || !navigation.study || (studyFraction ?? halfFraction) < 0.98)
                 if !navigation.study && !focus {
-                    bottomControls.padding(.bottom,navigation.chromeHidden ? 10 : AperioTabBar.height+10)
+                    bottomControls.padding(.bottom,navigation.chromeHidden ? 10 : AperioTabBar.clearance+10)
                 }
             }.frame(width:geometry.size.width,height:geometry.size.height)
             }

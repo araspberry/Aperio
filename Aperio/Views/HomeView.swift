@@ -63,7 +63,7 @@ struct HomeView: View {
                     continueCard.padding(.horizontal,20).padding(.top,18)
                     threads.padding(.top,24)
                     tiles.padding(.horizontal,20).padding(.top,22)
-                }.padding(.bottom,AperioTabBar.height+30)
+                }.padding(.bottom,AperioTabBar.clearance+24)
             }.ignoresSafeArea(.container,edges:.top)
                 .overlay(alignment:.top) {
                     // Keeps the clock and battery readable when the page scrolls beneath them.
