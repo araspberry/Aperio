@@ -2,6 +2,12 @@ import XCTest
 import UIKit
 
 final class AperioUITests: XCTestCase {
+    /// A test that stops mid-rotation must not leave the next one in landscape.
+    override func setUp() {
+        super.setUp()
+        XCUIDevice.shared.orientation = .portrait
+    }
+
     func testIPadLandscapeStudySidebar() throws {
         try XCTSkipUnless(UIDevice.current.userInterfaceIdiom == .pad)
         continueAfterFailure = false
@@ -88,37 +94,41 @@ final class AperioUITests: XCTestCase {
         app.launchEnvironment["APERIO_UI_TEST"] = "1"
         app.launchEnvironment["APERIO_UI_TEST_RESET"] = "1"
         app.launch()
-        app.open(URL(string:"aperio://reader/#Acts/14/4")!)
-        let city = app.otherElements["verse.4"].links["city"]
-        XCTAssertTrue(city.waitForExistence(timeout:20))
-        city.tap()
-        XCTAssertTrue(app.staticTexts["wordStudy.strong.G4172"].waitForExistence(timeout:5))
-        assertStudyCoversBottom(app.screenshot(),expectedChannels:[250,250,250])
-        let initial = XCTAttachment(screenshot:app.screenshot()); initial.name = "Crisp word study – city"; initial.lifetime = .keepAlways; add(initial)
-        let content = app.scrollViews["wordStudy.content"]
+        let content = app.scrollViews["study.content"]
         func reveal(_ element:XCUIElement) {
             for _ in 0..<18 {
                 if element.isHittable { return }
-                let up = element.frame.midY > content.frame.midY
+                let up = !element.exists || element.frame.midY > content.frame.midY
                 let start = content.coordinate(withNormalizedOffset:CGVector(dx:0.8,dy:up ? 0.75 : 0.3))
                 let end = content.coordinate(withNormalizedOffset:CGVector(dx:0.8,dy:up ? 0.35 : 0.7))
                 start.press(forDuration:0.05,thenDragTo:end,withVelocity:.slow,thenHoldForDuration:0.1)
             }
         }
-        // All definitions remain reachable while the drawer is partly open.
+        // Word study lives in Study Center › Words, on the verse being read.
+        func openWord(_ reference:String,_ phrase:String) {
+            app.open(URL(string:"aperio://reader/#\(reference)")!)
+            XCTAssertTrue(app.buttons["reader.study"].waitForExistence(timeout:20)); app.buttons["reader.study"].tap()
+            XCTAssertTrue(app.buttons["study.Lexicon"].waitForExistence(timeout:5)); sleep(1); app.buttons["study.Lexicon"].tap()
+            let link = app.otherElements["words.verse"].links[phrase].exists ? app.otherElements["words.verse"].links[phrase] : app.links[phrase]
+            XCTAssertTrue(link.waitForExistence(timeout:10),app.debugDescription); link.tap()
+        }
+        openWord("Acts/14/4","city")
+        XCTAssertTrue(app.staticTexts["wordStudy.strong.G4172"].waitForExistence(timeout:5))
+        let initial = XCTAttachment(screenshot:app.screenshot()); initial.name = "Word study – city"; initial.lifetime = .keepAlways; add(initial)
+        // Every part of the entry stays reachable while the drawer is partly open.
         let usage = app.buttons.matching(NSPredicate(format:"label CONTAINS %@","Meaning & usage")).firstMatch
         reveal(usage); XCTAssertTrue(usage.isHittable,app.debugDescription); usage.tap()
         let example = app.buttons["wordStudy.example.G4172.0"]
         reveal(example); XCTAssertTrue(example.isHittable)
         example.tap()
-        XCTAssertTrue(app.buttons["reader.passagePicker"].label.contains("Matthew 2:23"))
-        XCTAssertFalse(app.buttons["wordStudy.close"].exists)
-        app.open(URL(string:"aperio://reader/#Acts/14/4")!)
-        let people = app.otherElements["verse.4"].links["people"]
-        XCTAssertTrue(people.waitForExistence(timeout:10)); people.tap()
+        XCTAssertTrue(app.buttons["reader.passagePicker"].waitForExistence(timeout:5))
+        XCTAssertTrue(app.buttons["reader.passagePicker"].label.contains("Matthew 2,"))
+        if app.buttons["Close Study Center"].exists { app.buttons["Close Study Center"].tap() }
+        openWord("Acts/14/4","people")
         XCTAssertTrue(app.staticTexts["wordStudy.strong.G4128"].waitForExistence(timeout:5))
-        app.otherElements["wordStudy.resize"].doubleTap()
-        XCTAssertTrue(app.staticTexts["wordStudy.definition.G4128"].label.contains("assembly"))
+        app.otherElements["study.resize"].doubleTap()
+        let definition = app.staticTexts["wordStudy.definition.G4128"]
+        reveal(definition); XCTAssertTrue(definition.label.contains("assembly"))
         let meaning = app.buttons.matching(NSPredicate(format:"label CONTAINS %@","Meaning & usage")).firstMatch
         reveal(meaning); meaning.tap()
         let first = app.buttons["wordStudy.example.G4128.0"]
@@ -126,8 +136,8 @@ final class AperioUITests: XCTestCase {
         let expanded = XCTAttachment(screenshot:app.screenshot()); expanded.name = "Expanded meanings – multitude"; expanded.lifetime = .keepAlways; add(expanded)
         let sources = app.buttons.matching(NSPredicate(format:"label == %@","Sources")).firstMatch
         reveal(sources); XCTAssertTrue(sources.isHittable)
-        assertStudyCoversBottom(app.screenshot(),expectedChannels:[250,250,250])
-        app.buttons["wordStudy.close"].tap()
+        assertStudyCoversBottom(app.screenshot())
+        app.buttons["Close Study Center"].tap()
     }
 
     func testInlineWordStudyPreview() {
@@ -137,29 +147,33 @@ final class AperioUITests: XCTestCase {
         app.launchEnvironment["APERIO_UI_TEST_RESET"] = "1"
         app.launch()
         app.open(URL(string:"aperio://reader/#Romans/1/24")!)
+        XCTAssertTrue(app.buttons["reader.study"].waitForExistence(timeout:20)); app.buttons["reader.study"].tap()
+        XCTAssertTrue(app.buttons["study.Lexicon"].waitForExistence(timeout:5)); sleep(1); app.buttons["study.Lexicon"].tap()
         let link = app.links["dishonoring"]
-        XCTAssertTrue(link.waitForExistence(timeout:20),app.debugDescription)
+        XCTAssertTrue(link.waitForExistence(timeout:10),app.debugDescription)
         link.tap()
         XCTAssertTrue(app.staticTexts["wordStudy.strong.G818"].waitForExistence(timeout:5))
         XCTAssertTrue(app.staticTexts["wordStudy.original"].label.contains("ἀτιμάζεσθαι"))
-        XCTAssertFalse(app.otherElements["study.resize"].exists)
         XCTAssertFalse(app.textViews["note.editor"].exists)
-        assertStudyCoversBottom(app.screenshot(),expectedChannels:[250,250,250])
-        let greek = XCTAttachment(screenshot:app.screenshot()); greek.name = "Inline Greek word study"; greek.lifetime = .keepAlways; add(greek)
-        app.scrollViews["wordStudy.content"].swipeUp()
-        XCTAssertTrue(app.staticTexts["wordStudy.definition.G818"].exists)
-        app.buttons["wordStudy.close"].tap()
-        XCTAssertTrue(link.isHittable,"Closing the popup preserves the passage position")
-        app.buttons["verse.annotate.24"].tap()
+        assertStudyCoversBottom(app.screenshot())
+        let greek = XCTAttachment(screenshot:app.screenshot()); greek.name = "Greek word study"; greek.lifetime = .keepAlways; add(greek)
+        let definition = app.staticTexts["wordStudy.definition.G818"]
+        for _ in 0..<6 where !definition.isHittable { app.scrollViews["study.content"].swipeUp() }
+        XCTAssertTrue(definition.exists)
+        app.buttons["Close Study Center"].tap()
+        XCTAssertTrue(app.buttons["verse.annotate.24"].waitForExistence(timeout:5),"Closing Study keeps the passage position")
+        app.buttons["verse.annotate.24"].tap(); app.buttons["Note"].tap()
         XCTAssertTrue(app.textViews["note.editor"].waitForExistence(timeout:5))
         app.buttons["Cancel"].tap()
         app.open(URL(string:"aperio://reader/#Psalm/23/1")!)
+        XCTAssertTrue(app.buttons["reader.study"].waitForExistence(timeout:10)); app.buttons["reader.study"].tap()
+        XCTAssertTrue(app.buttons["study.Lexicon"].waitForExistence(timeout:5)); sleep(1); app.buttons["study.Lexicon"].tap()
         let hebrewLink = app.links["is my shepherd"]
         XCTAssertTrue(hebrewLink.waitForExistence(timeout:10)); hebrewLink.tap()
         XCTAssertTrue(app.staticTexts["wordStudy.strong.H7462"].waitForExistence(timeout:5))
-        assertStudyCoversBottom(app.screenshot(),expectedChannels:[250,250,250])
-        let hebrew = XCTAttachment(screenshot:app.screenshot()); hebrew.name = "Inline Hebrew phrase study"; hebrew.lifetime = .keepAlways; add(hebrew)
-        app.buttons["wordStudy.close"].tap()
+        assertStudyCoversBottom(app.screenshot())
+        let hebrew = XCTAttachment(screenshot:app.screenshot()); hebrew.name = "Hebrew phrase study"; hebrew.lifetime = .keepAlways; add(hebrew)
+        app.buttons["Close Study Center"].tap()
     }
 
     func testVerseByVersePreview() {
@@ -188,7 +202,7 @@ final class AperioUITests: XCTestCase {
         }
         XCTAssertTrue(content.buttons["verses.read.32"].isHittable)
         content.buttons["verses.read.32"].tap()
-        XCTAssertTrue(app.buttons["reader.passagePicker"].label.contains("Romans 1:32"))
+        XCTAssertTrue(app.buttons["reader.passagePicker"].label.contains("Romans 1,"))
         app.open(URL(string:"aperio://reader/#1%20Corinthians/14/33")!)
         app.buttons["reader.study"].tap(); app.buttons["study.Commentary"].tap()
         app.otherElements["study.resize"].doubleTap()
@@ -214,7 +228,7 @@ final class AperioUITests: XCTestCase {
         app.open(URL(string:"aperio://reader/#Exodus/2/2")!)
         let picker = app.buttons["reader.passagePicker"]
         XCTAssertTrue(picker.waitForExistence(timeout:20))
-        XCTAssertTrue(picker.label.contains("Exodus 2:2"))
+        XCTAssertTrue(picker.label.contains("Exodus 2,"))
         app.buttons["reader.study"].tap()
         let content = app.scrollViews["study.content"]
         XCTAssertTrue(content.otherElements["verses.group.1"].waitForExistence(timeout:5))
@@ -231,7 +245,7 @@ final class AperioUITests: XCTestCase {
         XCTAssertTrue(read.label.contains("2 Samuel 19:1"))
         read.tap()
 
-        XCTAssertTrue(picker.label.contains("2 Samuel 19:1"))
+        XCTAssertTrue(picker.label.contains("2 Samuel 19,"))
         app.buttons["reader.study"].tap()
         let first = content.otherElements["verses.group.1"]
         XCTAssertTrue(first.waitForExistence(timeout:5))
@@ -270,17 +284,19 @@ final class AperioUITests: XCTestCase {
         let portrait = XCTAttachment(screenshot:app.screenshot()); portrait.name = "Reader horizontal lock portrait"; portrait.lifetime = .keepAlways; add(portrait)
         XCUIDevice.shared.orientation = .landscapeLeft
         XCTAssertTrue(threeDigits.waitForExistence(timeout:5)); assertFits(threeDigits)
-        reader.swipeLeft(); assertFits(threeDigits)
+        // A sideways swipe turns the page; turning back keeps every verse inside the screen.
+        reader.swipeLeft(); reader.swipeRight()
+        XCTAssertTrue(threeDigits.waitForExistence(timeout:5)); assertFits(threeDigits)
         XCUIDevice.shared.orientation = .portrait
         app.buttons["reader.study"].tap()
         let handle = app.otherElements["study.resize"]
         XCTAssertTrue(handle.waitForExistence(timeout:5)); handle.doubleTap()
         app.buttons["study.Lexicon"].tap()
-        XCTAssertTrue(app.staticTexts["The words behind the Word."].waitForExistence(timeout:5))
+        XCTAssertTrue(app.descendants(matching:.any)["words.verse"].waitForExistence(timeout:5),"Words opens on the verse")
         app.buttons["Close Study Center"].tap()
         app.open(URL(string:"aperio://reader/#1%20Corinthians/14/3")!)
         XCTAssertTrue(verse.waitForExistence(timeout:10)); assertFits(verse)
-        app.buttons["verse.annotate.3"].tap()
+        app.buttons["verse.annotate.3"].tap(); app.buttons["Note"].tap()
         XCTAssertTrue(app.textViews["note.editor"].waitForExistence(timeout:5),"Direct verse notes must remain usable")
         app.buttons["Cancel"].tap()
     }
@@ -303,11 +319,11 @@ final class AperioUITests: XCTestCase {
         XCTAssertTrue(app.buttons["reader.passagePicker"].label.contains("BSB"))
         app.buttons["reader.passagePicker"].tap(); app.buttons["picker.translation"].tap(); app.buttons["picker.translation.NLT"].tap()
         app.buttons["picker.read"].tap()
-        XCTAssertTrue(app.buttons["verse.1"].waitForExistence(timeout:30))
+        let nltText = app.descendants(matching:.any).matching(NSPredicate(format:"label CONTAINS %@","I have all that I need")).firstMatch
+        XCTAssertTrue(nltText.waitForExistence(timeout:30))
         XCTAssertTrue(app.buttons["reader.passagePicker"].label.contains("NLT"))
-        XCTAssertTrue(app.buttons["verse.1"].label.contains("I have all that I need"))
         let readerShot = XCTAttachment(screenshot:app.screenshot()); readerShot.name = "nlt-psalm23-reader"; readerShot.lifetime = .keepAlways; add(readerShot)
-        app.buttons["verse.1"].tap()
+        app.buttons["verse.annotate.1"].tap(); app.buttons["Note"].tap()
         XCTAssertTrue(app.staticTexts.containing(NSPredicate(format:"label CONTAINS %@", "I have all that I need")).firstMatch.waitForExistence(timeout:5))
         app.buttons["Cancel"].tap()
         app.buttons["reader.study"].tap(); app.buttons["study.Commentary"].tap()
@@ -317,10 +333,10 @@ final class AperioUITests: XCTestCase {
         app.buttons["Close Study Center"].tap()
         app.terminate(); app.launchEnvironment["APERIO_UI_TEST_RESET"] = "0"; app.launch()
         app.open(URL(string:"aperio://reader/#Psalm/23/1")!)
-        XCTAssertTrue(app.buttons["verse.1"].waitForExistence(timeout:30))
+        XCTAssertTrue(nltText.waitForExistence(timeout:30))
         XCTAssertTrue(app.buttons["reader.passagePicker"].label.contains("NLT"))
         app.buttons["reader.passagePicker"].tap(); app.buttons["picker.translation"].tap(); app.buttons["picker.translation.BSB"].tap(); app.buttons["picker.read"].tap()
-        XCTAssertTrue(app.links["is my shepherd"].waitForExistence(timeout:5))
+        XCTAssertTrue(app.descendants(matching:.any).matching(NSPredicate(format:"label CONTAINS %@","is my shepherd")).firstMatch.waitForExistence(timeout:10))
     }
 
     func testUnifiedPassagePickerPreview() {
@@ -329,8 +345,8 @@ final class AperioUITests: XCTestCase {
         app.launchEnvironment["APERIO_UI_TEST"] = "1"
         app.launchEnvironment["APERIO_UI_TEST_RESET"] = "1"
         app.launch()
-        XCTAssertTrue(app.buttons["navigation.menu"].waitForExistence(timeout:20))
-        app.buttons["navigation.menu"].tap(); app.buttons["tab.bible"].tap()
+        XCTAssertTrue(app.buttons["tab.today"].waitForExistence(timeout:20))
+        goTo(app,"bible")
         XCTAssertTrue(app.buttons["reader.passagePicker"].waitForExistence(timeout:10))
         func capture(_ name:String) {
             let shot = XCTAttachment(screenshot:app.screenshot()); shot.name = name; shot.lifetime = .keepAlways; add(shot)
@@ -350,13 +366,13 @@ final class AperioUITests: XCTestCase {
         XCTAssertTrue(app.buttons["picker.read"].label.contains("Romans 1:24"))
         capture("preview-03-verses")
         app.buttons["picker.read"].tap()
-        XCTAssertTrue(app.buttons["reader.passagePicker"].label.contains("Romans 1:24"))
+        XCTAssertTrue(app.buttons["reader.passagePicker"].label.contains("Romans 1,"))
         XCTAssertTrue(app.buttons["verse.annotate.24"].isHittable)
         capture("preview-04-romans")
         // Cancel leaves the reader at the committed passage.
         app.buttons["reader.passagePicker"].tap(); app.buttons["picker.chapters"].tap()
         app.buttons["picker.chapter.2"].tap(); app.buttons["picker.close"].tap()
-        XCTAssertTrue(app.buttons["reader.passagePicker"].label.contains("Romans 1:24"))
+        XCTAssertTrue(app.buttons["reader.passagePicker"].label.contains("Romans 1,"))
         // A different, shorter book resets chapter/verse instead of retaining 24.
         app.buttons["reader.passagePicker"].tap()
         search.tap(); search.typeText("Obadiah")
@@ -433,8 +449,10 @@ final class AperioUITests: XCTestCase {
         XCTAssertTrue(preview.isHittable)
         let preferences = XCTAttachment(screenshot:app.screenshot()); preferences.name = "Phone notification preferences"; preferences.lifetime = .keepAlways; add(preferences)
         preview.tap()
+        // Leave only once the preview is actually scheduled.
+        XCTAssertTrue(app.staticTexts.containing(NSPredicate(format:"label CONTAINS %@","preview will arrive")).firstMatch.waitForExistence(timeout:5))
         XCUIDevice.shared.press(.home)
-        let verse = springboard.staticTexts["Verse of the Day"].firstMatch
+        let verse = springboard.staticTexts.matching(NSPredicate(format:"label == %@","Verse of the Day")).firstMatch
         XCTAssertTrue(verse.waitForExistence(timeout:15),springboard.debugDescription)
         let delivered = XCTAttachment(screenshot:springboard.screenshot()); delivered.name = "Delivered Verse of the Day notification"; delivered.lifetime = .keepAlways; add(delivered)
         verse.tap()
@@ -446,8 +464,12 @@ final class AperioUITests: XCTestCase {
         XCTAssertEqual(app.switches["notifications.enabled"].value as? String,"1")
         for _ in 0..<4 { if preview.isHittable { break }; app.swipeUp() }
         preview.tap()
+        // Leave only once the preview is actually scheduled.
+        XCTAssertTrue(app.staticTexts.containing(NSPredicate(format:"label CONTAINS %@","preview will arrive")).firstMatch.waitForExistence(timeout:5))
         XCUIDevice.shared.press(.home)
-        XCTAssertTrue(verse.waitForExistence(timeout:15))
+        // A second Home press makes sure we land on the Home Screen, not the app switcher.
+        sleep(1); XCUIDevice.shared.press(.home)
+        XCTAssertTrue(verse.waitForExistence(timeout:15),springboard.debugDescription)
         app.terminate()
         verse.tap()
         XCTAssertTrue(app.buttons["reader.passagePicker"].waitForExistence(timeout:15),app.debugDescription)
@@ -480,7 +502,7 @@ final class AperioUITests: XCTestCase {
         XCTAssertTrue(app.buttons["subscribe.verse_only"].isSelected)
         let emailShot = XCTAttachment(screenshot:app.screenshot()); emailShot.name = "Email preferences"; emailShot.lifetime = .keepAlways; add(emailShot)
         app.buttons["Done"].tap()
-        app.buttons["navigation.menu"].tap(); app.buttons["tab.give"].tap()
+        goTo(app,"give")
         XCTAssertTrue(app.buttons["giving.amount.25"].waitForExistence(timeout:5))
         app.swipeUp()
         app.segmentedControls["giving.frequency"].buttons["Monthly"].tap()
@@ -493,7 +515,7 @@ final class AperioUITests: XCTestCase {
         XCTAssertTrue(app.buttons["giving.continue"].isEnabled)
         let give = XCTAttachment(screenshot:app.screenshot()); give.name = "Selected monthly gift"; give.lifetime = .keepAlways; add(give)
         // Never launch a live payment during UI tests.
-        app.buttons["navigation.menu"].tap(); app.buttons["tab.bible"].tap()
+        goTo(app,"bible")
         app.buttons["reader.study"].tap()
         let handle = app.otherElements["study.resize"]
         XCTAssertTrue(handle.waitForExistence(timeout:5))
@@ -563,10 +585,10 @@ final class AperioUITests: XCTestCase {
         XCTAssertTrue(app.buttons["subscribe.submit"].isEnabled)
         // No automated signup is sent to the public database.
         app.buttons["Done"].tap()
-        app.buttons["navigation.menu"].tap(); app.buttons["tab.give"].tap()
+        goTo(app,"give")
         XCTAssertTrue(app.buttons["giving.continue"].waitForExistence(timeout:5))
         let give = XCTAttachment(screenshot:app.screenshot()); give.name = "US giving"; give.lifetime = .keepAlways; add(give)
-        app.buttons["navigation.menu"].tap(); app.buttons["tab.bible"].tap()
+        goTo(app,"bible")
         app.buttons["reader.passagePicker"].tap()
         XCTAssertTrue(app.textFields["picker.bookSearch"].waitForExistence(timeout:5))
         app.buttons["picker.chapters"].tap()
@@ -597,20 +619,19 @@ final class AperioUITests: XCTestCase {
         XCTAssertTrue(handle.waitForExistence(timeout:5))
         XCTAssertEqual(handle.frame.midY,initialY,accuracy:5)
         handle.doubleTap()
-        XCTAssertFalse(app.buttons["navigation.menu"].exists,"Global navigation stays hidden while studying to avoid covering content")
+        XCTAssertFalse(app.buttons["tab.today"].exists,"Global navigation stays hidden while studying to avoid covering content")
         assertStudyCoversBottom(app.screenshot())
         app.terminate()
         app.launchEnvironment["APERIO_TEST_STOREFRONT"] = "GBR"
         app.launch()
-        XCTAssertTrue(app.buttons["navigation.menu"].waitForExistence(timeout:20))
-        app.buttons["navigation.menu"].tap()
-        XCTAssertFalse(app.buttons["tab.give"].exists,"External giving must not appear outside the US storefront")
+        XCTAssertTrue(app.buttons["tab.today"].waitForExistence(timeout:20))
+        app.buttons["tab.you"].tap()
+        XCTAssertTrue(app.buttons["you.privacy"].waitForExistence(timeout:5))
+        XCTAssertFalse(app.buttons["you.give"].exists,"External giving must not appear outside the US storefront")
         XCUIDevice.shared.orientation = .landscapeLeft
         defer { XCUIDevice.shared.orientation = .portrait }
-        XCTAssertTrue(app.buttons["tab.home"].waitForExistence(timeout:5))
-        XCTAssertTrue(app.buttons["tab.home"].isHittable)
-        app.scrollViews.containing(.button,identifier:"tab.home").firstMatch.swipeUp()
-        XCTAssertTrue(app.buttons["Settings"].isHittable,"The expanded menu must scroll on short screens")
+        XCTAssertTrue(app.buttons["tab.today"].waitForExistence(timeout:5))
+        XCTAssertTrue(app.buttons["tab.today"].isHittable,"The tab capsule stays reachable in landscape")
     }
 
     func testAppStoreScreenshots() {
@@ -619,13 +640,13 @@ final class AperioUITests: XCTestCase {
         app.launchEnvironment["APERIO_UI_TEST"] = "1"
         app.launchEnvironment["APERIO_UI_TEST_RESET"] = "1"
         app.launch()
-        XCTAssertTrue(app.buttons["navigation.menu"].waitForExistence(timeout:20))
+        XCTAssertTrue(app.buttons["tab.today"].waitForExistence(timeout:20))
         func capture(_ name:String) {
             let shot = XCTAttachment(screenshot:app.screenshot())
             shot.name = name; shot.lifetime = .keepAlways; add(shot)
         }
         capture("01-home")
-        app.buttons["navigation.menu"].tap(); app.buttons["tab.bible"].tap()
+        goTo(app,"bible")
         XCTAssertTrue(app.buttons["reader.study"].waitForExistence(timeout:10))
         capture("02-bible")
         app.buttons["reader.study"].tap()
@@ -633,9 +654,9 @@ final class AperioUITests: XCTestCase {
         app.otherElements["study.resize"].doubleTap()
         capture("03-commentary")
         app.buttons["study.Lexicon"].tap()
-        let phrase = app.buttons.containing(.staticText,identifier:"A Psalm").firstMatch
+        let phrase = app.buttons.matching(NSPredicate(format:"identifier BEGINSWITH %@","words.word.")).firstMatch
         XCTAssertTrue(phrase.waitForExistence(timeout:5)); phrase.tap()
-        XCTAssertTrue(app.buttons["Back to Lexicon"].waitForExistence(timeout:5))
+        XCTAssertTrue(app.staticTexts["wordStudy.phrase"].waitForExistence(timeout:5))
         capture("04-lexicon")
     }
 
@@ -646,39 +667,36 @@ final class AperioUITests: XCTestCase {
         app.launchEnvironment["APERIO_UI_TEST_RESET"] = "1"
         app.launch()
         app.launchEnvironment["APERIO_UI_TEST_RESET"] = "0"
-        XCTAssertTrue(app.buttons["navigation.menu"].waitForExistence(timeout:20))
-        app.buttons["navigation.menu"].tap(); app.buttons["tab.bible"].tap()
+        XCTAssertTrue(app.buttons["tab.today"].waitForExistence(timeout:20))
+        goTo(app,"bible")
         XCTAssertTrue(app.buttons["reader.study"].waitForExistence(timeout:10))
         let reader = XCTAttachment(screenshot:app.screenshot()); reader.name = "Floating Study Center pill"; reader.lifetime = .keepAlways; add(reader)
-        app.buttons["navigation.menu"].tap()
-        XCTAssertTrue(app.buttons["tab.home"].isHittable)
-        let menu = XCTAttachment(screenshot:app.screenshot()); menu.name = "Expanded floating menu"; menu.lifetime = .keepAlways; add(menu)
-        app.buttons["navigation.menu"].tap()
+        XCTAssertTrue(app.buttons["tab.today"].isHittable)
         app.buttons["reader.study"].tap()
         XCTAssertTrue(app.buttons["study.Lexicon"].waitForExistence(timeout:5))
         app.otherElements["study.resize"].doubleTap()
-        XCTAssertFalse(app.buttons["navigation.menu"].exists,"Global navigation stays hidden while studying to avoid covering content")
+        XCTAssertFalse(app.buttons["tab.today"].exists,"Global navigation stays hidden while studying to avoid covering content")
         XCTAssertEqual(app.otherElements["study.resize"].value as? String,"100 percent expanded")
         XCTAssertTrue(app.buttons["verse.annotate.5"].waitForNonExistence(timeout:3),"Covered Scripture must not remain exposed to VoiceOver")
         assertStudyCoversBottom(app.screenshot())
         app.buttons["study.Lexicon"].tap()
-        XCTAssertTrue(app.staticTexts["The words behind the Word."].exists)
-        let firstPhrase = app.buttons.containing(.staticText,identifier:"A Psalm").firstMatch
+        XCTAssertTrue(app.descendants(matching:.any)["words.verse"].waitForExistence(timeout:5),"Words opens on the verse")
+        let firstPhrase = app.buttons.matching(NSPredicate(format:"identifier BEGINSWITH %@","words.word.")).firstMatch
         XCTAssertTrue(firstPhrase.waitForExistence(timeout:5))
         firstPhrase.tap()
-        XCTAssertTrue(app.buttons["Back to Lexicon"].waitForExistence(timeout:5))
+        XCTAssertTrue(app.staticTexts["wordStudy.phrase"].waitForExistence(timeout:5))
         let study = XCTAttachment(screenshot:app.screenshot()); study.name = "Hebrew word study"; study.lifetime = .keepAlways; add(study)
         assertStudyCoversBottom(app.screenshot())
-        app.buttons["Back to Lexicon"].tap()
+        let all = app.buttons["words.all"]; for _ in 0..<8 where !all.isHittable { app.scrollViews["study.content"].swipeUp() }; all.tap()
         app.buttons["Close Study Center"].tap()
-        app.buttons["verse.annotate.1"].tap()
+        app.buttons["verse.annotate.1"].tap(); app.buttons["Note"].tap()
         let note = app.textViews["note.editor"]
         XCTAssertTrue(note.waitForExistence(timeout:5)); note.tap(); note.typeText("A quiet reminder from the native test.")
         app.buttons["olive highlight"].tap()
         app.buttons["Save"].tap()
-        app.buttons["navigation.menu"].tap(); app.buttons["tab.saved"].tap()
+        goTo(app,"saved")
         XCTAssertTrue(app.staticTexts.containing(NSPredicate(format:"label CONTAINS %@","A quiet reminder")).firstMatch.waitForExistence(timeout:5))
-        app.buttons["navigation.menu"].tap(); app.buttons["tab.prayer"].tap()
+        goTo(app,"prayer")
         app.buttons["Write a prayer"].tap()
         let title = app.textFields["prayer.title"]; XCTAssertTrue(title.waitForExistence(timeout:5)); title.tap(); title.typeText("A prayer for today")
         let body = app.textViews["prayer.body"]; body.tap(); body.typeText("Thank you for the gift of this day.")
@@ -686,16 +704,29 @@ final class AperioUITests: XCTestCase {
         XCTAssertTrue(app.staticTexts["A prayer for today"].waitForExistence(timeout:5))
         let attachment = XCTAttachment(screenshot:app.screenshot()); attachment.name = "Native prayer journal"; attachment.lifetime = .keepAlways; add(attachment)
         app.terminate(); app.launch()
-        app.buttons["navigation.menu"].tap(); app.buttons["tab.saved"].tap()
+        goTo(app,"saved")
         XCTAssertTrue(app.staticTexts.containing(NSPredicate(format:"label CONTAINS %@","A quiet reminder")).firstMatch.waitForExistence(timeout:5))
-        app.buttons["navigation.menu"].tap(); app.buttons["tab.bible"].tap()
+        goTo(app,"bible")
         app.buttons["reader.passagePicker"].tap()
         let genesis = app.buttons["picker.book.0"]
         XCTAssertTrue(genesis.waitForExistence(timeout:5)); genesis.tap()
         app.buttons["picker.introduction"].tap(); app.buttons["picker.read"].tap()
         XCTAssertTrue(app.staticTexts["A Beginning Larger Than One Family"].waitForExistence(timeout:5))
-        XCTAssertTrue(app.buttons["navigation.menu"].isHittable)
+        XCTAssertTrue(app.buttons["tab.bible"].isHittable)
         let intro = XCTAttachment(screenshot:app.screenshot()); intro.name = "Book introduction"; intro.lifetime = .keepAlways; add(intro)
+    }
+
+    /// The four-tab capsule replaced the old "+" menu. Give lives under You;
+    /// Saved and Prayer are the two halves of Journal.
+    private func goTo(_ app:XCUIApplication,_ place:String) {
+        switch place {
+        case "give": app.buttons["tab.you"].tap(); let give = app.buttons["you.give"]; XCTAssertTrue(give.waitForExistence(timeout:5)); give.tap()
+        case "saved","prayer":
+            app.buttons["tab.journal"].tap()
+            let section = app.segmentedControls["journal.section"].buttons[place == "saved" ? "Saved" : "Prayer"]
+            XCTAssertTrue(section.waitForExistence(timeout:5)); section.tap()
+        default: app.buttons["tab.\(place)"].tap()
+        }
     }
 
     private func assertStudyCoversBottom(_ screenshot:XCUIScreenshot,expectedChannels:[Int] = [48,53,54],file:StaticString = #filePath,line:UInt = #line) {
