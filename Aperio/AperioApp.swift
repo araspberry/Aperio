@@ -156,7 +156,8 @@ struct AppShell: View {
 /// The newest good plan file is used from the next launch; until then, and if
 /// anything goes wrong, the last good copy or the built-in plans are used.
 enum RemotePlanCatalog {
-    static let defaultURL = URL(string:"https://aperiobible.com/plans/catalog.json")!
+    /// Published from github.com/araspberry/aperio-plans, which checks every edit before it goes live.
+    static let defaultURL = URL(string:"https://plans.aperiobible.com/catalog.json")!
     private static var environment: [String:String] { ProcessInfo.processInfo.environment }
 
     /// APERIO_PLANS_URL (for testing a file before it goes live), else the

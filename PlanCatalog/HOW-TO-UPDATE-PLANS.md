@@ -14,7 +14,11 @@ If anything goes wrong, nothing breaks. If the person is offline, the website is
 
 ## Where the file lives online
 
-The app looks for **https://aperiobible.com/plans/catalog.json**. Upload `catalog.json` to that address. It must be served over `https://`.
+The live file is in its own GitHub repository, **github.com/araspberry/aperio-plans**, and the app downloads it from **https://plans.aperiobible.com/catalog.json**.
+
+To change plans, edit `catalog.json` in that repository on github.com and commit. GitHub checks every edit first and publishes only a file that passes. A mistake shows as a red ❌ under Actions and is never published. The repository's README walks through it.
+
+The copy in this folder is the starting point that ships with the app. Keep it roughly in step with the live file, but the live file is what phones use.
 
 To use a different address, change `RemotePlanCatalog.defaultURL` in `Aperio/AperioApp.swift`. That one change needs an app update, but every plan change after it doesn't.
 
@@ -27,7 +31,7 @@ To use a different address, change `RemotePlanCatalog.defaultURL` in `Aperio/Ape
    ```
    It answers either **Ready to upload.** or a plain list of what to fix, for example:
    `Plan “advent”: day 1: “Isiah” isn’t a book name the app knows. Did you mean “Isaiah”?`
-3. **Upload** the file to the address above, replacing the old one.
+3. **Publish**: commit it to the aperio-plans repository. GitHub checks it again and puts it live.
 
 ## What a plan looks like
 

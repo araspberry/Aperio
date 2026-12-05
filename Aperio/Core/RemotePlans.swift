@@ -4,7 +4,7 @@ import Foundation
 // App Store update. The app always ships with its built-in plans; a downloaded
 // catalog replaces them only after it passes every check below.
 
-/// The plan file as it sits online (see PlanCatalog/HOW-TO-UPDATE-PLANS.md).
+/// The plan file as it sits online (github.com/araspberry/aperio-plans; see PlanCatalog/HOW-TO-UPDATE-PLANS.md).
 struct PlanCatalogDocument: Codable, Sendable {
     static let currentSchema = 1
     var schemaVersion: Int

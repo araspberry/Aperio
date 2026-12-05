@@ -70,6 +70,15 @@ final class RemotePlansTests: XCTestCase {
         try PlanCatalogReader.encode(document).write(to:URL(fileURLWithPath:path))
     }
 
+    /// `EXPORT_VERSE_COUNTS=path swift test --filter testExportVerseCounts` writes the
+    /// last verse of every chapter, for the checker that runs on the plans website.
+    func testExportVerseCounts() throws {
+        guard let path = ProcessInfo.processInfo.environment["EXPORT_VERSE_COUNTS"] else { throw XCTSkip("Set EXPORT_VERSE_COUNTS to write the file.") }
+        let counts = books.map { book in ["name":book.name,"verses":book.chapters.map { chapter in chapter.map { $0.end ?? $0.v }.max() ?? 0 }] as [String:Any] }
+        let data = try JSONSerialization.data(withJSONObject:["books":counts],options:[.withoutEscapingSlashes])
+        try data.write(to:URL(fileURLWithPath:path))
+    }
+
     // MARK: Checks
 
     func testReadingsAreReadLikePeopleWriteThem() {
