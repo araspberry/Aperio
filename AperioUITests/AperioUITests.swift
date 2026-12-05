@@ -964,6 +964,54 @@ final class AperioUITests: XCTestCase {
         if app.buttons["Automatic"].waitForExistence(timeout:5) { app.buttons["Automatic"].tap() }
     }
 
+    /// Plans from a downloaded file: the demo file adds an Advent plan and renames
+    /// "Anxious to at peace". The new file is used from the next launch.
+    func testRemotePlanCatalog() {
+        continueAfterFailure = false
+        let folder = ProcessInfo.processInfo.environment["UX_SCREENS_DIR"]
+        let demo = URL(fileURLWithPath:#filePath).deletingLastPathComponent().deletingLastPathComponent()
+            .appendingPathComponent("PlanCatalog/demo/catalog.json")
+        let app = XCUIApplication()
+        func shot(_ name:String) {
+            sleep(1)
+            let image = app.screenshot()
+            let attachment = XCTAttachment(screenshot:image); attachment.name = name; attachment.lifetime = .keepAlways; add(attachment)
+            if let folder { try? image.pngRepresentation.write(to:URL(fileURLWithPath:folder).appendingPathComponent(name+".png")) }
+        }
+        func element(_ id:String) -> XCUIElement { app.descendants(matching:.any)[id].firstMatch }
+        app.launchEnvironment["APERIO_UI_TEST"] = "1"
+        app.launchEnvironment["APERIO_UI_TEST_RESET"] = "1"
+        app.launchEnvironment["APERIO_PLANS_URL"] = demo.absoluteString
+        app.launch()
+        // First launch: built-in plans, while the new file downloads quietly.
+        XCTAssertTrue(app.buttons["home.begin"].waitForExistence(timeout:20))
+        element("home.plans.browse").tap()
+        XCTAssertTrue(element("plans.card.peace").waitForExistence(timeout:8))
+        XCTAssertFalse(element("plans.card.advent").exists)
+        sleep(4)
+        app.terminate()
+        // Next launch: the downloaded plans.
+        app.launchEnvironment["APERIO_UI_TEST_RESET"] = "0"
+        app.launch()
+        XCTAssertTrue(app.buttons["home.begin"].waitForExistence(timeout:20))
+        let inAdvent = Date() < Calendar(identifier:.gregorian).date(from:DateComponents(year:2026,month:12,day:25))!
+        app.swipeUp()
+        if inAdvent { XCTAssertTrue(element("home.planCard.advent").waitForExistence(timeout:8),"Advent is suggested on Today") }
+        shot("89-plans-today-advent")
+        element("home.plans.browse").tap()
+        XCTAssertTrue(element("plans.card.peace").waitForExistence(timeout:8))
+        XCTAssertTrue(app.staticTexts["From worry to peace"].exists,"The renamed plan shows its new title")
+        shot("90-plans-library-updated")
+        if inAdvent {
+            element("plans.card.advent").tap()
+            XCTAssertTrue(element("plan.primary").waitForExistence(timeout:8))
+            shot("91-advent-plan")
+            for _ in 0..<6 where !element("plan.photoCredit").isHittable { app.swipeUp() }
+            XCTAssertTrue(element("plan.photoCredit").label.contains("Max Beck"))
+            shot("92-advent-credit")
+        }
+    }
+
     func testPlansQuizAndPrayer() {
         continueAfterFailure = false
         let folder = ProcessInfo.processInfo.environment["UX_SCREENS_DIR"]

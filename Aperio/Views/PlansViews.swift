@@ -8,7 +8,7 @@ extension PersonalStore {
     /// Plans in progress, most recently read first.
     func activePlans(_ library: ContentLibrary) -> [ReadingPlan] {
         let progress = data.planProgress ?? [:]
-        return library.plans.filter { plan in progress[plan.id].map { $0.finished == nil } ?? false }
+        return library.allPlans.filter { plan in progress[plan.id].map { $0.finished == nil } ?? false }
             .sorted { (progress[$0.id]?.lastCompleted ?? progress[$0.id]!.started) > (progress[$1.id]?.lastCompleted ?? progress[$1.id]!.started) }
     }
     func startPlan(_ plan: ReadingPlan) {
@@ -93,7 +93,7 @@ struct PlanCoverImage: View {
     var body: some View {
         GeometryReader { box in
             Group {
-                if let image = UIImage(contentsOfFile:library.root.appendingPathComponent(plan.cover).path) {
+                if let image = UIImage(contentsOfFile:library.coverURL(plan).path) {
                     Image(uiImage:image).resizable().scaledToFill()
                 } else {
                     LinearGradient(colors:[Color(hex:0x536143),Color(hex:0x303536)],startPoint:.topLeading,endPoint:.bottomTrailing)
@@ -329,7 +329,7 @@ struct PlanDetailView: View {
     private func hero(_ status: PlanStatus) -> some View {
         ZStack(alignment:.bottomLeading) {
             if let video = plan.video {
-                MotionCover(url:library.root.appendingPathComponent(video),poster:library.root.appendingPathComponent(plan.cover))
+                MotionCover(url:library.root.appendingPathComponent(video),poster:library.coverURL(plan))
                     .frame(height:340).frame(maxWidth:.infinity).clipped()
             } else {
                 PlanCoverImage(plan:plan,library:library).frame(height:340)

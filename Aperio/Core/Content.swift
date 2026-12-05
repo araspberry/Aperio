@@ -72,9 +72,35 @@ final class ContentLibrary: @unchecked Sendable {
     let books: [BibleBook]
     let home: HomeContent
     private let commentaryPaths: [String:String]
-    /// Reading plans, built once from the catalog and the Bible's chapter counts.
+    /// Reading plans to list, in order: the built-in ones, or a downloaded plan file's.
     private(set) lazy var plans: [ReadingPlan] = PlanCatalog.plans(books:books)
-    func plan(_ id: String?) -> ReadingPlan? { plans.first { $0.id == id } }
+    /// Every plan someone might have started, including retired ones and built-in
+    /// plans a downloaded file left out, so saved progress always has its plan.
+    private(set) lazy var allPlans: [ReadingPlan] = plans
+    /// Plans suggested first on Today.
+    private(set) var featuredPlanIDs = PlanCatalog.featured
+    /// The downloaded plan file in use, or nil for the built-in plans.
+    private(set) var planCatalogVersion: String?
+    private var planCovers: PlanCatalogCache?
+    func plan(_ id: String?) -> ReadingPlan? { allPlans.first { $0.id == id } }
+    /// Switches to a checked plan file. Call before the screens first appear.
+    func usePlanCatalog(_ document: PlanCatalogDocument, plans downloaded: [ReadingPlan], covers: PlanCatalogCache?, today: Date = Date()) {
+        let builtIn = PlanCatalog.plans(books:books)
+        let ids = Set(downloaded.map(\.id))
+        plans = downloaded.filter { $0.listed(on:today) }
+        allPlans = downloaded + builtIn.filter { !ids.contains($0.id) }
+        featuredPlanIDs = plans.filter(\.featured).map(\.id)
+        planCatalogVersion = document.version
+        planCovers = covers
+    }
+    /// The cover photo on disk: built into the app, or downloaded with the plan file.
+    func coverURL(_ plan: ReadingPlan) -> URL {
+        if PlanCatalogUpdater.isLink(plan.cover) {
+            if plan.cover.hasPrefix("file://"), planCovers == nil, let url = URL(string:plan.cover) { return url }
+            return planCovers?.coverFile(for:plan.cover) ?? root.appendingPathComponent("images/plans/missing.jpg")
+        }
+        return root.appendingPathComponent(plan.cover)
+    }
     /// A plan reading as a passage, starting at its first verse.
     func passage(_ reading: PlanReading) -> Passage? { passage(book:reading.book,chapter:reading.chapter,verse:reading.start ?? 1) }
     /// The verses a plan reading covers.

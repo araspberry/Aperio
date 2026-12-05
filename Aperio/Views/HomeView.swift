@@ -59,7 +59,7 @@ struct HomeView: View {
     private var doneToday: Bool { (personal.data.rhythmDays ?? []).contains(RhythmWeek.key(Date())) }
     /// Plans to suggest on Today: ones not yet started, short ones first.
     private var suggested: [ReadingPlan] {
-        let featured = ["peace","newfaith","grief","john","psalmsproverbs","year"]
+        let featured = library.featuredPlanIDs
         let first = featured.compactMap { library.plan($0) }
         return (first + library.plans.filter { !featured.contains($0.id) }).filter { !personal.status($0).started || personal.status($0).finished }
     }

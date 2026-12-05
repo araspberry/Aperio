@@ -36,6 +36,12 @@ struct ReadingPlan: Identifiable, Sendable {
     let cover: String
     var video: String? = nil
     let days: [PlanDay]
+    /// From a downloaded plan file: photographer, Today suggestion, retired, and dates it's listed.
+    var credit: String? = nil
+    var featured = false
+    var retired = false
+    var season: DateInterval? = nil
+    func listed(on date: Date = Date()) -> Bool { !retired && (season?.contains(date) ?? true) }
     var length: PlanLength { days.count <= 7 ? .short : days.count <= 31 ? .weeks : .long }
 }
 
@@ -81,6 +87,8 @@ struct PlanStatus {
 }
 
 enum PlanCatalog {
+    /// Suggested first on Today when the app is using its built-in plans.
+    static let featured = ["peace","newfaith","grief","john","psalmsproverbs","year"]
     static let needs = ["Anxiety","Rest","Grief","Hope","New to faith","Prayer","Wisdom","Courage","Gospels","Whole Bible"]
 
     static func plans(books: [BibleBook]) -> [ReadingPlan] {
@@ -284,7 +292,7 @@ enum PlanCatalog {
 
 extension ReadingPlan {
     /// The Unsplash photographer behind the plan's cover photo.
-    var photoCredit: String? { PlanCatalog.photoCredits[id] }
+    var photoCredit: String? { credit ?? PlanCatalog.photoCredits[id] }
 }
 
 extension PlanCatalog {

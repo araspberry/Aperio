@@ -20,7 +20,11 @@ import SwiftUI
         #endif
         _account = StateObject(wrappedValue:AccountStore(personal:accountPersonal,testing:ProcessInfo.processInfo.environment["APERIO_UI_TEST"] == "1"))
     }
-    private let library: Result<ContentLibrary,Error> = Result { try ContentLibrary() }
+    private let library: Result<ContentLibrary,Error> = Result {
+        let content = try ContentLibrary()
+        RemotePlanCatalog.useSavedCopy(in:content)
+        return content
+    }
     var body: some Scene {
         WindowGroup {
             switch library {
@@ -104,6 +108,7 @@ struct AppShell: View {
             .task { await giving.observe() }
             .task { await notifications.refresh() }
             .task { await account.prepare() }
+            .task { await RemotePlanCatalog.checkForUpdate(library:library) }
             .onChange(of:scenePhase) { _,phase in if phase == .active { Task { await giving.refresh(); await notifications.refresh(); await account.prepare() } } }
             .onChange(of:navigation.tab) { _,tab in if tab == 4 { Task { await giving.refresh() } } }
             .onChange(of:giving.available) { _,available in if !available,navigation.tab == 5 { navigation.tab = 0 } }
@@ -144,5 +149,41 @@ struct AppShell: View {
         search = false; settings = false; subscribe = false
         personal.update { $0.activeJourney = nil }
         navigation.read(passage)
+    }
+}
+
+/// Reading plans the app can update without an App Store release.
+/// The newest good plan file is used from the next launch; until then, and if
+/// anything goes wrong, the last good copy or the built-in plans are used.
+enum RemotePlanCatalog {
+    static let defaultURL = URL(string:"https://aperiobible.com/plans/catalog.json")!
+    private static var environment: [String:String] { ProcessInfo.processInfo.environment }
+
+    /// APERIO_PLANS_URL (for testing a file before it goes live), else the
+    /// "plans.catalogURL" setting, else the live address. Off in UI tests unless set.
+    static var catalogURL: URL? {
+        if let override = environment["APERIO_PLANS_URL"] ?? UserDefaults.standard.string(forKey:"plans.catalogURL") {
+            return override.isEmpty || override == "off" ? nil : URL(string:override)
+        }
+        return environment["APERIO_UI_TEST"] == "1" ? nil : defaultURL
+    }
+
+    static func useSavedCopy(in library: ContentLibrary) {
+        let cache = PlanCatalogCache.standard
+        // APERIO_PLANS_URL=off forgets any downloaded plans (back to the built-in ones).
+        if environment["APERIO_PLANS_URL"] == "off" { cache.clear(); return }
+        guard catalogURL != nil else { return }
+        if environment["APERIO_UI_TEST_RESET"] == "1" { cache.clear(); return }
+        if let (document,plans) = cache.load(books:library.books) {
+            library.usePlanCatalog(document,plans:plans,covers:cache)
+        }
+    }
+
+    static func checkForUpdate(library: ContentLibrary) async {
+        guard let url = catalogURL else { return }
+        let outcome = await PlanCatalogUpdater.refresh(from:url,books:library.books,cache:.standard)
+        #if DEBUG
+        print("Reading plans:",outcome,"(using \(library.planCatalogVersion ?? "built-in plans"))")
+        #endif
     }
 }
