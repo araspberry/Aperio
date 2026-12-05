@@ -1,0 +1,188 @@
+{
+  "checkedAt": "2026-11-10T20:57:48.697186+00:00",
+  "checker": "Primary task /root",
+  "scope": "Genesis43–44 complete parent reading, actual primary-source checks, final independent evidence reading and exact-byte integration",
+  "bundledScripture": {
+    "file": "aperio-ios/Aperio/Content/data/bible.json",
+    "passages": [
+      "Genesis43:1–34",
+      "Genesis44:1–34",
+      "Genesis17:1–8",
+      "Genesis28:1–5",
+      "Genesis35:9–15",
+      "Genesis37:18–35",
+      "Genesis42:13–38",
+      "Genesis45:1–15",
+      "Mark10:35–45",
+      "Hebrews7:20–28",
+      "Genesis40:1–8",
+      "Genesis41:14–16",
+      "Genesis41:25–32",
+      "Deuteronomy18:9–14",
+      "Genesis37:3–11",
+      "Genesis42:1–12",
+      "1Kings3:16–28"
+    ],
+    "method": "Actual local BSB text read, not just references; corresponding public URLs not asserted fetched."
+  },
+  "webSourcesRead": [
+    {
+      "url": "https://classic.net.bible.org/bible.php?book=Gen&chapter=43",
+      "status": "read",
+      "checked": "Full chapter and all 58 notes, overlapping opens; normal endpoint used after print failed."
+    },
+    {
+      "url": "https://classic.net.bible.org/bible.php?book=Gen&chapter=44&mode=print",
+      "status": "read",
+      "checked": "Full chapter and all 53 notes."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/43-9.htm",
+      "status": "read",
+      "checked": "Personal guarantee and lifelong blame; no specified execution."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/43-14.htm",
+      "status": "read",
+      "checked": "El Shaddai, mercy/rahamim, other brother, bereavement."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/43-30.htm",
+      "status": "read",
+      "checked": "Compassion/rahamaw, same lexeme as 43:14; private weeping."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/43-34.htm",
+      "status": "read",
+      "checked": "Fivefold portion; drinking and shakar."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/44-16.htm",
+      "status": "read",
+      "checked": "God finding iniquity and justification language; context controls guilt."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/44-32.htm",
+      "status": "read",
+      "checked": "Same surety root as 43:9 and lifelong blame."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/44-33.htm",
+      "status": "read",
+      "checked": "Tahat/in place of: Judah volunteers enslavement, not death."
+    },
+    {
+      "url": "https://biblehub.com/bdb/6148.htm",
+      "status": "read",
+      "checked": "Read substantive BDB entry: surety, explicit 43:9 and 44:32."
+    },
+    {
+      "url": "https://biblehub.com/bdb/5172.htm",
+      "status": "read",
+      "checked": "Read substantive BDB entry: divination, Genesis44 uses, later prohibitions. Hydromancy not narrated here."
+    },
+    {
+      "url": "https://biblehub.com/bdb/7356.htm",
+      "status": "read",
+      "checked": "Read substantive BDB entry: compassion; actual 43:14/30 parallels. No theological claim from proposed etymology."
+    },
+    {
+      "url": "https://biblehub.com/bdb/7937.htm",
+      "status": "read",
+      "checked": "Read substantive BDB entry: shakar, intoxication/social drinking, explicit 43:34."
+    },
+    {
+      "url": "https://biblehub.com/bdb/7706.htm",
+      "status": "read",
+      "checked": "Read substantive BDB entry: disputed Shaddai etymology and patriarchal uses."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/44-5.htm",
+      "status": "read",
+      "checked": "Actual instructed accusation uses the emphatic nachash infinitive and finite verb."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/44-12.htm",
+      "status": "read",
+      "checked": "Actual oldest-to-youngest search and finding the cup."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/44-15.htm",
+      "status": "read",
+      "checked": "Actual repeated nachash divination claim; comparison with44:5."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/44-30.htm",
+      "status": "read",
+      "checked": "Actual repeated nephesh, life bound up with life in context."
+    },
+    {
+      "url": "https://biblehub.com/text/deuteronomy/18-10.htm",
+      "status": "read",
+      "checked": "Actual H5172 omen/divination verb among prohibited practices; distinguished from neighboring H7080/7081 divination terms."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/43-23.htm",
+      "status": "read",
+      "checked": "Actual shalom reassurance and reported payment; no invented accounting mechanism."
+    },
+    {
+      "url": "https://biblehub.com/text/1_kings/3-26.htm",
+      "status": "read",
+      "checked": "Actual compassion expression with same verb and noun as Genesis43:30; personal suffix/preposition differences retained in understanding."
+    },
+    {
+      "url": "https://biblehub.com/bdb/5315.htm",
+      "status": "read",
+      "checked": "Read relevant life/person senses, including explicit Genesis44:30 citation; no theological system inferred from word alone."
+    }
+  ],
+  "limits": [
+    "NET43 print endpoint failed; normal endpoint read in full.",
+    "NET43 note16 overstates lifelong blame as definite life-for-life. Note38 first-providence assertion unnecessary.",
+    "NET44 note16 appears to omit not while describing the reduced punishment; primary text controls. Note19 private test strategy must be identified as inference.",
+    "NET43 historical authorities were cited by that source, not independently read; no claim of independent Egyptological verification.",
+    "BDB7356 contains an incidental 2Kings3:26 cross-reference where 1Kings3:26 is the likely intended maternal-compassion text; not relied upon.",
+    "Exact independently approved bytes integrated; app verification follows separately. Human theological review remains pending."
+  ],
+  "draftReading": {
+    "genesis44": {
+      "units": 16,
+      "paragraphs": 32,
+      "sourceEntries": 22,
+      "status": "All prose previously read and unchanged; final added BDB5315 entry and per-unit citation read and verified. No unresolved parent correction."
+    },
+    "genesis43": {
+      "units": 18,
+      "paragraphs": 36,
+      "sourceEntries": 17,
+      "status": "All read; two parent precision edits resolved and all five finally revised units reread. No unresolved parent correction."
+    }
+  },
+  "resolvedParentCorrections": [
+    "43:26–28 now clearly describes Jacob as the official’s servant, resolving an ambiguous pronoun.",
+    "43:30–31 now has Joseph order the meal served; it does not invent him serving personally."
+  ],
+  "finalWriterRefinementsRead": [
+    "43:10 affirmative urgency wording",
+    "43:29 generous rather than undeserved welcome",
+    "43:32 concrete social setting without unnecessary reconstruction disclaimer",
+    "44:30–31 actual BDB5315 support for life sense"
+  ],
+  "writerRecordsReadInFull": [
+    "genesis-43-checks.json",
+    "genesis-44-checks.json"
+  ],
+  "freezeAuthorizedAt": "2026-11-10T20:56:24.447893+00:00",
+  "frozenFiles": {
+    "genesis-43.json": "3f11d9acd12160e20c73dcc868280df89502493247dd45dd03fb0377d906ada0",
+    "genesis-44.json": "99b1dba44a10438d7203dc248bd86863e30d404de55464b68e6629d7d80367f1",
+    "genesis-43-checks.json": "0b2301f47bc34abdcf15f45c5a6f05ed1b154d73188579afdc0682b9676db8cc",
+    "genesis-44-checks.json": "a856de43c643c2be438ce5cd45d995713a78288e414e8147e3b65c5919af0b5d"
+  },
+  "finalEvidenceReadInFull": [
+    "genesis-43-44-independent-review.json",
+    "genesis-43-44-reviewer-validation.json",
+    "genesis-43-44-reviewer-source-research.json"
+  ]
+}

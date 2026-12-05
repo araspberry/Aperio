@@ -1,0 +1,121 @@
+{
+  "date": "2026-11-10",
+  "verifiedAt": "2026-11-10T23:59:10.354104+00:00",
+  "scope": "Streamlined four-chapter pilot; saved close-reading commentary and local simulator only",
+  "coverage": {
+    "targetBooks": 66,
+    "targetChapters": 1189,
+    "targetVerses": 31102,
+    "reviewedChapters": 58,
+    "reviewedVerses": 1758,
+    "reviewedUnits": 958,
+    "remainingChapters": 1131,
+    "completedBooks": [
+      "Genesis"
+    ]
+  },
+  "batch": {
+    "chapters": 4,
+    "verses": 106,
+    "units": 53,
+    "paragraphs": 106,
+    "paragraphWords": 5491
+  },
+  "exactManifestSha256": "b8d84946fe5ef794f921ea6d03e70d46acb7f33a041e58052a2d05110434da05",
+  "independentReview": {
+    "file": "docs/verse-study/reviews/exodus-3-6-independent-review.json",
+    "sha256": "1116cb5c717d2e1590c7937c6e4094443672d90181d02516483987c108aa7b07",
+    "scope": "All53units/106paragraphs/61source entries and both complete writer records; actual primary, NET, Hebrew and named BDB sources independently checked; all six frozen files match; no required corrections."
+  },
+  "parentReview": "All53units,61source entries,both complete writer records and final independent evidence read; focused primary source checks with actual scopes recorded in parent-research.json.",
+  "checks": {
+    "audit": "passed:58 exact independently reviewed chapters,1758verses,958units",
+    "pipelineTests": {
+      "passed": 10,
+      "failed": 0,
+      "log": "pipeline-tests.log"
+    },
+    "contentTests": {
+      "passed": 8,
+      "failed": 0,
+      "log": "content-tests.log"
+    },
+    "debugSimulatorBuild": {
+      "result": "passed",
+      "log": "preview-build.log"
+    },
+    "compiledResources": "passed: manifest and all58 chapters match reviewed source hashes",
+    "preservation": "passed:14protected files and54prior chapters unchanged",
+    "simulator": {
+      "device": "F94E7BC9-8147-43D1-A576-8784BE142410",
+      "installExitCode": 0,
+      "launchExitCode": 0,
+      "launchPID": 44922,
+      "version": "2.0.2",
+      "build": "33",
+      "normalProfilePreserved": true
+    },
+    "visualInspection": "Not rerun for content-only batch; no fresh visual or complete UI-suite claim.",
+    "finalRecords": "Passed: native and Site git diff --check; all26 copied evidence files match scratch; six frozen hashes unchanged; index, coverage and verification agree; next queue Exodus7–10."
+  },
+  "reviewEvidenceDirectory": "docs/verse-study/review-evidence/exodus3-6",
+  "nextChapters": [
+    {
+      "bookIndex": 1,
+      "book": "Exodus",
+      "chapter": 7,
+      "verses": 25
+    },
+    {
+      "bookIndex": 1,
+      "book": "Exodus",
+      "chapter": 8,
+      "verses": 32
+    },
+    {
+      "bookIndex": 1,
+      "book": "Exodus",
+      "chapter": 9,
+      "verses": 35
+    },
+    {
+      "bookIndex": 1,
+      "book": "Exodus",
+      "chapter": 10,
+      "verses": 29
+    }
+  ],
+  "humanTheologicalReview": "pending",
+  "publication": "Local preview only. No archive,package,version bump,store upload/submission,public Site deployment,audience change or Android release.",
+  "newerDirectionPreserved": "Olive #536143 frameless #FAFAFA Strong’s popup and other protected native/Site files unchanged.",
+  "benchmark": {
+    "scope": "Owner-approved streamlined four-chapter pilot with full independent review",
+    "startedAt": "2026-11-10T23:49:18Z",
+    "measuredAt": "2026-11-10T23:58:36Z",
+    "elapsedSeconds": 558.0,
+    "chapters": 4,
+    "verses": 106,
+    "units": 53,
+    "paragraphWords": 5491,
+    "weeklyUsedPercentBefore": 78,
+    "weeklyUsedPercentAfter": 88,
+    "increasePercentagePoints": 10,
+    "remainingPercentAtSnapshot": 12,
+    "sameWindow": true,
+    "resetUnix": 1794925110,
+    "exactTaskCreditsConsumed": null,
+    "previousBenchmark": {
+      "batch": "Genesis49–50 and Exodus1–2",
+      "elapsedSeconds": 895,
+      "verses": 106,
+      "units": 61,
+      "paragraphWords": 6420,
+      "increasePercentagePoints": 20
+    },
+    "interpretation": "Promising observed reduction in elapsed time and shared meter movement; not an exact task-credit measurement or proof of a fixed savings rate. Chapters differ in difficulty and word count; meter is shared, rounded and may lag. Measurement ends after successful simulator launch and before final administrative recording.",
+    "workflow": "Fresh focused writer/reviewer contexts, reusable source starting points, concise actual per-unit checks; every unit/source independently reviewed and parent-read. No model/reasoning override."
+  },
+  "automationChangedThisRun": false,
+  "legacyEssayFollowups": "Older Genesis6/9 essay issues remain separate; no essay changes.",
+  "finalRecordedAt": "2026-11-10T23:59:50.232332+00:00"
+}

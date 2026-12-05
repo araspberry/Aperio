@@ -1,0 +1,183 @@
+{
+  "checkedAt": "2026-11-10T22:58:17.212387+00:00",
+  "writer": "AI drafting agent /root/genesis15_16",
+  "status": "editorial-draft",
+  "humanTheologicalReview": "pending",
+  "independentReview": "The separate reviewer /root/genesis6_evidence reports a full reading of all fourteen units, twenty-eight paragraphs and thirty sources, with no required content correction. The parent likewise read the complete draft and requested two broader source labels plus a simpler heading; these are applied and disclosed to the reviewer. This record documents writer checks only. Parent freeze authorization and independent exact-byte sealing remain separate.",
+  "drafts": [
+    {
+      "file": "genesis-48.json",
+      "bookIndex": 0,
+      "chapter": 48,
+      "writer": "AI drafting agent /root/genesis15_16",
+      "sha256": "915c82b747fdb16079c1cf47237740f7b4a62daf428e55b51ae02ae5ccd5b0af",
+      "sections": 14,
+      "expectedVerses": 22,
+      "coveredVerses": 22,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1536,
+      "editorialFlags": []
+    }
+  ],
+  "unitLengths": [
+    {
+      "start": 1,
+      "end": 2,
+      "words": 106
+    },
+    {
+      "start": 3,
+      "end": 4,
+      "words": 102
+    },
+    {
+      "start": 5,
+      "end": 6,
+      "words": 107
+    },
+    {
+      "start": 7,
+      "end": 7,
+      "words": 109
+    },
+    {
+      "start": 8,
+      "end": 9,
+      "words": 109
+    },
+    {
+      "start": 10,
+      "end": 11,
+      "words": 107
+    },
+    {
+      "start": 12,
+      "end": 14,
+      "words": 111
+    },
+    {
+      "start": 15,
+      "end": 15,
+      "words": 112
+    },
+    {
+      "start": 16,
+      "end": 16,
+      "words": 117
+    },
+    {
+      "start": 17,
+      "end": 18,
+      "words": 110
+    },
+    {
+      "start": 19,
+      "end": 19,
+      "words": 114
+    },
+    {
+      "start": 20,
+      "end": 20,
+      "words": 104
+    },
+    {
+      "start": 21,
+      "end": 21,
+      "words": 110
+    },
+    {
+      "start": 22,
+      "end": 22,
+      "words": 118
+    }
+  ],
+  "legacyOverlap": {
+    "normalizedConsecutiveWords": 12,
+    "legacyChapterFilesRead": 1190,
+    "matchingWindows": 0,
+    "matches": []
+  },
+  "actualChecks": [
+    "Read current native continuation and progress records, including the Genesis 1–46 integrated checkpoint, the owner’s November 10 scholarly and relatable voice, and the release hold. Inspected assigned scratch before writing; no Genesis 48 draft existed. Read all twenty-two bundled BSB verses. Wrote fourteen fresh units with exact ordered coverage, each containing two substantive paragraphs.",
+    "Ran native verse_study.py canon() and validate() against the saved scratch chapter. Additional writer assertions confirm no missing or repeated verses, no repeated paragraphs, two paragraphs per unit, all thirty source IDs defined and used, and retained editorial-draft/human-pending status. No editorial flags were returned. Unit lengths are separately recorded; difficult theological and lexical units have a little more space.",
+    "Read the entire NET Genesis 48 text and all forty translator notes, using a follow-up read to recover the later notes. Adopted verified grammatical and narrative observations while retaining interpretive limits. Note 25’s proposed stance near the knees is a possibility, not an established age or universal adoption ritual. Note 40’s proposal that all shekhem senses can apply simultaneously is not treated as proof of a particular conquest.",
+    "Checked Jacob’s weakening, response to Joseph’s arrival and bedside posture against 48:1–2. Read all Genesis 47, including the family’s occupation and settlement in verses 1–12, Jacob’s hard-years statement in verse 9, and his later burial instructions. The broader gen47 label was requested by the parent and now accurately describes the claims it supports in 48:1–4 and 15.",
+    "Read Genesis 35:9–20, then 35:1–8 after the parent requested the explicit Luz/Bethel identification. Verse 6 directly identifies the place; verses 9–15 supply the promise recalled in 48:3–4. The draft distinguishes present settlement in Egypt from the remembered inheritance in Canaan and does not attach a speculative derivation to El Shaddai.",
+    "Read actual Hebrew 48:5, 1 Chronicles 5:1–2 and Joshua 14:1–5. Jacob gives the two grandsons standing among his sons; the later birthright and two-tribe passages support the resulting double share for Joseph’s family. The draft distinguishes this result from inventing additional children for Joseph or requiring a modern adoption contract. The verse 6 provision is conditional in the explanation rather than a claim that such children are known to have been born.",
+    "Read the Rachel account in Genesis 35:16–20 beside 48:7 and NET note 13. The loss is linked to her death on the journey and to her being Joseph’s mother, without inventing a precise private reason for Jacob’s interruption or treating the children as replacing her. The note leaves the relation between the memory and the adoption modestly open.",
+    "Read Genesis 41:50–52 against 48:8–11. Joseph’s sons were born before the famine, and his words credit God’s gift in Egypt. Jacob’s question is considered beside the explicit failing sight, without asserting that he had never previously met them, that a specified ritual identification was required, or that the sons were small children.",
+    "Compared 48:12–14 and 17–19 with Genesis 27:1–5,18–29. The older father’s poor sight, two sons and reversal of expected order are meaningful narrative parallels, while the deception in Genesis 27 differs from Jacob’s explicitly informed choice here. Joseph’s positioning, objection and attempted movement of the hand are narrated; no private hostility or magical mechanism is assigned to him or the gesture.",
+    "Read actual Hebrew 48:15 and substantive BDB H7462, including its specific Genesis 48:15 and Psalm 23:1 entries. The participle portrays God shepherding or tending Jacob. Read Psalm 23 and John 10:11–18 in full for their cited ranges. The Psalm connection uses the same pastoral image; the John connection is explicitly later Christian reflection on Jesus’ self-giving shepherding. It is not used to assert that Genesis expressly identifies the next verse’s angel as Jesus.",
+    "Read actual Hebrew 48:16, substantive BDB H1350 and Genesis 31:11–13. The participle describes redemption or rescue, and the blessing request is singular. BDB explicitly includes Genesis 48:16 under divine personal redemption. The sequence of God, shepherd and redeeming messenger, together with the angel’s divine speech in Genesis 31, supports a close connection with God’s saving presence; the draft retains the incompletely explained relationship. No identification as the Holy Spirit, unqualified incarnation claim or complete imported kinsman transaction is supplied.",
+    "Read actual Hebrew 48:19 and substantive BDB H4393, which explicitly treats the Genesis phrase as multitude of nations within the sense of fullness. Read Hosea 11:1–7 for the related use of Israel and Ephraim in addressing the northern people. The draft explains the national horizon and Ephraim’s prominence while retaining Manasseh’s blessing. It does not equate the phrase automatically with Romans 11, identify modern nations as Ephraim’s descendants, or turn the two brothers into rival spiritual classes.",
+    "Read Hebrews 11:20–22 beside Genesis 48:20. Hebrews explicitly interprets Jacob’s blessing of Joseph’s sons as faith; the draft draws that canonical point without importing an unexamined resolution of the bed/staff wording elsewhere. Both sons remain in the spoken blessing even when Ephraim is named first.",
+    "Read actual Hebrew 48:21 and NET note 38: with-you, bring-you-back and your-fathers are plural despite Joseph being the named addressee. Read Genesis 50:22–26 and Exodus 13:17–19 for the later expectation and carrying of Joseph’s bones. The promise reaches the family and descendants rather than requiring Joseph’s personal return to a resumed life in Canaan; Jacob’s death and God’s continuing care are distinguished.",
+    "Read actual Hebrew 48:22, substantive BDB H7926 and NET note 40. Checked Genesis 33:18–20, 34:25–31, 49:5–7, Joshua 24:29–33 and John 4:4–6. The shekhem wordplay supports the portion/ridge and geographical link, but purchase, the sons’ violence and Jacob’s sword/bow wording are not flattened into a single narrated event. The draft preserves the acquisition difficulty and does not invent an otherwise unrecorded battle or turn Jacob’s later condemnation into approval. BDB’s malformed initial Genesis 48:2 link is not used; its substantive wordplay discussion explicitly cites 48:22.",
+    "Reread all paragraphs for natural accessible scholarly depth and passage-specific explanation. Adoption, the remembered grief, divine shepherding, rescue, the lesser son’s blessing and a future beyond Jacob’s death supply the actual theological and human connections. Christian reflection appears where supported and is distinguished from explicit Genesis identification. No repeated generic application or unsupported Spirit theme is inserted.",
+    "Compared normalized twelve-word windows from every paragraph with all 1190 native legacy chapter-commentary JSON files except index.json. No matches were found. This limited exact-overlap test is not a certification of originality against every external publication.",
+    "Only the assigned scratch chapter and writer record were created as deliverables. No integrated native content, popup styling, other app/UI, Site, version, simulator build, archive, package, store submission, public deployment, audience setting or visitor-time AI generation was changed. Parent integration and exact independent sealing remain separate."
+  ],
+  "webSourcesActuallyRead": [
+    "https://classic.net.bible.org/bible.php?book=Gen&chapter=48",
+    "https://biblehub.com/bdb/7462.htm",
+    "https://biblehub.com/bdb/1350.htm",
+    "https://biblehub.com/bdb/4393.htm",
+    "https://biblehub.com/bdb/7926.htm",
+    "https://biblehub.com/text/genesis/48-5.htm",
+    "https://biblehub.com/text/genesis/48-15.htm",
+    "https://biblehub.com/text/genesis/48-16.htm",
+    "https://biblehub.com/text/genesis/48-19.htm",
+    "https://biblehub.com/text/genesis/48-21.htm",
+    "https://biblehub.com/text/genesis/48-22.htm"
+  ],
+  "localScriptureActuallyRead": [
+    "Genesis 48:1–22",
+    "Genesis 47:1–31",
+    "Genesis 35:1–20",
+    "Genesis 27:1–5",
+    "Genesis 27:18–29",
+    "Genesis 31:11–13",
+    "Genesis 33:18–20",
+    "Genesis 34:25–31",
+    "Genesis 41:50–52",
+    "Genesis 49:5–7",
+    "Genesis 50:22–26",
+    "1 Chronicles 5:1–2",
+    "Joshua 14:1–5",
+    "Joshua 24:29–33",
+    "Psalm 23:1–6",
+    "John 4:4–6",
+    "John 10:11–18",
+    "Hosea 11:1–7",
+    "Hebrews 11:20–22",
+    "Exodus 13:17–19"
+  ],
+  "resolvedWriterRefinements": [
+    {
+      "unit": "48:1–4,15",
+      "requestedBy": "parent /root",
+      "change": "Read all Genesis 47 and broadened gen47’s label to include the family’s shepherding and settlement as well as Jacob’s difficult years and burial request."
+    },
+    {
+      "unit": "48:3–4",
+      "requestedBy": "parent /root",
+      "change": "Read Genesis 35:1–8 in addition to 9–20 and broadened the source label to include explicit Luz/Bethel identification at 35:6."
+    },
+    {
+      "unit": "48:22",
+      "requestedBy": "parent /root",
+      "change": "Replaced a technical acquisition-oriented heading with An added share in the promised land; the carefully qualified explanatory paragraphs are unchanged."
+    }
+  ],
+  "limitations": [
+    "Human theological review remains pending. The writer record is separate from independent AI approval at exact hashes, parent freeze and integration.",
+    "The God-and-angel language is closely related in the blessing and in Genesis 31; the precise relationship is not exhaustively defined. No unqualified identification of the messenger as Christ or the Holy Spirit is asserted.",
+    "Fullness of nations is explained through the blessing’s immediate national horizon and later Ephraim usage, not a claim of modern ancestry or automatic identification with every similar English phrase elsewhere.",
+    "Genesis 48:22 remains difficult concerning acquisition with sword and bow. The note distinguishes actual purchase and violence accounts from possible connections without inventing an unreported conquest or presenting all lexical possibilities as simultaneously proved.",
+    "Public BSB links identify Scripture actually read from the local bundled Bible rather than separately fetched web pages. Primary Hebrew text-analysis pages, relevant BDB entries and all NET notes were directly read online. No unread secondary article cited inside NET was used as if personally consulted.",
+    "BDB H7926 includes a malformed initial verse link; only its substantive correct 48:22 discussion supports the explanation. No complete historical reconstruction of adoption customs, son ages or patriarchal land warfare is claimed.",
+    "No simulator, app integration, build or release verification is claimed. The approved olive and near-white frameless popup and all newer user/app changes remain untouched.",
+    "The legacy overlap check detects only normalized exact twelve-word sequences within the specified local chapter-essay corpus."
+  ]
+}

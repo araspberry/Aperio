@@ -1,0 +1,223 @@
+{
+  "reviewDate": "2026-11-09",
+  "reviewedAt": "2026-11-10T01:00:21.879418+00:00",
+  "reviewer": "Independent AI reviewer /root/genesis6_evidence",
+  "status": "editorial-draft",
+  "humanTheologicalReview": "pending",
+  "decision": "passed-independent-ai-review-for-preview",
+  "scope": "Fresh source-based review of the revised Genesis 6:1–2 and 6:4 close-reading units and added sources. The other 15 units are structurally identical to the exact-hash chapter reviewed in genesis-5-8-independent-review.json; their prior review is retained rather than represented as newly performed.",
+  "priorReview": {
+    "file": "docs/verse-study/reviews/genesis-5-8-independent-review.json",
+    "sha256": "1deb5a7a368fa08db73dc4757d9054f61607b03beebd39763b15da82422b043f",
+    "unchangedSectionCount": 15,
+    "unchangedRanges": [
+      [
+        3,
+        3
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        6,
+        6
+      ],
+      [
+        7,
+        7
+      ],
+      [
+        8,
+        8
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        13,
+        13
+      ],
+      [
+        14,
+        14
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        17,
+        17
+      ],
+      [
+        18,
+        18
+      ],
+      [
+        19,
+        20
+      ],
+      [
+        21,
+        21
+      ],
+      [
+        22,
+        22
+      ]
+    ]
+  },
+  "drafts": [
+    {
+      "file": "genesis-6.json",
+      "filename": "genesis-6.json",
+      "bookIndex": 0,
+      "chapter": 6,
+      "writer": "AI drafting agent /root",
+      "sha256": "6c22e1816bf35f94aa4454f6a327840018d77f28eed1dd88a3859beefc75e82f",
+      "sections": 17,
+      "expectedVerses": 22,
+      "coveredVerses": 22,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1862,
+      "wordCountMethod": "whitespace-delimited paragraph words",
+      "newlyReviewedRanges": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "coverageValidatedRanges": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          14,
+          14
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          17,
+          17
+        ],
+        [
+          18,
+          18
+        ],
+        [
+          19,
+          20
+        ],
+        [
+          21,
+          21
+        ],
+        [
+          22,
+          22
+        ]
+      ]
+    }
+  ],
+  "requiredCorrections": [],
+  "resolvedCorrections": [
+    {
+      "id": "G6-IDENTITY",
+      "passage": "6:1–2",
+      "issue": "Calling the figures men while rejecting an explicit Sethite identification could imply a human classification.",
+      "resolution": "Now refers directly to the sons of God, preserving the question of identity while evaluating the evidence."
+    },
+    {
+      "id": "G6-PETER-SEQUENCE",
+      "passage": "6:1–2",
+      "issue": "Immediately before the flood could imply an unproven event chronology.",
+      "resolution": "Now says 2 Peter mentions angelic judgment immediately before describing the flood, making the literary order explicit."
+    }
+  ],
+  "actualChecks": [
+    "Read every paragraph in both revised units against Genesis 6:1–5 in the actual BSB Scripture text and NET translation, with NET Genesis 6 translator notes. BibleHub generated summaries were not used as evidence.",
+    "Read the Hebrew text of Genesis 6:2, Job 1:6 and 2:1. Confirmed bene ha’elohim appears in all three, while Job 38:7 has the closely related bene elohim without the article. Read Job 38:4–7 for the creation setting. The draft gives a reasoned angelic preference without saying all biblical divine-sonship language refers to angels.",
+    "Checked the human alternatives against the Genesis wording and NET notes: the passage does not explicitly name the women as Cainites or the sons of God as Sethites. The ruler reading is acknowledged, and the preference is limited to the parallels considered rather than asserted as universal scholarly consensus.",
+    "Read Jude 6–7 in NET and its translator notes on the domain, dwelling and sexual comparison, plus 2 Peter 2:4–5 in BSB. The draft identifies this as a later interpretive connection, states literary sequence precisely, and does not say either passage expressly names the Genesis sons of God or explains the unions.",
+    "Read Matthew 22:30, Deuteronomy 14:1, Hosea 1:10 and Romans 8:14, including the latter three in Hebrew/Greek. These control against an overbroad claim that angels are the only possible sons of God, or against invented angelic reproductive mechanics. Such claims do not appear in the revised draft.",
+    "Checked Genesis 6:4 and NET notes for the association of the births, mighty men and Nephilim without an unqualified identity assertion. Read Numbers 13:32–33 in its report context. The note accurately locates the stature comparison in the spies’ fearful report and does not infer angelic parentage from size alone. The uncertain derivation is supported by the NET note; the earlier BDB citation is retained, not claimed as freshly accessed.",
+    "Verified the prior snapshot SHA-256 exactly matches the previous independent review record; compared all 17 parsed units and all metadata. Only units 6:1–2 and 6:4 changed, with nine source additions and no removal or alteration of prior sources. The remaining 15 units retain their prior exact content and review.",
+    "Validated final JSON against the actual bundled canonical verse count using the project validator: all 22 verses are covered once in order across 17 units; each source ID resolves; sources have valid URL shapes; no duplicate normalized full paragraphs; editorial-draft and human-review-pending statuses preserved.",
+    "Read the final corrected wording after both requested clarifications, then computed the SHA-256 from those final bytes. This record covers the dedicated verse-note revision only; it does not approve any old chapter essay or AEV translation text."
+  ],
+  "checkedSources": [
+    "https://biblehub.com/bsb/genesis/6.htm",
+    "https://bible.org/sites/bible.org/resources/netbible/gen6.htm",
+    "https://bible.org/sites/bible.org/resources/netbible/gen6_notes.htm",
+    "https://biblehub.com/text/genesis/6-2.htm",
+    "https://biblehub.com/text/job/1-6.htm",
+    "https://biblehub.com/text/job/2-1.htm",
+    "https://biblehub.com/text/job/38-7.htm",
+    "https://biblehub.com/bsb/job/38.htm",
+    "https://bible.org/sites/bible.org/resources/netbible/jud1.htm",
+    "https://bible.org/sites/bible.org/resources/netbible/jud1_notes.htm",
+    "https://biblehub.com/bsb/2_peter/2.htm",
+    "https://biblehub.com/bsb/numbers/13.htm",
+    "https://biblehub.com/text/hosea/1-10.htm",
+    "https://biblehub.com/text/deuteronomy/14-1.htm",
+    "https://biblehub.com/text/romans/8-14.htm",
+    "https://biblehub.com/bsb/matthew/22.htm"
+  ],
+  "limitations": [
+    "Independent AI review is not human theological approval; human review remains pending.",
+    "BDB H5303 timed out during this review. Its old citation remains from the previously checked chapter; NET Genesis 6 independently supports the revised statement about uncertain derivation.",
+    "Unchanged units inherit the specific prior review after identity verification; their language sources were not all freshly reread.",
+    "No app edits, packaging, deployment, or AEV translation changes were performed by this reviewer."
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "checkedAt": "2026-11-10T21:56:28.279587+00:00",
+  "reviewer": "Independent AI reviewer /root/genesis6_evidence",
+  "status": "passed",
+  "humanTheologicalReview": "pending",
+  "drafts": [
+    {
+      "file": "genesis-45.json",
+      "filename": "genesis-45.json",
+      "bookIndex": 0,
+      "chapter": 45,
+      "writer": "AI drafting agent /root/genesis13_14",
+      "sha256": "8d46a4790b9f1f88b1424dcac2817ff5392a0069fe716c25d66e086806e676a9",
+      "sections": 16,
+      "expectedVerses": 28,
+      "coveredVerses": 28,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1744,
+      "wordCountMethod": "Whitespace-delimited paragraph words; titles and metadata excluded.",
+      "reviewedRanges": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          14,
+          15
+        ],
+        [
+          16,
+          18
+        ],
+        [
+          19,
+          20
+        ],
+        [
+          21,
+          21
+        ],
+        [
+          22,
+          23
+        ],
+        [
+          24,
+          24
+        ],
+        [
+          25,
+          26
+        ],
+        [
+          27,
+          27
+        ],
+        [
+          28,
+          28
+        ]
+      ],
+      "editorialFlags": [],
+      "sourceCount": 23,
+      "writerChecksSha256": "30f528f903e5a3e2cc6fb208b7b578919c17e92f3196d5c0afba5ae19ad38d2c"
+    },
+    {
+      "file": "genesis-46.json",
+      "filename": "genesis-46.json",
+      "bookIndex": 0,
+      "chapter": 46,
+      "writer": "AI drafting agent /root/genesis15_16",
+      "sha256": "82b5bbfcba4aa161e8226eced229067a041fd441dbb0e24eec383a6034a08d52",
+      "sections": 19,
+      "expectedVerses": 34,
+      "coveredVerses": 34,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 2059,
+      "wordCountMethod": "Whitespace-delimited paragraph words; titles and metadata excluded.",
+      "reviewedRanges": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          15,
+          15
+        ],
+        [
+          16,
+          18
+        ],
+        [
+          19,
+          20
+        ],
+        [
+          21,
+          22
+        ],
+        [
+          23,
+          25
+        ],
+        [
+          26,
+          26
+        ],
+        [
+          27,
+          27
+        ],
+        [
+          28,
+          29
+        ],
+        [
+          30,
+          30
+        ],
+        [
+          31,
+          32
+        ],
+        [
+          33,
+          34
+        ]
+      ],
+      "editorialFlags": [],
+      "sourceCount": 30,
+      "writerChecksSha256": "2bb73dcf979f235b8af9b1d7c217d53405d91dc093440b0b7ee2ab2a187116d3"
+    }
+  ],
+  "totals": {
+    "chapters": 2,
+    "units": 35,
+    "verses": 62,
+    "paragraphs": 70,
+    "paragraphWords": 3803
+  },
+  "coverage": "All 62 canonical verses covered exactly once in order.",
+  "sources": "Every source ID resolves; every defined source is used.",
+  "paragraphs": "Every unit has two nonblank paragraphs.",
+  "duplicateParagraphs": {
+    "withinBatch": [],
+    "savedCloseReadingChapterFilesCompared": 46,
+    "matches": []
+  },
+  "legacyOverlap": {
+    "normalizedConsecutiveWords": 12,
+    "legacyChapterFilesRead": 1190,
+    "matchingWindows": 0,
+    "matches": []
+  },
+  "frozenHashesMatchWriterChecks": true,
+  "scope": "Structural validation and limited local duplicate/overlap checks only; not comprehensive plagiarism certification. No app edits/build/release.",
+  "parentFullBatchFreezeConfirmed": true
+}

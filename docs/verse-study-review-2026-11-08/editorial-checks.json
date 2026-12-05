@@ -1,0 +1,156 @@
+{
+  "date": "2026-11-08",
+  "scope": "Two-chapter native preview; original explanatory close-reading notes for the Verses tab. Existing Devotional, Scholarly and Prophetic tracks remain separate. No deployment or release packaging performed by this writer.",
+  "authoring": "AI-assisted original draft; no claim of human authorship or completed human theological review.",
+  "referenceAudit": {
+    "files": [
+      "work/aperio-reference/data/aperio_commentary.csv",
+      "work/aperio-reference/data/seed/commentary_0.json",
+      "aperio-ios/Aperio/Content/data/commentary/romans-1.json",
+      "aperio-ios/Aperio/Content/data/commentary/1-corinthians-14.json"
+    ],
+    "finding": "Reference CSV/seed data is indexed by chapter and contains three long prose modes. The two native chapters contain chapter-essay overviews with empty sections arrays. No genuine indexed verse-note source was identified in this audit.",
+    "reuse": "Reference essays not copied as new verse notes. User screenshots used to understand interaction and desired granularity only; ESV Study Bible notes not copied."
+  },
+  "textChecks": {
+    "source": "aperio-ios/Aperio/Content/data/bible.json (bundled Berean Standard Bible)",
+    "checked": [
+      "Romans 1:1–32",
+      "Romans 2:1",
+      "Romans 3:9,22–24",
+      "Habakkuk 2:4",
+      "1 Corinthians 14:1–40",
+      "1 Corinthians 11:5",
+      "1 Corinthians 13:1–2",
+      "Isaiah 28:11–12"
+    ],
+    "webConfirmation": [
+      "https://biblehub.com/bsb/romans/1.htm",
+      "https://biblehub.com/bsb/1_corinthians/14.htm"
+    ],
+    "method": "Read the actual biblical text. Chapter summaries and auto-generated topical commentary on Bible Hub were not used as source material. BSB translator footnotes used for 1 Corinthians 14:33 punctuation and 14:38 variant.",
+    "interpretation": "Most paragraphs are original contextual explanation of the primary biblical text. Application and inference are explained as such; no claim of a new divine message or prediction."
+  },
+  "lexicalChecks": [
+    {
+      "passage": "Romans 1:1",
+      "sourceId": "g1401",
+      "url": "https://biblehub.com/greek/1401.htm",
+      "checked": "Strong and Thayer entries: doulos denotes slave/bondservant; Thayer explicitly includes Romans 1:1 under metaphorical service to Christ. No etymological derivation or slavery-demographics claim used."
+    },
+    {
+      "passage": "Romans 1:24,26,28",
+      "sourceId": "g3860",
+      "url": "https://biblehub.com/greek/3860.htm",
+      "checked": "Strong/Thayer: paradidomi means hand over/deliver; Thayer explicitly references Romans 1:24,26,28. Judgment language is contextual interpretation of Romans, not a claim that every lexical use has that meaning."
+    },
+    {
+      "passage": "Romans 1:24",
+      "sourceId": "g818",
+      "url": "https://biblehub.com/greek/818.htm",
+      "checked": "Thayer entry: atimazo means dishonor/treat shamefully and explicitly lists the passive in Romans 1:24; Greek occurrence shows bodies dishonored. No meaning inferred merely from the components of the word."
+    },
+    {
+      "passage": "1 Corinthians 14:3",
+      "sourceId": "g3619",
+      "url": "https://biblehub.com/greek/3619.htm",
+      "checked": "Strong and Thayer: oikodome is building/edification; Thayer distinguishes literal building from figurative strengthening/growth and lists 1 Corinthians 14 uses. No unverified occurrence count."
+    },
+    {
+      "passage": "1 Corinthians 14:33",
+      "sourceId": "g181",
+      "url": "https://biblehub.com/greek/181.htm",
+      "checked": "Thayer: akatastasia can signify instability, a state of disorder, disturbance or confusion, explicitly including 1 Corinthians 14:33. The note explains the congregational context rather than treating the lexical range as every meaning simultaneously."
+    }
+  ],
+  "interpretiveChecks": [
+    {
+      "passage": "Romans 1:3–4",
+      "check": "Son is already named before resurrection in the text. NET Romans1:4 translator note was read and verifies Christ's own inner spirit as an alternative to HolySpirit. Revised paragraph explicitly acknowledges both readings; avoids implying Jesus became divine only at resurrection.",
+      "sources": [
+        "bsb-chapter",
+        "net-romans1-4"
+      ]
+    },
+    {
+      "passage": "Romans 1:17",
+      "check": "Habakkuk 2:4 and Romans 3:22–24 checked directly. From faith to faith is acknowledged as an interpreted expression, not a universally settled gloss."
+    },
+    {
+      "passage": "Romans 1:26–27",
+      "sources": [
+        "hays-1986",
+        "vines-interpretation",
+        "bsb-romans2",
+        "bsb-romans3"
+      ],
+      "check": "Read Hays 1986 paper abstract/argument and Vines own transcript, especially its Romans 1 section, to verify that opposing interpretations exist. Hays source is explicitly historical, not a claim about his later views. Their substantive positions are attributed as interpretations, not lexical facts. Draft does not assign a disease as divine punishment or authorize contempt; canonical context Romans 2:1 and 3:9 is explicit."
+    },
+    {
+      "passage": "1 Corinthians 14:21–25",
+      "check": "Compared Isaiah 28:11–12 directly with 1 Corinthians 14:21–25. Judgment/estrangement reading is contextual interpretation of the quotation and the negative visitor reaction in verse23; note prevents verse22 being read as saying prophecy can never benefit an unbeliever."
+    },
+    {
+      "passage": "1 Corinthians 14:33",
+      "check": "BSB footnote explicitly offers alternative punctuation of as in all the churches. Draft acknowledges rather than decides."
+    },
+    {
+      "passage": "1 Corinthians 14:34–35",
+      "sources": [
+        "net-14-34",
+        "carson-14-34",
+        "bsb-corinthians11"
+      ],
+      "check": "Read NET translator notes: women/wives and relation to evaluating prophecy; read Carson discussion of proposed interpretations and his criticism of the noisy-women reconstruction. Checked 1 Corinthians11:5 directly. Draft does not present a seating plan, shouting, or one solution as established history. Human review remains required."
+    },
+    {
+      "passage": "1 Corinthians 14:38",
+      "check": "BSB footnote lists Byzantine/Textus Receptus let him be ignorant. Draft acknowledges the variant without asserting a new textual decision."
+    }
+  ],
+  "sensitivePassagesForReview": [
+    "Romans 1:3–4",
+    "Romans 1:17",
+    "Romans 1:26–27",
+    "1 Corinthians 14:21–22",
+    "1 Corinthians 14:34–35"
+  ],
+  "validation": [
+    {
+      "file": "romans-1.json",
+      "sha256": "22f15d1ef9e3b8d168f4de6a11a493483d98a3b05731fb6f8e44b7d952dfd70f",
+      "bookIndex": 44,
+      "chapter": 1,
+      "sections": 22,
+      "verseCount": 32,
+      "wordCount": 1947,
+      "coverage": "Every canonical verse covered once, in ascending contiguous sections; max section length three verses.",
+      "sourceIds": "All section source IDs resolve.",
+      "status": "editorial-draft",
+      "independentAIReview": "pending-parent-coordination",
+      "humanTheologicalReview": "pending"
+    },
+    {
+      "file": "1-corinthians-14.json",
+      "sha256": "f076b74332b1315a651b50bd6ca1124478eaca41a80985f0d911c4c5ece22064",
+      "bookIndex": 45,
+      "chapter": 14,
+      "sections": 26,
+      "verseCount": 40,
+      "wordCount": 2134,
+      "coverage": "Every canonical verse covered once, in ascending contiguous sections; max section length three verses.",
+      "sourceIds": "All section source IDs resolve.",
+      "status": "editorial-draft",
+      "independentAIReview": "pending-parent-coordination",
+      "humanTheologicalReview": "pending"
+    }
+  ],
+  "revisionHistory": [
+    {
+      "date": "2026-11-08",
+      "request": "Parent relayed independent AIreview correction forRomans1:3–4; Spiritofholiness interpretation overstated.",
+      "action": "VerifiedNETRomans1:4 note. Replaced unqualified Spiritstatement with explicitHolySpirit/Christownspirit interpretations; addedsourceandsectionlink.",
+      "independentReviewStatus": "correction applied; finalcheck pendingparent"
+    }
+  ]
+}

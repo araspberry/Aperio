@@ -1,0 +1,88 @@
+{
+  "checkedAt": "2026-11-10T01:46:17.089576+00:00",
+  "writer": "AI drafting agent /root/genesis15_16",
+  "status": "editorial-draft",
+  "humanTheologicalReview": "pending",
+  "independentReview": "pending; this is a writer check, not independent approval",
+  "drafts": [
+    {
+      "file": "genesis-19.json",
+      "bookIndex": 0,
+      "chapter": 19,
+      "writer": "AI drafting agent /root/genesis15_16",
+      "sha256": "10ce3f2223369f91cbe3bad13b0ce70eb257611fb89ba1dc9369e9d166500589",
+      "sections": 20,
+      "expectedVerses": 38,
+      "coveredVerses": 38,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 2175,
+      "editorialFlags": []
+    },
+    {
+      "file": "genesis-20.json",
+      "bookIndex": 0,
+      "chapter": 20,
+      "writer": "AI drafting agent /root/genesis15_16",
+      "sha256": "6e75311f796c9eb73823610f33bfbf9d914e6e950e0da55ab8548377e51032eb",
+      "sections": 12,
+      "expectedVerses": 18,
+      "coveredVerses": 18,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1250,
+      "editorialFlags": []
+    }
+  ],
+  "actualChecks": [
+    "Read the updated VERSE-COMMENTARY-CONTINUATION.md and checked target scratch before drafting; no Genesis 19–20 files existed. Wrote original close-reading notes beside all 38 bundled BSB Genesis 19 verses and all 18 Genesis 20 verses. Final structural validate() passed both files: 32 units, 56 verses, 3,425 paragraph words, no editorial flags. Every verse occurs exactly once in sequence; every sourceId resolves.",
+    "Read Genesis 18:1–3, 16–33 for the three visitors, two men leaving for Sodom, the LORD remaining with Abraham, the outcry, and Abraham’s intercession. Genesis 19:1 and 13 explicitly identify the two arrivals as angels sent by the LORD. No claim that all visitors are interchangeable or that every angel is the LORD.",
+    "NET Genesis 19 notes and BDB H3045 were read. The yada sexual sense in 19:5 is supported by the dictionary’s explicit 19:5 and 19:8 citations and the surrounding threat. Notes describe the particular crowd’s attempted sexual assault against male visitors; they do not identify any present-day group with that crowd or reduce the wrongdoing to mere unfamiliarity or inhospitality.",
+    "Genesis 19:6–8 is treated as a grave failure by Lot to protect his daughters. Their consent is not invented; hospitality does not justify the proposed assault. The visitors’ actual intervention prevents the offer from being carried out. Genesis 19:9–11 wording is followed without inventing office, occupation, or motives for Lot.",
+    "Read Ezekiel 16:49–50, Jude 6–7, 2 Peter 2:6–9, and Luke 17:28–33 directly in bundled Scripture. The commentary separates their emphases: arrogance/neglect of poor/abominations; sexual immorality/judgment; Lot’s righteousness and rescue; Jesus’s warning against turning back. The broader canonical connections do not erase the immediate attempted sexual assault or endorse all of Lot’s choices.",
+    "NET Genesis 19 notes on sons-in-law/betrothal, the address shifts in verses 18–21, and the Zoar wordplay were read. The commentary retains the BSB pledged-to-marry wording, leaves the direct addressee/speaker identity uncertain where appropriate, and explains Zoar through the stated small-town wordplay. It neither asserts an unrecorded extra daughter nor identifies a disputed speaker unequivocally.",
+    "Genesis 13:10–13 was read for the previously fertile plain and warning of Sodom’s wickedness. Genesis 19:23–25 identifies the divine judgment but does not invent a geological mechanism or infer a Trinitarian formula from the repeated LORD. Lot’s wife’s thoughts are not invented; Jesus’s later application in Luke 17 is explicitly distinguished from details Genesis does not report.",
+    "BDB H2142 and Genesis 8:1 were read for remembering followed by protective/delivering action; BDB specifically cites Genesis 19:29. The explanation uses that contextual sense, not every possible sense of the root. The relation to Abraham’s pleading and Peter’s account of Lot is stated without making Lot morally flawless.",
+    "Genesis 19:30–38 and NET notes were read carefully: Zoar survives; the daughters’ claim about no man is their rationale, not the narrator’s assertion that all humanity died. Lot is explicitly unaware during both encounters. The commentary neither invents his consent nor adds sexual detail. Leviticus 18:6 was read for the later explicit prohibition of relations with close kin.",
+    "Deuteronomy 2:9, 19 and Ruth 1:4; 4:13–22 were read directly. These support God’s care for Lot’s descendants and Ruth the Moabite’s actual Davidic ancestry, preventing a blanket ethnic judgment. The uncertain Moab etymology was deliberately not used as an established derivation.",
+    "Read NET Genesis 20 notes and BSB Genesis 20 text/footnotes. Read Genesis 12:10–20 and 26:6–11 as parallel wife-sister episodes; only Genesis 12 is used. No forced chronological harmonization or assertion about whether the Abimelech in Genesis 26 is the same individual.",
+    "Genesis 20:4–6 explicitly recognizes Abimelech’s integrity, his noninvolvement sexually, and God’s restraint. His warning is distinguished from an assertion that he knowingly committed adultery. Abraham’s fear is labeled his assumption, tested against the king’s actual response. The half-sister explanation is presented as Abraham’s explanation, with the misleading omission of the marriage named clearly. Leviticus 18:9, 11 was read for the later half-sibling prohibition; no blanket endorsement of the earlier kinship marriage.",
+    "BDB H5030 was read for nabi as prophet/spokesman, explicitly including Genesis 20:7. The paragraph ties the role to the chapter’s own promised intercession rather than treating prophets as only future predictors or morally faultless. Genesis 20:16’s covering-of-eyes expression is identified as uncertain in precise force, with public vindication a contextual rendering confirmed in NET notes.",
+    "Genesis 20:17–18 and 21:1–2 were read for healing and the subsequent birth to Sarah. The commentary names God as healer, supplies no medical diagnosis or exact duration, and avoids generalizing this particular judgment into an explanation for infertility in other families.",
+    "Compared normalized 12-word windows of every final draft paragraph against all local chapter-commentary JSON source text except index.json. Zero matching windows. This is a limited overlap check, not comprehensive plagiarism certification.",
+    "Applied parent clarity requests: revised Genesis 19:12–13 final sentence affirmatively about sexual violence within wider arrogance/disregard; Genesis 20:16 ends positively about Sarah’s public standing, removing the implication of settled personal guilt in Abimelech. Applied preliminary independent reviewer requests: neutral statement wording for the uncertain Genesis 19:21–22 speaker and Abraham’s household instead of displaced household in 20:14–15. Revalidated and froze the resulting hashes.",
+    "Only assigned scratch files were written. No app/Site integration, build, archive, package, upload, deployment, or visitor-time text generation was performed."
+  ],
+  "webSourcesActuallyRead": [
+    "https://bible.org/sites/bible.org/resources/netbible/gen19_notes.htm",
+    "https://bible.org/sites/bible.org/resources/netbible/gen20_notes.htm",
+    "https://biblehub.com/bdb/3045.htm",
+    "https://biblehub.com/bdb/2142.htm",
+    "https://biblehub.com/bdb/5030.htm",
+    "https://biblehub.com/bsb/genesis/20.htm"
+  ],
+  "localScriptureActuallyRead": [
+    "Genesis 8:1",
+    "Genesis 12:10–20",
+    "Genesis 13:10–13",
+    "Genesis 18:1–3, 9–15, 16–33",
+    "Genesis 19:1–38",
+    "Genesis 20:1–18",
+    "Genesis 21:1–2",
+    "Genesis 26:6–11 (considered but not used)",
+    "Ezekiel 16:49–50",
+    "Jude 6–7",
+    "2 Peter 2:6–9",
+    "Luke 17:28–33",
+    "Leviticus 18:6–11",
+    "Deuteronomy 2:9, 19",
+    "Ruth 1:4, 16–17",
+    "Ruth 4:13–22"
+  ],
+  "limitations": [
+    "Independent AI review of the final hashes is still required; preliminary feedback has been addressed.",
+    "Human theological review remains pending.",
+    "Scripture on BibleHub was also read from the bundled text; only translator/lexicon portions of web resources were used as evidence, not AI-generated page overviews.",
+    "No integration, rendering, app tests, or release validation is claimed by this writer."
+  ]
+}

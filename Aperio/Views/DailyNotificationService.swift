@@ -62,7 +62,12 @@ final class AperioNotificationDelegate: NSObject, UIApplicationDelegate, UNUserN
         center.removeDeliveredNotifications(withIdentifiers:delivered.filter { $0.request.identifier.hasPrefix(DailyVerseAlert.prefix) }.map { $0.request.identifier })
     }
     func preview(_ alert:DailyVerseAlert) async throws {
-        let request = UNNotificationRequest(identifier:DailyVerseAlert.prefix + "preview",content:content(alert),trigger:UNTimeIntervalNotificationTrigger(timeInterval:5,repeats:false))
+        // A delivered preview with the same identifier would be updated silently, with
+        // no banner, so clear it first: every "Send me a preview" shows a fresh banner.
+        let identifier = DailyVerseAlert.prefix + "preview"
+        center.removeDeliveredNotifications(withIdentifiers:[identifier])
+        center.removePendingNotificationRequests(withIdentifiers:[identifier])
+        let request = UNNotificationRequest(identifier:identifier,content:content(alert),trigger:UNTimeIntervalNotificationTrigger(timeInterval:5,repeats:false))
         try await center.add(request)
     }
     private func content(_ alert:DailyVerseAlert) -> UNMutableNotificationContent {

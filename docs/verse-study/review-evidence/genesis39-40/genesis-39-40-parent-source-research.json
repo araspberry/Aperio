@@ -1,0 +1,133 @@
+{
+  "reviewer": "/root",
+  "recordedAt": "2026-11-10T10:50:57.678638+00:00",
+  "scope": "Complete parent reading of all24units/48paragraphs and both32-source entries for Genesis39–40, including both final Genesis39 prose refinements. Content accepted without unresolved parent corrections; separate independent exact-hash seal pending.",
+  "newOwnerDirection": "Scholarly, relatable, revelatory and relevant; contextual connections with God’s love, power, redemptive foreshadowing and the Holy Spirit’s presence where warranted, distinguishing explicit statements from canonical/theological readings and application.",
+  "bundledScriptureRead": [
+    "Genesis39:1–23",
+    "Genesis40:1–23",
+    "Acts7:9–16",
+    "Genesis41:9–16",
+    "Genesis41:38–40",
+    "Hebrews13:3–6",
+    "Genesis12:1–3",
+    "Genesis26:22–25",
+    "Genesis28:13–15",
+    "Genesis20:3–7",
+    "Psalm105:16–22",
+    "Isaiah49:14–16",
+    "Daniel2:26–30",
+    "Daniel2:46–49",
+    "Daniel2:17–25",
+    "Genesis41:1–8",
+    "Genesis41:37–40"
+  ],
+  "webSourcesRead": [
+    {
+      "url": "https://classic.net.bible.org/bible.php?book=Gen&chapter=39",
+      "scope": "Entire chapter and all54notes; ordinary endpoint worked on retry after both ordinary and print requests initially failed."
+    },
+    {
+      "url": "https://classic.net.bible.org/bible.php?book=Gen&chapter=40&mode=print",
+      "scope": "Entire chapter and all33notes."
+    },
+    {
+      "url": "https://classic.net.bible.org/verse.php?book=Gen&chapter=39&theme=false&verse=21",
+      "scope": "Actual NET verse and loyal-love/warden translator notes."
+    },
+    {
+      "url": "https://biblehub.com/bdb/2617.htm",
+      "scope": "Substantive BDB hesed entry, divine kindness39:21 and human kindness40:14; relevant semantic sections read, not all cited verses."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/39-21.htm",
+      "scope": "Actual Hebrew form, grammatical context and primary wording read."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/40-8.htm",
+      "scope": "Actual Hebrew form, grammatical context and primary wording read."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/40-13.htm",
+      "scope": "Actual Hebrew form, grammatical context and primary wording read."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/40-14.htm",
+      "scope": "Actual Hebrew form, grammatical context and primary wording read."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/40-19.htm",
+      "scope": "Actual Hebrew form, grammatical context and primary wording read."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/41-38.htm",
+      "scope": "Actual Hebrew form, grammatical context and primary wording read."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/39-2.htm",
+      "scope": "Actual Hebrew forms and verse context read."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/39-6.htm",
+      "scope": "Actual Hebrew forms and verse context read."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/29-17.htm",
+      "scope": "Actual Hebrew forms and verse context read."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/39-9.htm",
+      "scope": "Actual Hebrew forms and verse context read."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/40-15.htm",
+      "scope": "Actual Hebrew forms and verse context read."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/40-23.htm",
+      "scope": "Actual Hebrew forms and verse context read."
+    },
+    {
+      "url": "https://biblehub.com/bdb/6743.htm",
+      "scope": "Relevant Hiphil prosper/succeed sense with39:2,3,23; distinguished from separate rush-upon sense and not importing every sense."
+    },
+    {
+      "url": "https://biblehub.com/bdb/6623.htm",
+      "scope": "Pithron dream interpretation with actual Genesis40 occurrences; malformed Genesis40:41 link excluded."
+    },
+    {
+      "url": "https://biblehub.com/bdb/1589.htm",
+      "scope": "Ganab stealing with person as object; Pual explicit40:15 verified against actual verse."
+    },
+    {
+      "url": "https://biblehub.com/bdb/2142.htm",
+      "scope": "Relevant Qal remembering a person to their advantage at40:14/23; semantic human/divine ranges read, not all linked cross-references."
+    },
+    {
+      "url": "https://classic.net.bible.org/verse.php?book=Gen&chapter=41&verse=38",
+      "scope": "Actual NET verse and both translator notes; later Spirit recognition in Pharaoh’s speech, not an explicit Genesis39–40 Spirit mention."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/39-19.htm",
+      "scope": "Actual anger expression without named target or disclosed private reasoning."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/40-16.htm",
+      "scope": "Actual white-bread/basket wording read alongside NET uncertainty."
+    }
+  ],
+  "sourceLimits": [
+    "NET39 note14 asserts short elapsed interval and broad retrospective judgment of Joseph’s character beyond explicit narrative; note19 private-affairs interpretation of food is interpretive; note48 prison shape etymology not proof of architecture.",
+    "NET40 note3 treats officials as deserving prison though actual offenses not described; note32 supplies Joseph’s private emotional reaction; neither is adopted as narrated fact.",
+    "NET40 note27 explicitly preserves uncertain white-bread/wicker-basket rendering.",
+    "External works cited inside translator/lexical notes not independently read; generated topical explanations not used. Corresponding online BSB URLs not all fetched; actual bundled Scripture read.",
+    "NET41:38 theme=false endpoint failed; exact cited endpoint without that parameter later succeeded and its actual notes were read.",
+    "BDB6623 has malformed Genesis40:41 link (apparently chapters40–41 intended); actual40:5,8,12,18/41:11 control reference use. No reliance on malformed references."
+  ],
+  "humanTheologicalReview": "pending",
+  "release": "local-preview-only",
+  "finalRefinementsRead": [
+    "39:3–4 removes editorial/meta statement about being relatable and directly explains faithful ordinary responsibility.",
+    "39:13–15 directly compares the accusation with narrated events instead of an abstract caution about testimony."
+  ]
+}

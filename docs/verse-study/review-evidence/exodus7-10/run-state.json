@@ -1,0 +1,70 @@
+{
+  "phase": "complete: independently reviewed, exact integrated source validated, local simulator refreshed",
+  "startedAt": "2026-11-11T00:01:23.557784+00:00",
+  "coverageBefore": {
+    "targetBooks": 66,
+    "targetChapters": 1189,
+    "targetVerses": 31102,
+    "reviewedChapters": 58,
+    "reviewedVerses": 1758,
+    "reviewedUnits": 958,
+    "remainingChapters": 1131,
+    "completedBooks": [
+      "Genesis"
+    ]
+  },
+  "assignedChapters": [
+    7,
+    8,
+    9,
+    10
+  ],
+  "release": "local preview only",
+  "humanTheologicalReview": "pending",
+  "updatedAt": "2026-11-11T00:12:51.626064+00:00",
+  "draftedVerses": 121,
+  "draftedUnits": 59,
+  "draftedWords": 6103,
+  "nextAction": "Continue from the actual missing queue; inspect active agents and saved drafts first. Exodus11\u201314 are next, reducing batch size for difficult Passover passages if needed.",
+  "completedAt": "2026-11-11T00:21:05.783738+00:00",
+  "coverageAfter": {
+    "targetBooks": 66,
+    "targetChapters": 1189,
+    "targetVerses": 31102,
+    "reviewedChapters": 62,
+    "reviewedVerses": 1879,
+    "reviewedUnits": 1017,
+    "remainingChapters": 1127,
+    "completedBooks": [
+      "Genesis"
+    ]
+  },
+  "nextChapters": [
+    {
+      "bookIndex": 1,
+      "book": "Exodus",
+      "chapter": 11,
+      "verses": 10
+    },
+    {
+      "bookIndex": 1,
+      "book": "Exodus",
+      "chapter": 12,
+      "verses": 51
+    },
+    {
+      "bookIndex": 1,
+      "book": "Exodus",
+      "chapter": 13,
+      "verses": 22
+    },
+    {
+      "bookIndex": 1,
+      "book": "Exodus",
+      "chapter": 14,
+      "verses": 31
+    }
+  ],
+  "unfinishedDrafts": [],
+  "simulatorLaunchPID": 48237
+}

@@ -1,0 +1,188 @@
+{
+  "date": "2026-11-10",
+  "verifiedAt": "2026-11-10T07:47:49.594988+00:00",
+  "triggeredAt": "2026-11-10T07:25:44.407Z",
+  "scope": "Genesis 31–32 close-reading commentary, local iOS preview only",
+  "batchSizing": "Two chapters for careful treatment of the household idols, disputed warning and oath language, reconciliation preparation and Jacob’s wrestling encounter in light of Hosea 12.",
+  "coverage": {
+    "targetBooks": 66,
+    "targetChapters": 1189,
+    "targetVerses": 31102,
+    "reviewedChapters": 34,
+    "reviewedVerses": 1033,
+    "reviewedUnits": 572,
+    "remainingChapters": 1155,
+    "completedBooks": []
+  },
+  "exactManifestSha256": "5f173260e3dedd931cc81b0c0e41cd91253d5e6d8e42bb2a29c27194b14c3493",
+  "batch": {
+    "chapters": 2,
+    "units": 45,
+    "verses": 87,
+    "paragraphs": 90,
+    "paragraphWords": 4597
+  },
+  "independentReviewRecords": [
+    "docs/verse-study/reviews/genesis-31-32-independent-review.json"
+  ],
+  "sealedReviewSha256": "fa71e5cd42864ab0beecb5d3b7b07f2da6d2b91de0007b60bfd8b0e8bfab1d51",
+  "checks": [
+    {
+      "check": "Independent AI content review",
+      "result": "passed",
+      "scope": "All 45 units and 90 paragraphs read; biblical and lexical claims checked; both prose corrections and final source/transliteration additions reread. Exact frozen hashes and atomically sealed review verified. Human theological review remains pending."
+    },
+    {
+      "check": "Parent content reading",
+      "result": "passed",
+      "scope": "Read all 45 units, source lists, both primary chapters, writer checks and the complete sealed review. Read relevant canonical passages, complete NET Genesis 31/32 notes, NET Hosea 12 and selected actual Hebrew/BDB evidence. Final revisions reread. Actual source inventory and limitations are retained in evidence."
+    },
+    {
+      "check": "Exact-byte integration and corpus audit",
+      "result": "passed",
+      "scope": "All 34 chapters match independent review hashes, with complete ordered coverage and valid source IDs. No duplicated paragraphs. New chapters, sealed review, writer checks and evidence equal frozen scratch bytes."
+    },
+    {
+      "check": "Integration pipeline regression tests",
+      "result": "passed",
+      "tests": 10,
+      "failures": 0,
+      "log": "/tmp/aperio-genesis31-32-pipeline-tests.log"
+    },
+    {
+      "check": "Swift VerseStudyTests",
+      "result": "passed",
+      "tests": 8,
+      "failures": 0,
+      "log": "/tmp/aperio-genesis31-32-content-tests.log"
+    },
+    {
+      "check": "Debug simulator build",
+      "result": "passed",
+      "log": "/tmp/aperio-genesis31-32-preview-build.log"
+    },
+    {
+      "check": "Compiled resource comparison",
+      "result": "passed",
+      "scope": "Built manifest equals source, and all 34 compiled chapter files match reviewed source hashes."
+    },
+    {
+      "check": "Simulator installation and normal-profile launch",
+      "result": "passed",
+      "device": "F94E7BC9-8147-43D1-A576-8784BE142410",
+      "launchPID": 83617,
+      "version": "2.0.2",
+      "build": "33",
+      "note": "Installation exit success confirmed before launch. Existing user profile preserved; no UI automation."
+    },
+    {
+      "check": "Whitespace diff checks",
+      "result": "passed",
+      "scope": "Native and Site checkouts; no Site files changed this run."
+    },
+    {
+      "check": "Visual UI inspection",
+      "result": "not rerun",
+      "reason": "Content-only batch; no fresh visual or complete UI-suite pass claimed."
+    }
+  ],
+  "parentSourcesRead": [
+    "https://classic.net.bible.org/bible.php?book=Gen&chapter=31&mode=print",
+    "https://classic.net.bible.org/bible.php?book=Gen&chapter=32&mode=print",
+    "https://biblehub.com/bdb/3478.htm",
+    "https://biblehub.com/bdb/6343.htm",
+    "https://biblehub.com/text/genesis/32-28.htm",
+    "https://biblehub.com/text/genesis/31-20.htm",
+    "https://biblehub.com/text/genesis/31-53.htm",
+    "https://biblehub.com/text/hosea/12-4.htm",
+    "https://classic.net.bible.org/bible.php?book=Hos&chapter=12",
+    "https://biblehub.com/bdb/8655.htm",
+    "https://biblehub.com/text/genesis/32-20.htm",
+    "https://biblehub.com/text/genesis/31-47.htm",
+    "https://biblehub.com/bdb/3026.htm",
+    "https://biblehub.com/bdb/4709.htm",
+    "https://biblehub.com/text/genesis/32-1.htm",
+    "https://biblehub.com/text/genesis/28-12.htm",
+    "https://biblehub.com/bdb/4266.htm",
+    "https://biblehub.com/text/genesis/31-13.htm",
+    "https://biblehub.com/bdb/79.htm",
+    "https://biblehub.com/bdb/6439.htm",
+    "https://biblehub.com/bdb/8280.htm",
+    "https://biblehub.com/bdb/1567.htm"
+  ],
+  "parentBundledPassagesRead": [
+    "Genesis 31:1–55",
+    "Genesis 32:1–32",
+    "Hosea 12:1–14",
+    "Genesis 28:10–22",
+    "Genesis 33:1–11",
+    "Genesis 35:1–15",
+    "Genesis 48:15–16",
+    "Joshua 24:2–3",
+    "Exodus 22:10–13",
+    "Genesis 22:15–18",
+    "Genesis 24:49–51",
+    "Genesis 27:18–29",
+    "Genesis 27:41–45",
+    "Genesis 30:25–43",
+    "Judges 6:11–24",
+    "Judges 13:15–23",
+    "Genesis 25:21–28",
+    "Genesis 27:30–40",
+    "Genesis 35:16–20",
+    "Genesis 20:3–7",
+    "Genesis 29:18–30",
+    "Exodus 3:7–10"
+  ],
+  "sourceAccessLimits": [
+    "Hosea 12 NET print endpoint failed with cache miss; ordinary endpoint succeeded.",
+    "NET 32 note 43 contains apparent copy error identifying maqel as thought; do not adopt in place of amar.",
+    "NET assertions of Jacob’s private realization, stopped fighting, magical motive for seeking the name, or guaranteed success in everything exceed explicit narrative detail; not adopted as established facts.",
+    "Israel name has debated etymology; narrative wordplay and original derivation must remain distinct.",
+    "NET 31 claims Jacob did not need the treaty and speculates that Laban wanted it because of missing idols; not treated as narrative facts.",
+    "No external scholarly articles cited within NET independently read.",
+    "English and Hebrew verse numbers differ from Genesis 31:55 through 32:32; canonical coverage follows bundled BSB."
+  ],
+  "reviewEvidenceDirectory": "docs/verse-study/review-evidence/genesis31-32",
+  "nextChapters": [
+    {
+      "bookIndex": 0,
+      "book": "Genesis",
+      "chapter": 33,
+      "verses": 20
+    },
+    {
+      "bookIndex": 0,
+      "book": "Genesis",
+      "chapter": 34,
+      "verses": 31
+    },
+    {
+      "bookIndex": 0,
+      "book": "Genesis",
+      "chapter": 35,
+      "verses": 29
+    },
+    {
+      "bookIndex": 0,
+      "book": "Genesis",
+      "chapter": 36,
+      "verses": 43
+    }
+  ],
+  "publication": "Local preview only; no archive, version bump, store upload, submission, public Site deployment, audience change or Android release.",
+  "humanTheologicalReview": "pending",
+  "automation": {
+    "id": "continue-aperio-commentary",
+    "name": "Continue Aperio verse commentary",
+    "status": "ACTIVE",
+    "rrule": "FREQ=HOURLY;INTERVAL=1",
+    "persistedSettingsCheckedAt": "2026-11-10T07:46:26.340691+00:00",
+    "promptSha256": "fed17f34056a013f3d37bd6dc9e20a404d9058df60d1bb1c09b520cc43172a93",
+    "changedThisRun": false
+  },
+  "legacyEssayFollowups": "Older Genesis 6/9 chapter-essay issues remain separate; no legacy essays changed.",
+  "resolvedOperationalIssues": [
+    "An initial ancestor-instruction search included a nonexistent .agents path; existing ancestor locations were checked successfully. One ad hoc draft query used units rather than sections; corrected to sections/start, and both final units were read successfully. No content or review bytes were changed by these reads."
+  ]
+}

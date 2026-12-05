@@ -1,0 +1,27 @@
+{
+  "scope": "Owner-approved streamlined four-chapter pilot with full independent review",
+  "startedAt": "2026-11-10T23:49:18Z",
+  "measuredAt": "2026-11-10T23:58:36Z",
+  "elapsedSeconds": 558.0,
+  "chapters": 4,
+  "verses": 106,
+  "units": 53,
+  "paragraphWords": 5491,
+  "weeklyUsedPercentBefore": 78,
+  "weeklyUsedPercentAfter": 88,
+  "increasePercentagePoints": 10,
+  "remainingPercentAtSnapshot": 12,
+  "sameWindow": true,
+  "resetUnix": 1794925110,
+  "exactTaskCreditsConsumed": null,
+  "previousBenchmark": {
+    "batch": "Genesis49\u201350 and Exodus1\u20132",
+    "elapsedSeconds": 895,
+    "verses": 106,
+    "units": 61,
+    "paragraphWords": 6420,
+    "increasePercentagePoints": 20
+  },
+  "interpretation": "Promising observed reduction in elapsed time and shared meter movement; not an exact task-credit measurement or proof of a fixed savings rate. Chapters differ in difficulty and word count; meter is shared, rounded and may lag. Measurement ends after successful simulator launch and before final administrative recording.",
+  "workflow": "Fresh focused writer/reviewer contexts, reusable source starting points, concise actual per-unit checks; every unit/source independently reviewed and parent-read. No model/reasoning override."
+}

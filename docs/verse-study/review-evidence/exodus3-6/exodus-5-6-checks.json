@@ -1,0 +1,437 @@
+{
+  "writer": "/root/exodus5_6_writer",
+  "checkDate": "2026-11-10",
+  "status": "ready-for-independent-review-not-frozen",
+  "humanTheologicalReview": "pending",
+  "scope": "Fresh scratch commentary only; app and installed chapters untouched. Canonical URLs identify BSB passages actually read from bundled canon; web access used for NET, Hebrew and BDB sources.",
+  "actualSourceReadings": [
+    {
+      "id": "ex5",
+      "url": "https://biblehub.com/bsb/exodus/5.htm",
+      "actualReading": "Bundled primary-scripture.json, all 23 verses; reread while drafting."
+    },
+    {
+      "id": "ex1",
+      "url": "https://biblehub.com/bsb/exodus/1.htm",
+      "actualReading": "Bundled BSB Exodus 1:8–22."
+    },
+    {
+      "id": "ex3",
+      "url": "https://biblehub.com/bsb/exodus/3.htm",
+      "actualReading": "Bundled primary-scripture.json, Exodus 3 in full."
+    },
+    {
+      "id": "ex4",
+      "url": "https://biblehub.com/bsb/exodus/4.htm",
+      "actualReading": "Bundled primary-scripture.json, Exodus 4 in full."
+    },
+    {
+      "id": "ex6",
+      "url": "https://biblehub.com/bsb/exodus/6.htm",
+      "actualReading": "Bundled primary-scripture.json, all 30 verses; reread while drafting."
+    },
+    {
+      "id": "ex7",
+      "url": "https://biblehub.com/bsb/exodus/7.htm",
+      "actualReading": "Bundled BSB Exodus 7:1–7."
+    },
+    {
+      "id": "net5",
+      "url": "https://classic.net.bible.org/bible.php?book=Exo&chapter=5",
+      "actualReading": "Web: complete chapter and translator/study notes through note 64 in page windows; chiefly notes 10 and 42 used."
+    },
+    {
+      "id": "ex2",
+      "url": "https://biblehub.com/bsb/exodus/2.htm",
+      "actualReading": "Bundled BSB Exodus 2:23–25."
+    },
+    {
+      "id": "ex12",
+      "url": "https://biblehub.com/bsb/exodus/12.htm",
+      "actualReading": "Bundled BSB Exodus 12:29–36."
+    },
+    {
+      "id": "gen15",
+      "url": "https://biblehub.com/bsb/genesis/15.htm",
+      "actualReading": "Bundled BSB Genesis 15 in full."
+    },
+    {
+      "id": "gen17",
+      "url": "https://biblehub.com/bsb/genesis/17.htm",
+      "actualReading": "Bundled BSB Genesis 17:1–14."
+    },
+    {
+      "id": "heb6_3",
+      "url": "https://biblehub.com/text/exodus/6-3.htm",
+      "actualReading": "Web: full Hebrew text analysis including El Shaddai, YHWH and nodaʿti; no etymology inferred."
+    },
+    {
+      "id": "net6",
+      "url": "https://classic.net.bible.org/bible.php?book=Exo&chapter=6",
+      "actualReading": "Web: complete chapter and translator/study notes through note 49 in page windows; notes 5–10 used for name discussion."
+    },
+    {
+      "id": "deut7",
+      "url": "https://biblehub.com/bsb/deuteronomy/7.htm",
+      "actualReading": "Bundled BSB Deuteronomy 7:6–11."
+    },
+    {
+      "id": "ex19",
+      "url": "https://biblehub.com/bsb/exodus/19.htm",
+      "actualReading": "Bundled BSB Exodus 19:1–8."
+    },
+    {
+      "id": "num14",
+      "url": "https://biblehub.com/bsb/numbers/14.htm",
+      "actualReading": "Bundled BSB Numbers 14:20–35."
+    },
+    {
+      "id": "heb6_12",
+      "url": "https://biblehub.com/text/exodus/6-12.htm",
+      "actualReading": "Web: full Hebrew text analysis including ʿaral sefatayim, reopened after initial display truncation."
+    },
+    {
+      "id": "bdb6189",
+      "url": "https://biblehub.com/bdb/6189.htm",
+      "actualReading": "Web: complete Brown–Driver–Briggs H6189 entry, including figurative speech incapacity at Exodus 6:12,30."
+    },
+    {
+      "id": "lev18",
+      "url": "https://biblehub.com/bsb/leviticus/18.htm",
+      "actualReading": "Bundled BSB Leviticus 18:1–14."
+    },
+    {
+      "id": "num26",
+      "url": "https://biblehub.com/bsb/numbers/26.htm",
+      "actualReading": "Bundled BSB Numbers 26:5–14 and 57–62."
+    },
+    {
+      "id": "num16",
+      "url": "https://biblehub.com/bsb/numbers/16.htm",
+      "actualReading": "Bundled BSB Numbers 16:1–15."
+    },
+    {
+      "id": "lev10",
+      "url": "https://biblehub.com/bsb/leviticus/10.htm",
+      "actualReading": "Bundled BSB Leviticus 10:1–7."
+    },
+    {
+      "id": "num1",
+      "url": "https://biblehub.com/bsb/numbers/1.htm",
+      "actualReading": "Bundled BSB Numbers 1:1–16."
+    },
+    {
+      "id": "ex28",
+      "url": "https://biblehub.com/bsb/exodus/28.htm",
+      "actualReading": "Bundled BSB Exodus 28:1–5."
+    }
+  ],
+  "unitChecks": [
+    {
+      "chapter": 5,
+      "range": "1-2",
+      "checked": "Pharaoh’s refusal follows his question; God’s ownership and worship claim compared with Exodus 7:5 knowledge through acts.",
+      "sourceIds": [
+        "ex5",
+        "ex7"
+      ]
+    },
+    {
+      "chapter": 5,
+      "range": "3-3",
+      "checked": "NET note 10: three-day journey is journey extent, not total absence; warning retains us as threatened party; Exodus 3:18 command inspected.",
+      "sourceIds": [
+        "ex5",
+        "ex3",
+        "net5"
+      ]
+    },
+    {
+      "chapter": 5,
+      "range": "4-5",
+      "checked": "Population and forced-labor motif checked against Exodus 1:8–14; no private motive supplied beyond royal speech.",
+      "sourceIds": [
+        "ex5",
+        "ex1"
+      ]
+    },
+    {
+      "chapter": 5,
+      "range": "6-7",
+      "checked": "Same-day straw withdrawal checked; Israelite identity of foremen comes explicitly from verse 14, not assumed for all taskmasters.",
+      "sourceIds": [
+        "ex5"
+      ]
+    },
+    {
+      "chapter": 5,
+      "range": "8-9",
+      "checked": "Unchanged quota and stated desire to silence alleged lies checked; laziness remains Pharaoh’s accusation.",
+      "sourceIds": [
+        "ex5"
+      ]
+    },
+    {
+      "chapter": 5,
+      "range": "10-12",
+      "checked": "Competing announcement formulas compared within chapter; gathering stubble not described as liberation.",
+      "sourceIds": [
+        "ex5"
+      ]
+    },
+    {
+      "chapter": 5,
+      "range": "13-14",
+      "checked": "Beatings, daily quotas and Israelite foremen checked; imposed obstacle distinguished from proven worker negligence.",
+      "sourceIds": [
+        "ex5"
+      ]
+    },
+    {
+      "chapter": 5,
+      "range": "15-16",
+      "checked": "Repeated servants address and straw/bricks/beatings checked; NET note 42 supports uncertainty in final fault clause without changing BSB.",
+      "sourceIds": [
+        "ex5",
+        "net5"
+      ]
+    },
+    {
+      "chapter": 5,
+      "range": "17-19",
+      "checked": "Repeated accusation and unchanged terms checked; removed invented detail that people were waiting outside for foremen.",
+      "sourceIds": [
+        "ex5"
+      ]
+    },
+    {
+      "chapter": 5,
+      "range": "20-21",
+      "checked": "Judgment invocation, stench and sword images checked; distress compared with Exodus 4:31; no blame placed on victims for slavery.",
+      "sourceIds": [
+        "ex5",
+        "ex4"
+      ]
+    },
+    {
+      "chapter": 5,
+      "range": "22-23",
+      "checked": "Moses’ complaint distinguished from narrator’s definitive theology; Pharaoh’s harm and delayed rescue retained; Exodus 6 answer inspected.",
+      "sourceIds": [
+        "ex5",
+        "ex6"
+      ]
+    },
+    {
+      "chapter": 6,
+      "range": "1-1",
+      "checked": "Promised reversal compared with Exodus 3:19–20 and 12:31–33; no immediate relief inserted into chapter 5.",
+      "sourceIds": [
+        "ex6",
+        "ex3",
+        "ex12"
+      ]
+    },
+    {
+      "chapter": 6,
+      "range": "2-3",
+      "checked": "Hebrew YHWH and El Shaddai inspected; NET notes 5–10 read. Genesis 15:7 speaker-use, 17:1, Exodus 3:15 and 6:7 weighed. Experiential preference reasoned; competing tradition reading retained; no grammar-only solution or etymological claim.",
+      "sourceIds": [
+        "ex6",
+        "ex3",
+        "gen15",
+        "gen17",
+        "heb6_3",
+        "net6"
+      ]
+    },
+    {
+      "chapter": 6,
+      "range": "4-5",
+      "checked": "Covenant and foreign residence compared with Genesis 17:1–8; hearing/remembering with Exodus 2:23–25. Remembering explained by ensuing action, not prior forgetfulness.",
+      "sourceIds": [
+        "ex6",
+        "ex2",
+        "gen17"
+      ]
+    },
+    {
+      "chapter": 6,
+      "range": "6-6",
+      "checked": "Bring out/deliver/redeem and outstretched arm checked; love connection explicitly located in Deuteronomy 7:6–11, not fabricated lexical meaning.",
+      "sourceIds": [
+        "ex6",
+        "deut7"
+      ]
+    },
+    {
+      "chapter": 6,
+      "range": "7-8",
+      "checked": "Belonging/land checked; Exodus 19:1–8 supplies Sinai context; Numbers 14:20–35 prevents a guarantee to every individual from being inferred.",
+      "sourceIds": [
+        "ex6",
+        "ex19",
+        "num14"
+      ]
+    },
+    {
+      "chapter": 6,
+      "range": "9-9",
+      "checked": "Narrator explicitly grounds non-listening in broken spirit and bondage; Exodus 4–5 change inspected. Exhaustion distinguished from Pharaoh’s oppressive power; no psychiatric diagnosis or Holy Spirit equivalence.",
+      "sourceIds": [
+        "ex6",
+        "ex4",
+        "ex5"
+      ]
+    },
+    {
+      "chapter": 6,
+      "range": "10-12",
+      "checked": "Argument from rejected audience checked; Hebrew עֲרַל שְׂפָתָיִם inspected and BDB H6189 figurative speech incapacity read; no particular speech condition claimed.",
+      "sourceIds": [
+        "ex6",
+        "ex4",
+        "heb6_12",
+        "bdb6189"
+      ]
+    },
+    {
+      "chapter": 6,
+      "range": "13-13",
+      "checked": "Both audiences and both commissioned brothers checked; genealogy connection is narrative observation.",
+      "sourceIds": [
+        "ex6"
+      ]
+    },
+    {
+      "chapter": 6,
+      "range": "14-15",
+      "checked": "Sequence, clans, Canaanite mother and selective scope checked; no invented maternal history or moral verdict.",
+      "sourceIds": [
+        "ex6"
+      ]
+    },
+    {
+      "chapter": 6,
+      "range": "16-19",
+      "checked": "All three Levite branches and lifespan figures inspected; lifespans distinguished from unreported parenthood ages; no dates, automatically summed duration or asserted genealogical gaps.",
+      "sourceIds": [
+        "ex6"
+      ]
+    },
+    {
+      "chapter": 6,
+      "range": "20-20",
+      "checked": "Paternal-aunt relationship checked literally; Leviticus 18:12 qualified as later prohibition; Miriam’s omission compared with Numbers 26:59; no inferred birth ages.",
+      "sourceIds": [
+        "ex6",
+        "lev18",
+        "num26"
+      ]
+    },
+    {
+      "chapter": 6,
+      "range": "21-22",
+      "checked": "Korah son of Izhar checked in Numbers 16:1–15; Mishael/Elzaphan and carrying relatives checked in Leviticus 10:1–7; later actions distinguished from genealogy itself.",
+      "sourceIds": [
+        "ex6",
+        "num16",
+        "lev10"
+      ]
+    },
+    {
+      "chapter": 6,
+      "range": "23-23",
+      "checked": "Elisheba/Amminadab/Nahshon and four sons checked; Numbers 1:7 supports Judah connection; Exodus 28:1 supplies later priestly appointment.",
+      "sourceIds": [
+        "ex6",
+        "num1",
+        "ex28"
+      ]
+    },
+    {
+      "chapter": 6,
+      "range": "24-25",
+      "checked": "Korahite clans, unnamed daughter of Putiel, Eleazar and Phinehas checked; BSB Numbers 26:11 states survival of Korah’s line; no collective invented death.",
+      "sourceIds": [
+        "ex6",
+        "num26"
+      ]
+    },
+    {
+      "chapter": 6,
+      "range": "26-27",
+      "checked": "Aaron/Moses then Moses/Aaron order and divisions checked; organized people is an immediate-wording inference; pedigree not substituted for commission.",
+      "sourceIds": [
+        "ex6"
+      ]
+    },
+    {
+      "chapter": 6,
+      "range": "28-30",
+      "checked": "Repeated speech concern compared directly with 6:12; return to interrupted exchange checked; Exodus 7:1–2 supplies ensuing roles.",
+      "sourceIds": [
+        "ex6",
+        "ex7"
+      ]
+    }
+  ],
+  "resolvedChanges": [
+    {
+      "kind": "writer-self-correction",
+      "change": "Removed unreported detail that workers were waiting for foremen."
+    },
+    {
+      "kind": "writer-self-correction",
+      "change": "Replaced distracting Holy Spirit/medical disclaimer in 6:9 with direct attention to exhaustion and God’s continuing mission."
+    },
+    {
+      "kind": "writer-self-correction",
+      "change": "Retitled 6:14–15 by actual list sequence rather than a separate seniority inference."
+    }
+  ],
+  "accessLimits": [
+    "No consulted source unavailable. Initial combined output truncated Hebrew 6:12; full source reopened and read.",
+    "NET supplies an account of competing Exodus 6:3 interpretations; historical source-critical works named there were not independently inspected.",
+    "No external corpus-wide originality search; overlap checks limited to stated local scope."
+  ],
+  "validation": {
+    "method": "Imported aperio-ios/scripts/verse_study.py and called canon() and validate() against native bundled Bible. No integrate or audit write called.",
+    "orderedExactCoverage": true,
+    "allSourcesResolveAndAreUsed": true,
+    "editorialFlags": [],
+    "wordCountPolicy": "27 units: all 94–106 paragraph words except disputed-name unit 6:2–3 at 149.",
+    "duplicateScope": "Normalized exact paragraphs across both new drafts and all 54 installed close-reading chapters.",
+    "exactParagraphDuplicates": 0,
+    "legacyOverlapScope": "Normalized contiguous 12-token comparisons against corresponding legacy Exodus 5 and Exodus 6 chapter-essay JSON string values only.",
+    "legacy12TokenMatches": []
+  },
+  "drafts": [
+    {
+      "file": "exodus-5.json",
+      "bookIndex": 1,
+      "chapter": 5,
+      "writer": "/root/exodus5_6_writer",
+      "sha256": "afbd6ae20d383382837f76651f596d340cb330f036ea56613f740da7254edec9",
+      "sections": 11,
+      "expectedVerses": 23,
+      "coveredVerses": 23,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1093
+    },
+    {
+      "file": "exodus-6.json",
+      "bookIndex": 1,
+      "chapter": 6,
+      "writer": "/root/exodus5_6_writer",
+      "sha256": "cba1a4f8c0f94b67e1eac0c7b8ff40770553eab02363a7f7261c1ba8ab25eabb",
+      "sections": 16,
+      "expectedVerses": 30,
+      "coveredVerses": 30,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1639
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "date": "2026-11-10",
+  "timeZone": "America/New_York",
+  "writer": "AI drafting agent /root/genesis13_14",
+  "status": "writer-checks-complete",
+  "humanTheologicalReview": "pending",
+  "drafts": [
+    {
+      "file": "genesis-47.json",
+      "bookIndex": 0,
+      "chapter": 47,
+      "writer": "AI drafting agent /root/genesis13_14",
+      "sha256": "0cf040323ecb1939279ee953e3b38240689f1968f23333aeaf415233fcad4d4c",
+      "sections": 17,
+      "expectedVerses": 31,
+      "coveredVerses": 31,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1802,
+      "reviewedRanges": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          13,
+          15
+        ],
+        [
+          16,
+          17
+        ],
+        [
+          18,
+          19
+        ],
+        [
+          20,
+          21
+        ],
+        [
+          22,
+          22
+        ],
+        [
+          23,
+          24
+        ],
+        [
+          25,
+          26
+        ],
+        [
+          27,
+          27
+        ],
+        [
+          28,
+          28
+        ],
+        [
+          29,
+          30
+        ],
+        [
+          31,
+          31
+        ]
+      ]
+    }
+  ],
+  "actualWriterChecks": [
+    "Read the current native VERSE-COMMENTARY-CONTINUATION and VERSE-COMMENTARY-PROGRESS documents. Actual integrated coverage at the start of this batch was Genesis 1-46 plus the Romans 1 and 1 Corinthians 14 prototypes: 48 chapters, 1493 verses and 813 units. Preserved the owner’s scholarly, accessible and relatable voice, Scripture-interpreting-Scripture direction, editorial-draft status, pending human review and release hold. Inspected assigned scratch before drafting; no Genesis 47 draft existed.",
+    "Read all 31 verses of Genesis 47 in the actual bundled Berean Standard Bible and the preceding arrival, reassurance and audience preparations in Genesis 46:1-4,28-34. Wrote fresh explanations in 17 coherent units, each with two substantive paragraphs. No legacy chapter essay or competitor commentary was used as draft text.",
+    "Read the complete official NET Genesis 47 chapter and all 56 translator/study notes through the ordinary full-chapter endpoint. Kept its interpretations distinct from explicit narrative statements, particularly the assessment of slavery in note 30, the textual judgment in note 36 and proposed interpretations of Jacob’s blessing and bow.",
+    "Checked 47:1-6 against Genesis 46:28-34 and Genesis 45:9-20. The five selected brothers are not assigned an unreported selection criterion. Their occupation, request for pasture, Goshen settlement and possible responsibility for royal livestock follow the narrated exchange. Pharaoh’s response qualifies a blanket claim that every Egyptian reacts identically to shepherds, without reconstructing a complete Egyptian social system.",
+    "Read actual Hebrew Genesis 47:7 and NET note 10. The repeated blessing language frames Jacob’s audience, but its exact words are not supplied. Read Genesis 12:1-3 for the promise that Abraham’s family would be a blessing. The connection is presented as a literary recall; no invented spoken blessing or automatic universal political hierarchy is attributed to the scene.",
+    "Read actual Hebrew 47:9 and the complete substantive BDB H4033 sojourning/residence entry, including the explicit Genesis usage. Checked Jacob’s 130 years against 47:28, Abraham’s 175 against Genesis 25:7-8 and Isaac’s 180 against Genesis 35:27-29. NET note 15 supports trouble/sorrow rather than moral evil as the contextual force of Jacob’s difficult years. Read Hebrews 11:8-22 and used 9-16 as a clearly later canonical reading of patriarchal sojourning and hope.",
+    "Checked 47:11-12 against Joseph’s own promise of Goshen and provision in Genesis 45:9-11 and Pharaoh’s invitation in 45:16-20. The final source label was broadened to 9-20 after the parent’s source pass. NET note 19 treats Rameses as possibly a later geographical designation while acknowledging uncertainty; the draft does not identify a Pharaoh, dynasty or certain migration date from that name.",
+    "Read 47:13-26 as a complete economic sequence: exhausted money, livestock exchange, the following year’s proposal concerning bodies and land, acquisition, priestly exception, seed, harvest shares, gratitude and continuing obligation. The note preserves the people’s survival and expressed gratitude alongside property loss, constrained choices and dependence. It does not convert the narrated arrangement into a universal moral or economic endorsement.",
+    "Read actual Hebrew 47:21, NET textual note 36 and all of Brenton’s English translation of Greek Genesis 47. The traditional Hebrew reading describes removal to cities; the Greek version describes servitude. The Samaritan support is reported from NET, not from a directly consulted Samaritan manuscript. Verses 19,23,25 independently describe acquisition and dependence, so the uncertain wording at verse 21 is not made to carry the entire interpretation.",
+    "Checked the priests’ allowance and exemption in 47:22,26 and the explicit fifth/four-fifths allocation in 47:23-24. The explanation stays with the recorded unequal effects and ongoing ownership arrangement. It does not claim an independently verified Egyptian tax history, modern monetary value or precise legal category not established by the narrative.",
+    "Read Leviticus 25:23-28, with 35-43 for additional context. The final note cites only 23-28 for God’s ownership, redemption and return of Israelite family land. This later covenant setting is distinguished from the description of Egypt’s famine policy. The comparison neither treats the later law as a rule already binding Joseph nor claims it endorses the Egyptian arrangement.",
+    "Checked Israel’s settlement, possessions and growth in 47:27 against God’s reassurance and great-nation promise in Genesis 46:1-4. Read Exodus 1:1-14 for the later continuation of growth, changed ruler and oppression. The account’s present flourishing remains real, while the later development prevents turning one Pharaoh’s welcome into a guarantee of permanent security.",
+    "Checked the seventeen years in Egypt and total lifespan of 147 in 47:28 against the earlier 130 and Jacob’s reunion words in Genesis 46:30. The explanation does not assume these entire seventeen years were free from difficulty. It identifies the substantial final period and the coming family responsibilities without inventing unreported episodes.",
+    "Read actual Hebrew 47:29 and the substantive human-kindness/faithful-care sections of BDB H2617, including its Genesis 47:29 hesed-and-emet combination. Read the substantive BDB H571 faithfulness/reliability entry and the relevant verse usage. The paired words are explained as kindness carried through dependably. No mystical mechanism or unspoken reference to the Holy Spirit is imposed on the phrase.",
+    "Read Genesis 24:1-9 for the earlier hand-under-thigh oath, Genesis 23:16-20 for the purchased burial property and Genesis 49:29-33 for Jacob’s explicit identification of the ancestral cave. Read Genesis 50:4-14 for the later burial fulfillment as background. The oath’s solemn family commitment is explained without treating a speculative circumcision symbolism as an established historical fact.",
+    "Read actual Hebrew 47:31 and substantive BDB H4296 mittah and H4294 matteh entries. The bed/staff words share consonants and differ in vocalization. Read Brenton’s Genesis 47:31 staff rendering and actual Greek Hebrews 11:21, with the whole relevant Hebrews context in the bundled Bible. The later passage’s worship and blessing of Joseph’s sons are kept distinguishable from Genesis 47’s burial oath and bow. No simultaneous bed-and-staff posture is invented to erase the textual difference.",
+    "Ran the native scripts/verse_study.py validator against the actual bundled canon on the final current chapter: 17 units, 31 verses, 1802 paragraph words and no editorial flags. Independently asserted exact ordered coverage of verses 1-31, exactly two paragraphs per unit, retained editorial-draft/human-pending fields and complete use and resolution of all 25 source IDs.",
+    "Compared normalized twelve-word spans from every final draft paragraph against 1190 local legacy chapter-essay JSON files excluding index.json: zero matches. Compared normalized whole paragraphs against 48 integrated verse-study chapters: zero duplicates. This is a limited local exact-overlap check, not comprehensive plagiarism certification.",
+    "Read all final saved units, all 34 paragraphs and all 25 source labels/URLs in the writer prose/source pass. Parent and independent reviewer each reported a complete reading with no required prose correction. The only requested final change broadened the Genesis 45 source label to match its actual support; the reviewer explicitly reread and accepted it. Final combined freeze and separate independent exact-hash approval remain the parent/reviewer’s responsibility."
+  ],
+  "checkedWebSources": [
+    "https://classic.net.bible.org/bible.php?book=Gen&chapter=47",
+    "https://biblehub.com/text/genesis/47-7.htm",
+    "https://biblehub.com/text/genesis/47-9.htm",
+    "https://biblehub.com/text/genesis/47-21.htm",
+    "https://biblehub.com/text/genesis/47-29.htm",
+    "https://biblehub.com/text/genesis/47-31.htm",
+    "https://biblehub.com/sep/genesis/47.htm",
+    "https://biblehub.com/text/hebrews/11-21.htm",
+    "https://biblehub.com/bdb/4033.htm",
+    "https://biblehub.com/bdb/2617.htm",
+    "https://biblehub.com/bdb/571.htm",
+    "https://biblehub.com/bdb/4296.htm",
+    "https://biblehub.com/bdb/4294.htm"
+  ],
+  "bundledScriptureChecked": [
+    "Genesis 47",
+    "Genesis 46:1-4,28-34",
+    "Genesis 45:9-20",
+    "Genesis 12:1-3",
+    "Genesis 25:7-8",
+    "Genesis 35:27-29",
+    "Genesis 23:16-20",
+    "Genesis 24:1-9",
+    "Genesis 49:29-33",
+    "Genesis 50:4-14 (background, not cited in the final draft)",
+    "Genesis 48:1-6 (background, not cited in the final draft)",
+    "Hebrews 11:8-22",
+    "Leviticus 25:23-28,35-43 (final draft cites 23-28)",
+    "Exodus 1:1-14"
+  ],
+  "sourceCorrectionsAndLimits": [
+    "NET note 30 generalizes ancient slavery as a primary or best response to poverty. That judgment exceeds what this narrative establishes and was not adopted. The explanation retains both survival and the loss of land, possessions and independent position.",
+    "The Genesis 47:21 difference is supported by the actual traditional Hebrew and Brenton’s English rendering of the Greek version. Samaritan support is secondhand from the actual NET textual note. No Samaritan manuscript or original Greek Septuagint text was directly inspected in this batch; the directly inspected Greek text was Hebrews 11:21.",
+    "NET note 36 judges the city reading more strongly than the draft does. The commentary states the variant and its effect while grounding the surrounding dependence in verses 19,23,25.",
+    "BDB H2617 was read through the relevant human-kindness and reliability material, not every divine-usage cross-reference. BDB H571 and the bed/staff entries were read for their substantive lexical support; cited specialist monographs and every incidental cross-reference were not independently researched.",
+    "Public BSB chapter URLs are supplied for readers, while the actual Scripture reading used the bundled BSB. Not every public BSB URL is claimed to have been fetched separately. BibleHub generated overview essays were not used.",
+    "No pharaoh, dynasty, secure date, precise ancient tax system or modern economic equivalent is asserted. The possible later place-name designation remains qualified. The account is not made into a universal policy command, prosperity promise or guarantee that present welcome prevents future oppression.",
+    "The bed/staff readings are preserved as a real textual and vocalization question. The draft does not invent a combined physical posture or assume that the narrator explicitly identifies every gesture’s recipient. Hebrews’ later worship interpretation is identified as its own canonical reading."
+  ],
+  "resolvedProseCorrections": [
+    {
+      "range": "Genesis 45 source label",
+      "request": "Parent source pass: the citation supports Joseph’s own provision promise as well as Pharaoh’s invitation.",
+      "resolution": "Reread Genesis 45:9-20 and broadened the label from 16-20 to 9-20. The independent reviewer reread and accepted the final label. No chapter prose changed after the parent’s full reading."
+    }
+  ],
+  "limitations": [
+    "Human theological review remains pending. Independent AI review is a limited check, not human theological approval.",
+    "This record documents writer checks. Independent exact-hash approval and the parent’s later freeze authorization are recorded separately.",
+    "Only the assigned Genesis 47 draft and writer record were written. No app source, manifest, UI, version, build, package, store submission, Site deployment, audience setting or other chapter was changed."
+  ]
+}

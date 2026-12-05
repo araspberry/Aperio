@@ -1,0 +1,76 @@
+{
+  "checkedAt": "2026-11-10T02:30:22.511885+00:00",
+  "writer": "AI drafting agent /root/genesis15_16",
+  "status": "editorial-draft",
+  "humanTheologicalReview": "pending",
+  "independentReview": "pending; writer checks do not constitute independent approval",
+  "drafts": [
+    {
+      "file": "genesis-22.json",
+      "bookIndex": 0,
+      "chapter": 22,
+      "writer": "AI drafting agent /root/genesis15_16",
+      "sha256": "206ec785217915954673196bec678f5c37a4f7beabddf1ea28ddc5675b711b09",
+      "sections": 15,
+      "expectedVerses": 24,
+      "coveredVerses": 24,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1587,
+      "editorialFlags": []
+    }
+  ],
+  "actualChecks": [
+    "Read updated native docs/VERSE-COMMENTARY-CONTINUATION.md; checked scratch and found no existing Genesis22 draft. Read all24 verses of bundled BSB Genesis22 and wrote15 fresh ordered units. Native validate() passed: all24 verses exactly once, 1,587 paragraph words, sourceIds resolve, no editorial flags. Every unit has two substantive paragraphs.",
+    "Read BDB H5254 nasah, which explicitly cites Genesis22:1 in the test/prove sense. The narrative test is followed through to the prohibition and substitute, rather than presented as permission to imitate killing children. Read Deuteronomy12:29–32 and Jeremiah7:30–31; their later explicit child-sacrifice prohibitions are cited alongside Genesis22:11–12. James1:12–15 was considered but not used, avoiding an unnecessary Greek/Hebrew semantic conflation.",
+    "Read BDB H3173 yachid, with its Genesis22:2,12,16 only-son examples and uniqueness/value range. Read Genesis17:19–21 and21:12–21: Ishmael remains alive and blessed; Isaac is Sarah’s son and the named covenant heir. The commentary explains only-son language through this immediate promise context, without denying Ishmael’s existence or making unique a universal replacement for every lexical occurrence.",
+    "Read Hebrews11:17–19 directly: Abraham reasoned that God could raise the dead, and figuratively received Isaac back. The Genesis22:5 note distinguishes this later canonical explanation from Genesis’s unreported reasoning. Isaac’s actual death or resurrection is not invented; his exact age and an explicit consent speech are not supplied.",
+    "Read James2:14–26 and Genesis15:5–6 for the connection between Abraham’s trust and action. The note presents James’s actual argument that faith works through action and matures, without importing a separate doctrinal slogan or ignoring Genesis’s command to stop the threatened sacrifice.",
+    "Read BDB H7200 raah, including its explicit Genesis22:8 providing citation and22:14 Qal/Niphal discussion; actual Hebrew22:8 confirms yireh-lo, see/provide for himself. NET translator note20 and notes33–35 were read. The draft explains the contextual seeing-to/providing sense and the closing saying’s provision/appearance possibilities, without assigning provision to every use of see.",
+    "Read 2Chronicles3:1–2 for the explicit naming of the Jerusalem temple mountain as Moriah. The draft treats the shared name as a substantial canonical link while retaining Genesis’s regional reference and unnamed particular mountain. It does not identify Isaac’s altar with the exact site of Calvary. No geographic or archaeological certainty is invented; the final prose describes the regional/mountain distinction affirmatively.",
+    "Read Genesis16:7–13 and NET22 note24 for angel-of-LORD speech; the final draft describes the messenger’s divine authority from Genesis22 itself without asserting an identified preincarnate-Christ appearance. Read Romans8:31–39: the Christian son/provision connection is explicitly later interpretation, and Isaac’s survival is distinguished from Christ’s death/resurrection. John1:29 was considered but not used, avoiding unnecessary fusion of the ram and lamb images.",
+    "Read Hebrews6:13–20 for God swearing by Himself and the heirs’ encouragement. The draft identifies the oath as confirmation after the test and stays with the actual text’s ground in God’s faithfulness.",
+    "Read actual Hebrew22:17 and NET notes38–44 for emphatic blessing, seed/offspring, and gate meaning. The stars and sand support collective descendants in this context; gate-possession is explained as victory over hostile cities/strongholds. Read Genesis12:1–3 and Galatians3:6–18: the nations’ blessing and Paul’s specific Christ-centered seed reading are distinguished from claiming the Hebrew word can only denote a single individual. NET’s reflexive blessing-formula interpretation was considered but not made the main note; the draft follows the supplied BSB wording and wider canonical promise.",
+    "Read Genesis11:27–32 and Genesis24:15–16,24–28,67 for the genealogy and Rebekah’s later marriage. The notes explain Nahor/Milcah’s eight sons, Kemuel as father of Aram, Bethuel/Rebekah’s role, and Reumah’s four additional children. BDB H4601 was additionally checked and explicitly identifies the relevant Maacah as Nahor’s son; the final prose uses twelve named children for clarity. No link equating this Aram with another genealogy or turning the twelve into invented typology is made.",
+    "Compared normalized12-word windows of every draft paragraph against all native chapter-commentary JSON source text except index.json. Zero matches. This limited comparison does not constitute comprehensive plagiarism certification.",
+    "Only assigned scratch files were written. No app/Site editing, integration, version change, packaging, upload, deployment, or visitor-time generation. Files are frozen pending independent corrections; final-hash independent review remains separate from these writer checks.",
+    "Applied parent prose review: removed repeated editorial caveats in22:6–8,9–10,14,18, while retaining contextual Hebrew meaning, Isaac’s unreported response, the Moriah region/mountain distinction, and the collective-descendants/later-Christ distinction. Changed net22 to the successfully read classic NET passage endpoint and changed twelve sons to twelve named children. Revalidated final bytes and repeated the12-word overlap check: zero matches."
+  ],
+  "webSourcesActuallyRead": [
+    "https://bible.org/sites/bible.org/resources/netbible/gen22_notes.htm (initial request failed; successfully read through https://bible.org/netbible/gen22_notes.htm redirect)",
+    "https://biblehub.com/bdb/5254.htm",
+    "https://biblehub.com/bdb/3173.htm",
+    "https://biblehub.com/bdb/7200.htm",
+    "https://biblehub.com/text/genesis/22-8.htm",
+    "https://biblehub.com/text/genesis/22-17.htm",
+    "https://biblehub.com/bdb/4601.htm",
+    "https://classic.net.bible.org/passage.php?passage=gen+22"
+  ],
+  "localScriptureActuallyRead": [
+    "Genesis22:1–24",
+    "Genesis21:12–21,33–34",
+    "Genesis17:19–21",
+    "Genesis15:5–6",
+    "Genesis12:1–3",
+    "Genesis11:27–32",
+    "Genesis24:15–16,24–28,67",
+    "Genesis25:11 (considered, not used)",
+    "Genesis16:7–13 (messenger comparison considered)",
+    "2Chronicles3:1–2",
+    "Hebrews11:17–19",
+    "Hebrews6:13–20",
+    "James2:14–26",
+    "James1:12–15 (considered, not used)",
+    "Romans8:31–39",
+    "Galatians3:6–18",
+    "Deuteronomy12:29–32",
+    "Jeremiah7:30–31",
+    "John1:29 (considered, not used)"
+  ],
+  "limitations": [
+    "Independent AI review is pending on these exact bytes.",
+    "Human theological review remains pending.",
+    "Hebrew22:14 text-analysis endpoint and BDB H2233 did not load; no claim of reading those failed pages. BDB H7200/NET support the22:14 wording and actual Hebrew22:17/NET support seed terminology.",
+    "No rendering, app tests, integration, or release validation is claimed by this writer."
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "reviewer": "exodus11_12_review",
+  "reviewDate": "2026-11-10",
+  "status": "passed",
+  "humanTheologicalReview": "pending",
+  "freeze": "parent-final-freeze.json",
+  "threeFrozenHashesMatched": true,
+  "frozenFiles": {
+    "exodus-11.json": "ece027080d841134b4ba0e137b2b661eb32ee0c6b85a558fb3bc338cfc1cd13e",
+    "exodus-12.json": "4c8198eb3d9b997ff9a5877b7ffe00e351ad82f17519445f6ffafcbaf04a762c",
+    "exodus-11-12-checks.json": "44aeb8a4e616287d8d29720b70797326bdf1a2b10ef3c2925c020c03d0b355eb"
+  },
+  "nativeValidation": {
+    "method": "Independently imported native scripts/verse_study.py and called canon/validate. No integration, app edit or build.",
+    "chapters": 2,
+    "units": 29,
+    "verses": 61,
+    "paragraphs": 58,
+    "paragraphWords": 3043,
+    "unitWordRange": [
+      85,
+      130
+    ],
+    "sourceEntries": 28,
+    "allDefinedSourcesUsed": true,
+    "allSourceIdsResolve": true,
+    "twoParagraphsEveryUnit": true,
+    "orderedExactCoverage": true,
+    "bundledPrimaryMatchesNativeCanon": true,
+    "chaptersDetail": [
+      {
+        "chapter": 11,
+        "sections": 5,
+        "verses": 10,
+        "paragraphWords": 524,
+        "editorialFlags": []
+      },
+      {
+        "chapter": 12,
+        "sections": 24,
+        "verses": 51,
+        "paragraphWords": 2519,
+        "editorialFlags": []
+      }
+    ]
+  },
+  "overlapChecks": {
+    "method": "Normalized exact paragraphs within batch and against all current native verse-study chapters; normalized 12-word sequences against all current native verse-study paragraphs and all string fields of the two corresponding legacy essays. Limited local originality check.",
+    "existingChapterFiles": 62,
+    "existingParagraphs": 2036,
+    "legacyFiles": [
+      "aperio-ios/Aperio/Content/data/study/1/11.json",
+      "aperio-ios/Aperio/Content/data/study/1/12.json"
+    ],
+    "legacyStrings": 4657,
+    "withinBatchDuplicates": [],
+    "priorExactParagraphMatches": [],
+    "twelveWordMatches": []
+  },
+  "writerEvidence": [
+    {
+      "file": "exodus-11-12-checks.json",
+      "writer": "/root/exodus11_12_writer",
+      "sha256": "44aeb8a4e616287d8d29720b70797326bdf1a2b10ef3c2925c020c03d0b355eb",
+      "readScope": "Entire final writer record: all source and additional readings, per-unit checks, structural/overlap statements, reuse/access limits, resolvedChanges, draft hashes and counts."
+    }
+  ],
+  "drafts": [
+    {
+      "file": "exodus-11.json",
+      "bookIndex": 1,
+      "chapter": 11,
+      "writer": "/root/exodus11_12_writer",
+      "sha256": "ece027080d841134b4ba0e137b2b661eb32ee0c6b85a558fb3bc338cfc1cd13e",
+      "sections": 5,
+      "expectedVerses": 10,
+      "coveredVerses": 10,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 524
+    },
+    {
+      "file": "exodus-12.json",
+      "bookIndex": 1,
+      "chapter": 12,
+      "writer": "/root/exodus11_12_writer",
+      "sha256": "4c8198eb3d9b997ff9a5877b7ffe00e351ad82f17519445f6ffafcbaf04a762c",
+      "sections": 24,
+      "expectedVerses": 51,
+      "coveredVerses": 51,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 2519
+    }
+  ],
+  "reviewEntriesSchemaPassed": true,
+  "reviewedBytesUnchangedFromCompleteRead": true,
+  "scopeLimits": [
+    "No global plagiarism search or original-manuscript/archaeological reconstruction performed.",
+    "Human theological review remains pending; this seal is for preview only."
+  ]
+}

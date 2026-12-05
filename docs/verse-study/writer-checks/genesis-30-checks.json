@@ -1,0 +1,200 @@
+{
+  "checkedAt": "2026-11-10T06:43:41.043958+00:00",
+  "writer": "AI drafting agent /root/genesis15_16",
+  "status": "editorial-draft",
+  "humanTheologicalReview": "pending",
+  "independentReview": "The independent reviewer has read every unit and requested one source-completeness addition, now applied. Parent final reading and exact-hash batch approval remain separate. This is a writer check, not independent approval.",
+  "drafts": [
+    {
+      "file": "genesis-30.json",
+      "bookIndex": 0,
+      "chapter": 30,
+      "writer": "AI drafting agent /root/genesis15_16",
+      "sha256": "b174667c3f0e9d77c5d35609673d504823fd1d6dcf8a1dd24b8653d7e449b539",
+      "sections": 20,
+      "expectedVerses": 43,
+      "coveredVerses": 43,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 2113,
+      "editorialFlags": []
+    }
+  ],
+  "unitLengths": [
+    {
+      "start": 1,
+      "end": 2,
+      "words": 112
+    },
+    {
+      "start": 3,
+      "end": 4,
+      "words": 109
+    },
+    {
+      "start": 5,
+      "end": 6,
+      "words": 106
+    },
+    {
+      "start": 7,
+      "end": 8,
+      "words": 101
+    },
+    {
+      "start": 9,
+      "end": 11,
+      "words": 101
+    },
+    {
+      "start": 12,
+      "end": 13,
+      "words": 104
+    },
+    {
+      "start": 14,
+      "end": 15,
+      "words": 108
+    },
+    {
+      "start": 16,
+      "end": 18,
+      "words": 112
+    },
+    {
+      "start": 19,
+      "end": 21,
+      "words": 110
+    },
+    {
+      "start": 22,
+      "end": 22,
+      "words": 110
+    },
+    {
+      "start": 23,
+      "end": 24,
+      "words": 110
+    },
+    {
+      "start": 25,
+      "end": 26,
+      "words": 105
+    },
+    {
+      "start": 27,
+      "end": 28,
+      "words": 97
+    },
+    {
+      "start": 29,
+      "end": 30,
+      "words": 98
+    },
+    {
+      "start": 31,
+      "end": 33,
+      "words": 104
+    },
+    {
+      "start": 34,
+      "end": 36,
+      "words": 105
+    },
+    {
+      "start": 37,
+      "end": 39,
+      "words": 112
+    },
+    {
+      "start": 40,
+      "end": 40,
+      "words": 106
+    },
+    {
+      "start": 41,
+      "end": 42,
+      "words": 102
+    },
+    {
+      "start": 43,
+      "end": 43,
+      "words": 101
+    }
+  ],
+  "legacyOverlap": {
+    "normalizedConsecutiveWords": 12,
+    "legacyChapterFilesRead": 1190,
+    "matchingWindows": 0,
+    "matches": []
+  },
+  "actualChecks": [
+    "Read the current native VERSE-COMMENTARY-CONTINUATION.md, checked the assigned scratch directory for existing drafts, and read all 43 verses of bundled Genesis 30. Saved 20 fresh close-reading units with exact ordered coverage, two substantive paragraphs in every unit, and no duplicate paragraphs, missing verses or duplicate verses. Native validate() passes without editorial flags. All per-unit source IDs resolve; the source list contains no unused IDs.",
+    "Read Genesis 29:15–35 for the marriage agreements, favoritism and Leah’s earlier four sons. The first unit distinguishes Rachel’s childlessness from Leah’s lack of affection without assuming that either sister’s desire was satisfied by the other kind of advantage. Read Genesis 50:19–23 and distinguish Joseph’s question about divine judgment from Jacob’s question about conception; the verbal parallel does not erase the different contexts.",
+    "Read Genesis 16:1–6, Hebrew Genesis 30:3, NET’s family-building and knees notes, and Genesis 50:23. The Bilhah unit explains the reception of children into Rachel’s family and the earlier Hagar parallel. It leaves exact physical arrangements uncertain and does not invent a universal adoption ceremony, a birth position, or the enslaved woman’s consent. Bilhah and Zilpah are treated as people in dependent positions whose own voices are not recorded, rather than as modern consensual surrogates.",
+    "Read the complete accessible NET Genesis 30 text and translator notes in overlapping calls after one combined response was truncated. The draft distinguishes named characters’ interpretations from the narrator’s assertions: Rachel calls Dan vindication, and Leah calls Issachar a reward for giving Zilpah. Neither speech is relabeled as a direct divine verdict approving the sisters’ contest or the treatment of enslaved women.",
+    "Read BDB H1835 and actual Hebrew 30:6 for Dan/din; BDB H5321 and NET for Naphtali and wrestling; BDB H1410, Hebrew 30:11 and NET for Gad/fortune with the textual reading variation; BDB H836 and Hebrew 30:13 for Asher and the cluster of happiness expressions. No etymology is used to infer unreported future conduct, destiny or worship of a fortune deity. No claim that one name’s original etymology is indisputably settled has been added.",
+    "Read BDB H1736, NET’s mandrake note and the bundled Song of Songs 7:11–13; subsequently opened the public BSB page and checked the primary text. The love/fertility association is explained as an association, not a proved medicinal effect. The prose follows the actual bargain, Rachel receiving the plants, Leah’s subsequent conception and the narrator’s attribution to God listening.",
+    "Read Hebrew 30:16 and 30:18 and BDB H3485 for the emphatic hiring language, reward/wages and Issachar’s disputed etymology. The note explains the connected language without asserting one exact name derivation. Read Hebrew 30:20 and BDB H2082 for Zebulun’s connection with Leah’s hope for honor; the alternate dwell-with rendering is acknowledged. Dinah’s birth receives specific explanation. After independent source review requested a direct reference, read every verse of bundled Genesis 34 and added that source and explicit chapter reference to 30:19–21.",
+    "Read Genesis 8:1–3 for God remembering and acting toward Noah; explain God remembering Rachel as attention expressed in action, without suggesting prior divine forgetfulness or a guaranteed method of obtaining pregnancy. Read Hebrew 30:23–24 for asaf, removing disgrace, and yasaf, adding another son. Joseph’s two wordplays are distinguished by their different roots. The draft does not treat childlessness as moral failure or childbearing as the measure of a woman’s worth.",
+    "Read Genesis 35:16–26 and checked the later birth of Benjamin. NET’s broad wording about all Jacob’s children within seven years is not imported as a universal chronological claim. The draft treats Joseph’s birth as the narrated transition to Jacob’s request to leave, without claiming that Benjamin had already been born or inventing exact spacing for the other pregnancies.",
+    "Read BDB H5172, actual Hebrew 30:27 and Deuteronomy 18:9–14. Laban’s divination is described as his stated means of recognizing blessing, while later Israelite law is explicitly identified as rejecting the practice. The draft does not turn the reported action into divine approval or present Laban’s retention of Jacob as purely disinterested generosity.",
+    "Read Hebrew 30:33 and compared it against the actual bundled text. The wage inspection categories are speckled/spotted goats and dark lambs. NET note 78 appears to reverse species in its literal gloss; that error is not adopted. The agreement and Laban’s immediate removal are described together without claiming that the removal alone certainly breached an explicit term of the agreement. The three-day separation and Jacob tending the remaining flock stay visible.",
+    "Read all Genesis 31:1–16, including the changing wage terms, dream, divine observation of Laban’s treatment, command to return and the wives’ response. Genesis 30:37–42 is explained through the narrated branch placement, mating, marked offspring, sorting and preference for stronger animals. No modern genetic mechanism, biologically effective branch treatment or demonstrated magical causation is invented. Jacob’s later attribution to God is identified as his testimony and supplies the theological frame while the exact relationship between rods and results remains unexplained.",
+    "Read Hebrew 30:40 and retained the compressed description of sorting and orienting the flock without reconstructing an unsupported exact breeding schedule. The unit states the clear result that Jacob keeps his own stock apart. Read 31:1–3 against 30:43 to explain how growing wealth leads into the sons’ accusation, Laban’s changed attitude and eventual departure. The wealth list is not turned into a universal prosperity promise or an endorsement of slavery.",
+    "Reread every drafted unit against the chapter sequence and the consulted sources for natural prose, contextual claims, substantial explanation, accurate names and ethical clarity. Compared normalized twelve-word windows from every draft paragraph against all native legacy chapter-commentary JSON strings except index.json: zero matches. This is a limited exact-overlap check, not comprehensive plagiarism certification.",
+    "Only assigned scratch commentary and its writer-check record were written as deliverables. No app or Site integration, simulator build, archive, packaging, version change, submission, deployment or visitor-time content generation occurred. Final independent exact-hash approval and parent integration remain separate."
+  ],
+  "webSourcesActuallyRead": [
+    "https://classic.net.bible.org/bible.php?book=Gen&chapter=30&mode=print",
+    "https://biblehub.com/bdb/1835.htm",
+    "https://biblehub.com/bdb/5321.htm",
+    "https://biblehub.com/bdb/1410.htm",
+    "https://biblehub.com/bdb/836.htm",
+    "https://biblehub.com/bdb/1736.htm",
+    "https://biblehub.com/bdb/3485.htm",
+    "https://biblehub.com/bdb/2082.htm",
+    "https://biblehub.com/bdb/5172.htm",
+    "https://biblehub.com/text/genesis/30-3.htm",
+    "https://biblehub.com/text/genesis/30-6.htm",
+    "https://biblehub.com/text/genesis/30-11.htm",
+    "https://biblehub.com/text/genesis/30-13.htm",
+    "https://biblehub.com/text/genesis/30-16.htm",
+    "https://biblehub.com/text/genesis/30-18.htm",
+    "https://biblehub.com/text/genesis/30-20.htm",
+    "https://biblehub.com/text/genesis/30-23.htm",
+    "https://biblehub.com/text/genesis/30-24.htm",
+    "https://biblehub.com/text/genesis/30-27.htm",
+    "https://biblehub.com/text/genesis/30-33.htm",
+    "https://biblehub.com/text/genesis/30-40.htm",
+    "https://biblehub.com/bsb/songs/7.htm (primary biblical text only)"
+  ],
+  "localScriptureActuallyRead": [
+    "Genesis 30:1–43",
+    "Genesis 29:15–35",
+    "Genesis 31:1–16",
+    "Genesis 35:16–26",
+    "Genesis 16:1–6",
+    "Genesis 8:1–3",
+    "Genesis 50:19–23",
+    "Deuteronomy 18:9–14",
+    "Song of Songs 7:11–13",
+    "Genesis 34:1–31"
+  ],
+  "resolvedWriterCorrections": [
+    {
+      "unit": "30:19–21",
+      "requestedBy": "Independent reviewer /root/genesis6_evidence",
+      "change": "Read all Genesis 34, added gen34 to the unit and source list, and named the chapter in the Dinah anticipation."
+    }
+  ],
+  "limitations": [
+    "Human theological review remains pending. Writer checks are not independent approval.",
+    "No rendering, simulator build, integration or release verification is claimed.",
+    "The BDB H3130 endpoint returned forms without the substantive lexicon entry, so it is not cited as support. Joseph’s wordplays were checked using actual Hebrew 30:23–24 and NET notes.",
+    "The actual Hebrew Genesis 30:8 endpoint timed out twice. The Naphtali claim uses the accessible substantive BDB H5321 entry and NET notes instead; no exact morphology claim for 30:8 is made.",
+    "Public BSB chapter URLs identify Scripture read in the bundled text; only the Song of Songs 7 BSB URL was also opened separately on the web during this draft’s source checks.",
+    "BibleHub generated topical and homiletical additions were excluded; only primary Scripture, Hebrew text/morphology and named BDB material were used.",
+    "NET’s species reversal in note 78 and its broad all-children/seven-years wording were checked against primary text and excluded. The prose does not import speculative explanations as established facts."
+  ]
+}

@@ -1,4 +1,5 @@
 import SwiftUI
+import UIKit
 
 struct ReaderWordSelection: Identifiable {
     let passage: Passage
@@ -6,31 +7,33 @@ struct ReaderWordSelection: Identifiable {
     var id: String { "\(passage.id):\(word.id)" }
 }
 
-/// SwiftUI keeps the verse as continuous, wrapping text. Only exact supplied
-/// phrase ranges become links; spaces, punctuation and unmatched text stay plain.
+/// The verse at the top of Study Center › Words. Only exact supplied phrase
+/// ranges become links; spaces, punctuation and unmatched text stay plain.
 struct WordLinkedScripture: View {
     let text: String
     let spans: [WordStudySpan]
     let size: CGFloat
-    var highlightColor: String? = nil
+    var selectedID: String? = nil
     let onSelect: (StudyWord) -> Void
 
     private var linkedText: AttributedString {
         var content = AttributedString(text)
+        content.foregroundColor = Theme.onDark.opacity(0.62)
         for span in spans {
             guard let range = Range(span.range,in:text),
                   let start = AttributedString.Index(range.lowerBound,within:content),
                   let end = AttributedString.Index(range.upperBound,within:content),
                   let url = URL(string:"aperio-word://lookup/\(span.id)") else { continue }
+            let chosen = span.word.id == selectedID
             content[start..<end].link = url
-            content[start..<end].foregroundColor = Theme.ink
+            content[start..<end].foregroundColor = chosen ? Theme.graphite : Theme.onDark
+            content[start..<end].backgroundColor = chosen ? Theme.sage : nil
         }
         return content
     }
     var body: some View {
-        Text(linkedText).font(Theme.serif(size)).lineSpacing(9)
-            .markerHighlight(highlightColor)
-            .tint(Theme.ink).frame(maxWidth:.infinity,alignment:.leading)
+        Text(linkedText).font(Theme.serif(size)).lineSpacing(11)
+            .tint(Theme.onDark).frame(maxWidth:.infinity,alignment:.leading)
             .environment(\.openURL,OpenURLAction { url in
                 guard url.scheme == "aperio-word", url.host == "lookup",
                       let id = Int(url.lastPathComponent),
@@ -41,77 +44,59 @@ struct WordLinkedScripture: View {
     }
 }
 
-/// Colors are local to word study so the reader's established palette is unchanged.
+/// Word study lives inside the Study Center, so it shares its dark surface.
 enum WordStudyStyle {
-    // Owner-selected preview: Aperio olive, near-white, and no enclosing card.
-    static let accent = Theme.olive
-    static let background = Color(hex:0xFAFAFA)
-    static let ink = Color(hex:0x282D2B)
-    static let muted = Color(hex:0x717472)
-    static let accentText = Theme.olive
-    static let deepAccent = Theme.olive
-    static let badge = Theme.olive.opacity(0.12)
+    static var ink: Color { Theme.onDark }
+    static var muted: Color { Theme.onDark.opacity(0.65) }
+    static var accentText: Color { Theme.sage }
+    static var deepAccent: Color { Theme.sage }
+    static var badge: Color { Theme.sage.opacity(0.14) }
 }
 
-struct ReaderWordSheet: View {
-    let selection: ReaderWordSelection
+/// One word, explained: the phrase, the Hebrew or Greek behind it, its meaning
+/// here, and where else Scripture uses it.
+struct WordStudyDetailView: View {
+    let word: StudyWord
+    let passage: Passage
     let library: ContentLibrary
-    let onClose: () -> Void
     let onRead: (Passage) -> Void
     @State private var lexemes = [String:Lexeme]()
     @State private var details = [String:WordStudyDetail]()
-    private var word: StudyWord { selection.word }
 
     var body: some View {
-        VStack(spacing:0) {
-            HStack(alignment:.center) {
-                VStack(alignment:.leading,spacing:5) {
-                    Text("WORD STUDY").font(.caption.weight(.bold)).tracking(2.4)
-                        .foregroundStyle(WordStudyStyle.accentText)
-                    Text("\(library.name(selection.passage,verse:true)) · BSB")
-                        .font(.subheadline).foregroundStyle(WordStudyStyle.muted)
-                }
-                Spacer(minLength:12)
-                Button(action:onClose) {
-                    Image(systemName:"xmark").font(.system(size:15,weight:.semibold))
-                        .frame(width:44,height:44)
-                        .background(WordStudyStyle.ink.opacity(0.05),in:Circle())
-                }.buttonStyle(.plain).accessibilityLabel("Close word study").accessibilityIdentifier("wordStudy.close")
-            }.padding(.horizontal,24).padding(.top,4).padding(.bottom,16)
-            ScrollView {
-                VStack(alignment:.leading,spacing:20) {
-                    VStack(alignment:.leading,spacing:9) {
-                        Text(word.g).font(Theme.serif(28)).foregroundStyle(WordStudyStyle.ink)
-                            .accessibilityIdentifier("wordStudy.phrase")
-                        Text(word.o).font(.system(size:32,design:.serif)).foregroundStyle(WordStudyStyle.accentText)
-                            .fixedSize(horizontal:false,vertical:true).accessibilityIdentifier("wordStudy.original")
-                        Text([word.tr,word.lang].filter { !$0.isEmpty }.joined(separator:" · "))
-                            .font(.subheadline).foregroundStyle(WordStudyStyle.muted)
-                    }.padding(.top,20)
-                    ForEach(word.ids,id:\.self) { id in
-                        WordStudyEntryContent(id:id,entry:lexemes[id],detail:details[id],passage:selection.passage,
-                                           library:library,onRead:{ onClose(); onRead($0) })
-                    }
-                    if !word.grammar.isEmpty {
-                        DisclosureGroup {
-                            Text(word.grammar).font(.subheadline).lineSpacing(5)
-                                .foregroundStyle(WordStudyStyle.ink).padding(.top,12)
-                        } label: {
-                            Label("Grammar in this verse",systemImage:"textformat.abc")
-                                .font(.subheadline.weight(.semibold)).frame(minHeight:44)
-                        }.tint(WordStudyStyle.deepAccent).foregroundStyle(WordStudyStyle.deepAccent)
-                    }
-                    Text("Read the word in its context. English phrases and Hebrew or Greek words do not always match one for one.")
-                        .font(.caption).foregroundStyle(WordStudyStyle.muted).lineSpacing(4)
-                    Text("BSB word alignment · Strong’s dictionary\nSaved word study, available offline.")
-                        .font(.caption2).foregroundStyle(WordStudyStyle.muted).lineSpacing(3)
-                }.padding(.horizontal,24).padding(.bottom,24).frame(maxWidth:.infinity,alignment:.leading)
-            }.accessibilityIdentifier("wordStudy.content")
-        }.foregroundStyle(WordStudyStyle.ink)
-            .onAppear {
-                lexemes = (try? library.lexemes(word.lang)) ?? [:]
-                details = (try? library.wordStudyDetails()) ?? [:]
+        VStack(alignment:.leading,spacing:20) {
+            VStack(alignment:.leading,spacing:9) {
+                Text(word.g).font(Theme.serif(28)).foregroundStyle(WordStudyStyle.ink)
+                    .accessibilityIdentifier("wordStudy.phrase")
+                Text(word.o).font(.system(size:32,design:.serif)).foregroundStyle(WordStudyStyle.accentText)
+                    .fixedSize(horizontal:false,vertical:true).accessibilityIdentifier("wordStudy.original")
+                Text([word.tr,word.lang].filter { !$0.isEmpty }.joined(separator:" · "))
+                    .font(.subheadline).foregroundStyle(WordStudyStyle.muted)
             }
+            ForEach(word.ids,id:\.self) { id in
+                WordStudyEntryContent(id:id,entry:lexemes[id],detail:details[id],passage:passage,
+                                   library:library,onRead:onRead)
+            }
+            if !word.grammar.isEmpty {
+                DisclosureGroup {
+                    Text(word.grammar).font(.subheadline).lineSpacing(5)
+                        .foregroundStyle(WordStudyStyle.ink).padding(.top,12)
+                } label: {
+                    Label("Grammar in this verse",systemImage:"textformat.abc")
+                        .font(.subheadline.weight(.semibold)).frame(minHeight:44)
+                }.tint(WordStudyStyle.deepAccent).foregroundStyle(WordStudyStyle.deepAccent)
+            }
+            Text("Read the word in its context. English phrases and Hebrew or Greek words do not always match one for one.")
+                .font(.caption).foregroundStyle(WordStudyStyle.muted).lineSpacing(4)
+            Text("BSB word alignment · Strong’s dictionary\nSaved word study, available offline.")
+                .font(.caption2).foregroundStyle(WordStudyStyle.muted).lineSpacing(3)
+        }.foregroundStyle(WordStudyStyle.ink).frame(maxWidth:.infinity,alignment:.leading)
+            .accessibilityElement(children:.contain).accessibilityIdentifier("wordStudy.content")
+            .onAppear(perform:load).onChange(of:word.id) { _,_ in load() }
+    }
+    private func load() {
+        lexemes = (try? library.lexemes(word.lang)) ?? [:]
+        details = (try? library.wordStudyDetails()) ?? [:]
     }
 }
 
@@ -220,7 +205,7 @@ private struct WordStudyEntryContent: View {
             }
         }.foregroundStyle(WordStudyStyle.ink).tint(WordStudyStyle.deepAccent)
             .frame(maxWidth:.infinity,alignment:.leading)
-            .environment(\.colorScheme,.light)
+            .environment(\.colorScheme,.dark)
     }
     private var strongBadge: some View {
         Text("Strong’s \(id)").font(.subheadline.weight(.bold))
@@ -302,4 +287,138 @@ extension View {
             }
         } else { self }
     }
+}
+
+/// A press-and-hold reported by the reader's scroll view.
+struct ReaderPress: Equatable {
+    let id = UUID()
+    let point: CGPoint
+}
+
+/// One verse (verse-by-verse layout) or several verses flowing as a paragraph.
+struct ScriptureSegment: Identifiable {
+    let verse: Int
+    let number: String
+    let text: String
+    let spans: [WordStudySpan]
+    let color: String?
+    let selected: Bool
+    var omitted = false
+    var id: Int { verse }
+}
+
+/// Scripture text that is tapped to select a verse and pressed and held on a
+/// word for its Hebrew or Greek. A TextKit copy of the same text, fonts and
+/// width finds the character under the finger.
+struct ScriptureTextBlock: View {
+    let segments: [ScriptureSegment]
+    let size: CGFloat
+    var inlineNumbers = false
+    /// The latest press-and-hold in the reader, in global coordinates.
+    var press: ReaderPress? = nil
+    let onTap: (Int) -> Void
+    let onLongPress: (Int, StudyWord?) -> Void
+    @State private var width: CGFloat = 0
+    @State private var lastLongPress = Date.distantPast
+
+    private struct Built {
+        var text = AttributedString()
+        var layout = NSMutableAttributedString()
+        var verses = [(verse:Int,range:NSRange)]()
+        var spans = [(verse:Int,span:WordStudySpan,range:NSRange)]()
+    }
+    private var numberSize: CGFloat { max(10,size*0.55) }
+    private var baseFont: UIFont {
+        UIFontMetrics(forTextStyle:.body).scaledFont(for:UIFont(name:"Georgia",size:size) ?? .systemFont(ofSize:size))
+    }
+    private func build() -> Built {
+        var built = Built()
+        let paragraph = NSMutableParagraphStyle(); paragraph.lineSpacing = 9
+        let font = baseFont
+        for (index,segment) in segments.enumerated() {
+            if inlineNumbers {
+                let label = (index == 0 ? "" : " ") + segment.number + "\u{2009}"
+                var number = AttributedString(label)
+                number.font = .system(size:numberSize,weight:.semibold)
+                number.baselineOffset = size*0.32
+                number.foregroundColor = Theme.olive
+                built.text += number
+                built.layout.append(NSAttributedString(string:label,attributes:[.font:UIFont.systemFont(ofSize:numberSize,weight:.semibold),.baselineOffset:size*0.32,.paragraphStyle:paragraph]))
+            }
+            let start = built.layout.length
+            var body = AttributedString(segment.text)
+            if segment.omitted { body.font = .subheadline.italic() }
+            if inlineNumbers, segment.color != nil { body.backgroundColor = highlight(segment.color) }
+            if segment.selected { body.underlineStyle = Text.LineStyle(pattern:.solid,color:Theme.olive) }
+            built.text += body
+            let bodyFont: UIFont = segment.omitted ? .italicSystemFont(ofSize:UIFont.preferredFont(forTextStyle:.subheadline).pointSize) : font
+            built.layout.append(NSAttributedString(string:segment.text,attributes:[.font:bodyFont,.paragraphStyle:paragraph]))
+            built.verses.append((segment.verse,NSRange(location:start,length:built.layout.length-start)))
+            for span in segment.spans {
+                built.spans.append((segment.verse,span,NSRange(location:start+span.range.location,length:span.range.length)))
+            }
+        }
+        return built
+    }
+    var body: some View {
+        let built = build()
+        Text(built.text).font(Theme.serif(size)).lineSpacing(9)
+            .modifier(SingleVerseMarker(color:!inlineNumbers && segments.count == 1 ? segments[0].color : nil))
+            .frame(maxWidth:.infinity,alignment:.leading)
+            .background(GeometryReader { geometry in
+                Color.clear.onAppear { width = geometry.size.width }
+                    .onChange(of:geometry.size.width) { _,new in width = new }
+            })
+            .contentShape(Rectangle())
+            .onTapGesture(coordinateSpace:.local) { location in
+                // A tap that ends a press-and-hold is not a second, separate tap.
+                guard Date().timeIntervalSince(lastLongPress) > 0.5 else { return }
+                let hit = index(at:location,in:built)
+                let verse = hit.flatMap { offset in built.verses.first { NSLocationInRange(offset,$0.range) || offset == NSMaxRange($0.range) }?.verse }
+                if let verse { onTap(verse) }
+                else if !inlineNumbers || segments.count == 1, let first = segments.first { onTap(first.verse) }
+            }
+            .background(GeometryReader { geometry in
+                // The press itself is recognised by the scroll view, so holding
+                // a word never blocks scrolling; each block checks if it was hit.
+                Color.clear.onChange(of:press) { _,press in
+                    guard let press else { return }
+                    let frame = geometry.frame(in:.global)
+                    guard frame.contains(press.point) else { return }
+                    lastLongPress = Date()
+                    let local = CGPoint(x:press.point.x-frame.minX,y:press.point.y-frame.minY)
+                    let hit = index(at:local,in:built)
+                    let verse = hit.flatMap { offset in built.verses.first { NSLocationInRange(offset,$0.range) }?.verse } ?? segments.first?.verse ?? 0
+                    let word = hit.flatMap { offset in built.spans.first { NSLocationInRange(offset,$0.range) }?.span.word }
+                    UIImpactFeedbackGenerator(style:.medium).impactOccurred()
+                    onLongPress(verse,word)
+                }
+            })
+            .accessibilityElement(children:.combine)
+            .accessibilityAddTraits(.isButton)
+            .accessibilityHint(segments.count == 1 ? "Highlight, add a note, copy, share or study this verse" : "")
+            .accessibilityActions {
+                ForEach(segments) { segment in
+                    Button(segments.count == 1 ? "Select verse" : "Select verse \(segment.number)") { onTap(segment.verse) }
+                }
+            }
+    }
+    private func index(at point:CGPoint,in built:Built) -> Int? {
+        guard width > 0, built.layout.length > 0 else { return nil }
+        let storage = NSTextStorage(attributedString:built.layout)
+        let manager = NSLayoutManager()
+        storage.addLayoutManager(manager)
+        let container = NSTextContainer(size:CGSize(width:width,height:.greatestFiniteMagnitude))
+        container.lineFragmentPadding = 0
+        manager.addTextContainer(container)
+        let glyph = manager.glyphIndex(for:point,in:container)
+        let rect = manager.boundingRect(forGlyphRange:NSRange(location:glyph,length:1),in:container)
+        guard rect.insetBy(dx:-6,dy:-8).contains(point) else { return nil }
+        return manager.characterIndexForGlyph(at:glyph)
+    }
+}
+
+private struct SingleVerseMarker: ViewModifier {
+    let color: String?
+    func body(content: Content) -> some View { content.markerHighlight(color) }
 }

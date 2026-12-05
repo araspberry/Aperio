@@ -1,0 +1,115 @@
+{
+  "scope": "Writer checks for fresh Genesis 11–12 close-reading notes; independent AI review is separate and human theological review remains pending.",
+  "checkedOn": "2026-11-09",
+  "status": "editorial-draft",
+  "humanTheologicalReview": "pending",
+  "independentAIReview": "pending; stable drafts sent to independent reviewer",
+  "chapters": [
+    {
+      "chapter": 11,
+      "path": "/Users/alexanderraspberry/Documents/Codex/2026-09-29/ok/work/verse-study-expansion/genesis-11.json",
+      "sha256": "36939e0dbb7081f57b10884381ea202a86721dbefeca4cc934519835f23ab34d",
+      "verseCount": 32,
+      "unitCount": 13,
+      "wordCount": 1229,
+      "wordsPerUnit": [
+        95,
+        100,
+        85,
+        95,
+        97,
+        93,
+        95,
+        100,
+        92,
+        95,
+        95,
+        98,
+        89
+      ],
+      "checks": {
+        "orderedContiguousCoverageExactlyOnce": true,
+        "twoParagraphsPerUnit": true,
+        "allUnitWordCounts60to110": true,
+        "sourceIdsResolve": true,
+        "sourceIdsUnique": true,
+        "statusEditorialDraftHumanReviewPending": true,
+        "exactParagraphReuseFromExistingCommentary": false,
+        "maximumParagraphSequenceSimilarityToExistingCommentary": 0.126
+      }
+    },
+    {
+      "chapter": 12,
+      "path": "/Users/alexanderraspberry/Documents/Codex/2026-09-29/ok/work/verse-study-expansion/genesis-12.json",
+      "sha256": "cefa1d87035ff7482413eace7e9a3ce329c267cb44004b86ace5286791ab2e4e",
+      "verseCount": 20,
+      "unitCount": 12,
+      "wordCount": 1137,
+      "wordsPerUnit": [
+        99,
+        96,
+        100,
+        94,
+        94,
+        94,
+        94,
+        96,
+        87,
+        91,
+        97,
+        95
+      ],
+      "checks": {
+        "orderedContiguousCoverageExactlyOnce": true,
+        "twoParagraphsPerUnit": true,
+        "allUnitWordCounts60to110": true,
+        "sourceIdsResolve": true,
+        "sourceIdsUnique": true,
+        "statusEditorialDraftHumanReviewPending": true,
+        "exactParagraphReuseFromExistingCommentary": false,
+        "maximumParagraphSequenceSimilarityToExistingCommentary": 0.172
+      }
+    }
+  ],
+  "actualSourceChecks": [
+    {
+      "source": "Aperio bundled Berean Standard Bible, data/bible.json",
+      "read": "All of Genesis 11 and 12; Genesis 5:28–32; 9:1–7; 10:5–10, 20–32; 17:5–6, 15–21; 20:9–13; Luke 3:34–36; Galatians 3:7–9; Hebrews 11:8–10. Existing chapter commentary essays and refined Genesis 12 modes were read as references, not copied."
+    },
+    {
+      "url": "https://bible.org/sites/bible.org/resources/netbible/gen11_notes.htm",
+      "checked": "Chapter 11 explains the languages/scattering introduced in chapter 10; eastward/from east ambiguity; Shinar as Babylonia; Babel/balal sound play; Greek Genesis genealogy includes Cainan where Hebrew line omits him. Did not import speculative claims of tower identification, exact dates, or invented ancestral biographies."
+    },
+    {
+      "url": "https://bible.org/sites/bible.org/resources/netbible/gen12_notes.htm",
+      "checked": "Lekh lekha emphatic personal departure; zera offspring/descendants; verse 9 continuing journey by stages; Negev southern region; gur temporary residency. Read Egypt notes but did not treat proposed motives/negotiation strategies as facts. Biblical text itself supports reported fear, Sarai being taken, favor to Abram, plagues, rebuke and departure."
+    },
+    {
+      "url": "https://biblehub.com/bdb/894.htm",
+      "checked": "Babel is Babylon; lexicon records Genesis 11:9 connection to balal."
+    },
+    {
+      "url": "https://biblehub.com/bdb/1101.htm",
+      "checked": "Balal has mixing/confusing language sense in Genesis 11:7, 9."
+    },
+    {
+      "url": "https://biblehub.com/bdb/2233.htm",
+      "checked": "Zera can mean seed, offspring and collective descendants; Genesis 12:7-specific usage also checked in NET note."
+    },
+    {
+      "url": "https://bible.usccb.org/bible/genesis/11",
+      "checked": "Independent translation of whole chapter; notes confirm Babel/Babylon wordplay, Greek Cainan difference, genealogy movement, varied chronological traditions. Draft does not impose a harmonized Abram/Terah birth sequence or absolute chronology."
+    }
+  ],
+  "editorialChecks": [
+    "Confirmed Genesis 11:16–19 lifespan sums from bundled text: Eber 34+430=464; Peleg 30+209=239. Describes reported ages and broad change without a biological explanation.",
+    "Genesis 11:24–26 groups Terah’s sons without separately dating their births. No assertion of triplets, firstborn order, or absolute birth year.",
+    "Genesis 11:29–30 childlessness is presented as a narrative tension, without blaming Sarai. Later son promise attributed specifically to Genesis 17:19.",
+    "Genesis 12:3 distinguishes Genesis promise from Paul’s explicit later interpretation in Galatians 3:8. No modern territorial/political guarantee inferred.",
+    "Genesis 12:11–13 distinguishes Abram’s predicted danger from events actually reported; Genesis 20:12 family relationship is attributed to Abram’s later statement and does not excuse concealment of marriage.",
+    "Sarai’s removal and Abram’s increased possessions are described without inventing speech, consent, motives or sexual events. The reason for God’s intervention is grounded in 12:17.",
+    "Kept source-derived language fresh, avoided copying existing essays, and checked every new paragraph against existing overviews and sections.",
+    "Drafts remain saved content and no app source, package, or deployment was changed.",
+    "Independent reviewer requested sharper wording at Genesis 11:5: revised to emphasize that the supposed heaven-reaching tower still requires God to come down and inspect it."
+  ]
+}

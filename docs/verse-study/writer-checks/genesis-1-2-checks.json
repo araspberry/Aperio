@@ -1,0 +1,304 @@
+{
+  "checkedAt": "2026-11-09T13:20:42.079989+00:00",
+  "writer": "AI drafting agent /root/verse_commentary",
+  "status": "writer-checks-complete",
+  "independentAIReview": "completed by /root/word_alignment; final exact-hash record pending separately",
+  "humanTheologicalReview": "pending",
+  "publication": "scratch drafts only; no app or Site integration, packaging, or publishing by writer",
+  "chapters": [
+    {
+      "file": "/Users/alexanderraspberry/Documents/Codex/2026-09-29/ok/work/verse-study-expansion/genesis-1.json",
+      "sha256": "9a5928df9da647c8561ed4f656b797ac547ff45069bcb0e9a44a1d252b962958",
+      "verseCount": 31,
+      "unitCount": 17,
+      "totalWords": 1518,
+      "unitWordCounts": [
+        {
+          "start": 1,
+          "end": 1,
+          "words": 92
+        },
+        {
+          "start": 2,
+          "end": 2,
+          "words": 93
+        },
+        {
+          "start": 3,
+          "end": 3,
+          "words": 94
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "words": 91
+        },
+        {
+          "start": 6,
+          "end": 8,
+          "words": 90
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "words": 83
+        },
+        {
+          "start": 11,
+          "end": 13,
+          "words": 92
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "words": 82
+        },
+        {
+          "start": 16,
+          "end": 19,
+          "words": 89
+        },
+        {
+          "start": 20,
+          "end": 21,
+          "words": 87
+        },
+        {
+          "start": 22,
+          "end": 23,
+          "words": 84
+        },
+        {
+          "start": 24,
+          "end": 25,
+          "words": 86
+        },
+        {
+          "start": 26,
+          "end": 26,
+          "words": 85
+        },
+        {
+          "start": 27,
+          "end": 27,
+          "words": 88
+        },
+        {
+          "start": 28,
+          "end": 28,
+          "words": 100
+        },
+        {
+          "start": 29,
+          "end": 30,
+          "words": 92
+        },
+        {
+          "start": 31,
+          "end": 31,
+          "words": 90
+        }
+      ],
+      "coverage": "complete; each canonical verse covered exactly once in ascending order",
+      "structure": "passed JSON decode, two nonempty paragraphs per unit, all sourceIds resolve",
+      "independentAIReview": "Reviewer /root/word_alignment reported full reading and claim/source checks with no substantive correction; requested citation and pending-human-review metadata changes applied. Final exact-hash review is being recorded separately."
+    },
+    {
+      "file": "/Users/alexanderraspberry/Documents/Codex/2026-09-29/ok/work/verse-study-expansion/genesis-2.json",
+      "sha256": "8d004335bedfc33fb60c8c26457b890ddc05138545cfedbd51c2d6c83bfd5380",
+      "verseCount": 25,
+      "unitCount": 16,
+      "totalWords": 1484,
+      "unitWordCounts": [
+        {
+          "start": 1,
+          "end": 3,
+          "words": 95
+        },
+        {
+          "start": 4,
+          "end": 4,
+          "words": 96
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "words": 104
+        },
+        {
+          "start": 7,
+          "end": 7,
+          "words": 95
+        },
+        {
+          "start": 8,
+          "end": 8,
+          "words": 87
+        },
+        {
+          "start": 9,
+          "end": 9,
+          "words": 103
+        },
+        {
+          "start": 10,
+          "end": 12,
+          "words": 90
+        },
+        {
+          "start": 13,
+          "end": 14,
+          "words": 86
+        },
+        {
+          "start": 15,
+          "end": 15,
+          "words": 85
+        },
+        {
+          "start": 16,
+          "end": 17,
+          "words": 93
+        },
+        {
+          "start": 18,
+          "end": 18,
+          "words": 93
+        },
+        {
+          "start": 19,
+          "end": 20,
+          "words": 97
+        },
+        {
+          "start": 21,
+          "end": 22,
+          "words": 93
+        },
+        {
+          "start": 23,
+          "end": 23,
+          "words": 87
+        },
+        {
+          "start": 24,
+          "end": 24,
+          "words": 97
+        },
+        {
+          "start": 25,
+          "end": 25,
+          "words": 83
+        }
+      ],
+      "coverage": "complete; each canonical verse covered exactly once in ascending order",
+      "structure": "passed JSON decode, two nonempty paragraphs per unit, all sourceIds resolve",
+      "independentAIReview": "Reviewer /root/word_alignment reported full reading and claim/source checks with no substantive correction; requested citation and pending-human-review metadata changes applied. Final exact-hash review is being recorded separately."
+    }
+  ],
+  "sourceChecks": [
+    {
+      "url": "https://biblehub.com/bsb/genesis/1.htm",
+      "method": "web open; primary text/translator/lexicon content read",
+      "checkedClaims": "Genesis 1 narrative sequence and wording; all 31 verses also read in bundled BSB. BibleHub AI summaries were not used."
+    },
+    {
+      "url": "https://biblehub.com/bsb/genesis/2.htm",
+      "method": "web open; primary text/translator/lexicon content read",
+      "checkedClaims": "Genesis 2 narrative sequence and BSB translation footnotes, including LORD/name, mist alternative, living being, man/Adam and rib/side. All 25 verses also read in bundled BSB."
+    },
+    {
+      "url": "https://biblehub.com/bdb/1254.htm",
+      "method": "web open; primary text/translator/lexicon content read",
+      "checkedClaims": "bara creation usage with divine subject; Genesis 1:1,21,27. Lexeme does not by itself specify a technical creation process; NET note supplies explicit ex-nihilo lexical caution."
+    },
+    {
+      "url": "https://biblehub.com/bdb/7307.htm",
+      "method": "web open; primary text/translator/lexicon content read",
+      "checkedClaims": "ruach can denote wind, breath or spirit; translation of Genesis 1:2 acknowledged as debated."
+    },
+    {
+      "url": "https://biblehub.com/bdb/6754.htm",
+      "method": "web open; primary text/translator/lexicon content read",
+      "checkedClaims": "tselem image/likeness, including Genesis 1:26–27; representation linked contextually to entrusted rule."
+    },
+    {
+      "url": "https://bible.org/sites/bible.org/resources/netbible/gen1_notes.htm",
+      "method": "web open; primary text/translator/lexicon content read",
+      "checkedClaims": "Translator notes on beginning/create, Spirit/wind, ordinary-day preference, and Let Us interpretations. Draft distinguishes NET view from alternative readings and later Christian Trinitarian reception."
+    },
+    {
+      "url": "https://bible.usccb.org/bible/genesis/1",
+      "method": "web open; primary text/translator/lexicon content read",
+      "checkedClaims": "NABRE translator notes on literary creation arrangement, sky/dome and ancient perspective, divine council; no modern scientific mechanism asserted."
+    },
+    {
+      "url": "https://biblehub.com/bdb/7673.htm",
+      "method": "web open; primary text/translator/lexicon content read",
+      "checkedClaims": "shabat cease/rest; Genesis 2:2–3 rest as completion rather than divine exhaustion."
+    },
+    {
+      "url": "https://biblehub.com/bdb/5315.htm",
+      "method": "web open; primary text/translator/lexicon content read",
+      "checkedClaims": "nephesh includes living being, person and life; Genesis 2:7 does not alone settle later philosophical body/soul distinctions."
+    },
+    {
+      "url": "https://biblehub.com/bdb/5828.htm",
+      "method": "web open; primary text/translator/lexicon content read",
+      "checkedClaims": "ezer helper/help, including use for God, so word itself does not establish inferior worth."
+    },
+    {
+      "url": "https://biblehub.com/bdb/6763.htm",
+      "method": "web open; primary text/translator/lexicon content read",
+      "checkedClaims": "tsela can denote rib or side; explicit Genesis 2:21–22 usage. Draft does not claim rib is lexically impossible."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/2-7.htm",
+      "method": "web open; primary text/translator/lexicon content read",
+      "checkedClaims": "adam/adamah forms and living-being wording; Hebrew sound association explained without metaphysical extrapolation."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/2-18.htm",
+      "method": "web open; primary text/translator/lexicon content read",
+      "checkedClaims": "ezer and kenegdo forms; corresponding/suitable helper sense."
+    },
+    {
+      "url": "https://bible.org/sites/bible.org/resources/netbible/gen2_notes.htm",
+      "method": "web open; primary text/translator/lexicon content read",
+      "checkedClaims": "Notes on account formula, distinct narrative emphasis and authorship discussions, field growth/water, adam/adamah, emphatic death warning, helper/counterpart, debated formed/had formed chronology, and ish/ishah wordplay. Draft does not treat alternatives as settled."
+    },
+    {
+      "url": "https://bible.usccb.org/bible/genesis/2",
+      "method": "web open; primary text/translator/lexicon content read",
+      "checkedClaims": "Translator notes on knowledge of good/evil interpretations, uncertain river identifications, helper, man/woman wordplay and one-flesh kinship."
+    },
+    {
+      "url": "https://biblehub.com/bsb/genesis/3.htm",
+      "method": "Read corresponding verses directly from local bundled BSB bible.json; URL is reader-facing primary-text reference, not separately fetched.",
+      "checkedClaims": "Genesis 3:7–10,17,22,24: later shame/hiding, painful toil, and tree of life."
+    },
+    {
+      "url": "https://biblehub.com/bsb/genesis/9.htm",
+      "method": "Read verse directly from local bundled BSB bible.json; URL is reader-facing primary-text reference, not separately fetched.",
+      "checkedClaims": "Genesis 9:3: later permission concerning food."
+    },
+    {
+      "url": "https://biblehub.com/bsb/exodus/20.htm",
+      "method": "Read verses directly from local bundled BSB bible.json; URL is reader-facing primary-text reference, not separately fetched.",
+      "checkedClaims": "Exodus 20:8–11: Sabbath command appeals to creation."
+    }
+  ],
+  "localReferencesRead": [
+    "/Users/alexanderraspberry/Documents/Codex/2026-09-29/ok/aperio/PRODUCT-DIRECTION.md",
+    "/Users/alexanderraspberry/Documents/Codex/2026-09-29/ok/aperio-ios/Aperio/Content/data/bible.json",
+    "/Users/alexanderraspberry/Documents/Codex/2026-09-29/ok/aperio-ios/Aperio/Content/data/commentary/genesis-1.json",
+    "/Users/alexanderraspberry/Documents/Codex/2026-09-29/ok/aperio-ios/Aperio/Content/data/commentary/genesis-2.json"
+  ],
+  "editorialChecks": [
+    "Original verse-unit prose authored for these drafts; existing chapter essays consulted only for continuity, with no paragraphs copied.",
+    "Every unit explains its stated verse or short coherent group; no chapter overview relabeled as verse notes.",
+    "Contested creation chronology, Spirit/wind, Let Us, knowledge tree, helper, rib/side and Genesis 2:19 interpretations qualified.",
+    "Canonical connections distinguished from the immediate passage; no automatic contemporary prediction or scientific chronology asserted.",
+    "All notes remain saved editorial drafts; independent AI review does not constitute human theological approval."
+  ]
+}

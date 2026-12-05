@@ -1,0 +1,315 @@
+{
+  "checkedAt": "2026-11-09T13:43:17.195337+00:00",
+  "writer": "AI drafting agent /root/verse_commentary",
+  "status": "writer-checks-complete",
+  "independentAIReview": "passed: reviewer /root/word_alignment completed full reading and source checks of final bytes; exact-hash record in genesis-9-12-independent-review.json; human theological review remains pending",
+  "humanTheologicalReview": "pending",
+  "publication": "scratch drafts only; no app edits, packaging or deployment by writer",
+  "chapters": [
+    {
+      "file": "/Users/alexanderraspberry/Documents/Codex/2026-09-29/ok/work/verse-study-expansion/genesis-9.json",
+      "sha256": "fb0e6ff256ffd4b7732ec323ec154ee39e5d4ebf44a7aa3a342ab096ac78420b",
+      "verseCount": 29,
+      "unitCount": 18,
+      "totalWords": 1730,
+      "unitWordCounts": [
+        {
+          "start": 1,
+          "end": 1,
+          "words": 85
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "words": 104
+        },
+        {
+          "start": 4,
+          "end": 4,
+          "words": 93
+        },
+        {
+          "start": 5,
+          "end": 5,
+          "words": 98
+        },
+        {
+          "start": 6,
+          "end": 6,
+          "words": 99
+        },
+        {
+          "start": 7,
+          "end": 7,
+          "words": 96
+        },
+        {
+          "start": 8,
+          "end": 10,
+          "words": 97
+        },
+        {
+          "start": 11,
+          "end": 11,
+          "words": 91
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "words": 97
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "words": 90
+        },
+        {
+          "start": 16,
+          "end": 17,
+          "words": 92
+        },
+        {
+          "start": 18,
+          "end": 19,
+          "words": 94
+        },
+        {
+          "start": 20,
+          "end": 21,
+          "words": 98
+        },
+        {
+          "start": 22,
+          "end": 22,
+          "words": 96
+        },
+        {
+          "start": 23,
+          "end": 23,
+          "words": 93
+        },
+        {
+          "start": 24,
+          "end": 25,
+          "words": 112
+        },
+        {
+          "start": 26,
+          "end": 27,
+          "words": 97
+        },
+        {
+          "start": 28,
+          "end": 29,
+          "words": 98
+        }
+      ],
+      "coverage": "all verses exactly once in canonical sequence",
+      "structure": "JSON decode, nonempty two-paragraph units and sourceIds passed",
+      "twelveWordOverlapWithExistingChapterEssay": []
+    },
+    {
+      "file": "/Users/alexanderraspberry/Documents/Codex/2026-09-29/ok/work/verse-study-expansion/genesis-10.json",
+      "sha256": "731574960f14f0d0689f63545e91f3d3cc41d0101cc2f59696855405cffc3dce",
+      "verseCount": 32,
+      "unitCount": 15,
+      "totalWords": 1427,
+      "unitWordCounts": [
+        {
+          "start": 1,
+          "end": 1,
+          "words": 97
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "words": 98
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "words": 97
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "words": 94
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "words": 96
+        },
+        {
+          "start": 10,
+          "end": 12,
+          "words": 103
+        },
+        {
+          "start": 13,
+          "end": 14,
+          "words": 94
+        },
+        {
+          "start": 15,
+          "end": 18,
+          "words": 94
+        },
+        {
+          "start": 19,
+          "end": 20,
+          "words": 91
+        },
+        {
+          "start": 21,
+          "end": 21,
+          "words": 93
+        },
+        {
+          "start": 22,
+          "end": 23,
+          "words": 85
+        },
+        {
+          "start": 24,
+          "end": 25,
+          "words": 97
+        },
+        {
+          "start": 26,
+          "end": 29,
+          "words": 98
+        },
+        {
+          "start": 30,
+          "end": 31,
+          "words": 94
+        },
+        {
+          "start": 32,
+          "end": 32,
+          "words": 96
+        }
+      ],
+      "coverage": "all verses exactly once in canonical sequence",
+      "structure": "JSON decode, nonempty two-paragraph units and sourceIds passed",
+      "twelveWordOverlapWithExistingChapterEssay": []
+    }
+  ],
+  "sourceChecks": [
+    {
+      "url": "https://biblehub.com/bsb/genesis/9.htm",
+      "method": "web primary text/translator/lexicon read",
+      "checkedClaims": "Chapter text and footnotes checked; also actual bundled BSB read. Chapters 6:18 and 9 covenant sequence compared. BibleHub AI summaries not used."
+    },
+    {
+      "url": "https://biblehub.com/bsb/genesis/10.htm",
+      "method": "web primary text/translator/lexicon read",
+      "checkedClaims": "Chapter text and footnotes checked; Nimrod ambiguity, Shinar/Babylonia, Philistine parenthesis, older brother alternative, Peleg and variants noted. AI summaries not used."
+    },
+    {
+      "url": "https://bible.org/sites/bible.org/resources/netbible/gen9_notes.htm",
+      "method": "web primary text/translator/lexicon read",
+      "checkedClaims": "Blood/life wording, accountability, qeshet weapon symbolism as disputed, Noah’s nakedness and narrated actions, Canaan-specific curse, servant-of-servants intensification, Japheth wordplay."
+    },
+    {
+      "url": "https://www.biblegateway.com/passage/?search=Genesis+9%3A27&version=NET",
+      "method": "web primary text/translator/lexicon read",
+      "checkedClaims": "Updated primary NET translator notes explicitly discuss God or Japheth as unstated subject of dwelling. Old bible.org notes page does not include this fuller discussion."
+    },
+    {
+      "url": "https://bible.org/sites/bible.org/resources/netbible/gen10_notes.htm",
+      "method": "web primary text/translator/lexicon read",
+      "checkedClaims": "Geographical/name discussions, Nimrod prominence and ambiguous Asshur subject, Mizraim/Egypt, Philistine parenthesis, Shem/Japheth reading, Peleg division and Babel. Whole page read in successive chunks; several speculative identifications deliberately not adopted."
+    },
+    {
+      "url": "https://bible.usccb.org/bible/genesis/9",
+      "method": "web primary text/translator/lexicon read",
+      "checkedClaims": "Primary translator notes read for blood/life, image dignity, covenant scope, family oracle and Japheth sound-play. Unsupported explanation that Noah could not know wine’s effects not adopted."
+    },
+    {
+      "url": "https://bible.usccb.org/bible/genesis/10",
+      "method": "web primary text/translator/lexicon read",
+      "checkedClaims": "Primary translator notes on family unity, broad ancient geographical/social organization, Madai/Medes and Javan/Greeks. Did not adopt obsolete racial classifications or speculative Nimrod identification."
+    },
+    {
+      "url": "https://biblehub.com/bdb/5315.htm",
+      "method": "web primary text/translator/lexicon read",
+      "checkedClaims": "nephesh H5315: life/living being; blood/life association checked against primary verse and NET9 note."
+    },
+    {
+      "url": "https://biblehub.com/bdb/7198.htm",
+      "method": "web primary text/translator/lexicon read",
+      "checkedClaims": "qeshet H7198: weapon bow and rainbow; precise entry verified against Genesis9:13 morphology."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/9-13.htm",
+      "method": "web primary text/translator/lexicon read",
+      "checkedClaims": "qeshet/berit word forms and H7198 identifier verified."
+    },
+    {
+      "url": "https://biblehub.com/bdb/2142.htm",
+      "method": "web primary text/translator/lexicon read",
+      "checkedClaims": "zakar H2142: divine remembrance of persons and covenant, often related to action; Genesis8:1,9:15–16 explicitly indexed."
+    },
+    {
+      "url": "https://biblehub.com/bdb/1471.htm",
+      "method": "web primary text/translator/lexicon read",
+      "checkedClaims": "goy H1471: nation/people; plural goyim in Genesis10:5,20,31,32."
+    },
+    {
+      "url": "https://biblehub.com/bdb/6385.htm",
+      "method": "web primary text/translator/lexicon read",
+      "checkedClaims": "palag H6385: divide/separate; Genesis10:25 and speech division in Psalm55. No geological mechanism supplied."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/10-30.htm",
+      "method": "web primary text/translator/lexicon read",
+      "checkedClaims": "Mesha/Sephar morphology and identifiers verified."
+    },
+    {
+      "url": "https://biblehub.com/bdb/4852.htm",
+      "method": "web primary text/translator/lexicon read",
+      "checkedClaims": "Mesha: competing proposed geographical identifications; no precise modern location asserted."
+    },
+    {
+      "url": "https://biblehub.com/bdb/5611.htm",
+      "method": "web primary text/translator/lexicon read",
+      "checkedClaims": "Sephar: proposed South Arabian location and cautions/dispute over identification."
+    }
+  ],
+  "localPrimaryChecks": {
+    "path": "/Users/alexanderraspberry/Documents/Codex/2026-09-29/ok/aperio-ios/Aperio/Content/data/bible.json",
+    "references": [
+      "Genesis1:26–31",
+      "Genesis2:7",
+      "Genesis4:10",
+      "Genesis5",
+      "Genesis6:18",
+      "Genesis8:1",
+      "Genesis9 (all)",
+      "Genesis10 (all)",
+      "Genesis11:1–27",
+      "Genesis12:1–6",
+      "Genesis14:13",
+      "Leviticus17:10–14",
+      "Amos9:7"
+    ],
+    "note": "Canonical links checked against bundled Scripture. Reader-facing BSB links supplied without claiming each cross-reference URL separately fetched."
+  },
+  "excludedLookups": [
+    {
+      "url": "https://biblehub.com/bdb/7188.htm",
+      "reason": "Wrong entry qashach encountered; excluded. Correct qeshet H7198 verified using actual Genesis9:13 Hebrew morphology."
+    }
+  ],
+  "editorialChecks": [
+    "Original close-reading notes with complete exact verse coverage.",
+    "No dated chronology, geological mechanism, racial hierarchy or arbitrary modern nation identification asserted.",
+    "Canaan named specifically; no invented sexual act in Genesis9:22; narrator’s limits preserved.",
+    "Blood/accountability discussed as passage interpretation, not a prescription for contemporary legal action.",
+    "Noah’s covenant explicitly begins in Genesis6:18; chapters9–10 locate promises and families in narrative sequence.",
+    "Nimrod/Asshur subject, Shem/Japheth birth order, Philistine parenthesis and Peleg division qualified.",
+    "Sources support actual lexical details and narrative/canonical claims; human theological review remains pending."
+  ]
+}

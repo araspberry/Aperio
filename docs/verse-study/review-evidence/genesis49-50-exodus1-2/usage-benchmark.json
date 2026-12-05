@@ -1,0 +1,39 @@
+{
+  "scope": "Owner-requested next-four-chapter benchmark at unchanged editorial/review standard",
+  "startedAt": "2026-11-10T23:25:02Z",
+  "measuredThrough": "2026-11-10T23:39:57Z",
+  "elapsedSeconds": 895.0,
+  "elapsedMinutes": 14.92,
+  "batch": [
+    "Genesis49",
+    "Genesis50",
+    "Exodus1",
+    "Exodus2"
+  ],
+  "chapters": 4,
+  "verses": 106,
+  "units": 61,
+  "paragraphWords": 6420,
+  "weeklyMeter": {
+    "usedPercentBefore": 57,
+    "usedPercentAfter": 77,
+    "increasePercentagePoints": 20,
+    "remainingPercentAfter": 23,
+    "windowDurationMins": 10080,
+    "resetsAt": 1794925110,
+    "sameWindow": true
+  },
+  "additionalCreditBalanceBefore": "0",
+  "additionalCreditBalanceAfter": "0",
+  "exactTaskCreditsConsumed": null,
+  "ordinaryUsageAllowedAfter": true,
+  "limitations": [
+    "The meter is account-wide and rounded; activity elsewhere and reporting delay may contribute. The 20-point increase is observed during the interval, not proven exact attribution to this batch.",
+    "No exact task-credit/token breakdown is exposed. The unchanged zero additional-credit balance does not imply zero resource use or establish a conversion from plan percentage to purchasable credits.",
+    "This is a single sample; chapter length/difficulty, research, revisions, context and rate limits vary. No reliable whole-Bible cost or calendar completion guarantee follows.",
+    "The measurement ends after substantive work, review, validation, simulator refresh and initial records. This final measurement write-up and user reply follow the end snapshot."
+  ],
+  "quality": "Both writers, primary and separate reviewer retained full content/source review, final corrections and exact-hash checks. All 18 pipeline/content tests passed; checked simulator bundle installed and launched.",
+  "release": "Local preview only; human theological review pending; no public/mobile release.",
+  "decision": "No automatic speed/schedule change. Owner can assess the measured cost before choosing a faster workflow."
+}

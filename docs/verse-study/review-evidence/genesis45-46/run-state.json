@@ -1,0 +1,70 @@
+{
+  "triggeredAt": "2026-11-10T21:47:04.018Z",
+  "batch": "Genesis45–46",
+  "batchSizing": "Two chapters,62verses: reconciliation/providence and a difficult family genealogy with textual counting questions.",
+  "status": "Completed locally: exact reviewed drafts integrated, validation passed and simulator refreshed.",
+  "assignments": {
+    "genesis45": "/root/genesis13_14",
+    "genesis46": "/root/genesis15_16",
+    "independentReview": "/root/genesis6_evidence"
+  },
+  "baselineCoverage": {
+    "targetBooks": 66,
+    "targetChapters": 1189,
+    "targetVerses": 31102,
+    "reviewedChapters": 46,
+    "reviewedVerses": 1431,
+    "reviewedUnits": 778,
+    "remainingChapters": 1143,
+    "completedBooks": []
+  },
+  "humanTheologicalReview": "pending",
+  "release": "Local preview only; release hold unchanged.",
+  "resume": "Start with Genesis 47. Check active agents and saved drafts before assigning. Genesis 49 has difficult poetic and interpretive material; size the next batch accordingly. Preserve the release hold.",
+  "phase": "Integrated and validated; local simulator installed and launched",
+  "draftCounts": {
+    "chapters": 2,
+    "verses": 62,
+    "units": 35,
+    "paragraphs": 70,
+    "paragraphWords": 3803
+  },
+  "completedAt": "2026-11-10T22:01:53.545438+00:00",
+  "finalCoverage": {
+    "targetBooks": 66,
+    "targetChapters": 1189,
+    "targetVerses": 31102,
+    "reviewedChapters": 48,
+    "reviewedVerses": 1493,
+    "reviewedUnits": 813,
+    "remainingChapters": 1141,
+    "completedBooks": []
+  },
+  "verificationRecord": "docs/verse-study/verification-2026-11-10-genesis45-46.json",
+  "nextChapters": [
+    {
+      "bookIndex": 0,
+      "book": "Genesis",
+      "chapter": 47,
+      "verses": 31
+    },
+    {
+      "bookIndex": 0,
+      "book": "Genesis",
+      "chapter": 48,
+      "verses": 22
+    },
+    {
+      "bookIndex": 0,
+      "book": "Genesis",
+      "chapter": 49,
+      "verses": 33
+    },
+    {
+      "bookIndex": 0,
+      "book": "Genesis",
+      "chapter": 50,
+      "verses": 26
+    }
+  ]
+}

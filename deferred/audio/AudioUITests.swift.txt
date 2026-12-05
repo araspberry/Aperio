@@ -1,0 +1,70 @@
+    func testContinuousBackgroundAudio() {
+        continueAfterFailure = false
+        let app = XCUIApplication()
+        app.launchEnvironment["APERIO_UI_TEST"] = "1"
+        app.launch()
+        app.open(URL(string:"aperio://reader/#Psalm/117/1")!)
+        XCTAssertTrue(app.buttons["reader.audioToggle"].waitForExistence(timeout:20))
+        XCTAssertFalse(app.buttons["audio.play"].exists)
+        app.buttons["reader.audioToggle"].tap()
+        XCTAssertTrue(app.buttons["audio.play"].waitForExistence(timeout:20))
+        XCTAssertFalse(app.sliders["Audio position"].exists)
+        app.buttons["audio.play"].tap()
+        XCTAssertFalse(app.sliders["Audio position"].exists,"Play must not expand details")
+        app.buttons["audio.expand"].tap()
+        let advancing = XCTNSPredicateExpectation(predicate:NSPredicate(format:"label != %@", "0:00"),object:app.staticTexts["audio.elapsed"])
+        XCTAssertEqual(XCTWaiter.wait(for:[advancing],timeout:25),.completed)
+        app.buttons["reader.audioToggle"].tap()
+        XCTAssertFalse(app.buttons["audio.play"].exists)
+        XCTAssertEqual(app.buttons["reader.audioToggle"].value as? String,"Playing")
+        app.buttons["reader.audioToggle"].tap()
+        app.buttons["audio.expand"].tap()
+        app.sliders["Audio position"].adjust(toNormalizedSliderPosition:0.98)
+        XCUIDevice.shared.press(.home)
+        // Allow the actual chapter end and the next recording to start in background.
+        Thread.sleep(forTimeInterval:12)
+        app.activate()
+        let next = XCTNSPredicateExpectation(predicate:NSPredicate(format:"label CONTAINS %@", "Psalm 118"),object:app.buttons["reader.passagePicker"])
+        XCTAssertEqual(XCTWaiter.wait(for:[next],timeout:15),.completed)
+        XCTAssertTrue(app.buttons["audio.play"].label.contains("Pause"))
+        app.buttons["audio.play"].tap()
+        app.buttons["audio.expand"].tap()
+        XCTAssertFalse(app.sliders["Audio position"].exists)
+    }
+
+    func testBSBAudioDownloadAndPlayback() {
+        continueAfterFailure = false
+        let app = XCUIApplication()
+        app.launchEnvironment["APERIO_UI_TEST"] = "1"
+        app.launch()
+        app.open(URL(string:"aperio://reader/#Psalm/117/1")!)
+        XCTAssertTrue(app.buttons["reader.audioToggle"].waitForExistence(timeout:20))
+        XCTAssertFalse(app.buttons["audio.play"].exists)
+        app.buttons["reader.audioToggle"].tap()
+        XCTAssertTrue(app.buttons["audio.expand"].waitForExistence(timeout:20))
+        app.buttons["audio.expand"].tap()
+        XCTAssertTrue(app.staticTexts.matching(NSPredicate(format:"label BEGINSWITH %@", "Bob Souer · BSB")).firstMatch.exists)
+        let download = app.buttons["Download chapter"]
+        if !app.staticTexts["Saved on this device"].exists { XCTAssertTrue(download.waitForExistence(timeout:5)); download.tap() }
+        XCTAssertTrue(app.staticTexts["Saved on this device"].waitForExistence(timeout:90))
+        app.terminate(); app.launch()
+        app.open(URL(string:"aperio://reader/#Psalm/117/1")!)
+        XCTAssertTrue(app.buttons["reader.audioToggle"].waitForExistence(timeout:20))
+        XCTAssertFalse(app.buttons["audio.play"].exists)
+        app.buttons["reader.audioToggle"].tap()
+        XCTAssertTrue(app.buttons["audio.expand"].waitForExistence(timeout:20))
+        app.buttons["audio.expand"].tap()
+        XCTAssertTrue(app.staticTexts["BSB · Available offline"].waitForExistence(timeout:20))
+        app.buttons["audio.play"].tap()
+        let advancing = XCTNSPredicateExpectation(predicate:NSPredicate(format:"label != %@", "0:00"),object:app.staticTexts["audio.elapsed"])
+        XCTAssertEqual(XCTWaiter.wait(for:[advancing],timeout:15),.completed)
+        XCTAssertTrue(app.buttons["audio.play"].label.contains("Pause"))
+        let shot = XCTAttachment(screenshot:app.screenshot()); shot.name = "BSB offline audio controls"; shot.lifetime = .keepAlways; add(shot)
+        app.buttons["audio.play"].tap()
+        app.open(URL(string:"aperio://reader/#Psalm/118/1")!)
+        XCTAssertTrue(app.buttons["reader.audioToggle"].waitForExistence(timeout:10))
+        if !app.buttons["audio.play"].exists { app.buttons["reader.audioToggle"].tap() }
+        XCTAssertTrue(app.buttons["audio.play"].waitForExistence(timeout:10))
+        XCTAssertEqual(app.buttons["audio.play"].label,"Play BSB chapter audio")
+    }
+

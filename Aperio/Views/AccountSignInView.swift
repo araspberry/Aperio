@@ -50,7 +50,7 @@ struct AccountSignInView: View {
                         Text(conflict.cloud?.note ?? "Removed from your account.")
                         Button("Keep device version") { personal.resolveStudyConflict(conflict.id,useDevice:true) }
                         Button("Keep website version") { personal.resolveStudyConflict(conflict.id,useDevice:false) }
-                    }.font(.subheadline).padding(16).background(.white,in:RoundedRectangle(cornerRadius:14))
+                    }.font(.subheadline).padding(16).background(Theme.card,in:RoundedRectangle(cornerRadius:14))
                 }
                 Button("Sign out") { signingOut = true }
                 Button("Delete Aperio account",role:.destructive) { deleting = true }.disabled(account.busy)

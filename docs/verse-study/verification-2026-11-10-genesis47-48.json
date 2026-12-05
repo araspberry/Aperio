@@ -1,0 +1,139 @@
+{
+  "date": "2026-11-10",
+  "verifiedAt": "2026-11-10T23:05:50.992909+00:00",
+  "triggeredAt": "2026-11-10T22:51:34.855Z",
+  "scope": "Genesis47–48 saved close-reading commentary; local iOS preview only",
+  "batchSizing": "Two chapters,53 verses, allowing close treatment of famine-era dependence and gratitude, textual variants, Jacob’s adoption/blessing, divine shepherding/redemption and uncertain land acquisition. Saved work/active agents checked first.",
+  "coverage": {
+    "targetBooks": 66,
+    "targetChapters": 1189,
+    "targetVerses": 31102,
+    "reviewedChapters": 50,
+    "reviewedVerses": 1546,
+    "reviewedUnits": 844,
+    "remainingChapters": 1139,
+    "completedBooks": []
+  },
+  "exactManifestSha256": "54f826c5874faca25c669a331219c6590a04e291a0a7942bd13c126051912c7e",
+  "batch": {
+    "chapters": 2,
+    "units": 31,
+    "verses": 53,
+    "paragraphs": 62,
+    "paragraphWords": 3338
+  },
+  "independentReviewRecords": [
+    {
+      "file": "docs/verse-study/reviews/genesis-47-48-independent-review.json",
+      "sha256": "b89ad03afe2779adf2a9ff51ff9d33ed9542c094899ed38569d882fc24b10013"
+    }
+  ],
+  "checks": [
+    {
+      "check": "Independent AI content review",
+      "result": "passed",
+      "scope": "Every unit, paragraph and source entry read; all final label/heading refinements and both complete writer records reread. Exact frozen draft and writer-record hashes verified and sealed. No unresolved required corrections. Human theological review pending."
+    },
+    {
+      "check": "Parent content reading",
+      "result": "passed",
+      "scope": "All31 units,62 paragraphs and55 source entries read, including final refinements. Both full writer records, sealed independent review, validation and finalized research read. Parent evidence records25 successful web sources and39 local passage groups, with actual scope and limits retained."
+    },
+    {
+      "check": "Exact-byte integration and corpus audit",
+      "result": "passed",
+      "scope": "All50 saved chapters match independent-review hashes with complete ordered coverage and resolved sources. No duplicate paragraphs. Both new drafts and all copied evidence match original bytes; all48 prior chapter files preserved."
+    },
+    {
+      "check": "Integration pipeline regression tests",
+      "result": "passed",
+      "tests": 10,
+      "failures": 0,
+      "log": "docs/verse-study/review-evidence/genesis47-48/aperio-genesis47-48-pipeline-tests.log"
+    },
+    {
+      "check": "Swift VerseStudyTests",
+      "result": "passed",
+      "tests": 8,
+      "failures": 0,
+      "log": "docs/verse-study/review-evidence/genesis47-48/aperio-genesis47-48-content-tests.log"
+    },
+    {
+      "check": "Debug simulator build",
+      "result": "passed",
+      "log": "docs/verse-study/review-evidence/genesis47-48/aperio-genesis47-48-preview-build.log"
+    },
+    {
+      "check": "Compiled resource comparison",
+      "result": "passed",
+      "scope": "Built manifest and all50 chapter files match reviewed source hashes. An initial ad hoc check duplicated a path segment and stopped; corrected read-only path check passed without source/build changes.",
+      "record": "docs/verse-study/review-evidence/genesis47-48/compiled-resource-check.json"
+    },
+    {
+      "check": "Simulator installation and normal-profile launch",
+      "result": "passed",
+      "device": "F94E7BC9-8147-43D1-A576-8784BE142410",
+      "installExitCode": 0,
+      "launchExitCode": 0,
+      "launchPID": 37231,
+      "version": "2.0.2",
+      "build": "33",
+      "note": "Installation exit0 confirmed before normal-profile launch. Existing profile preserved. No fresh visual inspection or complete UI-suite pass claimed."
+    },
+    {
+      "check": "Preexisting work preservation",
+      "result": "passed",
+      "scope": "All14 current baseline files retain exact hashes, including approved olive/frameless near-white Strong’s popup and preexisting native/Site edits. All48 previously reviewed chapters unchanged.",
+      "record": "docs/verse-study/review-evidence/genesis47-48/preservation-check.json"
+    },
+    {
+      "check": "Visual UI inspection",
+      "result": "not rerun",
+      "reason": "Content-only batch; rendering/content tests passed and checked bundle installed/launched. No fresh visual or complete UI-suite claim."
+    },
+    {
+      "check": "Whitespace and final records",
+      "result": "passed",
+      "scope": "Native and Site git diff --check passed. Final coverage totals agree with source manifest; six frozen draft/check/review/validation files verified unchanged."
+    }
+  ],
+  "reviewEvidenceDirectories": [
+    "docs/verse-study/review-evidence/genesis47-48"
+  ],
+  "nextChapters": [
+    {
+      "bookIndex": 0,
+      "book": "Genesis",
+      "chapter": 49,
+      "verses": 33
+    },
+    {
+      "bookIndex": 0,
+      "book": "Genesis",
+      "chapter": 50,
+      "verses": 26
+    },
+    {
+      "bookIndex": 1,
+      "book": "Exodus",
+      "chapter": 1,
+      "verses": 22
+    },
+    {
+      "bookIndex": 1,
+      "book": "Exodus",
+      "chapter": 2,
+      "verses": 25
+    }
+  ],
+  "humanTheologicalReview": "pending",
+  "publication": "Local preview only. No archive, version bump, package, store upload/submission, public Site deployment, audience change or Android release.",
+  "newerDirectionPreserved": "Strong’s popup remains Theme.olive (#536143) on frameless #FAFAFA; no UI changes in this batch.",
+  "automation": {
+    "id": "continue-aperio-commentary",
+    "heartbeatProcessed": "2026-11-10T22:51:34.855Z",
+    "changedThisRun": false,
+    "note": "Observed heartbeat and completed work recorded; no fresh scheduler-state inspection or remaining-account-usage forecast claimed."
+  },
+  "legacyEssayFollowups": "Known older Genesis6/9 essay issues remain separate; no legacy essay changes."
+}

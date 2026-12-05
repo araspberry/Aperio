@@ -1,0 +1,628 @@
+{
+  "reviewer": "exodus11_12_review",
+  "reviewDate": "2026-11-10",
+  "decision": "passed-independent-ai-review-for-preview",
+  "humanTheologicalReview": "pending",
+  "actualChecks": [
+    "Independently read all 29 final units, 58 paragraphs and 28 source entries; assessed narrative detail, coverage, difficult interpretation, canonical context and lexical claims against actual supporting sources.",
+    "Read every entry of the complete writer evidence. The three parent-frozen hashes equal the exact unchanged bytes already fully read; no duplicate prose reread was claimed.",
+    "Independently read all relevant named primary and translator/lexical sources. Verified actual twilight and pasach forms, contextual matches and etymological limits; no NLT word alignment claimed.",
+    "Checked firstborn grief, absence of invented individual guilt, granted valuables, unidentified destroyer, limited number/date claims, historical participation rules and explicitly later Christian connections.",
+    "Imported native verse_study.py and validated exact ordered coverage against bundled canon, paragraph structure, editorial-draft/human-review status, and complete source resolution/use. Results saved in reviewer-validation.json.",
+    "Independently checked normalized exact paragraphs and 12-word sequences against all 62 current native chapters and both corresponding legacy essays; no matches. This is a limited local check, not global originality certification.",
+    "No required corrections found, no drafts edited, and no app integration, build, packaging or release performed."
+  ],
+  "perUnitChecks": [
+    {
+      "chapter": 11,
+      "range": "1–1",
+      "check": "Exodus 6:1 supplies the promised expulsion; 10:24 supplies the withheld livestock. The unit preserves the future tense before departure.",
+      "sourceIds": [
+        "ex11",
+        "ex10",
+        "ex6"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 11,
+      "range": "2–3",
+      "check": "NET 11 note 5 confirms asking; 3:21–22 and 12:35–36 give promised favor and actual granting. No repayment deception is inferred, and Egyptian respect is distinguished from royal refusal.",
+      "sourceIds": [
+        "ex11",
+        "ex3",
+        "ex12",
+        "net11"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 11,
+      "range": "4–6",
+      "check": "The throne-to-hand-mill range and great cry are read alongside 4:22–23 and 1:22. The commentary acknowledges the enslaved woman’s loss and leaves individual guilt and the moral difficulty unresolved.",
+      "sourceIds": [
+        "ex11",
+        "ex4",
+        "ex1"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 11,
+      "range": "7–8",
+      "check": "The threatening-dog image contrasts with the cry without supplying dog symbolism. NET note 1 supports the explicitly possible parenthesis/same-audience reading; anger and future pleading remain textual.",
+      "sourceIds": [
+        "ex11",
+        "ex10",
+        "net11"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 11,
+      "range": "9–10",
+      "check": "The narrator names divine hardening; 9:34 independently names Pharaoh’s sin and hardening. The commentary preserves both without claiming a complete mechanism of human freedom.",
+      "sourceIds": [
+        "ex11",
+        "ex9"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 12,
+      "range": "1–2",
+      "check": "Month reckoning starts from the coming rescue while the speakers remain in Egypt. Exodus 13:3–4 confirms the remembrance/Abib link; no modern date or extra calendar history is asserted.",
+      "sourceIds": [
+        "ex12",
+        "ex13"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 12,
+      "range": "3–4",
+      "check": "Household sharing follows the text’s actual numbers-and-appetite provision. The interpretation of practical cooperation does not import a later minimum group size.",
+      "sourceIds": [
+        "ex12"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 12,
+      "range": "5–6",
+      "check": "Sheep or goat, physical condition, age and dates follow the BSB. The Hebrew table verifies ben ha-arbayim; NET note 21 supports the qualified interval rather than a precise clock hour.",
+      "sourceIds": [
+        "ex12",
+        "heb12_6",
+        "net12"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 12,
+      "range": "7–8",
+      "check": "Doorframe and meal occupy the same home. The bread connection is explicit in 12:39 and Deuteronomy 16:3; the text’s silence about herb symbolism is preserved.",
+      "sourceIds": [
+        "ex12",
+        "deut16"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 12,
+      "range": "9–10",
+      "check": "Roasting, included animal parts and burning leftovers are all checked against the directions. The comments avoid unsupported body-part or cooking-method allegory.",
+      "sourceIds": [
+        "ex12"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 12,
+      "range": "11–11",
+      "check": "Travel dress, sandals, staff and haste anticipate 12:31–39. The divine rescue interpretation follows the narrative and the application is bounded to this departure.",
+      "sourceIds": [
+        "ex12"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 12,
+      "range": "12–13",
+      "check": "The actual upasachti form and BDB H6452 link Exodus with Isaiah 31:5. Protection follows both contexts; the commentary distinguishes that evidence from an uncertain word origin and keeps judgment and sign explicit.",
+      "sourceIds": [
+        "ex12",
+        "heb12_13",
+        "bdb6452",
+        "isa31",
+        "net12"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 12,
+      "range": "14–14",
+      "check": "The feast and lasting statute establish recurring remembrance; the chapter’s own children’s questions warrant the teaching connection without etymological claims.",
+      "sourceIds": [
+        "ex12"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 12,
+      "range": "15–16",
+      "check": "Seven days, assemblies and food preparation exception are accurate. NET note 47 supports serious exclusion/divine punishment while the mechanism of cutting off remains unspecified.",
+      "sourceIds": [
+        "ex12",
+        "net12"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 12,
+      "range": "17–18",
+      "check": "The accomplished-action wording stands inside advance instructions, and evening boundaries remain fourteenth through twenty-first. No forced scene chronology is supplied.",
+      "sourceIds": [
+        "ex12"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 12,
+      "range": "19–20",
+      "check": "The native/resident rule is kept within the community. All of 1 Corinthians 5 establishes Paul’s later disciplinary/ethical use and explicit Christ-Passover statement; it is not backdated into Exodus.",
+      "sourceIds": [
+        "ex12",
+        "cor5"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 12,
+      "range": "21–23",
+      "check": "Hyssop, doorframe, basin and staying inside are textual. The destroyer remains unnamed and subordinate to the LORD’s permission; no species or Satan identification is added.",
+      "sourceIds": [
+        "ex12"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 12,
+      "range": "24–25",
+      "check": "Future service in the promised land is supported by 6:8. Interpretation concerns memory after settlement, without claiming unchanged detailed later ritual arrangements.",
+      "sourceIds": [
+        "ex12",
+        "ex6"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 12,
+      "range": "26–28",
+      "check": "Children’s question, the response about spared homes, worship and subsequent action retain their order. Exodus 13:8 warrants personal participation in remembered deliverance.",
+      "sourceIds": [
+        "ex12",
+        "ex13"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 12,
+      "range": "29–30",
+      "check": "The palace/prison/livestock range and wailing are accurately retained. The commentary neither invents a charge against the captive’s firstborn nor lets liberation erase bereavement.",
+      "sourceIds": [
+        "ex12",
+        "ex11"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 12,
+      "range": "31–33",
+      "check": "Livestock release reverses 10:24; Egyptian urgency fulfills the earlier warning. Pharaoh’s blessing request is stated without asserting conversion or an undocumented motive.",
+      "sourceIds": [
+        "ex12",
+        "ex10",
+        "ex11"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 12,
+      "range": "34–36",
+      "check": "Unfinished dough and granted valuables follow the text; 3:21–22 and Genesis 15:14 support the promise connection. Plunder language is explained through stated asking/receiving, not theft or a dishonest loan.",
+      "sourceIds": [
+        "ex12",
+        "ex3",
+        "gen15"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 12,
+      "range": "37–39",
+      "check": "About 600,000 refers to the reported men, with additional dependents and a mixed company. No exact total, group origins, motives or modern site identifications are manufactured; bread is explained by 12:39.",
+      "sourceIds": [
+        "ex12",
+        "ex10"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 12,
+      "range": "40–41",
+      "check": "The BSB reports 430 years of residence; Exodus 1 locates oppressive policy after Joseph’s era. The unit declines unsupported Pharaoh identification, absolute dating or a forced textual harmonization.",
+      "sourceIds": [
+        "ex12",
+        "ex1"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 12,
+      "range": "42–42",
+      "check": "The protective vigil reading is expressly attributed to the BSB rendering and accords with NET note 101; it is not asserted as the sole possible Hebrew syntax.",
+      "sourceIds": [
+        "ex12"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 12,
+      "range": "43–45",
+      "check": "Genesis 17:9–14 verifies the purchased-male circumcision context. Participation is not confused with emancipation; the foreigner exception in the following verses qualifies initial exclusion.",
+      "sourceIds": [
+        "ex12",
+        "gen17"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 12,
+      "range": "46–47",
+      "check": "The house and unbroken-bone directions are retained. John 19:33–36 is compared with both the Passover rule and Psalm 34:20, avoiding an exclusive quotation claim or erasure of the original animal rite.",
+      "sourceIds": [
+        "ex12",
+        "john19",
+        "ps34"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 12,
+      "range": "48–49",
+      "check": "All household males and equal native/resident conditions match the passage. Acts 15’s circumcision controversy, Spirit and cleansing by faith support the clearly later Christian distinction.",
+      "sourceIds": [
+        "ex12",
+        "acts15"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 12,
+      "range": "50–51",
+      "check": "The closing obedience echoes 12:28, and divine action brings out the divisions. The summary fairly describes the chapter’s movement between departure and future observance.",
+      "sourceIds": [
+        "ex12"
+      ],
+      "decision": "accepted"
+    }
+  ],
+  "checkedSources": [
+    {
+      "url": "https://biblehub.com/bsb/exodus/11.htm",
+      "draftUses": [
+        {
+          "chapter": 11,
+          "sourceId": "ex11",
+          "label": "Exodus 11 · the final warning, Egyptian favor and the hardening summary"
+        },
+        {
+          "chapter": 12,
+          "sourceId": "ex11",
+          "label": "Exodus 11 · the foretold cry and Pharaoh’s coming insistence on departure"
+        }
+      ],
+      "readMethod": "Independently read the complete stated canonical scope in bundled BSB; precise source ranges recorded in reviewer-source-research.json."
+    },
+    {
+      "url": "https://biblehub.com/bsb/exodus/10.htm",
+      "draftUses": [
+        {
+          "chapter": 11,
+          "sourceId": "ex10",
+          "label": "Exodus 10:21–29 · the livestock restriction and Pharaoh’s dismissal of Moses"
+        },
+        {
+          "chapter": 12,
+          "sourceId": "ex10",
+          "label": "Exodus 10:21–29 · Pharaoh’s livestock restriction and Moses’ insistence that all must leave"
+        }
+      ],
+      "readMethod": "Independently read the complete stated canonical scope in bundled BSB; precise source ranges recorded in reviewer-source-research.json."
+    },
+    {
+      "url": "https://biblehub.com/bsb/exodus/6.htm",
+      "draftUses": [
+        {
+          "chapter": 11,
+          "sourceId": "ex6",
+          "label": "Exodus 6:1–8 · the promise that Pharaoh will drive Israel out"
+        },
+        {
+          "chapter": 12,
+          "sourceId": "ex6",
+          "label": "Exodus 6:1–8 · redemption from slavery and the promised land"
+        }
+      ],
+      "readMethod": "Independently read the complete stated canonical scope in bundled BSB; precise source ranges recorded in reviewer-source-research.json."
+    },
+    {
+      "url": "https://biblehub.com/bsb/exodus/3.htm",
+      "draftUses": [
+        {
+          "chapter": 11,
+          "sourceId": "ex3",
+          "label": "Exodus 3:16–22 · departure with valuables granted by Egyptian neighbors"
+        },
+        {
+          "chapter": 12,
+          "sourceId": "ex3",
+          "label": "Exodus 3:16–22 · God promises favor and departure with possessions"
+        }
+      ],
+      "readMethod": "Independently read the complete stated canonical scope in bundled BSB; precise source ranges recorded in reviewer-source-research.json."
+    },
+    {
+      "url": "https://biblehub.com/bsb/exodus/12.htm",
+      "draftUses": [
+        {
+          "chapter": 11,
+          "sourceId": "ex12",
+          "label": "Exodus 12:31–36 · release and the Egyptians granting Israel’s request"
+        },
+        {
+          "chapter": 12,
+          "sourceId": "ex12",
+          "label": "Exodus 12 · the household Passover, unleavened bread, departure and participation rules"
+        }
+      ],
+      "readMethod": "Independently read the complete stated canonical scope in bundled BSB; precise source ranges recorded in reviewer-source-research.json."
+    },
+    {
+      "url": "https://classic.net.bible.org/bible.php?book=Exo&chapter=11&mode=print",
+      "draftUses": [
+        {
+          "chapter": 11,
+          "sourceId": "net11",
+          "label": "NET Bible · Exodus 11 notes 1 and 5 on narrative sequence and the verb meaning ask"
+        }
+      ],
+      "readMethod": "Independently opened and read named translator, lexical or Hebrew-text source; precise scope and limits in reviewer-source-research.json."
+    },
+    {
+      "url": "https://biblehub.com/bsb/exodus/4.htm",
+      "draftUses": [
+        {
+          "chapter": 11,
+          "sourceId": "ex4",
+          "label": "Exodus 4:21–23 · Israel as God’s firstborn and the warning concerning Pharaoh’s son"
+        }
+      ],
+      "readMethod": "Independently read the complete stated canonical scope in bundled BSB; precise source ranges recorded in reviewer-source-research.json."
+    },
+    {
+      "url": "https://biblehub.com/bsb/exodus/1.htm",
+      "draftUses": [
+        {
+          "chapter": 11,
+          "sourceId": "ex1",
+          "label": "Exodus 1:8–22 · forced labor and Pharaoh’s orders against Israelite boys"
+        },
+        {
+          "chapter": 12,
+          "sourceId": "ex1",
+          "label": "Exodus 1:8–22 · the new king and the imposition of oppressive labor"
+        }
+      ],
+      "readMethod": "Independently read the complete stated canonical scope in bundled BSB; precise source ranges recorded in reviewer-source-research.json."
+    },
+    {
+      "url": "https://biblehub.com/bsb/exodus/9.htm",
+      "draftUses": [
+        {
+          "chapter": 11,
+          "sourceId": "ex9",
+          "label": "Exodus 9:13–35 · warnings, Egyptian responses and Pharaoh’s renewed sin and hardening"
+        }
+      ],
+      "readMethod": "Independently read the complete stated canonical scope in bundled BSB; precise source ranges recorded in reviewer-source-research.json."
+    },
+    {
+      "url": "https://biblehub.com/bsb/exodus/13.htm",
+      "draftUses": [
+        {
+          "chapter": 12,
+          "sourceId": "ex13",
+          "label": "Exodus 13:1–16 · Abib, remembrance and children’s questions"
+        }
+      ],
+      "readMethod": "Independently read the complete stated canonical scope in bundled BSB; precise source ranges recorded in reviewer-source-research.json."
+    },
+    {
+      "url": "https://biblehub.com/text/exodus/12-6.htm",
+      "draftUses": [
+        {
+          "chapter": 12,
+          "sourceId": "heb12_6",
+          "label": "Hebrew Exodus 12:6 · the actual phrase ben ha‘arbayim, between the evenings"
+        }
+      ],
+      "readMethod": "Independently opened and read named translator, lexical or Hebrew-text source; precise scope and limits in reviewer-source-research.json."
+    },
+    {
+      "url": "https://classic.net.bible.org/bible.php?book=Exo&chapter=12&mode=print",
+      "draftUses": [
+        {
+          "chapter": 12,
+          "sourceId": "net12",
+          "label": "NET Bible · Exodus 12 notes 21, 26, 33 and 47 on twilight, pasach and cutting off"
+        }
+      ],
+      "readMethod": "Independently opened and read named translator, lexical or Hebrew-text source; precise scope and limits in reviewer-source-research.json."
+    },
+    {
+      "url": "https://biblehub.com/bsb/deuteronomy/16.htm",
+      "draftUses": [
+        {
+          "chapter": 12,
+          "sourceId": "deut16",
+          "label": "Deuteronomy 16:1–8 · unleavened bread as remembrance of affliction and hurried departure"
+        }
+      ],
+      "readMethod": "Independently read the complete stated canonical scope in bundled BSB; precise source ranges recorded in reviewer-source-research.json."
+    },
+    {
+      "url": "https://biblehub.com/text/exodus/12-13.htm",
+      "draftUses": [
+        {
+          "chapter": 12,
+          "sourceId": "heb12_13",
+          "label": "Hebrew Exodus 12:13 · the blood as sign and upasachti, I will pass over"
+        }
+      ],
+      "readMethod": "Independently opened and read named translator, lexical or Hebrew-text source; precise scope and limits in reviewer-source-research.json."
+    },
+    {
+      "url": "https://biblehub.com/bdb/6452.htm",
+      "draftUses": [
+        {
+          "chapter": 12,
+          "sourceId": "bdb6452",
+          "label": "Brown–Driver–Briggs H6452 · pasach in Exodus 12 and Isaiah 31:5, sparing and passing over"
+        }
+      ],
+      "readMethod": "Independently opened and read named translator, lexical or Hebrew-text source; precise scope and limits in reviewer-source-research.json."
+    },
+    {
+      "url": "https://biblehub.com/bsb/isaiah/31.htm",
+      "draftUses": [
+        {
+          "chapter": 12,
+          "sourceId": "isa31",
+          "label": "Isaiah 31:1–9 · the LORD protects Jerusalem, passes over and preserves it"
+        }
+      ],
+      "readMethod": "Independently read the complete stated canonical scope in bundled BSB; precise source ranges recorded in reviewer-source-research.json."
+    },
+    {
+      "url": "https://biblehub.com/bsb/1_corinthians/5.htm",
+      "draftUses": [
+        {
+          "chapter": 12,
+          "sourceId": "cor5",
+          "label": "1 Corinthians 5:1–13 · Christ as Passover and the ethical use of leaven imagery"
+        }
+      ],
+      "readMethod": "Independently read the complete stated canonical scope in bundled BSB; precise source ranges recorded in reviewer-source-research.json."
+    },
+    {
+      "url": "https://biblehub.com/bsb/genesis/15.htm",
+      "draftUses": [
+        {
+          "chapter": 12,
+          "sourceId": "gen15",
+          "label": "Genesis 15:12–21 · judgment on the enslaving nation and departure with possessions"
+        }
+      ],
+      "readMethod": "Independently read the complete stated canonical scope in bundled BSB; precise source ranges recorded in reviewer-source-research.json."
+    },
+    {
+      "url": "https://biblehub.com/bsb/genesis/17.htm",
+      "draftUses": [
+        {
+          "chapter": 12,
+          "sourceId": "gen17",
+          "label": "Genesis 17:9–14 · circumcision of household males including purchased slaves"
+        }
+      ],
+      "readMethod": "Independently read the complete stated canonical scope in bundled BSB; precise source ranges recorded in reviewer-source-research.json."
+    },
+    {
+      "url": "https://biblehub.com/bsb/john/19.htm",
+      "draftUses": [
+        {
+          "chapter": 12,
+          "sourceId": "john19",
+          "label": "John 19:28–42 · Jesus’ unbroken bones and the fulfillment of Scripture"
+        }
+      ],
+      "readMethod": "Independently read the complete stated canonical scope in bundled BSB; precise source ranges recorded in reviewer-source-research.json."
+    },
+    {
+      "url": "https://biblehub.com/bsb/psalms/34.htm",
+      "draftUses": [
+        {
+          "chapter": 12,
+          "sourceId": "ps34",
+          "label": "Psalm 34:15–22 · the afflicted righteous person and the preservation of his bones"
+        }
+      ],
+      "readMethod": "Independently read the complete stated canonical scope in bundled BSB; precise source ranges recorded in reviewer-source-research.json."
+    },
+    {
+      "url": "https://biblehub.com/bsb/acts/15.htm",
+      "draftUses": [
+        {
+          "chapter": 12,
+          "sourceId": "acts15",
+          "label": "Acts 15:1–29 · the Gentile circumcision dispute, grace and the gift of the Holy Spirit"
+        }
+      ],
+      "readMethod": "Independently read the complete stated canonical scope in bundled BSB; precise source ranges recorded in reviewer-source-research.json."
+    }
+  ],
+  "resolvedCorrections": [],
+  "requiredCorrections": [],
+  "drafts": [
+    {
+      "file": "exodus-11.json",
+      "bookIndex": 1,
+      "chapter": 11,
+      "writer": "/root/exodus11_12_writer",
+      "sha256": "ece027080d841134b4ba0e137b2b661eb32ee0c6b85a558fb3bc338cfc1cd13e",
+      "sections": 5,
+      "expectedVerses": 10,
+      "coveredVerses": 10,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 524
+    },
+    {
+      "file": "exodus-12.json",
+      "bookIndex": 1,
+      "chapter": 12,
+      "writer": "/root/exodus11_12_writer",
+      "sha256": "4c8198eb3d9b997ff9a5877b7ffe00e351ad82f17519445f6ffafcbaf04a762c",
+      "sections": 24,
+      "expectedVerses": 51,
+      "coveredVerses": 51,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 2519
+    }
+  ],
+  "writerEvidenceFiles": [
+    {
+      "file": "exodus-11-12-checks.json",
+      "writer": "/root/exodus11_12_writer",
+      "sha256": "44aeb8a4e616287d8d29720b70797326bdf1a2b10ef3c2925c020c03d0b355eb",
+      "readScope": "Entire final writer record: all source and additional readings, per-unit checks, structural/overlap statements, reuse/access limits, resolvedChanges, draft hashes and counts."
+    }
+  ],
+  "sourceResearchFile": "reviewer-source-research.json",
+  "sourceResearchSha256": "03cfafba2135ada44830068019b178b6627f77663443883b0f1357841c1f6751",
+  "validationFile": "reviewer-validation.json",
+  "parentFreezeFile": "parent-final-freeze.json",
+  "parentFreezeSha256": "06ad9e9440166a714b0ca0af4e65bac346d339f89a16cb7d1d77c06cbfdfcbdf"
+}

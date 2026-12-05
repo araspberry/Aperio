@@ -56,18 +56,20 @@ struct StudyCenter: View {
     @State private var words = [String:[StudyWord]]()
     @State private var references = [CrossReference]()
     @State private var selected: StudyWord?
-    @State private var lexemes = [String:Lexeme]()
-    @State private var occurrences = [[Int]]()
     @State private var error: String?
     private let tabs = [("Commentary","text.alignleft"),("Insight","lightbulb"),("Lexicon","character.book.closed"),("More","ellipsis")]
+    /// Plain-language names shown to readers; the keys above stay stable.
+    private func title(_ key:String) -> String {
+        switch key { case "Commentary": "This verse"; case "Insight": "This chapter"; case "Lexicon": "Words"; case "More": "Connections"; default: key }
+    }
     private var activeTool: String { ["Cross refs","Timeline"].contains(tab) ? "More" : tab }
     private var passage: Passage { navigation.passage }
     var body: some View {
         VStack(spacing:0) {
             HStack(spacing:8) {
                 Text("Study Center").font(.subheadline.weight(.semibold)).foregroundStyle(Theme.sage)
-                Text("·").foregroundStyle(Theme.paper.opacity(0.45))
-                Text(library.name(passage)).font(.subheadline).foregroundStyle(Theme.paper.opacity(0.7)).lineLimit(1).minimumScaleFactor(0.8)
+                Text("·").foregroundStyle(Theme.onDark.opacity(0.45))
+                Text(library.name(passage)).font(.subheadline).foregroundStyle(Theme.onDark.opacity(0.7)).lineLimit(1).minimumScaleFactor(0.8)
                 Spacer(minLength:0)
                 Button { navigation.study = false } label:{ Image(systemName:"xmark").font(.subheadline).frame(width:44,height:44) }.accessibilityLabel("Close Study Center")
             }.padding(.horizontal,20).fixedSize(horizontal:false,vertical:true)
@@ -78,11 +80,11 @@ struct StudyCenter: View {
                     } label: {
                         VStack(spacing:5) {
                             Image(systemName:icon).font(.system(size:19,weight:.medium)).frame(height:22)
-                            Text(name).font(.caption.weight(.semibold))
+                            Text(title(name)).font(.caption.weight(.semibold))
                                 .lineLimit(1).minimumScaleFactor(0.5)
                                 .frame(maxWidth:.infinity)
                         }.frame(minWidth:0,maxWidth:.infinity).padding(.vertical,10)
-                            .foregroundStyle(activeTool == name ? Theme.sage : Theme.paper.opacity(0.6))
+                            .foregroundStyle(activeTool == name ? Theme.sage : Theme.onDark.opacity(0.6))
                             .background(activeTool == name ? Theme.sage.opacity(0.10) : .clear,in:RoundedRectangle(cornerRadius:12))
                     }.buttonStyle(.plain).accessibilityIdentifier("study.\(name)")
                         .accessibilityAddTraits(activeTool == name ? [.isSelected] : [])
@@ -111,11 +113,20 @@ struct StudyCenter: View {
                 .onChange(of:verseGroups.map(\.id)) { _,_ in scrollToSelectedVerse(proxy) }
                 .onChange(of:scripture.verses(passage,library:library).map(\.number)) { _,_ in scrollToSelectedVerse(proxy) }
                 .onAppear { scrollToSelectedVerse(proxy) }
+                .task(id:tab) {
+                    // A tab opened from another tab lays out first, then finds the verse.
+                    try? await Task.sleep(for:.milliseconds(300))
+                    scrollToSelectedVerse(proxy)
+                }
               }
             }
         }.frame(maxWidth:.infinity,maxHeight:.infinity,alignment:.top)
-            .foregroundStyle(Theme.paper)
-            .onAppear(perform:load).onChange(of:passage) { _,_ in load() }
+            .foregroundStyle(Theme.onDark)
+            .onAppear { load(); openPressedWord() }.onChange(of:passage) { _,_ in load(); openPressedWord() }
+            .onChange(of:navigation.wordSelection?.id) { _,_ in openPressedWord() }
+            .onChange(of:navigation.selectedVerse) { _,_ in
+                if let selected, !(words[String(wordVerse)] ?? []).contains(where: { $0.id == selected.id }) { self.selected = nil }
+            }
     }
     private var moreBack: some View {
         Button { tab = "More" } label: { Label("All study tools",systemImage:"arrow.left") }
@@ -133,8 +144,8 @@ struct StudyCenter: View {
             HStack(spacing:14) {
                 Image(systemName:icon).font(.title3).foregroundStyle(Theme.sage).frame(width:28)
                 VStack(alignment:.leading,spacing:5) {
-                    Text(title).font(.subheadline.weight(.semibold)).foregroundStyle(Theme.paper)
-                    Text(detail).font(.caption).foregroundStyle(Theme.paper.opacity(0.65))
+                    Text(title).font(.subheadline.weight(.semibold)).foregroundStyle(Theme.onDark)
+                    Text(detail).font(.caption).foregroundStyle(Theme.onDark.opacity(0.65))
                 }
                 Spacer(minLength:0)
                 Image(systemName:"chevron.right").font(.caption).foregroundStyle(Theme.sage)
@@ -165,7 +176,7 @@ struct StudyCenter: View {
             if let commentary {
                 DisclosureGroup("Sources & editorial information") {
                     VStack(alignment:.leading,spacing:14) {
-                        Text("\(commentary.status). Saved commentary; no AI is called while you read.").font(.caption).foregroundStyle(Theme.paper.opacity(0.65))
+                        Text("\(commentary.status). Saved commentary; no AI is called while you read.").font(.caption).foregroundStyle(Theme.onDark.opacity(0.65))
                         ForEach(commentary.sources) { source in if let url = URL(string:source.url) { Link(source.label,destination:url).font(.caption).foregroundStyle(Theme.sage) } }
                     }.padding(.top,12)
                 }.tint(Theme.sage).font(.subheadline).accessibilityIdentifier("study.sources")
@@ -191,20 +202,20 @@ struct StudyCenter: View {
     @ViewBuilder var versesBody: some View {
         VStack(alignment:.leading,spacing:10) {
             Text("Verse-by-verse commentary").font(Theme.serif(29))
-            Text("Follow the passage, one thought at a time.").font(.subheadline).foregroundStyle(Theme.paper.opacity(0.75))
+            Text("Follow the passage, one thought at a time.").font(.subheadline).foregroundStyle(Theme.onDark.opacity(0.75))
             Eyebrow(text:scripture.translation.title,light:true)
         }
         if scripture.translation == .nlt {
             if scripture.loading { ProgressView("Loading NLT…").tint(Theme.sage) }
             if let error = scripture.error { Text(error).font(.subheadline) }
             Text("Scripture is shown in NLT. Notes discuss the passage; wording and original-language examples may follow BSB.")
-                .font(.caption).foregroundStyle(Theme.paper.opacity(0.7))
+                .font(.caption).foregroundStyle(Theme.onDark.opacity(0.7))
         }
         if verseStudy == nil {
             if closeReadingSections.isEmpty {
                 VStack(alignment:.leading,spacing:12) {
-                    Text("Verse-by-verse notes are being prepared for this chapter. You can read the Scripture here and explore its chapter commentary in Insight.")
-                        .font(.subheadline).lineSpacing(4).foregroundStyle(Theme.paper.opacity(0.8))
+                    Text("Verse-by-verse notes are being prepared for this chapter. You can read the Scripture here and explore its chapter commentary in This chapter.")
+                        .font(.subheadline).lineSpacing(4).foregroundStyle(Theme.onDark.opacity(0.8))
                     Button("Read chapter commentary") { tab = "Insight" }
                         .font(.subheadline.weight(.semibold)).foregroundStyle(Theme.sage)
                         .accessibilityIdentifier("verses.chapterCommentary")
@@ -213,7 +224,7 @@ struct StudyCenter: View {
                 Text("Passage commentary")
                     .font(.caption.weight(.semibold)).foregroundStyle(Theme.sage)
                 Text("These notes follow connected groups of verses.")
-                    .font(.caption).foregroundStyle(Theme.paper.opacity(0.7))
+                    .font(.caption).foregroundStyle(Theme.onDark.opacity(0.7))
             }
         }
         ForEach(verseGroups) { group in
@@ -279,7 +290,7 @@ struct StudyCenter: View {
         DisclosureGroup("Sources & editorial information") {
             VStack(alignment:.leading,spacing:14) {
                 Text("\(status). Human theological review pending. These notes are saved in advance.")
-                    .font(.caption).foregroundStyle(Theme.paper.opacity(0.7))
+                    .font(.caption).foregroundStyle(Theme.onDark.opacity(0.7))
                 ForEach(sources) { source in
                     if let url = URL(string:source.url), ["https", "http"].contains(url.scheme ?? "") {
                         Link(source.label,destination:url).font(.caption).foregroundStyle(Theme.sage)
@@ -288,52 +299,69 @@ struct StudyCenter: View {
             }.padding(.top,12)
         }.tint(Theme.sage).font(.subheadline).accessibilityIdentifier("verses.sources")
     }
+    /// A word pressed in the reader opens here, in Words, on its own verse.
+    private func openPressedWord() {
+        guard let pressed = navigation.wordSelection, pressed.passage.book == passage.book,
+              pressed.passage.chapter == passage.chapter else { return }
+        navigation.selectedVerse = pressed.passage.verse
+        tab = "Lexicon"; selected = pressed.word
+        navigation.wordSelection = nil
+    }
+    private var wordVerse: Int { navigation.selectedVerse ?? passage.verse }
     @ViewBuilder var lexiconBody: some View {
-        if scripture.translation == .nlt {
-            Text("Original-language phrases below use BSB wording; they are not a word-for-word alignment of the NLT.").font(.caption).foregroundStyle(Theme.sage)
+        let verseWords = words[String(wordVerse)] ?? []
+        let verseText = library.verses(passage).first(where: { $0.v == wordVerse })?.t ?? ""
+        HStack(alignment:.firstTextBaseline) {
+            Eyebrow(text:"Verse \(wordVerse) · BSB",light:true)
+            Spacer()
+            Menu {
+                ForEach(library.verses(passage)) { verse in
+                    Button("Verse \(verse.v)") { navigation.selectedVerse = verse.v }
+                }
+            } label: { Label("Change verse",systemImage:"chevron.up.chevron.down").font(.caption.weight(.semibold)) }
+                .tint(Theme.sage).accessibilityIdentifier("words.verse.picker")
         }
-        if let selected {
-            Button { self.selected = nil } label:{ Label("Back to Lexicon",systemImage:"arrow.left") }.font(.subheadline).foregroundStyle(Theme.sage)
-            Text(selected.o).font(.system(size:39,design:.serif)).frame(maxWidth:.infinity,alignment:.leading)
-            Text(selected.tr).font(.title3).foregroundStyle(Theme.sage)
-            ReadingText(text:selected.g,size:24)
-            Text(selected.lang + " · " + selected.grammar).font(.subheadline).lineSpacing(4).foregroundStyle(Theme.paper.opacity(0.65))
-            ForEach(selected.ids,id:\.self) { id in
-                if let entry = lexemes[id] {
-                    Eyebrow(text:id,light:true)
-                    ReadingText(text:entry.strongs_def ?? entry.kjv_def ?? "No definition recorded.")
-                }
-            }
-            Text("Other passages with this word").font(Theme.serif(23))
-            Text("A shared original-language word doesn’t always carry the same meaning. Read each passage in context.").font(.caption).foregroundStyle(Theme.paper.opacity(0.65))
-            ForEach(Array(occurrences.prefix(20).enumerated()),id:\.offset) { _,row in
-                if row.count >= 3 {
-                    let p = Passage(book:row[0],chapter:row[1],verse:row[2])
-                    if library.valid(p) { Button(library.name(p,verse:true)) { navigation.read(p) }.foregroundStyle(Theme.sage).padding(.vertical,6) }
-                }
-            }
+        WordLinkedScripture(text:verseText,
+                            spans:WordStudyAlignment.spans(in:verseText,words:verseWords,translation:.bsb),
+                            size:21,selectedID:selected?.id) { word in
+            withAnimation(reduceMotion ? nil : .easeInOut(duration:0.18)) { selected = word }
+        }.accessibilityIdentifier("words.verse")
+        if scripture.translation == .nlt {
+            Text("Words follow the BSB wording; they are not a word-for-word alignment of the NLT.").font(.caption).foregroundStyle(Theme.sage)
+        }
+        if verseWords.isEmpty {
+            Text("No aligned original-language phrases are available for this verse.").font(.subheadline)
+        } else if let selected {
+            Divider().overlay(.white.opacity(0.15))
+            WordStudyDetailView(word:selected,passage:Passage(book:passage.book,chapter:passage.chapter,verse:wordVerse),
+                                library:library,onRead:{ navigation.read($0) }).id(selected.id)
+            Divider().overlay(.white.opacity(0.15))
+            HStack(spacing:10) {
+                Button { tab = "Commentary" } label: { Label("What this verse means",systemImage:"text.alignleft") }
+                    .accessibilityIdentifier("words.toVerse")
+                Spacer(minLength:8)
+                Button { self.selected = nil } label: { Text("All words") }
+                    .accessibilityIdentifier("words.all")
+            }.font(.subheadline.weight(.semibold)).foregroundStyle(Theme.sage).frame(minHeight:44)
         } else {
-            Text("The words behind the Word.").font(Theme.serif(29))
-            Text("Choose a phrase to explore the Hebrew or Greek, its grammar, and its meaning.").font(.subheadline).lineSpacing(4).foregroundStyle(Theme.paper.opacity(0.7))
-            HStack { Text("Verse"); Spacer(); Picker("Verse",selection:Binding(get:{navigation.selectedVerse ?? passage.verse},set:{navigation.selectedVerse = $0})) { ForEach(library.verses(passage)) { verse in Text("\(verse.v)").tag(verse.v) } }.tint(Theme.sage) }
-            let verse = navigation.selectedVerse ?? passage.verse
-            ForEach(words[String(verse)] ?? []) { word in
-                Button { selected = word; lexemes = (try? library.lexemes(word.lang)) ?? [:]; occurrences = word.ids.first.flatMap { try? library.occurrences($0) } ?? [] } label:{
+            Text("Tap any word in the verse above, or press and hold a word while you read.")
+                .font(.subheadline).lineSpacing(4).foregroundStyle(Theme.onDark.opacity(0.7))
+            ForEach(verseWords) { word in
+                Button { withAnimation(reduceMotion ? nil : .easeInOut(duration:0.18)) { selected = word } } label:{
                     HStack(alignment:.top) { VStack(alignment:.leading,spacing:8) { Text(word.g).font(Theme.serif(22)); Text(word.tr).font(.caption).foregroundStyle(Theme.sage) }; Spacer(); Text(word.o).font(.system(size:23,design:.serif)).foregroundStyle(Theme.sage) }.padding(17).frame(maxWidth:.infinity,alignment:.leading).background(.white.opacity(0.055),in:RoundedRectangle(cornerRadius:12))
-                }.buttonStyle(.plain)
+                }.buttonStyle(.plain).accessibilityIdentifier("words.word.\(word.g)")
             }
-            if (words[String(verse)] ?? []).isEmpty { Text("No aligned original-language phrases are available for this verse.").font(.subheadline) }
         }
     }
     @ViewBuilder var crossReferences: some View {
         Text("Scripture in conversation.").font(Theme.serif(29))
         Text("Quoted passages · BSB").font(.caption).foregroundStyle(Theme.sage)
-        if references.isEmpty { Text("No passage cross-references are recorded here yet. The Lexicon offers separate word-occurrence links.").font(.subheadline).lineSpacing(5) }
+        if references.isEmpty { Text("No passage cross-references are recorded here yet. Words offers separate word-occurrence links.").font(.subheadline).lineSpacing(5) }
         ForEach(references) { reference in
             Button { if let p = library.passage(book:reference.book,chapter:reference.chapter,verse:reference.start) { navigation.read(p) } } label:{
                 VStack(alignment:.leading,spacing:10) {
                     Text(reference.label).font(Theme.serif(24)).foregroundStyle(Theme.sage)
-                    Text("From verse \(reference.sourceVerse)").font(.caption).foregroundStyle(Theme.paper.opacity(0.6))
+                    Text("From verse \(reference.sourceVerse)").font(.caption).foregroundStyle(Theme.onDark.opacity(0.6))
                     if let p = library.passage(book:reference.book,chapter:reference.chapter,verse:reference.start), let verse = library.verses(p).first(where: { $0.v == reference.start }) { Text(verse.t).font(Theme.serif(18)).lineSpacing(5) }
                 }.padding(18).frame(maxWidth:.infinity,alignment:.leading).background(.white.opacity(0.05),in:RoundedRectangle(cornerRadius:12))
             }.buttonStyle(.plain)
@@ -352,12 +380,12 @@ struct StudyCenter: View {
                         if active { Eyebrow(text:"You are here",light:true) }
                         Text(period.label).font(Theme.serif(24))
                         Text(period.dateLabel).font(.subheadline.weight(.semibold)).foregroundStyle(Theme.sage)
-                        Text(period.note).font(.subheadline).lineSpacing(4).foregroundStyle(Theme.paper.opacity(0.7))
+                        Text(period.note).font(.subheadline).lineSpacing(4).foregroundStyle(Theme.onDark.opacity(0.7))
                         Text("Chapters \(period.start)–\(period.end)").font(.caption)
                     }.padding(.bottom,24)
                 }
             }
-            Text(intro.timeline.note).font(.caption).foregroundStyle(Theme.paper.opacity(0.65))
+            Text(intro.timeline.note).font(.caption).foregroundStyle(Theme.onDark.opacity(0.65))
         }
     }
 }

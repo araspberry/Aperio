@@ -1,0 +1,641 @@
+{
+  "reviewer": "exodus13_16_independent_reviewer",
+  "reviewDate": "2026-11-11",
+  "decision": "passed-independent-ai-review-for-preview",
+  "humanTheologicalReview": "pending",
+  "actualChecks": [
+    "Independently read all 47 units and 94 paragraphs, and assessed each against immediate Scripture and all named cross-references.",
+    "Independently opened all 16 distinct source URLs using web.run. Read primary Scripture and relevant translator footnotes; attached site commentary not used. Source text evidence is recorded and hashed in reviewer-source-research.json.",
+    "Read every writer per-unit check and research metadata entry; independently verified claims rather than treating writer assurances as source evidence.",
+    "Native verse_study.py validate passed all four chapters against bundled canon, exact ordered verse coverage, source references, and paragraph structure. No editorial flags.",
+    "Verified draft/human-review statuses; all 116 verses covered exactly once and all 94 paragraphs distinct. Exact normalized paragraph comparison against current integrated close-reading corpus found no match; no global originality certification claimed.",
+    "No required corrections identified; no draft bytes edited. No integration, application build, simulator verification, packaging, or release performed."
+  ],
+  "perUnitChecks": [
+    {
+      "chapter": 13,
+      "range": "1–2",
+      "check": "Luke 2:23 explicitly quotes the consecration command; the unit does not claim firstborn superiority or identify presentation with sacrifice.",
+      "sourceIds": [
+        "ex13",
+        "luke2"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 13,
+      "range": "3–4",
+      "check": "Abib and household slavery match verses 3–4. Remembered rescue properly precedes the festival response.",
+      "sourceIds": [
+        "ex13"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 13,
+      "range": "5–7",
+      "check": "Promised-land observance and seven-day duration are precise. Deuteronomy 6:10–12 directly supplies the warning against forgetting amid abundance.",
+      "sourceIds": [
+        "ex13",
+        "deut6"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 13,
+      "range": "8–10",
+      "check": "The first-person telling is read within future annual observance. Deuteronomy 6 links teaching with bodily/home reminders; no uncertain ritual chronology is asserted.",
+      "sourceIds": [
+        "ex13",
+        "deut6"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 13,
+      "range": "11–13",
+      "check": "The donkey’s lamb/death alternative is explicitly distinguished from mandatory redemption of sons. No child-sacrifice alternative or price is invented.",
+      "sourceIds": [
+        "ex13"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 13,
+      "range": "14–16",
+      "check": "The explanation to the child retains the death of Egypt’s firstborn and Israel’s redemption without manufacturing victims’ individual guilt.",
+      "sourceIds": [
+        "ex13"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 13,
+      "range": "17–18",
+      "check": "God’s stated motive for the route is fear of war and return. Exodus 14 supplies the people’s preference for slavery over threatened death; organized departure is not overstated as preparedness.",
+      "sourceIds": [
+        "ex13",
+        "ex14"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 13,
+      "range": "19–20",
+      "check": "Genesis 50:24–25 independently confirms Joseph’s oath and ancestral land promise. Carrying bones is explained as fidelity to the request.",
+      "sourceIds": [
+        "ex13",
+        "gen50"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 13,
+      "range": "21–22",
+      "check": "Isaiah 63:11–14 really names the Holy Spirit and exodus guidance. The pillar is not equated with the Spirit as an explicit Exodus assertion.",
+      "sourceIds": [
+        "ex13",
+        "isa63"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 14,
+      "range": "1–3",
+      "check": "Commanded camp and Pharaoh’s anticipated interpretation are accurate; no modern site certainty is claimed.",
+      "sourceIds": [
+        "ex14"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 14,
+      "range": "4–5",
+      "check": "Verses 4 and 5 respectively state divine hardening and regret over lost service. Both are retained without an invented causal mechanism.",
+      "sourceIds": [
+        "ex14"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 14,
+      "range": "6–9",
+      "check": "Six hundred selected chariots plus the other chariots and ensuing pursuit form a coherent four-verse unit; no total personnel count is added.",
+      "sourceIds": [
+        "ex14"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 14,
+      "range": "10–12",
+      "check": "The terrifying pursuit, cry, grave question, and expressed preference for slavery are fairly explained.",
+      "sourceIds": [
+        "ex14"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 14,
+      "range": "13–14",
+      "check": "The stillness command is read alongside the next command to go forward. The promise is correctly restricted to this confrontation.",
+      "sourceIds": [
+        "ex14"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 14,
+      "range": "15–16",
+      "check": "Moses’ staff/hand action and God’s agency are distinguished. The narrative has not supplied a separate prayer transcript.",
+      "sourceIds": [
+        "ex14"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 14,
+      "range": "17–18",
+      "check": "Glory and Egyptian knowledge belong to the announced judgment, and the unit does not infer conversion or sanction readers’ private violence.",
+      "sourceIds": [
+        "ex14"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 14,
+      "range": "19–20",
+      "check": "Angel and cloud both move behind Israel. BSB’s LXX footnote verifies textual difficulty about the night; separation of camps remains explicit.",
+      "sourceIds": [
+        "ex14",
+        "ex13"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 14,
+      "range": "21–22",
+      "check": "East wind, dry land, and water walls are preserved. First Corinthians 10:1–5 supports the baptism analogy within a warning against presumption.",
+      "sourceIds": [
+        "ex14",
+        "cor10"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 14,
+      "range": "23–25",
+      "check": "BSB’s wheel footnote supports the qualified mechanism. The soldiers’ recognition echoes Moses’ earlier promise of divine fighting.",
+      "sourceIds": [
+        "ex14"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 14,
+      "range": "26–28",
+      "check": "The death statement is scoped to the army entering the sea. The ethical difficulty is neither hidden nor converted into a general command for violence.",
+      "sourceIds": [
+        "ex14"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 14,
+      "range": "29–31",
+      "check": "Fear, trust in God, and trust in His servant follow the rescue. First Corinthians 10 confirms later failure despite the common crossing.",
+      "sourceIds": [
+        "ex14",
+        "cor10"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 15,
+      "range": "1–3",
+      "check": "Moses/Israel’s praise is the immediate scene. Revelation 15:2–4 contains sea, victors, and song of Moses/Lamb, with different words; distinction preserved.",
+      "sourceIds": [
+        "ex15",
+        "rev15"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 15,
+      "range": "4–5",
+      "check": "Selected officers and sinking stone image match verses 4–5; poetic compression does not deny narrated deaths.",
+      "sourceIds": [
+        "ex15"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 15,
+      "range": "6–7",
+      "check": "Right-hand and stubble images are understood as poetic portrayals of overthrow rather than separate physical events.",
+      "sourceIds": [
+        "ex15"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 15,
+      "range": "8–10",
+      "check": "Enemy’s sequential boasts and divine breath match the poem; Exodus 14’s wind is a sound contextual comparison without claiming Spirit identity.",
+      "sourceIds": [
+        "ex15",
+        "ex14"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 15,
+      "range": "11–12",
+      "check": "Incomparability and holiness are read as praise. Exodus 20:3–6 supports exclusive worship without requiring a settled account of all rival referents.",
+      "sourceIds": [
+        "ex15",
+        "ex20"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 15,
+      "range": "13–13",
+      "check": "Redemption, loving devotion, strength, and holy dwelling all occur in verse 13. No unverified Hebrew form or etymological theology is introduced.",
+      "sourceIds": [
+        "ex15"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 15,
+      "range": "14–16",
+      "check": "Four named peoples and stone-like fear match the song. Joshua 2:9–13 supplies Rahab’s fear, confession, and petition for mercy.",
+      "sourceIds": [
+        "ex15",
+        "josh2"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 15,
+      "range": "17–18",
+      "check": "Planting, inheritance, sanctuary, and endless reign are preserved. The unit avoids assigning an unsupported exact construction timeline.",
+      "sourceIds": [
+        "ex15"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 15,
+      "range": "19–21",
+      "check": "Prose crossing reminder, prophetess title, women’s instruments/dance, and refrain are all explicit; no undocumented office duties are supplied.",
+      "sourceIds": [
+        "ex15"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 15,
+      "range": "22–24",
+      "check": "Three days and bitter water are accurate. Commentary distinguishes the need for drink from the grumbling response.",
+      "sourceIds": [
+        "ex15"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 15,
+      "range": "25–26",
+      "check": "Wood sweetens water without an invented natural mechanism or explicit cross identification. Conditional protection from Egypt’s diseases is not generalized to all illness.",
+      "sourceIds": [
+        "ex15"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 15,
+      "range": "27–27",
+      "check": "Twelve springs/seventy palms and camping provide the stated contrast. No hidden symbolic arithmetic is asserted.",
+      "sourceIds": [
+        "ex15"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 16,
+      "range": "1–3",
+      "check": "Date/place/complaint context follows the chapter. BSB’s place-name footnote explicitly distinguishes Sin from English sin.",
+      "sourceIds": [
+        "ex16"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 16,
+      "range": "4–5",
+      "check": "Daily gathering and double sixth-day provision match the commands; Deuteronomy 8:2–3 explicitly interprets hunger and manna as instruction in dependence.",
+      "sourceIds": [
+        "ex16",
+        "deut8"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 16,
+      "range": "6–8",
+      "check": "Grumbling against leaders is connected to the LORD’s commission here, not applied indiscriminately to all religious leaders.",
+      "sourceIds": [
+        "ex16"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 16,
+      "range": "9–10",
+      "check": "The assembled people, desertward look, and visible glory precede food; no additional Spirit identification is asserted.",
+      "sourceIds": [
+        "ex16"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 16,
+      "range": "11–12",
+      "check": "Twilight meat and morning fullness match the promise; the unit fairly observes provision before any narrated correction of the people’s attitude.",
+      "sourceIds": [
+        "ex16"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 16,
+      "range": "13–15",
+      "check": "Quail, dew, flakes, and recognition of bread are precise. John 6:31–35 supports the later bread-of-life connection without erasing material nourishment.",
+      "sourceIds": [
+        "ex16",
+        "john6"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 16,
+      "range": "16–18",
+      "check": "Household need and no surplus/shortfall match the outcome. Second Corinthians 8:13–15 expressly quotes verse 18 for sharing, not a speculative collection mechanism.",
+      "sourceIds": [
+        "ex16",
+        "cor8"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 16,
+      "range": "19–21",
+      "check": "Ordinary-day storage prohibition is correctly distinguished from the upcoming exception; no absolute ban on preparation is inferred.",
+      "sourceIds": [
+        "ex16"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 16,
+      "range": "22–23",
+      "check": "Double gathering enables rest. Exodus 20:8–11 confirms the later command’s wide household scope.",
+      "sourceIds": [
+        "ex16",
+        "ex20"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 16,
+      "range": "24–26",
+      "check": "Wholesome overnight storage and no seventh-day field supply are explicit. Rest does not require starvation.",
+      "sourceIds": [
+        "ex16"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 16,
+      "range": "27–30",
+      "check": "Verses 27–30 form one coherent attempted-gathering/rebuke/rest sequence. The application does not purport to settle all later travel rules.",
+      "sourceIds": [
+        "ex16"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 16,
+      "range": "31–32",
+      "check": "Color, seedlike form, honey-wafer taste, and memorial quantity match the passage without speculation on material origin.",
+      "sourceIds": [
+        "ex16"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 16,
+      "range": "33–34",
+      "check": "BSB footnote identifies Testimony with covenant tablets. Anticipatory narrative summary is appropriate; the unit avoids placing the completed deposition on the first manna morning.",
+      "sourceIds": [
+        "ex16"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "chapter": 16,
+      "range": "35–36",
+      "check": "Forty years and one-tenth ephah are accurate. Joshua 5:10–12 and John 6:49–51 support respectively cessation and distinction from eternal life.",
+      "sourceIds": [
+        "ex16",
+        "josh5",
+        "john6"
+      ],
+      "decision": "accepted"
+    }
+  ],
+  "checkedSources": [
+    {
+      "url": "https://biblehub.com/bsb/exodus/13.htm",
+      "readDate": "2026-11-11",
+      "readTextSha256": "7c747e8eb0feaec57895f0e73896eda1f277c632656a03e806708a712988764d"
+    },
+    {
+      "url": "https://biblehub.com/bsb/exodus/14.htm",
+      "readDate": "2026-11-11",
+      "readTextSha256": "3508615f311e27c2074ea4f527a5fca621f1fbd3b0c936a926d611b5deb1a66f"
+    },
+    {
+      "url": "https://biblehub.com/bsb/exodus/15.htm",
+      "readDate": "2026-11-11",
+      "readTextSha256": "8781deb87388850e726cbab3ce46a6ca6d4abbd0fc3e0679876eb99953b8cc56"
+    },
+    {
+      "url": "https://biblehub.com/bsb/exodus/16.htm",
+      "readDate": "2026-11-11",
+      "readTextSha256": "9202f6259df5127d2c67980e7664cc071b90ea4ec6f02cbeb819056bbcce7b50"
+    },
+    {
+      "url": "https://biblehub.com/bsb/genesis/50.htm",
+      "readDate": "2026-11-11",
+      "readTextSha256": "d3d6e0d2f69d1199699f837e544631f99f91f305c655b373f97fc7b25f029ca1"
+    },
+    {
+      "url": "https://biblehub.com/bsb/luke/2.htm",
+      "readDate": "2026-11-11",
+      "readTextSha256": "ffcf0cfa4267afef23fbc25d1063e0522fcf429887073bb0353e90ef1626ca56"
+    },
+    {
+      "url": "https://biblehub.com/bsb/deuteronomy/6.htm",
+      "readDate": "2026-11-11",
+      "readTextSha256": "717294111fdc869bda0edebb4a0b6c61c003f9b9ce524e7299a2c3fe72b7654e"
+    },
+    {
+      "url": "https://biblehub.com/bsb/isaiah/63.htm",
+      "readDate": "2026-11-11",
+      "readTextSha256": "84686712c8f5b1abb62a2546f8c7b140702f8bc50d9f644e8c06f952d149c5ad"
+    },
+    {
+      "url": "https://biblehub.com/bsb/1_corinthians/10.htm",
+      "readDate": "2026-11-11",
+      "readTextSha256": "5132d18b3d943817841f3bc571127cd5fee22b113fbe2a1dd825c79b4526f80e"
+    },
+    {
+      "url": "https://biblehub.com/bsb/joshua/2.htm",
+      "readDate": "2026-11-11",
+      "readTextSha256": "ce68831b8b703bbd8506d06f3fb3e4f77a8130ff80e4dcf772f2d6ec8fb2121d"
+    },
+    {
+      "url": "https://biblehub.com/bsb/revelation/15.htm",
+      "readDate": "2026-11-11",
+      "readTextSha256": "50d1546aa20d4db081d250d91499efb867789d4498afcf7939e42084bef8c755"
+    },
+    {
+      "url": "https://biblehub.com/bsb/deuteronomy/8.htm",
+      "readDate": "2026-11-11",
+      "readTextSha256": "c8ff3c031ebfa5319530090bfec7f1de4344a4fbb7be7bf0d39ebf294b657bde"
+    },
+    {
+      "url": "https://biblehub.com/bsb/john/6.htm",
+      "readDate": "2026-11-11",
+      "readTextSha256": "072d5fe76125a86538a8b216dc200ba03c4f9b4c0d3ecd8419e0eb0d8d47ebe6"
+    },
+    {
+      "url": "https://biblehub.com/bsb/2_corinthians/8.htm",
+      "readDate": "2026-11-11",
+      "readTextSha256": "a9455cff8df4ab66e2c0ff3e53eb1be382aa3c3bbd164c3a3906c118afe2e103"
+    },
+    {
+      "url": "https://biblehub.com/bsb/exodus/20.htm",
+      "readDate": "2026-11-11",
+      "readTextSha256": "3beede2e1a9aeec5cefec54b5ff762e671e5da7707d08ef280f245dcba40e773"
+    },
+    {
+      "url": "https://biblehub.com/bsb/joshua/5.htm",
+      "readDate": "2026-11-11",
+      "readTextSha256": "b1fadfb005a294ae6ea527d05d9a7cfdb5e879a7cf40b9fb2195624ac20ddf19"
+    }
+  ],
+  "drafts": [
+    {
+      "file": "/Users/alexanderraspberry/Documents/Codex/2026-09-29/ok/work/verse-study-expansion/exodus13-16/exodus-13.json",
+      "bookIndex": 1,
+      "chapter": 13,
+      "writer": "exodus13_16_writer",
+      "sha256": "bfe090425d2044223ae94a024bf5b084ac0dc3b2e7ba3e1a8da3d986f523ef86",
+      "unitCount": 9,
+      "expectedVerses": 22,
+      "coveredVerses": 22,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 914
+    },
+    {
+      "file": "/Users/alexanderraspberry/Documents/Codex/2026-09-29/ok/work/verse-study-expansion/exodus13-16/exodus-14.json",
+      "bookIndex": 1,
+      "chapter": 14,
+      "writer": "exodus13_16_writer",
+      "sha256": "a75f927c14d4a6799aa8cfa0852ef148b85d42a4dcaf1807f617cc71490d5a5f",
+      "unitCount": 12,
+      "expectedVerses": 31,
+      "coveredVerses": 31,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1209
+    },
+    {
+      "file": "/Users/alexanderraspberry/Documents/Codex/2026-09-29/ok/work/verse-study-expansion/exodus13-16/exodus-15.json",
+      "bookIndex": 1,
+      "chapter": 15,
+      "writer": "exodus13_16_writer",
+      "sha256": "c72208b7169fcb82f1e92a2ee26bdb55dbad89bfe1d4a2c63cbc0a55edc136e3",
+      "unitCount": 12,
+      "expectedVerses": 27,
+      "coveredVerses": 27,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1214
+    },
+    {
+      "file": "/Users/alexanderraspberry/Documents/Codex/2026-09-29/ok/work/verse-study-expansion/exodus13-16/exodus-16.json",
+      "bookIndex": 1,
+      "chapter": 16,
+      "writer": "exodus13_16_writer",
+      "sha256": "1c8d829e7a43db6d02e45c7e0e29aeab8925cd63270da0722a025ddafde7b44c",
+      "unitCount": 14,
+      "expectedVerses": 36,
+      "coveredVerses": 36,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1405
+    }
+  ],
+  "resolvedCorrections": [],
+  "requiredCorrections": [],
+  "validation": [
+    {
+      "chapter": 13,
+      "sections": 9,
+      "verses": 22,
+      "paragraphWords": 914,
+      "editorialFlags": []
+    },
+    {
+      "chapter": 14,
+      "sections": 12,
+      "verses": 31,
+      "paragraphWords": 1209,
+      "editorialFlags": []
+    },
+    {
+      "chapter": 15,
+      "sections": 12,
+      "verses": 27,
+      "paragraphWords": 1214,
+      "editorialFlags": []
+    },
+    {
+      "chapter": 16,
+      "sections": 14,
+      "verses": 36,
+      "paragraphWords": 1405,
+      "editorialFlags": []
+    }
+  ],
+  "evidence": [
+    {
+      "file": "/Users/alexanderraspberry/Documents/Codex/2026-09-29/ok/work/verse-study-expansion/exodus13-16/writer-checks.json",
+      "sha256": "089db3bfeaae4f78241ae345a3484d82f4c71469aeee04da3c8b9949dd6f07dd"
+    },
+    {
+      "file": "/Users/alexanderraspberry/Documents/Codex/2026-09-29/ok/work/verse-study-expansion/exodus13-16/reviewer-source-research.json",
+      "sha256": "812a0bfd4db18467904e5b17d2edb54363d6ffdc6615ea617af99156998d4f71"
+    }
+  ],
+  "limits": [
+    "Independent AI editorial review only; human theological review remains pending.",
+    "No integration or publication authority exercised.",
+    "No archaeological dating, original-language derivation, or exhaustive reception-history claim made by these notes."
+  ]
+}

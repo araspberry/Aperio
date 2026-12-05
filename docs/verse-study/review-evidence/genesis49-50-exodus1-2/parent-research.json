@@ -1,0 +1,243 @@
+{
+  "reviewer": "primary /root",
+  "updatedAt": "2026-11-10T23:37:30.951647+00:00",
+  "status": "Parent full reading and independent evidence acceptance complete; all four exact reviewed files integrated and corpus audit passed",
+  "primaryChapterTextsRead": [
+    "Genesis49:1–33",
+    "Genesis50:1–26",
+    "Exodus1:1–22",
+    "Exodus2:1–25"
+  ],
+  "primaryTextSource": "aperio-ios/Aperio/Content/data/bible.json",
+  "webSourcesRead": [
+    {
+      "url": "https://classic.net.bible.org/bible.php?book=Gen&chapter=49&mode=print",
+      "actualScope": "All primary verses and all48 translator/study notes read, including major poetic alternatives; secondary theories not treated as settled facts."
+    },
+    {
+      "url": "https://classic.net.bible.org/bible.php?book=Gen&chapter=50",
+      "actualScope": "All primary verses and all34 notes read; print endpoint failed but ordinary endpoint succeeded."
+    },
+    {
+      "url": "https://classic.net.bible.org/bible.php?book=Exo&chapter=1",
+      "actualScope": "All primary verses and all60 notes read; print endpoint failed but ordinary endpoint succeeded."
+    },
+    {
+      "url": "https://classic.net.bible.org/bible.php?book=Exo&chapter=2",
+      "actualScope": "All primary verses and all95 notes read through follow-up openings; print endpoint failed but ordinary endpoint succeeded. Unsupported historical details not adopted."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/49-10.htm",
+      "actualScope": "Actual Hebrew forms read; Shiloh morphology does not settle the disputed syntax."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/50-20.htm",
+      "actualScope": "Same hasab root for evil human intention and good divine intention verified."
+    },
+    {
+      "url": "https://biblehub.com/text/exodus/1-7.htm",
+      "actualScope": "parah/rabah and the other growth/filling forms read."
+    },
+    {
+      "url": "https://biblehub.com/text/exodus/2-3.htm",
+      "actualScope": "tebat construction, reeds and placing at the river edge verified."
+    },
+    {
+      "url": "https://biblehub.com/bdb/6531.htm",
+      "actualScope": "Whole short perekh entry read, including Exodus1 and Leviticus25 occurrences."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/1-28.htm",
+      "actualScope": "Actual parah/rabah and filling forms compared with Exodus1:7."
+    },
+    {
+      "url": "https://biblehub.com/bdb/3372.htm",
+      "actualScope": "Entry through fear/reverence senses3 read; not claiming all citations independently read."
+    },
+    {
+      "url": "https://biblehub.com/bdb/6509.htm",
+      "actualScope": "Whole short parah entry read; fruitfulness usage."
+    },
+    {
+      "url": "https://biblehub.com/bdb/8392.htm",
+      "actualScope": "Whole tebah entry read; Noah vessel and Moses basket occurrences, distinguished from covenant ark."
+    },
+    {
+      "url": "https://biblehub.com/text/exodus/2-10.htm",
+      "actualScope": "Actual Moses/mashah wordplay forms read; not proving historical Egyptian derivation."
+    },
+    {
+      "url": "https://biblehub.com/text/exodus/2-24.htm",
+      "actualScope": "Actual heard/remembered covenant forms read."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/50-24.htm",
+      "actualScope": "paqod yipqod infinitive-absolute emphasis verified."
+    },
+    {
+      "url": "https://biblehub.com/bdb/7886.htm",
+      "actualScope": "Whole short Shiloh entry, ancient readings and explicit remaining uncertainty read."
+    },
+    {
+      "url": "https://biblehub.com/bdb/5139.htm",
+      "actualScope": "Whole short nazir entry read, distinguished prince vs specific Nazirite vows."
+    },
+    {
+      "url": "https://biblehub.com/text/ezekiel/21-27.htm",
+      "actualScope": "Actual royal-right Hebrew read, fuller wording distinguished from Genesis49:10."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/49-8.htm",
+      "actualScope": "Judah/praise actual sound connection read."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/49-16.htm",
+      "actualScope": "Dan/yadin actual wordplay read."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/49-18.htm",
+      "actualScope": "Yeshuah and waiting actual forms read."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/49-19.htm",
+      "actualScope": "Gad/gedud/yegudennu/yagud actual forms read."
+    },
+    {
+      "url": "https://biblehub.com/bdb/2803.htm",
+      "actualScope": "Entry read, including human and divine devise/plan/mean senses explicitly citing Genesis50:20."
+    },
+    {
+      "url": "https://biblehub.com/bdb/4871.htm",
+      "actualScope": "Whole short mashah entry read."
+    },
+    {
+      "url": "https://biblehub.com/text/exodus/2-25.htm",
+      "actualScope": "Actual God-saw/God-knew clause, no expressed object in final clause, read."
+    },
+    {
+      "url": "https://biblehub.com/bdb/4872.htm",
+      "actualScope": "Moses name entry read, probable Egyptian mes/mesu child/son connection retained as probable."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/50-11.htm",
+      "actualScope": "Actual mourning/place-name forms and beyond-Jordan wording read."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/50-21.htm",
+      "actualScope": "Actual comforting/speaking-to-heart and provisions for little ones read."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/50-23.htm",
+      "actualScope": "Actual born-upon-knees wording read; formal adoption not settled."
+    }
+  ],
+  "localCanonicalPassagesRead": [
+    "Genesis 1:28–28",
+    "Genesis 9:7–7",
+    "Genesis 15:13–16",
+    "Genesis 34:25–31",
+    "Genesis 35:22–22",
+    "Genesis 45:5–11",
+    "Genesis 46:1–4",
+    "Genesis 48:15–16",
+    "Genesis 41:53–57",
+    "Genesis 46:26–27",
+    "Genesis 47:27–27",
+    "1 Chronicles 5:1–2",
+    "Ezekiel 21:25–27",
+    "2 Samuel 7:8–16",
+    "Hebrews 7:14–14",
+    "Hebrews 11:22–27",
+    "Revelation 5:5–10",
+    "Acts 2:22–24",
+    "Acts 7:17–36",
+    "Acts 5:27–32",
+    "Exodus 3:7–10",
+    "Exodus 6:20–20",
+    "Exodus 13:19–19",
+    "Joshua 24:32–32",
+    "Romans 12:17–21",
+    "Leviticus 25:39–43",
+    "Genesis 29:35–35",
+    "Genesis 41:50–52",
+    "Genesis 48:3–6",
+    "Genesis 48:15–20",
+    "Genesis 37:3–11",
+    "Genesis 39:19–23",
+    "Genesis 23:16–20",
+    "Genesis 47:29–31",
+    "Joshua 19:1–16",
+    "Joshua 21:1–8",
+    "Deuteronomy 33:13–19",
+    "Psalm 62:1–8",
+    "John 10:11–18",
+    "Hebrews 7:11–17",
+    "Genesis 6:14–18",
+    "Genesis 8:1–5",
+    "Genesis 24:15–20",
+    "Genesis 29:1–14",
+    "Numbers 26:59–59",
+    "Exodus 3:1–6",
+    "Exodus 23:9–9",
+    "Exodus 6:1–8",
+    "Luke 1:67–75",
+    "Genesis 45:1–15",
+    "Exodus 13:17–22",
+    "Joshua 24:29–33",
+    "Hebrews 11:20–22",
+    "Deuteronomy 33:8–11"
+  ],
+  "draftReadings": [
+    {
+      "file": "exodus-1.json",
+      "scope": "All12 units,24 paragraphs and17 source entries; no parent correction required on provisional draft."
+    },
+    {
+      "file": "genesis-49.json",
+      "scope": "All21 units,42 paragraphs and37 source entries read. Parent requested source label gen48 include48:3–6 for adoption/inheritance alongside15–20; no prose correction required at this stage."
+    },
+    {
+      "file": "exodus-2.json",
+      "scope": "All14 units,28 paragraphs and24 source entries read. Requested removal of awkward work-setting phrase at21–22 and more specific later Zechariah/HolySpirit connection at24, grounded in independently read Luke1:67–75. Awaiting final reread."
+    },
+    {
+      "file": "exodus-2.json",
+      "scope": "Final 2:21–22 and2:24 revised paragraphs plus Luke1 source label reread; clearer wording and explicit, qualified later HolySpirit/Zechariah connection accepted."
+    },
+    {
+      "file": "genesis-49.json",
+      "scope": "Final gen48 source label reread; includes48:3–6 and15–20 and supports adoption/inheritance claim."
+    },
+    {
+      "file": "genesis-50.json",
+      "scope": "All14 units,28 paragraphs and18 source entries read. Parent requested50:21 reassurance wording avoid implication Joseph intends revenge; all substantive interpretation accepted provisionally."
+    },
+    {
+      "file": "genesis-50.json",
+      "scope": "Final50:21 reassurance sentence reread and accepted; avoids implying Joseph presently plans revenge."
+    },
+    {
+      "file": "genesis-49.json",
+      "scope": "Final49:7 added deut33 sourceId and label33:8–19 reread; independently read actualDeut33:8–11 confirming Levi teaching/altar service."
+    }
+  ],
+  "limits": "No human theological approval. Parent independently read primary texts,30 successful websources and54localpassagegroups; independent reviewer separately read every unit/source entry and both writer records. No assertion every referenced secondary publication was independently checked.",
+  "writerRecordReadings": [
+    {
+      "file": "exodus-1-2-checks.json",
+      "scope": "Entire writer record read, including actual primary/NET/Hebrew/BDB checks, full26unit validation,17direct websources plus one additional, failed-access limitation, lexical/ethical/historical qualifications, overlap limits and final refinements."
+    },
+    {
+      "file": "genesis-49-50-checks.json",
+      "scope": "Complete writer record read, including all35unit counts,26 actual check statements,24 websources, canonical reads, textual/ethical/source qualifications, local overlap limits and final corrections."
+    },
+    {
+      "file": "genesis-49-50-checks.json",
+      "scope": "Reread corrected final historical check sentence distinguishing parent-requested48label/50:21 changes from writer-addedDeut33. All other five frozen file hashes unchanged; full freeze refreshed."
+    }
+  ],
+  "independentEvidenceReadings": [
+    "Complete final independent review and validation records read; all counts, checked claims, source limitations, corrections and exact draft/writer hashes accepted.",
+    "Research record read fully while in progress and final metadata/status/freeze/writer-record deltas reread after seal;42 actual websources and56 bundled primary passage groups recorded by reviewer."
+  ]
+}

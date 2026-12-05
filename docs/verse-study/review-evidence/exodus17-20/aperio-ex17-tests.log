@@ -1,0 +1,33 @@
+[0/1] Planning build
+Building for debugging...
+[0/2] Write swift-version--58304C5D6DBC2206.txt
+Build complete! (0.12s)
+Test Suite 'Selected tests' started at 2026-11-11 19:52:19.691.
+Test Suite 'AperioCorePackageTests.xctest' started at 2026-11-11 19:52:19.692.
+Test Suite 'VerseStudyTests' started at 2026-11-11 19:52:19.692.
+Test Case '-[AperioCoreTests.VerseStudyTests testCombinedRowsAndOmittedMarkersRemainIntactWithoutDetailedNotes]' started.
+Test Case '-[AperioCoreTests.VerseStudyTests testCombinedRowsAndOmittedMarkersRemainIntactWithoutDetailedNotes]' passed (0.001 seconds).
+Test Case '-[AperioCoreTests.VerseStudyTests testCombinedTranslationRowsJoinNotesWithoutRepeatingEither]' started.
+Test Case '-[AperioCoreTests.VerseStudyTests testCombinedTranslationRowsJoinNotesWithoutRepeatingEither]' passed (0.000 seconds).
+Test Case '-[AperioCoreTests.VerseStudyTests testDetailedNotesRequireTheCorrectChapterAndCompleteCoverage]' started.
+Test Case '-[AperioCoreTests.VerseStudyTests testDetailedNotesRequireTheCorrectChapterAndCompleteCoverage]' passed (0.000 seconds).
+Test Case '-[AperioCoreTests.VerseStudyTests testEmptyDetailedNoteCannotPretendCoverageIsComplete]' started.
+Test Case '-[AperioCoreTests.VerseStudyTests testEmptyDetailedNoteCannotPretendCoverageIsComplete]' passed (0.000 seconds).
+Test Case '-[AperioCoreTests.VerseStudyTests testEveryBundledCloseReadingChapterHasCompleteCoverage]' started.
+Test Case '-[AperioCoreTests.VerseStudyTests testEveryBundledCloseReadingChapterHasCompleteCoverage]' passed (0.081 seconds).
+Test Case '-[AperioCoreTests.VerseStudyTests testMalformedFallbackRangesDoNotDuplicateOrDropScripture]' started.
+Test Case '-[AperioCoreTests.VerseStudyTests testMalformedFallbackRangesDoNotDuplicateOrDropScripture]' passed (0.000 seconds).
+Test Case '-[AperioCoreTests.VerseStudyTests testPassageNotesAndScriptureAppearOnceWithUncoveredVersesPreserved]' started.
+Test Case '-[AperioCoreTests.VerseStudyTests testPassageNotesAndScriptureAppearOnceWithUncoveredVersesPreserved]' passed (0.000 seconds).
+Test Case '-[AperioCoreTests.VerseStudyTests testUnrangedChapterEssayIsNeverUsedAsVerseSpecificNotes]' started.
+Test Case '-[AperioCoreTests.VerseStudyTests testUnrangedChapterEssayIsNeverUsedAsVerseSpecificNotes]' passed (0.000 seconds).
+Test Suite 'VerseStudyTests' passed at 2026-11-11 19:52:19.774.
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.082 (0.083) seconds
+Test Suite 'AperioCorePackageTests.xctest' passed at 2026-11-11 19:52:19.774.
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.082 (0.083) seconds
+Test Suite 'Selected tests' passed at 2026-11-11 19:52:19.774.
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.082 (0.083) seconds
+◇ Test run started.
+↳ Testing Library Version: 1501
+↳ Target Platform: arm64e-apple-macos14.0
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.

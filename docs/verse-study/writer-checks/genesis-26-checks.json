@@ -1,0 +1,69 @@
+{
+  "checkedAt": "2026-11-10T04:27:16.474548+00:00",
+  "writer": "AI drafting agent /root/genesis15_16",
+  "status": "editorial-draft",
+  "humanTheologicalReview": "pending",
+  "independentReview": "Reviewer and parent have read every unit and requested no corrections. Final exact-hash batch approval is pending; this record remains a writer check.",
+  "drafts": [
+    {
+      "file": "genesis-26.json",
+      "bookIndex": 0,
+      "chapter": 26,
+      "writer": "AI drafting agent /root/genesis15_16",
+      "sha256": "bc860827e82c62003f5fe3561cc96613924d4725d679c39df4094fabbdce60ef",
+      "sections": 18,
+      "expectedVerses": 35,
+      "coveredVerses": 35,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1745,
+      "editorialFlags": []
+    }
+  ],
+  "actualChecks": [
+    "Read the current native VERSE-COMMENTARY-CONTINUATION.md and inspected the target scratch directory before drafting. Read every bundled BSB verse in Genesis 26, then wrote 18 fresh units. Native validate() passes, with all 35 verses covered once and in order, two paragraphs per unit, resolved sourceIds, no unused source entries, and no editorial flags. All units contain 86–102 words and cover one to three verses.",
+    "Read Genesis 12:1–3,10–20 and Genesis 20:1–18 against the famine and wife-sister narrative. The draft recognizes repeated narrative patterns without asserting that similarly named rulers must be the same historical individual, manufacturing a chronology, or claiming that the reports are certainly duplicated versions of one incident. It distinguishes Isaac’s stated fear from an actual narrated murder plot and the possible sexual violation from a reported encounter.",
+    "Read Genesis 22:15–18 as the explicit oath/offspring/obedience parallel for 26:3–5. Read Genesis 17:9–14 for circumcision and Deuteronomy 11:1 for the later cluster of obedience terms. NET note 14 helps explain comprehensive legal language; the draft does not infer that Abraham practiced the entire later Sinai legislation. Immediate Genesis commands supply concrete examples.",
+    "Read the actual Hebrew at Genesis 26:8 and Brown–Driver–Briggs H6711. Metsacheq is a Piel participle, and BDB specifically supports conjugal caresses here. The root’s laughter connection and sound play with Isaac are supported by the Hebrew text and NET note 21. The draft explains the sense through the visible marital affection and surrounding dialogue rather than imposing one meaning on every use of the root.",
+    "Read Genesis 26:12–16 closely. The hundredfold harvest is described as the LORD’s blessing within Isaac’s particular story; the prose connects it to ensuing envy and expulsion and does not prescribe a guaranteed return for every believer. The wells and water supply are treated as the material basis of household and herd survival, not as invented spiritual symbols.",
+    "Read Exodus 1:8–14 in full for the later fear of the descendants’ power. The draft makes a narrative comparison between the rulers’ responses and explicitly distinguishes expulsion from enslavement. It does not claim an identical complete Hebrew phrase or make all neighboring people equivalent.",
+    "Read BDB H6230, H7856 and H7344, plus NET notes 47–58. Esek is explained through the contention narrated in 26:20; Sitnah through hostility; Rehoboth through the making-room explanation in 26:22. No occult claim is derived from Sitnah’s relationship to adversary language, no precise archaeological site identification is asserted, and no unrelated living-water typology is added.",
+    "Read Genesis 21:22–34 for the earlier delegation, well dispute, oath, seven lambs, Beersheba naming, and worship. In Genesis 26 the draft traces promise, altar, tent and well through the actual narrative, and distinguishes the visitors’ claim of only good treatment in 26:29 from the narrated blocked wells, expulsion, and Isaac’s grievance.",
+    "Read actual Hebrew 26:33, BDB H7656 and NET notes 81–82. Shibah is said to sound like oath rather than being presented as an undisputed exact etymology. The earlier Beersheba naming in 21:31 is acknowledged; the current narrative renews that association through Isaac’s well and oath. No second city, precise historical reconstruction or first-ever naming in Genesis 26 is invented.",
+    "Read Genesis 24:3–4, 27:46 and 28:1–9 against Esau’s marriages. The draft records the named wives and parental grief without inventing their particular misconduct or imposing a modern ethnic marriage rule. The marital/family theme is related to the subsequent journey of Jacob.",
+    "Reread all 18 units for close coverage, natural affirmative prose, named people, textual evidence versus inference, and the significance of repeated wells and treaty details. Normalized 12-word windows from every paragraph were compared with all native chapter-commentary JSON strings except index.json; zero matches. This is a limited overlap check, not comprehensive plagiarism certification.",
+    "Only assigned scratch commentary/check files were written as deliverables. No app or Site integration, build, packaging, version change, store upload, deployment, or visitor-time generation occurred. Independent AI review and parent integration remain separate steps.",
+    "The parent and independent reviewer both reported reading all 18 units and requesting no changes. The draft is frozen at the recorded hash for final batch review; human theological review remains pending."
+  ],
+  "webSourcesActuallyRead": [
+    "https://classic.net.bible.org/passage.php?passage=gen+26",
+    "https://biblehub.com/text/genesis/26-8.htm",
+    "https://biblehub.com/text/genesis/26-33.htm",
+    "https://biblehub.com/bdb/6711.htm",
+    "https://biblehub.com/bdb/6230.htm",
+    "https://biblehub.com/bdb/7856.htm",
+    "https://biblehub.com/bdb/7344.htm",
+    "https://biblehub.com/bdb/7656.htm"
+  ],
+  "localScriptureActuallyRead": [
+    "Genesis 26:1–35",
+    "Genesis 12:1–3,10–20",
+    "Genesis 17:9–14",
+    "Genesis 20:1–18",
+    "Genesis 21:22–34",
+    "Genesis 22:15–18",
+    "Genesis 24:3–4",
+    "Genesis 27:46",
+    "Genesis 28:1–9",
+    "Exodus 1:8–14",
+    "Deuteronomy 11:1"
+  ],
+  "limitations": [
+    "Human theological review remains pending.",
+    "Independent AI review of final exact bytes and parent integration are separate from this writer record.",
+    "No rendering, app build or release verification is claimed.",
+    "https://biblehub.com/hebrew/6711.htm timed out; the accessible BDB entry and actual Hebrew text were read instead.",
+    "Public BSB URLs identify the primary Scripture passages. Those passages were checked in the actual bundled BSB text; the web URLs are not claimed as separately opened.",
+    "NET commentary conjectures and BibleHub generated topical articles were not adopted as established facts."
+  ]
+}

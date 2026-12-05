@@ -24,18 +24,24 @@ import SwiftUI
     var body: some Scene {
         WindowGroup {
             switch library {
-            case .success(let content): AppShell(library:content).environmentObject(personal).environmentObject(account).environmentObject(scripture).preferredColorScheme(.light)
+            case .success(let content): AppearanceRoot { AppShell(library:content) }.environmentObject(personal).environmentObject(account).environmentObject(scripture)
             case .failure: ContentUnavailableView("Aperio couldn’t open",systemImage:"book.closed",description:Text("The Scripture library could not be loaded. Please reinstall the app after backing up your personal data."))
             }
         }
     }
 }
 @MainActor final class NavigationState: ObservableObject {
-    @Published var tab = 0
+    @Published var tab = 0 { didSet { if tab == 2 || tab == 3 { journalTab = tab } } }
+    /// The last Journal section shown: 2 Prayer, 3 Saved.
+    var journalTab = 2
+    /// True while the reader hides its dock and the tab bar for reading.
+    @Published var chromeHidden = false
     @Published var passage = Passage(book:18,chapter:23)
     @Published var study = false
     @Published var selectedVerse: Int?
     @Published var wordSelection: ReaderWordSelection?
+    /// Words the passage picker hands to Search Scripture.
+    @Published var searchRequest: String?
     func read(_ passage: Passage) { self.passage = passage; selectedVerse = nil; wordSelection = nil; study = false; tab = 1 }
 }
 struct AppShell: View {
@@ -52,7 +58,8 @@ struct AppShell: View {
     @State private var navigationReady = false
     @StateObject private var giving = GivingAvailability()
     @Environment(\.scenePhase) private var scenePhase
-    @State private var menuOpen = false
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    private var showTabBar: Bool { !navigation.study && !(navigation.tab == 1 && navigation.chromeHidden) }
     @State private var givingVisit = UUID()
     init(library:ContentLibrary) {
         self.library = library
@@ -67,50 +74,38 @@ struct AppShell: View {
     }
     var body: some View {
         VStack(spacing:0) {
+            // Home draws its own header inside the morning-light wash.
+            if navigation.tab != 0 {
             HStack {
                 Button { navigation.tab = 0 } label: { AperioWordmark() }.buttonStyle(.plain).accessibilityLabel("Aperio Study Bible, Home")
                 Spacer()
                 Button { search = true } label: { Image(systemName:"magnifyingglass").font(.title3).frame(width:44,height:44) }.accessibilityLabel("Search Scripture")
-                Button { subscribe = true } label: { Image(systemName:"envelope").font(.title3).frame(width:44,height:44) }.accessibilityLabel("Verse of the Day options").accessibilityIdentifier("header.subscribe")
-            }.foregroundStyle(Theme.paper).padding(.horizontal,22).padding(.bottom,10).background(Theme.graphite)
+                AppearanceMenuButton()
+            }.foregroundStyle(Theme.onDark).padding(.horizontal,22).padding(.bottom,10).background(Theme.graphite)
+            }
             ZStack {
                 Theme.paper
                 switch navigation.tab {
-                case 0: HomeView(library:library)
+                case 0: HomeView(library:library,onSearch:{ search = true },onDailyVerse:{ subscribe = true })
                 case 1: ReaderView(library:library)
-                case 2: PrayerView()
-                case 3: SavedView(library:library)
+                case 2,3: JournalView(library:library)
                 case 5:
-                    if giving.available { GivingView(availability:giving).id(givingVisit) }
-                    else { HomeView(library:library) }
-                default: AccountView(library:library)
+                    if giving.available { GivingPage(availability:giving).id(givingVisit) }
+                    else { YouView(library:library,showGiving:false,onSettings:{ settings = true },onDailyVerse:{ subscribe = true }) }
+                default: YouView(library:library,showGiving:giving.available,onSettings:{ settings = true },onDailyVerse:{ subscribe = true })
                 }
             }.frame(maxWidth:.infinity,maxHeight:.infinity)
+                .overlay(alignment:.bottom) {
+                    if showTabBar { AperioTabBar().transition(reduceMotion ? .opacity : .move(edge:.bottom).combined(with:.opacity)) }
+                }
+                .animation(.easeInOut(duration:reduceMotion ? 0.15 : 0.25),value:showTabBar)
         }.background(Theme.graphite.ignoresSafeArea(edges:.top)).background(Theme.paper.ignoresSafeArea(edges:.bottom)).foregroundStyle(Theme.ink).tint(Theme.olive)
-            .overlay {
-                if menuOpen { Color.black.opacity(0.22).ignoresSafeArea().onTapGesture { menuOpen = false }.accessibilityLabel("Dismiss menu").accessibilityAddTraits(.isButton) }
-            }
-            .overlay(alignment:.bottomTrailing) {
-                GeometryReader { geometry in
-                    if !navigation.study { FloatingNavigationMenu(open:$menuOpen,showGiving:giving.available,maximumHeight:max(100,geometry.size.height-90),onSearch:{ search = true },onSettings:{ settings = true }).environmentObject(navigation)
-                        .padding(.trailing,20).padding(.bottom,12).frame(maxWidth:.infinity,maxHeight:.infinity,alignment:.bottomTrailing)
-                    }
-                }
-            }
-            .accessibilityHidden(navigation.wordSelection != nil)
-            .overlay {
-                if let selection = navigation.wordSelection {
-                    ReaderWordOverlay(selection:selection,library:library,
-                        onClose:{ navigation.wordSelection = nil },onRead:{ navigation.read($0) })
-                        .id(selection.id)
-                }
-            }
             .environmentObject(navigation)
             .task { await giving.observe() }
             .task { await notifications.refresh() }
             .task { await account.prepare() }
             .onChange(of:scenePhase) { _,phase in if phase == .active { Task { await giving.refresh(); await notifications.refresh(); await account.prepare() } } }
-            .onChange(of:menuOpen) { _,open in if open { Task { await giving.refresh() } } }
+            .onChange(of:navigation.tab) { _,tab in if tab == 4 { Task { await giving.refresh() } } }
             .onChange(of:giving.available) { _,available in if !available,navigation.tab == 5 { navigation.tab = 0 } }
             .onAppear {
                 if !navigationReady {
@@ -120,8 +115,9 @@ struct AppShell: View {
                 openNotification()
             }
             .onChange(of:notificationRouter.destination?.id) { _,_ in openNotification() }
-            .onChange(of:navigation.passage) { _,new in personal.update { $0.passage = new } }
-            .sheet(isPresented:$search) { SearchView(library:library).environmentObject(navigation) }
+            .onChange(of:navigation.passage) { _,new in personal.update { $0.passage = new }; personal.recordRecent(new) }
+            .onChange(of:navigation.searchRequest) { _,request in if request != nil { search = true } }
+            .sheet(isPresented:$search,onDismiss:{ navigation.searchRequest = nil }) { SearchView(library:library,initialQuery:navigation.searchRequest ?? "").environmentObject(navigation) }
             .sheet(isPresented:$settings) { SettingsView(notifications:notifications) }
             .sheet(isPresented:$subscribe) { VerseSubscriptionView(store:newsletter,notifications:notifications) }
             .alert("Couldn’t save",isPresented:Binding(get:{personal.error != nil},set:{if !$0 { personal.error = nil }})) { Button("OK",role:.cancel) {} } message:{ Text(personal.error ?? "") }
@@ -129,7 +125,7 @@ struct AppShell: View {
                 if let destination = GivingAppReturn(url:url) {
                     // A return link is navigation only, never proof of payment.
                     // Stripe and the server remain the source of payment status.
-                    search = false; settings = false; subscribe = false; menuOpen = false
+                    search = false; settings = false; subscribe = false
                     givingVisit = UUID()
                     if destination == .reading { navigation.read(navigation.passage) }
                     else { Task { await giving.refresh(); if giving.available { navigation.tab = 5 } } }
@@ -145,7 +141,7 @@ struct AppShell: View {
         notificationRouter.destination = nil
         let passage = destination.passage
         guard library.verses(passage).contains(where: { $0.v == passage.verse }) else { return }
-        search = false; settings = false; subscribe = false; menuOpen = false
+        search = false; settings = false; subscribe = false
         personal.update { $0.activeJourney = nil }
         navigation.read(passage)
     }

@@ -1,0 +1,571 @@
+{
+  "reviewer": "Independent AI reviewer /root/genesis6_evidence",
+  "status": "completed-independent-review",
+  "updatedAt": "2026-11-10T23:36:50.707321+00:00",
+  "instructionsRead": [
+    "aperio-ios/docs/VERSE-COMMENTARY-CONTINUATION.md",
+    "aperio-ios/docs/VERSE-COMMENTARY-PROGRESS.md"
+  ],
+  "baseline": {
+    "chapters": 50,
+    "verses": 1546,
+    "units": 844
+  },
+  "bundledPrimaryReads": [
+    "Genesis 49:1–33",
+    "Genesis 50:1–26",
+    "Exodus 1:1–22",
+    "Exodus 2:1–25",
+    "Genesis1:20–28",
+    "Genesis6:14–22",
+    "Genesis8:1–5",
+    "Genesis12:1–3",
+    "Genesis15:13–16",
+    "Genesis30:22–24",
+    "Genesis35:21–22",
+    "Genesis45:1–15",
+    "Exodus3:1–10",
+    "Exodus6:16–20",
+    "Exodus13:17–19",
+    "Exodus15:19–21",
+    "Acts7:17–36",
+    "Hebrews11:21–29",
+    "Revelation5:1–10",
+    "1Chronicles5:1–2",
+    "Genesis46:1–7,26–27",
+    "Genesis47:27",
+    "Genesis41:53–57",
+    "Leviticus25:39–43",
+    "Acts5:27–32",
+    "Genesis34:25–31",
+    "Genesis29:35",
+    "Genesis41:50–52",
+    "Genesis48:1–22",
+    "Genesis37:3–11",
+    "Genesis39:19–23",
+    "Genesis23:16–20",
+    "Genesis47:29–31",
+    "Joshua19:1–16",
+    "Joshua21:1–8",
+    "Deuteronomy33:13–19",
+    "2Samuel7:8–16",
+    "Ezekiel21:25–27",
+    "Hebrews7:11–17",
+    "Psalm62:1–8",
+    "John10:11–18",
+    "Numbers26:58–60",
+    "Genesis24:15–20",
+    "Genesis29:1–14",
+    "Genesis15:12–16",
+    "Genesis35:21–29",
+    "Exodus23:9",
+    "Exodus6:1–8",
+    "Luke1:67–75",
+    "Exodus3:11–12",
+    "Romans12:17–21",
+    "Acts2:22–24",
+    "Joshua24:29–33",
+    "Exodus13:17–22",
+    "Hebrews11:20–22",
+    "Deuteronomy33:8–19"
+  ],
+  "webSourcesRead": [
+    {
+      "url": "https://classic.net.bible.org/bible.php?book=Gen&chapter=49&mode=print",
+      "scope": "All primary text and 48 notes."
+    },
+    {
+      "url": "https://classic.net.bible.org/bible.php?book=Gen&chapter=50",
+      "scope": "All primary text and 34 notes."
+    },
+    {
+      "url": "https://classic.net.bible.org/bible.php?book=Exo&chapter=1",
+      "scope": "All primary text and 60 notes."
+    },
+    {
+      "url": "https://classic.net.bible.org/bible.php?book=Exo&chapter=2",
+      "scope": "All primary text and all95 NET notes, completing87–92 through targeted find outputs."
+    },
+    {
+      "url": "https://biblehub.com/text/exodus/1-7.htm",
+      "scope": "Actual fruitfulness/multiplication wording."
+    },
+    {
+      "url": "https://biblehub.com/text/exodus/2-3.htm",
+      "scope": "Actual tebat/papyrus/reeds/riverbank wording."
+    },
+    {
+      "url": "https://biblehub.com/text/exodus/2-10.htm",
+      "scope": "Mosheh/meshithihu naming wording."
+    },
+    {
+      "url": "https://biblehub.com/text/exodus/2-24.htm",
+      "scope": "Heard/remembered covenant wording."
+    },
+    {
+      "url": "https://biblehub.com/bdb/8392.htm",
+      "scope": "Named tebah entry, Noah and Moses uses."
+    },
+    {
+      "url": "https://biblehub.com/bdb/4871.htm",
+      "scope": "Named mashah draw-out entry; malformed incidental Psalm18:7 link excluded."
+    },
+    {
+      "url": "https://biblehub.com/bdb/2142.htm",
+      "scope": "Relevant named zakar sections: divine kindness and covenant remembering; incidental malformed links excluded."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/49-10.htm",
+      "scope": "Actual Shiloh/scepter/allegiance wording; morphology does not settle interpretive crux."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/50-20.htm",
+      "scope": "Same hashab root for evil and good intentions."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/1-28.htm",
+      "scope": "Actual same parah/rabah growth roots as Exodus1:7."
+    },
+    {
+      "url": "https://biblehub.com/text/exodus/1-17.htm",
+      "scope": "Actual fearing-God and keeping-alive wording."
+    },
+    {
+      "url": "https://biblehub.com/bdb/6509.htm",
+      "scope": "Named parah entry with actual Exodus1:7/Genesis1:28 references."
+    },
+    {
+      "url": "https://biblehub.com/bdb/6531.htm",
+      "scope": "Named perekh severity entry explicitly citing Exodus1:13–14/Leviticus25:43; malformed25:33 reference excluded."
+    },
+    {
+      "url": "https://biblehub.com/bdb/3372.htm",
+      "scope": "Named fear/reverence sections2–3, explicitly Exodus1:17,21."
+    },
+    {
+      "url": "https://biblehub.com/bdb/7886.htm",
+      "scope": "Named Shiloh entry: ancient rightful-owner support and competing readings; no independent manuscript collation."
+    },
+    {
+      "url": "https://biblehub.com/bdb/3444.htm",
+      "scope": "Named yeshuah salvation/deliverance entry with49:18; malformed incidental references not used."
+    },
+    {
+      "url": "https://biblehub.com/bdb/46.htm",
+      "scope": "Named abir MightyOneofJacob entry."
+    },
+    {
+      "url": "https://biblehub.com/bdb/5139.htm",
+      "scope": "Named nazir distinguished/consecrated prince entry; malformed Lam49:26 reference not followed."
+    },
+    {
+      "url": "https://biblehub.com/bdb/68.htm",
+      "scope": "Named eben stone entry and49:24 reference."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/49-8.htm",
+      "scope": "Judah/praise sound connection."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/49-16.htm",
+      "scope": "Dan/judge connection."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/49-18.htm",
+      "scope": "Your salvation/Iwait/YHWH."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/49-19.htm",
+      "scope": "Gad/gedud/yegudennu/yagud sound pattern."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/49-21.htm",
+      "scope": "Doe/setfree/beautifulsayings forms; alternate fawns rendering distinguished."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/49-22.htm",
+      "scope": "Benporat/daughters/marching/wall compressed wording."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/49-24.htm",
+      "scope": "Hands/MightyOne/shepherd/stone wording."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/49-26.htm",
+      "scope": "Blessing/ancestors/hills/nazir forms."
+    },
+    {
+      "url": "https://biblehub.com/text/ezekiel/21-27.htm",
+      "scope": "Fuller asherlohamishpat royal-right wording distinctfromShiloh."
+    },
+    {
+      "url": "https://biblehub.com/text/exodus/2-22.htm",
+      "scope": "Actual Gershom/ger/foreign-land wording."
+    },
+    {
+      "url": "https://biblehub.com/text/exodus/2-25.htm",
+      "scope": "Actual saw/knew wording and unexpressed object of knew."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/50-11.htm",
+      "scope": "Actual ebel/Abel-mizraim naming sound connection."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/50-24.htm",
+      "scope": "Actual paqod yipqod infinitive absolute plus finite verb assurance."
+    },
+    {
+      "url": "https://biblehub.com/bdb/4872.htm",
+      "scope": "Named Moses entry: probable Egyptian mes/mesu child/son; Hebrew naming connection remains distinct."
+    },
+    {
+      "url": "https://biblehub.com/bdb/1616.htm",
+      "scope": "Named ger entry specifically Exodus2:22 and23:9, sojourner/foreign resident."
+    },
+    {
+      "url": "https://biblehub.com/bdb/2803.htm",
+      "scope": "Named hashab I.2 and II.2 explicitly cite Genesis50:20 for human evil and divine good planning."
+    },
+    {
+      "url": "https://biblehub.com/bdb/6485.htm",
+      "scope": "Named paqad A.1/A.2 including gracious visiting in Genesis50:24–25 and Exodus13:19; malformed initial Hebrew OCR not relied on."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/50-21.htm",
+      "scope": "Actual comfort and speak-to-the-heart wording."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/50-23.htm",
+      "scope": "Actual born-upon-knees wording; legal adoption inference qualified."
+    }
+  ],
+  "accessLimits": [
+    "Genesis50 and Exodus1/2 print endpoints failed; ordinary pages succeeded.",
+    "Actual Hebrew Leviticus25:43 endpoint timed out; named BDB perekh entry explicitly identifies same lexical usage and primary bundled passage read."
+  ],
+  "sourceCautions": [
+    "Genesis49: Shiloh, Naphtali words/fawns, Joseph bough/donkey and mountain/progenitor alternatives require genuine qualification; NET historical/private-motive expansions do not control the poem.",
+    "Genesis50: Atad route/location and born-on-knees formal adoption are not certain from narration.",
+    "Exodus1: do not adopt speculative Pharaoh/date identification or automatic ethnicity/supervisor claim for midwives; text rewards fear of God, not a universal deception rule.",
+    "Exodus2: omit speculative princess identity, her supernatural-river thoughts, universal wet-nursing social assertion, Miriam exact age and child weaning age; distinguish later Acts/Hebrews interpretation from Exodus narration."
+  ],
+  "draftReview": {
+    "exodus1": {
+      "status": "Complete independent content/source reading accepted; final changes and complete writer record read; exact frozen bytes validated. No unresolved required correction. Human theological review pending.",
+      "reviewedRanges": [
+        [
+          1,
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          17,
+          17
+        ],
+        [
+          18,
+          19
+        ],
+        [
+          20,
+          21
+        ],
+        [
+          22,
+          22
+        ]
+      ],
+      "checks": "Family continuity/70 and deaths; creation growth; Pharaoh imagined threat not demonstrated conspiracy; policy oppression; perekh/Leviticus25 connection; named midwives reverence and refusal; reply truth not independently verified; favor not universal fertility reward; public escalation and child preservation."
+    },
+    "genesis49": {
+      "status": "Complete independent content/source reading accepted; final changes and complete writer record read; exact frozen bytes validated. No unresolved required correction. Human theological review pending.",
+      "reviewedRanges": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          14,
+          15
+        ],
+        [
+          16,
+          17
+        ],
+        [
+          18,
+          18
+        ],
+        [
+          19,
+          19
+        ],
+        [
+          20,
+          20
+        ],
+        [
+          21,
+          21
+        ],
+        [
+          22,
+          22
+        ],
+        [
+          23,
+          24
+        ],
+        [
+          25,
+          26
+        ],
+        [
+          27,
+          27
+        ],
+        [
+          28,
+          28
+        ],
+        [
+          29,
+          32
+        ],
+        [
+          33,
+          33
+        ]
+      ],
+      "checks": "Tribal-personal movement, firstborn conduct, condemned violence and later allotments, Judah royal/canonical development with uncertain Shiloh, poetry versus maps/history, Dan/Gad sound patterns, Naphtali/Joseph textual uncertainties, divine support/shepherding and laterJohn10, distinguished Joseph and ancestry/mountain variant, family burial/death."
+    },
+    "genesis50": {
+      "status": "Complete independent content/source reading accepted; final changes and complete writer record read; exact frozen bytes validated. No unresolved required correction. Human theological review pending.",
+      "reviewedRanges": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          12,
+          14
+        ],
+        [
+          15,
+          15
+        ],
+        [
+          16,
+          17
+        ],
+        [
+          18,
+          19
+        ],
+        [
+          20,
+          20
+        ],
+        [
+          21,
+          21
+        ],
+        [
+          22,
+          23
+        ],
+        [
+          24,
+          25
+        ],
+        [
+          26,
+          26
+        ]
+      ],
+      "checks": "All14units/28paragraphs/18sources read. Grief,40/70periods not added; court intermediary motive unstated; burial journey not exodus; Atad uncertainty; confession not fabricated by assumption; nonretaliation/Romans12; same hashab root and Acts2 later connection; assurance/no planned revenge; born-on-knees interpretation qualified; paqad assurance/Exodus13/Joshua24/Hebrews11."
+    },
+    "exodus2": {
+      "status": "Complete independent content/source reading accepted; final changes and complete writer record read; exact frozen bytes validated. No unresolved required correction. Human theological review pending.",
+      "reviewedRanges": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          15,
+          15
+        ],
+        [
+          16,
+          17
+        ],
+        [
+          18,
+          20
+        ],
+        [
+          21,
+          22
+        ],
+        [
+          23,
+          23
+        ],
+        [
+          24,
+          24
+        ],
+        [
+          25,
+          25
+        ]
+      ],
+      "checks": "All14units/28paragraphs/24sources read. Levite family/later identification; tebah/Noah and placement by bank; compassion without invented princess identity; Moses-name Hebrew sound/probable Egyptian background; killing/flight and later Acts7 distinguished; well rescue/Reuel-Jethro uncertainty; ger/Exodus23 empathy; long oppression; covenant remembering/Genesis8/Exodus6/Luke1 later Spirit-filled Zechariah; divine seeing/knowing."
+    }
+  },
+  "completeWriterRecordsRead": [
+    "genesis-49-50-checks.json",
+    "exodus-1-2-checks.json"
+  ],
+  "humanTheologicalReview": "pending",
+  "scope": "Scratch independent review only; no integration/build/release.",
+  "finalDeltasRead": [
+    "Genesis49 gen48 label48:3–6,15–20",
+    "Exodus2:21–22 welcome/family sentence",
+    "Exodus2:24 and Luke1 source expanded67–75 with Zechariah/HolySpirit",
+    "Genesis50:21 reassurance wording, not implying a planned revenge",
+    "Genesis49:7 adds deut33 and source label broadens to33:8–19; actual passage independently read."
+  ],
+  "writerRecordFindings": {
+    "exodus-1-2-checks.json": "Read the complete record, all unit counts, claims, source/access limits and refinements. Historical status predates the later independent clearance; it does not claim a seal. No discrepancy requiring correction.",
+    "genesis-49-50-checks.json": "Read the entire record and reread its sole final provenance correction attributing the Deuteronomy source addition to the writer. Current hash139b3626 matches refreshed parent freeze. All four drafts and complete records agree; no unresolved discrepancy."
+  },
+  "parentFullBatchFreeze": {
+    "frozenAt": "2026-11-10T23:36:29.523918+00:00",
+    "frozenBy": "primary /root",
+    "decision": "All61 units,122 paragraphs,96 source entries and both complete writer records read; all final prose and source refinements accepted. Explicit full-batch freeze for independent final validation/seal; not itself independent approval.",
+    "files": {
+      "genesis-49.json": "e2cd4b39057a8564bc06b62651c8f32ca3cc5a88e774509395d4a1818ce4259f",
+      "genesis-50.json": "4fb011fc2c12f077c8f8b4fc64289e0f2766619f10e0bde186b422a80c400f5e",
+      "exodus-1.json": "3c4493df40c4b5fafe89983f1dd8f2ff8c8917d67e309ed577be95e41b7d0711",
+      "exodus-2.json": "087df0c358f91b68dc7b6ffb8059e35c0cb1b22452ab07759e4a0b2a68c09ae9",
+      "genesis-49-50-checks.json": "139b36264542cdf13293f7228785ed666fcb4ac46702ffed8440c04fe8fcefad",
+      "exodus-1-2-checks.json": "7f72e0a2bc9b6fd94301b68870fc0607a4936578c9a195b302cf15ad6e1eca64"
+    },
+    "humanTheologicalReview": "pending",
+    "release": "local-preview-only",
+    "supersededFreezeAt": "2026-11-10T23:35:53.001470+00:00",
+    "recordCorrection": "Genesis writer corrected one historical provenance sentence just before receiving the freeze: parent requested Genesis48 source-scope and Genesis50:21 clarity; writer added Deuteronomy support. Parent reread this exact correction; draft content unchanged."
+  },
+  "finalHashes": {
+    "genesis-49.json": "e2cd4b39057a8564bc06b62651c8f32ca3cc5a88e774509395d4a1818ce4259f",
+    "genesis-50.json": "4fb011fc2c12f077c8f8b4fc64289e0f2766619f10e0bde186b422a80c400f5e",
+    "exodus-1.json": "3c4493df40c4b5fafe89983f1dd8f2ff8c8917d67e309ed577be95e41b7d0711",
+    "exodus-2.json": "087df0c358f91b68dc7b6ffb8059e35c0cb1b22452ab07759e4a0b2a68c09ae9"
+  },
+  "freeze": "Parent and both writers confirmed full final freeze before sealing. Every final unit, paragraph and source entry, final refinements and both complete writer records read; final bytes, coverage, source resolution and limited local overlap validated.",
+  "resolvedCorrections": [
+    {
+      "location": "Genesis49 gen48 source label",
+      "request": "Broaden48:15–20 to include48:5–6 inheritance/adoption supporting49:22.",
+      "status": "resolved-and-reread"
+    }
+  ],
+  "requiredCorrections": []
+}

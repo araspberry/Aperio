@@ -1,0 +1,302 @@
+{
+  "reviewDate": "2026-11-10",
+  "reviewedAt": "2026-11-10T21:56:37.366397+00:00",
+  "reviewer": "Independent AI reviewer /root/genesis6_evidence",
+  "status": "editorial-draft",
+  "humanTheologicalReview": "pending",
+  "decision": "passed-independent-ai-review-for-preview",
+  "scope": "Every unit, paragraph and source entry independently read; all final changes and both complete writer records reread. Exact-byte approval is for local preview integration by the parent only. Parent and both writers confirmed the full-batch freeze before atomic sealing.",
+  "drafts": [
+    {
+      "file": "genesis-45.json",
+      "filename": "genesis-45.json",
+      "bookIndex": 0,
+      "chapter": 45,
+      "writer": "AI drafting agent /root/genesis13_14",
+      "sha256": "8d46a4790b9f1f88b1424dcac2817ff5392a0069fe716c25d66e086806e676a9",
+      "sections": 16,
+      "expectedVerses": 28,
+      "coveredVerses": 28,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1744,
+      "wordCountMethod": "Whitespace-delimited paragraph words; titles and metadata excluded.",
+      "reviewedRanges": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          14,
+          15
+        ],
+        [
+          16,
+          18
+        ],
+        [
+          19,
+          20
+        ],
+        [
+          21,
+          21
+        ],
+        [
+          22,
+          23
+        ],
+        [
+          24,
+          24
+        ],
+        [
+          25,
+          26
+        ],
+        [
+          27,
+          27
+        ],
+        [
+          28,
+          28
+        ]
+      ],
+      "editorialFlags": [],
+      "sourceCount": 23,
+      "writerChecksSha256": "30f528f903e5a3e2cc6fb208b7b578919c17e92f3196d5c0afba5ae19ad38d2c"
+    },
+    {
+      "file": "genesis-46.json",
+      "filename": "genesis-46.json",
+      "bookIndex": 0,
+      "chapter": 46,
+      "writer": "AI drafting agent /root/genesis15_16",
+      "sha256": "82b5bbfcba4aa161e8226eced229067a041fd441dbb0e24eec383a6034a08d52",
+      "sections": 19,
+      "expectedVerses": 34,
+      "coveredVerses": 34,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 2059,
+      "wordCountMethod": "Whitespace-delimited paragraph words; titles and metadata excluded.",
+      "reviewedRanges": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          15,
+          15
+        ],
+        [
+          16,
+          18
+        ],
+        [
+          19,
+          20
+        ],
+        [
+          21,
+          22
+        ],
+        [
+          23,
+          25
+        ],
+        [
+          26,
+          26
+        ],
+        [
+          27,
+          27
+        ],
+        [
+          28,
+          29
+        ],
+        [
+          30,
+          30
+        ],
+        [
+          31,
+          32
+        ],
+        [
+          33,
+          34
+        ]
+      ],
+      "editorialFlags": [],
+      "sourceCount": 30,
+      "writerChecksSha256": "2bb73dcf979f235b8af9b1d7c217d53405d91dc093440b0b7ee2ab2a187116d3"
+    }
+  ],
+  "totals": {
+    "chapters": 2,
+    "units": 35,
+    "verses": 62,
+    "paragraphs": 70,
+    "paragraphWords": 3803
+  },
+  "requiredCorrections": [],
+  "resolvedCorrections": [
+    {
+      "location": "Genesis 46:30",
+      "change": "Added Genesis49:28–33 as an explicit source for Jacob’s later blessings and burial instructions. Reviewer read all Genesis49 and verified the source ID attached to the existing unit."
+    },
+    {
+      "location": "Genesis 46:12",
+      "change": "Broadened the Genesis38 source label to cover the difficult Judah/Tamar history invoked in the unit. Reviewer read the complete underlying chapter; no prose changed."
+    },
+    {
+      "location": "Genesis 46:33–34",
+      "change": "Reread and accepted the parent-requested removal of unfamiliar from the heading. The narrative reports aversion to shepherds, not ignorance of the occupation."
+    },
+    {
+      "location": "Genesis 45:3,16–18 and Genesis42 source label",
+      "change": "Reread the writer’s final voice refinements: Joseph can openly ask as Jacob’s son; Pharaoh’s invitation is stated directly without an invasion/burden contrast; the Genesis42 label covers the earlier grain journey as well as guilt and tears."
+    }
+  ],
+  "actualChecks": [
+    "Read the current native continuation and checkpoint, including the scholarly/relatable voice, Scripture-interpreting-Scripture direction, newer olive/near-white frameless word popup and release hold. Read all62 primary verses and all35 commentary units /70 paragraphs /53 final source entries. The commentary explains the text specifically and distinguishes narrated action, reported speech, lexical alternatives and later canonical connections.",
+    "Genesis45:1–5: compared Judah’s offer in44:18–34, the earlier private tears in42:24 and43:30, the reported father inquiry in43:27–28 and the sale in37:23–36. The revelation, overheard weeping and brothers’ silence are kept in their narrative order. Actual Hebrew45:5 and Genesis50:15–21 retain the brothers’ evil action alongside God’s preserving purpose. Joseph’s welcome is particular and voluntary; it is not made a universal requirement of unsafe reconciliation or a promise that every sufferer receives his office or timetable.",
+    "Genesis45:6–8: checked the two elapsed and five remaining famine years against the actual chapter and41:25–36. Actual45:7 and named BDB H7611 support surviving family/descendants without importing an automatic later technical remnant doctrine. Acts7:9–14 supplies the expressly later connection of rejection, divine presence and family preservation. Actual45:8, BDB H1’s explicit honored counselor sense and41:40–44 support figurative father language and delegated authority, without claiming literal parentage or an independently established Egyptian office.",
+    "Genesis45:9–23: read each invitation, practical arrangement, testimony, embrace, royal instruction and gift against the primary wording. Goshen proximity, whole-household support, wagons, travel food and special Benjamin gifts are described without a speculative dynasty, location precision or hidden test. Genesis37 supplies the bloodied garment and stripping/clothing reversals;43 supports Benjamin’s earlier larger portion. Genesis50’s renewed fear qualifies the restoration of trust. The practical care is concrete rather than a generic application detached from the passage.",
+    "Genesis45:24–28: actual45:24, named BDB H7264, actual Exodus15:14 and Proverbs29:9 with their bundled contexts substantiate the fear/anger/agitation range. NET’s fear rendering is acknowledged; the earlier42:21–22 recriminations make quarrel a contextual option rather than a certain unreported argument. No private robbery/revenge scenario is asserted. Actual45:27 and BDB H7307’s explicit human animation/vigor use substantiate Jacob’s renewed spirit; no unsupported Holy Spirit or physical resurrection claim. His disbelief, visible wagons and final desire to see Joseph are explained against37:33–35.",
+    "Genesis46:1–7: checked Beersheba against26:23–25, the earlier Egypt restriction against26:1–5, great nation against12:1–3 and Exodus1:7, and actual46:3–4. The emphatic return assurance and Joseph’s hand upon Jacob’s eyes are explained with the later burial inGenesis50 and national deliverance inExodus3 as distinct scopes. No return alive to Canaan is promised. The wives and children in the wagons remain present in the narrative despite the particular numerical exclusion later in26.",
+    "Genesis46:8–14: compared Reuben, Simeon and Levi names with Exodus6:14–20, including Kohath’s line toward Moses and Aaron; compared Judah/Perez branches with Numbers26:19–21 and allGenesis38. Er and Onan are named but expressly dead, so are not treated as travelers. Issachar/Zebulun counts and the Job/Jashub variation are checked against actual46, Numbers26:23–27 and NET’s translator note; the latter is a textual-name difference rather than a fabricated new person.",
+    "Genesis46:15–25: independently tallied each named branch and compared the actual Hebrew15 and23. Leah has32 named living descendants when Er and Onan are excluded; including Jacob gives33, but the note correctly identifies that as a possible accounting convention not explicitly stated in15. Dinah and Serah are included without assuming they exhaust every daughter. Zilpah16, Rachel14 and Bilhah7 totals match the named list. Joseph’s Egyptian-born sons are checked against41:50–52; Numbers26:38–40 places Ard/Naaman under Bela, and42,48–49 supply Dan/Naphtali parallels. No precise Benjamin age, invented birth timetable or unreported consent/ethnic judgment is supplied.",
+    "Genesis46:26–27: actual Hebrew26–27 and named BDB H5315’s enumeration sense support persons and the specified descendant/household categories. Independently counted71 named descendants including the two deceased; removing Er, Onan, Joseph and his two already-Egyptian sons gives66. Adding Jacob and the three already present gives70. Exodus1:5 and Deuteronomy10:22 confirm the seventy tradition. Read the full Brenton translation of SeptuagintGenesis46, observing expanded Joseph material and rearranged genealogy, and actual GreekActs7:14 for75. The difference remains textual rather than being harmonized through invented extra wives/travelers or a reconstructed physical census.",
+    "Genesis46:28–34: Judah’s preparatory role, Joseph’s chariot/embrace/tears, Jacob’s fulfillment, later17years and settlement arrangements are checked against44,45 and47:1–6,27–31; added49:28–33 substantiates blessings and burial instructions. Actual46:34 and43:32 plus named BDB H8441 confirm the same aversion word. The meaning reports an Egyptian judgment rather than divine condemnation of shepherding; Pharaoh’s own livestock in47:6 prevents a simplistic universal-hostility account. No independent Egyptological reconstruction is asserted.",
+    "Read complete NET45 and46 primary text and note sets critically. Did not adopt the universalized reconciliation formulation, specific private fear/revenge motive, hypothetical Benjamin age or unwritten economic strategy. The qualified list arithmetic was checked against the actual named text, rather than relying on a commentary’s proposed harmonization. Named lexical entries supplied the cited senses, not generated topical material.",
+    "Native validate() passes both exact frozen files without editorial flags. Independently verified all62 canonical verses exactly once in order, two nonblank paragraphs per unit, every source ID resolving and every source used, and exact writer-record agreement. 3803 paragraph words. No duplicate paragraphs within the batch or against 46 integrated chapter files; no normalized consecutive twelve-word matches against 1190 local legacy files."
+  ],
+  "checkedSources": [
+    "https://classic.net.bible.org/bible.php?book=Gen&chapter=45&mode=print",
+    "https://classic.net.bible.org/bible.php?book=Gen&chapter=46",
+    "https://biblehub.com/text/genesis/45-7.htm",
+    "https://biblehub.com/text/genesis/45-24.htm",
+    "https://biblehub.com/bdb/7264.htm",
+    "https://biblehub.com/bdb/7611.htm",
+    "https://biblehub.com/text/genesis/46-4.htm",
+    "https://biblehub.com/text/genesis/46-26.htm",
+    "https://biblehub.com/text/genesis/46-27.htm",
+    "https://biblehub.com/sep/genesis/46.htm",
+    "https://biblehub.com/text/acts/7-14.htm",
+    "https://biblehub.com/text/genesis/45-5.htm",
+    "https://biblehub.com/text/genesis/45-8.htm",
+    "https://biblehub.com/text/genesis/45-27.htm",
+    "https://biblehub.com/bdb/1.htm",
+    "https://biblehub.com/bdb/7307.htm",
+    "https://biblehub.com/text/proverbs/29-9.htm",
+    "https://biblehub.com/text/exodus/15-14.htm",
+    "https://biblehub.com/text/genesis/46-3.htm",
+    "https://biblehub.com/text/genesis/46-15.htm",
+    "https://biblehub.com/text/genesis/46-23.htm",
+    "https://biblehub.com/text/genesis/46-34.htm",
+    "https://biblehub.com/text/genesis/43-32.htm",
+    "https://biblehub.com/bdb/5315.htm",
+    "https://biblehub.com/bdb/8441.htm"
+  ],
+  "checkedBundledScripture": {
+    "file": "aperio-ios/Aperio/Content/data/bible.json",
+    "passages": [
+      "Genesis45:1–28",
+      "Genesis46:1–34",
+      "Genesis26:1–5,23–25",
+      "Genesis28:10–15",
+      "Genesis35:9–15",
+      "Genesis47:27–31",
+      "Genesis49:29–33",
+      "Genesis50:1–21",
+      "Exodus1:1–14",
+      "Exodus3:7–10",
+      "Deuteronomy10:22",
+      "Acts7:9–17",
+      "Genesis37:23–36",
+      "Genesis41:25–45,50–52",
+      "Genesis42:21–24",
+      "Genesis43:26–34",
+      "Genesis44:18–34",
+      "Exodus15:11–18",
+      "Proverbs29:8–11",
+      "Genesis12:1–3",
+      "Genesis38:1–30",
+      "Genesis47:1–6",
+      "Genesis49:1–33",
+      "Exodus6:14–20",
+      "Numbers26:5–27,38–49",
+      "Deuteronomy10:20–22",
+      "Genesis42:1–20"
+    ],
+    "method": "Directly read actual bundled BSB; not all corresponding public URLs separately fetched."
+  },
+  "sourceResearchRecord": "genesis-45-46-reviewer-source-research.json",
+  "validationRecord": "genesis-45-46-reviewer-validation.json",
+  "limitations": [
+    "This is independent AI editorial review; human theological review remains pending.",
+    "Primary canonical passages were read in the bundled BSB; not every public BSB source URL was separately fetched. The Genesis46 NET print endpoint failed, but its ordinary endpoint supplied the complete text and all29 notes. Genesis45 notes were read at the equivalent print endpoint.",
+    "Ragaz genuinely permits different contextual judgments. Joseph’s particular reconciliation and providential interpretation do not settle every suffering situation or reveal all private motives. No unsupported Holy Spirit or AEV translation claim was added.",
+    "The Leah33 subtotal remains a qualified interpretation. The counts check the received named lists, not the historical ages, births or precise composition of a traveling party. Brenton is an English translation of one Greek tradition, not a comprehensive manuscript collation; only Acts7:14 was checked in actual Greek here.",
+    "Egyptian shepherd aversion is explained from the narrative and its internal counterpoint, without an independent archaeological or Egyptological survey. Incidental malformed references and broader scholarly claims within lexical entries were not independently endorsed.",
+    "Local exact-paragraph and twelve-word overlap checks are limited safeguards, not comprehensive plagiarism certification.",
+    "This reviewer made no app integration, UI/popup change, build, simulator action, package, store upload, Site deployment or audience change."
+  ]
+}

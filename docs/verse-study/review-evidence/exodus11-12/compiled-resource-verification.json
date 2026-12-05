@@ -1,0 +1,21 @@
+{
+  "result": "passed",
+  "coverage": {
+    "targetBooks": 66,
+    "targetChapters": 1189,
+    "targetVerses": 31102,
+    "reviewedChapters": 64,
+    "reviewedVerses": 1940,
+    "reviewedUnits": 1046,
+    "remainingChapters": 1125,
+    "completedBooks": [
+      "Genesis"
+    ]
+  },
+  "compiledChapters": 64,
+  "protectedFilesUnchanged": 14,
+  "priorChaptersUnchanged": 62,
+  "exactSourceManifestSHA256": "505c55c7776978bd1913dde6f0e803bb4c5dc6097128b1d7c30f52d620cf4966",
+  "version": "2.0.2",
+  "build": "33"
+}

@@ -1,0 +1,31 @@
+{
+  "chapters": {
+    "7": {
+      "sections": 13,
+      "verses": 25,
+      "paragraphWords": 1377,
+      "editorialFlags": []
+    },
+    "8": {
+      "sections": 16,
+      "verses": 32,
+      "paragraphWords": 1674,
+      "editorialFlags": []
+    },
+    "9": {
+      "sections": 16,
+      "verses": 35,
+      "paragraphWords": 1630,
+      "editorialFlags": []
+    },
+    "10": {
+      "sections": 14,
+      "verses": 29,
+      "paragraphWords": 1422,
+      "editorialFlags": []
+    }
+  },
+  "protectedFilesUnchanged": 14,
+  "priorChaptersUnchanged": 58,
+  "checkInvocationCorrection": "Initial ad hoc check passed the whole canon tuple to validate; corrected to the chapter map. No content defect or file mutation occurred."
+}

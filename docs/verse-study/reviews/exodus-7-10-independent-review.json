@@ -1,0 +1,549 @@
+{
+  "reviewer": "exodus7_10_review",
+  "reviewDate": "2026-11-10",
+  "decision": "passed-independent-ai-review-for-preview",
+  "humanTheologicalReview": "pending",
+  "scope": "Exodus7–10:121 verses,59 units,118 paragraphs; independent AI review only, no human theological approval.",
+  "actualChecks": [
+    "Read every final title, paragraph and all46 source entries; read both entire final writer records and final writer deltas.",
+    "Independently read all121 assigned BSB verses and all cited canonical parallels in context; inspected actual cited NET, BDB and Hebrew-analysis material.",
+    "Checked divine and human hardening; actual Hebrew forms and named lexicon senses; uncertain insects; all-livestock qualification; specified exemptions; both judgment and life-preserving warning; distinct later Christian connections.",
+    "Verified final six hashes against explicit parent freeze; native schema and complete ordered single coverage; source resolution/use; two paragraphs per unit; writer-record metadata agrees with final drafts.",
+    "Ran limited normalized exact-paragraph and legacy12-word overlap checks; no matches."
+  ],
+  "checkedSources": [
+    {
+      "url": "https://biblehub.com/bsb/exodus/7.htm",
+      "draftUses": [
+        {
+          "chapter": 7,
+          "sourceId": "ex7",
+          "label": "Exodus 7:1–25 · commission, hardening, the staffs and the Nile judgment"
+        },
+        {
+          "chapter": 8,
+          "sourceId": "ex7",
+          "label": "Exodus 7:1–25 · announced hardening, the Nile warning and the first plague"
+        }
+      ],
+      "readMethod": "Corresponding canonical passages independently read in bundled BSB; exact scopes in reviewer-source-research.json."
+    },
+    {
+      "url": "https://biblehub.com/bsb/exodus/4.htm",
+      "draftUses": [
+        {
+          "chapter": 7,
+          "sourceId": "ex4",
+          "label": "Exodus 4:10–23 · Moses’ speaking concern, Aaron’s role and God’s announced hardening"
+        },
+        {
+          "chapter": 9,
+          "sourceId": "ex4",
+          "label": "Exodus 4:21–23 · the prior announcement of divine hardening and the demand for release"
+        }
+      ],
+      "readMethod": "Corresponding canonical passages independently read in bundled BSB; exact scopes in reviewer-source-research.json."
+    },
+    {
+      "url": "https://biblehub.com/bsb/exodus/6.htm",
+      "draftUses": [
+        {
+          "chapter": 7,
+          "sourceId": "ex6",
+          "label": "Exodus 6:6–13, 28–30 · redemption, belonging and Moses’ continuing objection"
+        }
+      ],
+      "readMethod": "Corresponding canonical passages independently read in bundled BSB; exact scopes in reviewer-source-research.json."
+    },
+    {
+      "url": "https://classic.net.bible.org/bible.php?book=Exo&chapter=7&mode=print",
+      "draftUses": [
+        {
+          "chapter": 7,
+          "sourceId": "net7",
+          "label": "NET Bible Exodus 7:1–2 translator notes · delegated authority and Aaron as spokesman"
+        }
+      ],
+      "readMethod": "Independently opened and read source page; exact scopes in reviewer-source-research.json."
+    },
+    {
+      "url": "https://biblehub.com/bsb/exodus/5.htm",
+      "draftUses": [
+        {
+          "chapter": 7,
+          "sourceId": "ex5",
+          "label": "Exodus 5:1–9 · Pharaoh rejects the LORD’s authority and increases the labor burden"
+        },
+        {
+          "chapter": 8,
+          "sourceId": "ex5",
+          "label": "Exodus 5:1–9 · Pharaoh’s rejection of the LORD and His demand for worship"
+        }
+      ],
+      "readMethod": "Corresponding canonical passages independently read in bundled BSB; exact scopes in reviewer-source-research.json."
+    },
+    {
+      "url": "https://biblehub.com/bsb/exodus/8.htm",
+      "draftUses": [
+        {
+          "chapter": 7,
+          "sourceId": "ex8",
+          "label": "Exodus 8:1–15, 30–32 · the renewed demand, relief and Pharaoh’s own hardening"
+        },
+        {
+          "chapter": 8,
+          "sourceId": "ex8",
+          "label": "Exodus 8:1–32 · frogs, insects, Goshen, intercession and repeated refusal"
+        },
+        {
+          "chapter": 9,
+          "sourceId": "ex8",
+          "label": "Exodus 8:15–19, 30–32 · Pharaoh’s hardening after relief and the magicians’ failure"
+        }
+      ],
+      "readMethod": "Corresponding canonical passages independently read in bundled BSB; exact scopes in reviewer-source-research.json."
+    },
+    {
+      "url": "https://biblehub.com/bsb/exodus/9.htm",
+      "draftUses": [
+        {
+          "chapter": 7,
+          "sourceId": "ex9",
+          "label": "Exodus 9:8–17 · the LORD hardens Pharaoh’s heart and condemns his continued oppression"
+        },
+        {
+          "chapter": 9,
+          "sourceId": "ex9",
+          "label": "Exodus 9:1–35 · livestock, boils, hail, the shelter warning and renewed refusal"
+        },
+        {
+          "chapter": 10,
+          "sourceId": "ex9",
+          "label": "Exodus 9:1–35, especially 27–35 · surviving crops, confession and the court’s renewed hardening"
+        }
+      ],
+      "readMethod": "Corresponding canonical passages independently read in bundled BSB; exact scopes in reviewer-source-research.json."
+    },
+    {
+      "url": "https://biblehub.com/text/exodus/7-3.htm",
+      "draftUses": [
+        {
+          "chapter": 7,
+          "sourceId": "heb7_3",
+          "label": "Hebrew Exodus 7:3 · aqšeh, God’s first-person causative announcement of hardening"
+        }
+      ],
+      "readMethod": "Independently opened and read source page; exact scopes in reviewer-source-research.json."
+    },
+    {
+      "url": "https://biblehub.com/bdb/7185.htm",
+      "draftUses": [
+        {
+          "chapter": 7,
+          "sourceId": "bdb7185",
+          "label": "Brown–Driver–Briggs H7185, qashah · Hiphil obstinacy sense and Exodus 7:3"
+        }
+      ],
+      "readMethod": "Independently opened and read source page; exact scopes in reviewer-source-research.json."
+    },
+    {
+      "url": "https://biblehub.com/bsb/deuteronomy/7.htm",
+      "draftUses": [
+        {
+          "chapter": 7,
+          "sourceId": "deut7",
+          "label": "Deuteronomy 7:6–11 · God’s love, covenant faithfulness, redemption and judgment"
+        },
+        {
+          "chapter": 9,
+          "sourceId": "deut7",
+          "label": "Deuteronomy 7:6–11 · love, covenant faithfulness and redemption from Pharaoh"
+        }
+      ],
+      "readMethod": "Corresponding canonical passages independently read in bundled BSB; exact scopes in reviewer-source-research.json."
+    },
+    {
+      "url": "https://biblehub.com/text/exodus/7-9.htm",
+      "draftUses": [
+        {
+          "chapter": 7,
+          "sourceId": "heb7_9",
+          "label": "Hebrew Exodus 7:9 · letannin, the creature produced by Aaron’s staff"
+        }
+      ],
+      "readMethod": "Independently opened and read source page; exact scopes in reviewer-source-research.json."
+    },
+    {
+      "url": "https://biblehub.com/bdb/8577.htm",
+      "draftUses": [
+        {
+          "chapter": 7,
+          "sourceId": "bdb8577",
+          "label": "Brown–Driver–Briggs H8577, tannin · range of meanings and serpent at Exodus 7:9–12"
+        }
+      ],
+      "readMethod": "Independently opened and read source page; exact scopes in reviewer-source-research.json."
+    },
+    {
+      "url": "https://biblehub.com/text/exodus/7-13.htm",
+      "draftUses": [
+        {
+          "chapter": 7,
+          "sourceId": "heb7_13",
+          "label": "Hebrew Exodus 7:13 · wayyeḥezaq with Pharaoh’s heart as subject"
+        }
+      ],
+      "readMethod": "Independently opened and read source page; exact scopes in reviewer-source-research.json."
+    },
+    {
+      "url": "https://biblehub.com/bdb/2388.htm",
+      "draftUses": [
+        {
+          "chapter": 7,
+          "sourceId": "bdb2388",
+          "label": "Brown–Driver–Briggs H2388, chazaq · Qal hardening of Pharaoh’s heart and distinct causative uses"
+        }
+      ],
+      "readMethod": "Independently opened and read source page; exact scopes in reviewer-source-research.json."
+    },
+    {
+      "url": "https://biblehub.com/bsb/exodus/1.htm",
+      "draftUses": [
+        {
+          "chapter": 7,
+          "sourceId": "ex1",
+          "label": "Exodus 1:8–22 · forced labor, killing orders and the Nile decree"
+        }
+      ],
+      "readMethod": "Corresponding canonical passages independently read in bundled BSB; exact scopes in reviewer-source-research.json."
+    },
+    {
+      "url": "https://classic.net.bible.org/bible.php?book=Exo&chapter=8",
+      "draftUses": [
+        {
+          "chapter": 8,
+          "sourceId": "net8",
+          "label": "NET Bible Exodus 8 translator notes · 8:9 choice of time, 8:16 uncertain insect and 8:21 swarm terminology; Hebrew/English numbering differs"
+        }
+      ],
+      "readMethod": "Independently opened and read source page; exact scopes in reviewer-source-research.json."
+    },
+    {
+      "url": "https://biblehub.com/text/exodus/8-16.htm",
+      "draftUses": [
+        {
+          "chapter": 8,
+          "sourceId": "heb8_16",
+          "label": "Hebrew Exodus 8:16 in English numbering · lekinnim, the insects arising from dust"
+        }
+      ],
+      "readMethod": "Independently opened and read source page; exact scopes in reviewer-source-research.json."
+    },
+    {
+      "url": "https://biblehub.com/bdb/3654.htm",
+      "draftUses": [
+        {
+          "chapter": 8,
+          "sourceId": "bdb3654",
+          "label": "Brown–Driver–Briggs H3654 · disputed gnats/lice identification; Exodus citations use Hebrew numbering"
+        }
+      ],
+      "readMethod": "Independently opened and read source page; exact scopes in reviewer-source-research.json."
+    },
+    {
+      "url": "https://biblehub.com/bsb/luke/11.htm",
+      "draftUses": [
+        {
+          "chapter": 8,
+          "sourceId": "luke11",
+          "label": "Luke 11:14–23 · Jesus’ exorcism, the finger of God and the arrival of God’s kingdom"
+        }
+      ],
+      "readMethod": "Corresponding canonical passages independently read in bundled BSB; exact scopes in reviewer-source-research.json."
+    },
+    {
+      "url": "https://biblehub.com/bsb/matthew/12.htm",
+      "draftUses": [
+        {
+          "chapter": 8,
+          "sourceId": "matt12",
+          "label": "Matthew 12:22–32 · the parallel deliverance controversy and the Spirit of God"
+        }
+      ],
+      "readMethod": "Corresponding canonical passages independently read in bundled BSB; exact scopes in reviewer-source-research.json."
+    },
+    {
+      "url": "https://biblehub.com/text/exodus/8-21.htm",
+      "draftUses": [
+        {
+          "chapter": 8,
+          "sourceId": "heb8_21",
+          "label": "Hebrew Exodus 8:21 in English numbering · he‘arov, the swarm"
+        }
+      ],
+      "readMethod": "Independently opened and read source page; exact scopes in reviewer-source-research.json."
+    },
+    {
+      "url": "https://biblehub.com/bdb/6157.htm",
+      "draftUses": [
+        {
+          "chapter": 8,
+          "sourceId": "bdb6157",
+          "label": "Brown–Driver–Briggs H6157, arov · swarm and stinging flies; Exodus citations use Hebrew numbering"
+        }
+      ],
+      "readMethod": "Independently opened and read source page; exact scopes in reviewer-source-research.json."
+    },
+    {
+      "url": "https://biblehub.com/bsb/exodus/3.htm",
+      "draftUses": [
+        {
+          "chapter": 8,
+          "sourceId": "ex3",
+          "label": "Exodus 3:16–22 · promised rescue and the command for a three-day journey to sacrifice"
+        },
+        {
+          "chapter": 9,
+          "sourceId": "ex3",
+          "label": "Exodus 3:18–22 · the promised divine hand and Israel’s release"
+        }
+      ],
+      "readMethod": "Corresponding canonical passages independently read in bundled BSB; exact scopes in reviewer-source-research.json."
+    },
+    {
+      "url": "https://classic.net.bible.org/bible.php?book=Exo&chapter=9",
+      "draftUses": [
+        {
+          "chapter": 9,
+          "sourceId": "net9",
+          "label": "NET Bible · Exodus 9:6 translator note 14 on the scope of all livestock alongside surviving animals"
+        }
+      ],
+      "readMethod": "Independently opened and read source page; exact scopes in reviewer-source-research.json."
+    },
+    {
+      "url": "https://biblehub.com/text/exodus/9-16.htm",
+      "draftUses": [
+        {
+          "chapter": 9,
+          "sourceId": "heb9_16",
+          "label": "Hebrew Exodus 9:16 · he‘emadtikha, caused you to stand, with first-person causative form"
+        }
+      ],
+      "readMethod": "Independently opened and read source page; exact scopes in reviewer-source-research.json."
+    },
+    {
+      "url": "https://biblehub.com/bdb/5975.htm",
+      "draftUses": [
+        {
+          "chapter": 9,
+          "sourceId": "bdb5975",
+          "label": "Brown–Driver–Briggs H5975, Hiphil 2 · Exodus 9:16 under maintain rather than overthrow"
+        }
+      ],
+      "readMethod": "Independently opened and read source page; exact scopes in reviewer-source-research.json."
+    },
+    {
+      "url": "https://biblehub.com/bsb/romans/9.htm",
+      "draftUses": [
+        {
+          "chapter": 9,
+          "sourceId": "rom9",
+          "label": "Romans 9:14–24 · the quotation of Exodus 9:16 in Paul’s discussion of mercy and hardening"
+        }
+      ],
+      "readMethod": "Corresponding canonical passages independently read in bundled BSB; exact scopes in reviewer-source-research.json."
+    },
+    {
+      "url": "https://biblehub.com/bsb/psalms/24.htm",
+      "draftUses": [
+        {
+          "chapter": 9,
+          "sourceId": "ps24",
+          "label": "Psalm 24:1–10 · the Creator’s ownership of the earth and His holy kingship"
+        }
+      ],
+      "readMethod": "Corresponding canonical passages independently read in bundled BSB; exact scopes in reviewer-source-research.json."
+    },
+    {
+      "url": "https://biblehub.com/bsb/exodus/10.htm",
+      "draftUses": [
+        {
+          "chapter": 9,
+          "sourceId": "ex10",
+          "label": "Exodus 10:1–15 · the locust warning and destruction of what the hail left"
+        },
+        {
+          "chapter": 10,
+          "sourceId": "ex10",
+          "label": "Exodus 10:1–29 · remembered signs, locusts, darkness and Pharaoh’s conditions"
+        }
+      ],
+      "readMethod": "Corresponding canonical passages independently read in bundled BSB; exact scopes in reviewer-source-research.json."
+    },
+    {
+      "url": "https://biblehub.com/bsb/psalms/78.htm",
+      "draftUses": [
+        {
+          "chapter": 10,
+          "sourceId": "ps78",
+          "label": "Psalm 78:1–8 · teaching coming generations to trust God and reject ancestral stubbornness"
+        }
+      ],
+      "readMethod": "Corresponding canonical passages independently read in bundled BSB; exact scopes in reviewer-source-research.json."
+    },
+    {
+      "url": "https://biblehub.com/bsb/exodus/12.htm",
+      "draftUses": [
+        {
+          "chapter": 10,
+          "sourceId": "ex12",
+          "label": "Exodus 12:21–42 · children’s Passover questions, Pharaoh’s final summons and departure with livestock"
+        }
+      ],
+      "readMethod": "Corresponding canonical passages independently read in bundled BSB; exact scopes in reviewer-source-research.json."
+    },
+    {
+      "url": "https://classic.net.bible.org/bible.php?book=Exo&chapter=10",
+      "draftUses": [
+        {
+          "chapter": 10,
+          "sourceId": "net10",
+          "label": "NET Bible · Exodus 10:10 translator and study notes 30–33 on the scornful wish and ambiguous warning about evil"
+        }
+      ],
+      "readMethod": "Independently opened and read source page; exact scopes in reviewer-source-research.json."
+    },
+    {
+      "url": "https://biblehub.com/bsb/exodus/14.htm",
+      "draftUses": [
+        {
+          "chapter": 10,
+          "sourceId": "ex14",
+          "label": "Exodus 14:15–31 · the east wind through the night and deliverance through the sea"
+        }
+      ],
+      "readMethod": "Corresponding canonical passages independently read in bundled BSB; exact scopes in reviewer-source-research.json."
+    },
+    {
+      "url": "https://biblehub.com/bsb/genesis/1.htm",
+      "draftUses": [
+        {
+          "chapter": 10,
+          "sourceId": "gen1",
+          "label": "Genesis 1:1–5 · God creates light and separates it from darkness"
+        }
+      ],
+      "readMethod": "Corresponding canonical passages independently read in bundled BSB; exact scopes in reviewer-source-research.json."
+    },
+    {
+      "url": "https://biblehub.com/bsb/2_corinthians/4.htm",
+      "draftUses": [
+        {
+          "chapter": 10,
+          "sourceId": "2cor4",
+          "label": "2 Corinthians 4:1–6 · blindness, the gospel of Christ and God’s light in human hearts"
+        }
+      ],
+      "readMethod": "Corresponding canonical passages independently read in bundled BSB; exact scopes in reviewer-source-research.json."
+    },
+    {
+      "url": "https://biblehub.com/bsb/exodus/11.htm",
+      "draftUses": [
+        {
+          "chapter": 10,
+          "sourceId": "ex11",
+          "label": "Exodus 11:1–10 · the final warning and Moses’ departure from Pharaoh in verse 8"
+        }
+      ],
+      "readMethod": "Corresponding canonical passages independently read in bundled BSB; exact scopes in reviewer-source-research.json."
+    }
+  ],
+  "resolvedCorrections": [
+    {
+      "range": "Exodus9:12 title",
+      "requestedBy": "exodus7_10_review",
+      "issue": "Earlier title could imply no prior explicit divine-hardening announcement.",
+      "resolution": "Writer changed to The LORD is named as the one who hardens Pharaoh; independently reread final unit after parent freeze."
+    },
+    {
+      "range": "Exodus8:10–11,18–19",
+      "requestedBy": "writer-final-reread",
+      "resolution": "Independently reread clarified remaining-frogs wording and testimony label after parent freeze; accepted."
+    }
+  ],
+  "requiredCorrections": [],
+  "drafts": [
+    {
+      "file": "exodus-7.json",
+      "bookIndex": 1,
+      "chapter": 7,
+      "writer": "exodus7_8_writer",
+      "sha256": "a236010ca4e56e0983f057b53c3e708fb9c51dbf9f840c3ee7249842c945e8ee",
+      "sections": 13,
+      "expectedVerses": 25,
+      "coveredVerses": 25,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1377
+    },
+    {
+      "file": "exodus-8.json",
+      "bookIndex": 1,
+      "chapter": 8,
+      "writer": "exodus7_8_writer",
+      "sha256": "82b6eba621d3353e349ffbf4d0ee5b1a38f5d4c52f8a8f8c37f1bc1590353b72",
+      "sections": 16,
+      "expectedVerses": 32,
+      "coveredVerses": 32,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1674
+    },
+    {
+      "file": "exodus-9.json",
+      "bookIndex": 1,
+      "chapter": 9,
+      "writer": "exodus9_10_writer",
+      "sha256": "d3947b7aadb2c21008a9d1ff35216b18730c4f0119b488c8c08991bc5b46bd34",
+      "sections": 16,
+      "expectedVerses": 35,
+      "coveredVerses": 35,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1630
+    },
+    {
+      "file": "exodus-10.json",
+      "bookIndex": 1,
+      "chapter": 10,
+      "writer": "exodus9_10_writer",
+      "sha256": "824af302787afb8a7a46197f0458536f9f793d1f7db839c856eee4bd128100ec",
+      "sections": 14,
+      "expectedVerses": 29,
+      "coveredVerses": 29,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1422
+    }
+  ],
+  "writerEvidenceFiles": [
+    {
+      "file": "exodus-7-8-checks.json",
+      "writer": "exodus7_8_writer",
+      "sha256": "3fefe6b794a54f8eda0f5146c887ec1fe3586b2f904b395a98940cb2817cb38c",
+      "readScope": "Entire final writer record, including all source readings, per-unit checks, resolved changes, access limits and validation metadata."
+    },
+    {
+      "file": "exodus-9-10-checks.json",
+      "writer": "exodus9_10_writer",
+      "sha256": "6763e02695c67c8fcca8f639c2796c9403473f67d51044e1d40db259eecc674e",
+      "readScope": "Entire final writer record, including all source readings, per-unit checks, resolved changes, access limits and validation metadata."
+    }
+  ],
+  "sourceResearchFile": "reviewer-source-research.json",
+  "sourceResearchSha256": "ab73d93111f0adebb12f4b1786fe763a471ed4dc874b3aeed2c6f8416349c7c8",
+  "validationFile": "reviewer-validation.json",
+  "parentFreezeFile": "parent-final-freeze.json",
+  "parentFreezeSha256": "5fac588c83a9766dd7b9ae8c7e4f5043112f6820994a4678cad694984305d0cf"
+}

@@ -1,0 +1,45 @@
+{
+  "triggeredAt": "2026-11-10T20:47:03.354Z",
+  "batch": "Genesis 43–44",
+  "reasonForTwoChapters": "68 verses with the extended Judah plea, divination claim and careful guilt/reconciliation connections.",
+  "baselineCoverage": {
+    "targetBooks": 66,
+    "targetChapters": 1189,
+    "targetVerses": 31102,
+    "reviewedChapters": 44,
+    "reviewedVerses": 1363,
+    "reviewedUnits": 744,
+    "remainingChapters": 1145,
+    "completedBooks": []
+  },
+  "assignments": {
+    "Genesis 43": "/root/genesis13_14",
+    "Genesis 44": "/root/genesis15_16",
+    "independentReview": "/root/genesis6_evidence"
+  },
+  "status": "Complete: exact reviewed Genesis43–44 integrated and local simulator refreshed.",
+  "release": "Local preview only; version2.0.2(33) unchanged. No archive/package/store/public Site/audience/Android release.",
+  "humanTheologicalReview": "pending",
+  "resume": "Next Genesis45. Check active agents and saved drafts before new assignment. No unfinished drafts remain in this batch.",
+  "updatedAt": "2026-11-10T21:00:45.077691+00:00",
+  "parentReading": "All34units/68paragraphs/39source entries, both full writer records and all final deltas read. Actual primary sources and limits in parent-source-research.json.",
+  "frozenFiles": {
+    "genesis-43.json": "3f11d9acd12160e20c73dcc868280df89502493247dd45dd03fb0377d906ada0",
+    "genesis-44.json": "99b1dba44a10438d7203dc248bd86863e30d404de55464b68e6629d7d80367f1",
+    "genesis-43-checks.json": "0b2301f47bc34abdcf15f45c5a6f05ed1b154d73188579afdc0682b9676db8cc",
+    "genesis-44-checks.json": "a856de43c643c2be438ce5cd45d995713a78288e414e8147e3b65c5919af0b5d"
+  },
+  "coverage": {
+    "targetBooks": 66,
+    "targetChapters": 1189,
+    "targetVerses": 31102,
+    "reviewedChapters": 46,
+    "reviewedVerses": 1431,
+    "reviewedUnits": 778,
+    "remainingChapters": 1143,
+    "completedBooks": []
+  },
+  "checks": "Audit,10pipeline tests,8content tests,Debug build,all46compiled hashes,preservation of14UI/Site files and44priorchapters,installation exit0 then normal-profile launch exit0 passed.",
+  "simulatorLaunchPID": 30274,
+  "verificationRecord": "aperio-ios/docs/verse-study/verification-2026-11-10-genesis43-44.json"
+}

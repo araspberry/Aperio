@@ -1,0 +1,20 @@
+{
+  "checkedAt": "2026-11-10T20:58:56.711447+00:00",
+  "status": "passed",
+  "compiledManifestMatchesSource": true,
+  "exactManifestSha256": "8cad3414322af8e79fa66377df6d606456fd0b41bb90afc951cd72f764798a47",
+  "chapterFilesMatched": 46,
+  "coverage": {
+    "targetBooks": 66,
+    "targetChapters": 1189,
+    "targetVerses": 31102,
+    "reviewedChapters": 46,
+    "reviewedVerses": 1431,
+    "reviewedUnits": 778,
+    "remainingChapters": 1143,
+    "completedBooks": []
+  },
+  "version": "2.0.2",
+  "build": "33",
+  "scope": "Built local Debug simulator resources compared byte for byte with reviewed source; no visual UI inspection claimed."
+}

@@ -1,0 +1,215 @@
+{
+  "reviewer": "/root/genesis6_evidence",
+  "checkedAt": "2026-11-10T05:35:26.804048+00:00",
+  "method": "Actual native canon() and validate(); exact ordered verse coverage; two paragraphs per unit; exact normalized paragraph comparison and twelve-word legacy comparison. No integration or app writes.",
+  "drafts": [
+    {
+      "file": "genesis-27.json",
+      "bookIndex": 0,
+      "chapter": 27,
+      "sha256": "54df1796e4e2705bbdbdac96c34abdde81ef4860849ba086256edb55f33557ec",
+      "sections": 25,
+      "verses": 46,
+      "paragraphWords": 2497,
+      "editorialFlags": [],
+      "paragraphs": 50,
+      "unitWordRange": [
+        91,
+        113
+      ],
+      "ranges": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          14,
+          17
+        ],
+        [
+          18,
+          19
+        ],
+        [
+          20,
+          20
+        ],
+        [
+          21,
+          22
+        ],
+        [
+          23,
+          24
+        ],
+        [
+          25,
+          27
+        ],
+        [
+          28,
+          28
+        ],
+        [
+          29,
+          29
+        ],
+        [
+          30,
+          32
+        ],
+        [
+          33,
+          33
+        ],
+        [
+          34,
+          35
+        ],
+        [
+          36,
+          36
+        ],
+        [
+          37,
+          38
+        ],
+        [
+          39,
+          39
+        ],
+        [
+          40,
+          40
+        ],
+        [
+          41,
+          41
+        ],
+        [
+          42,
+          43
+        ],
+        [
+          44,
+          45
+        ],
+        [
+          46,
+          46
+        ]
+      ],
+      "sourceCount": 20
+    },
+    {
+      "file": "genesis-28.json",
+      "bookIndex": 0,
+      "chapter": 28,
+      "sha256": "d57f44ca91b048f78ba97eba0791f96166cfef175e68a777e88e4cc270bd14ee",
+      "sections": 13,
+      "verses": 22,
+      "paragraphWords": 1321,
+      "editorialFlags": [],
+      "paragraphs": 26,
+      "unitWordRange": [
+        93,
+        109
+      ],
+      "ranges": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          14,
+          14
+        ],
+        [
+          15,
+          15
+        ],
+        [
+          16,
+          17
+        ],
+        [
+          18,
+          19
+        ],
+        [
+          20,
+          21
+        ],
+        [
+          22,
+          22
+        ]
+      ],
+      "sourceCount": 23
+    }
+  ],
+  "totals": {
+    "chapters": 2,
+    "units": 38,
+    "verses": 68,
+    "paragraphs": 76,
+    "paragraphWords": 3818
+  },
+  "duplicateParagraphCheck": {
+    "existingChapterFiles": 28,
+    "newParagraphs": 76,
+    "matches": []
+  },
+  "legacyOverlapCheck": {
+    "legacyChapterFiles": 1190,
+    "windowWords": 12,
+    "method": "Unicode word tokens, casefolded, within each recursive string value. Checks exact sequences only.",
+    "matches": []
+  },
+  "humanTheologicalReview": "pending",
+  "release": "local-preview-only"
+}

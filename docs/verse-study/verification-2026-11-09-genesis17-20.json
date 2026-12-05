@@ -1,0 +1,107 @@
+{
+  "date": "2026-11-09",
+  "verifiedAt": "2026-11-09T20:53:36.588996-05:00",
+  "scope": "Genesis 17–20 close-reading commentary, local iOS preview only",
+  "coverage": {
+    "targetBooks": 66,
+    "targetChapters": 1189,
+    "targetVerses": 31102,
+    "reviewedChapters": 22,
+    "reviewedVerses": 586,
+    "reviewedUnits": 339,
+    "remainingChapters": 1167,
+    "completedBooks": []
+  },
+  "exactManifestSha256": "70b049f5a601245a463edfd60fed7575a108a120233823b257863a184a4cf512",
+  "independentReviewRecords": [
+    "docs/verse-study/reviews/genesis-17-20-independent-review.json"
+  ],
+  "batch": {
+    "chapters": 4,
+    "units": 66,
+    "verses": 116,
+    "paragraphs": 132,
+    "paragraphWords": 6832
+  },
+  "checks": [
+    {
+      "check": "Independent AI content review",
+      "result": "passed",
+      "scope": "All 66 units and 132 paragraphs, actual biblical and language sources; all required corrections resolved. Parent read complete drafts and final corrections."
+    },
+    {
+      "check": "Exact-byte integration and corpus audit",
+      "result": "passed",
+      "scope": "All 22 chapters match review hashes; ordered complete verse coverage, source IDs resolve, no duplicate complete paragraphs."
+    },
+    {
+      "check": "Swift VerseStudyTests",
+      "result": "passed",
+      "tests": 8,
+      "failures": 0,
+      "time": "2026-11-09 20:52 EST",
+      "scope": "All bundled chapter coverage, once-only groups, combined/omitted translation rows, malformed fallback ranges and unranged essays."
+    },
+    {
+      "check": "Debug simulator build",
+      "result": "passed",
+      "log": "/tmp/aperio-genesis17-20-preview-build.log"
+    },
+    {
+      "check": "Compiled resource comparison",
+      "result": "passed",
+      "scope": "Built manifest equals source; all 22 compiled chapters match their reviewed hashes."
+    },
+    {
+      "check": "Simulator installation and normal-profile launch",
+      "result": "passed",
+      "device": "F94E7BC9-8147-43D1-A576-8784BE142410",
+      "launchPID": 60275,
+      "version": "2.0.2",
+      "build": "33"
+    },
+    {
+      "check": "Visual UI inspection",
+      "result": "not rerun",
+      "reason": "Content-only batch; no new visual or full UI-suite pass claimed."
+    }
+  ],
+  "nextChapters": [
+    {
+      "bookIndex": 0,
+      "book": "Genesis",
+      "chapter": 21,
+      "verses": 34
+    },
+    {
+      "bookIndex": 0,
+      "book": "Genesis",
+      "chapter": 22,
+      "verses": 24
+    },
+    {
+      "bookIndex": 0,
+      "book": "Genesis",
+      "chapter": 23,
+      "verses": 20
+    },
+    {
+      "bookIndex": 0,
+      "book": "Genesis",
+      "chapter": 24,
+      "verses": 67
+    }
+  ],
+  "publication": "Local simulator preview only. No archive, version bump, store upload, submission, public Site deployment, or Android release.",
+  "humanTheologicalReview": "pending",
+  "automation": {
+    "id": "continue-aperio-commentary",
+    "name": "Continue Aperio verse commentary",
+    "status": "ACTIVE",
+    "rrule": "FREQ=HOURLY;INTERVAL=1",
+    "persistedSettingsCheckedAt": "2026-11-09T20:53:36.588996-05:00",
+    "promptSha256": "fed17f34056a013f3d37bd6dc9e20a404d9058df60d1bb1c09b520cc43172a93",
+    "scope": "Dedicated verse-note collection; release hold retained."
+  },
+  "legacyEssayFollowups": "Older Genesis 6 and 9 essay follow-ups remain separate; this batch updates the dedicated verse notes only."
+}

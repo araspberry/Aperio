@@ -1,0 +1,209 @@
+{
+  "reviewer": "/root/genesis6_evidence",
+  "checkedAt": "2026-11-10T04:29:34.739961+00:00",
+  "pipeline": "aperio-ios/scripts/verse_study.py canon() and validate(); integration not called",
+  "files": [
+    {
+      "file": "genesis-25.json",
+      "sha256": "4e75ca5d0468a066f93fa64b04b6f0d615eb92bd3950897963e2371b49126131",
+      "bookIndex": 0,
+      "chapter": 25,
+      "sections": 19,
+      "verses": 34,
+      "paragraphWords": 1887,
+      "editorialFlags": [],
+      "expectedVerses": 34,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "allUnitsHaveTwoParagraphs": true,
+      "reviewedRanges": [
+        [
+          1,
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          12,
+          16
+        ],
+        [
+          17,
+          17
+        ],
+        [
+          18,
+          18
+        ],
+        [
+          19,
+          20
+        ],
+        [
+          21,
+          21
+        ],
+        [
+          22,
+          22
+        ],
+        [
+          23,
+          23
+        ],
+        [
+          24,
+          25
+        ],
+        [
+          26,
+          26
+        ],
+        [
+          27,
+          27
+        ],
+        [
+          28,
+          28
+        ],
+        [
+          29,
+          30
+        ],
+        [
+          31,
+          33
+        ],
+        [
+          34,
+          34
+        ]
+      ]
+    },
+    {
+      "file": "genesis-26.json",
+      "sha256": "bc860827e82c62003f5fe3561cc96613924d4725d679c39df4094fabbdce60ef",
+      "bookIndex": 0,
+      "chapter": 26,
+      "sections": 18,
+      "verses": 35,
+      "paragraphWords": 1745,
+      "editorialFlags": [],
+      "expectedVerses": 35,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "allUnitsHaveTwoParagraphs": true,
+      "reviewedRanges": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          12,
+          14
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          17,
+          18
+        ],
+        [
+          19,
+          20
+        ],
+        [
+          21,
+          22
+        ],
+        [
+          23,
+          24
+        ],
+        [
+          25,
+          25
+        ],
+        [
+          26,
+          27
+        ],
+        [
+          28,
+          29
+        ],
+        [
+          30,
+          31
+        ],
+        [
+          32,
+          33
+        ],
+        [
+          34,
+          35
+        ]
+      ]
+    }
+  ],
+  "totals": {
+    "chapters": 2,
+    "units": 37,
+    "verses": 69,
+    "paragraphs": 74,
+    "paragraphWords": 3632
+  },
+  "duplicateParagraphCheck": {
+    "method": "Whitespace normalized and case-folded complete paragraphs",
+    "newParagraphs": 74,
+    "existingSavedFiles": 26,
+    "withinBatchDuplicates": 0,
+    "savedMatches": []
+  },
+  "legacyOverlapCheck": {
+    "method": "Twelve consecutive Unicode word tokens, case-folded; every recursive string value in each local chapter-essay JSON, excluding index",
+    "legacyFiles": 1190,
+    "matches": [],
+    "limitation": "Limited exact local overlap check; not comprehensive plagiarism certification."
+  },
+  "humanTheologicalReview": "pending",
+  "release": "local-preview-only"
+}

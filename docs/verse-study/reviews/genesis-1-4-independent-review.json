@@ -1,0 +1,399 @@
+{
+  "reviewDate": "2026-11-09",
+  "reviewedAt": "2026-11-09T13:22:19.710539+00:00",
+  "reviewer": "Independent AI reviewer /root/word_alignment",
+  "status": "editorial-draft",
+  "humanTheologicalReview": "pending",
+  "decision": "passed-independent-ai-review-for-preview",
+  "scope": "Independent close-reading review of every Genesis 1–4 unit, actual source claims and complete coverage. This is AI editorial review, not human theological approval. Only the exact recorded file bytes passed.",
+  "drafts": [
+    {
+      "file": "genesis-1.json",
+      "filename": "genesis-1.json",
+      "bookIndex": 0,
+      "chapter": 1,
+      "writer": "AI drafting agent /root/verse_commentary",
+      "sha256": "9a5928df9da647c8561ed4f656b797ac547ff45069bcb0e9a44a1d252b962958",
+      "sections": 17,
+      "expectedVerses": 31,
+      "coveredVerses": 31,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1518,
+      "wordCountMethod": "whitespace-delimited paragraph words",
+      "reviewedRanges": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          11,
+          13
+        ],
+        [
+          14,
+          15
+        ],
+        [
+          16,
+          19
+        ],
+        [
+          20,
+          21
+        ],
+        [
+          22,
+          23
+        ],
+        [
+          24,
+          25
+        ],
+        [
+          26,
+          26
+        ],
+        [
+          27,
+          27
+        ],
+        [
+          28,
+          28
+        ],
+        [
+          29,
+          30
+        ],
+        [
+          31,
+          31
+        ]
+      ]
+    },
+    {
+      "file": "genesis-2.json",
+      "filename": "genesis-2.json",
+      "bookIndex": 0,
+      "chapter": 2,
+      "writer": "AI drafting agent /root/verse_commentary",
+      "sha256": "8d004335bedfc33fb60c8c26457b890ddc05138545cfedbd51c2d6c83bfd5380",
+      "sections": 16,
+      "expectedVerses": 25,
+      "coveredVerses": 25,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1484,
+      "wordCountMethod": "whitespace-delimited paragraph words",
+      "reviewedRanges": [
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          15,
+          15
+        ],
+        [
+          16,
+          17
+        ],
+        [
+          18,
+          18
+        ],
+        [
+          19,
+          20
+        ],
+        [
+          21,
+          22
+        ],
+        [
+          23,
+          23
+        ],
+        [
+          24,
+          24
+        ],
+        [
+          25,
+          25
+        ]
+      ]
+    },
+    {
+      "file": "genesis-3.json",
+      "filename": "genesis-3.json",
+      "bookIndex": 0,
+      "chapter": 3,
+      "writer": "AI drafting agent /root/verse_study_ui",
+      "sha256": "6b0e3f2534b6d826c6830d07383c0db010ecb2c6fb557e9ac8a3d86d137ec4cd",
+      "sections": 14,
+      "expectedVerses": 24,
+      "coveredVerses": 24,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1313,
+      "wordCountMethod": "whitespace-delimited paragraph words",
+      "reviewedRanges": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          11,
+          13
+        ],
+        [
+          14,
+          14
+        ],
+        [
+          15,
+          15
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          17,
+          18
+        ],
+        [
+          19,
+          19
+        ],
+        [
+          20,
+          21
+        ],
+        [
+          22,
+          24
+        ]
+      ]
+    },
+    {
+      "file": "genesis-4.json",
+      "filename": "genesis-4.json",
+      "bookIndex": 0,
+      "chapter": 4,
+      "writer": "AI drafting agent /root/verse_study_ui",
+      "sha256": "a1819eb12df7b582b1f0e178d8c549d2e6d9c613be0202c4d93bec71e63d261f",
+      "sections": 12,
+      "expectedVerses": 26,
+      "coveredVerses": 26,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1162,
+      "wordCountMethod": "whitespace-delimited paragraph words",
+      "reviewedRanges": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          17,
+          18
+        ],
+        [
+          19,
+          22
+        ],
+        [
+          23,
+          24
+        ],
+        [
+          25,
+          26
+        ]
+      ]
+    }
+  ],
+  "requiredCorrections": [],
+  "resolvedCorrections": [
+    {
+      "id": "G1-SOURCE",
+      "file": "genesis-1.json",
+      "passage": "1:1",
+      "issue": "The lexical caution on creation from nothing is stated explicitly in NET notes; BDB alone only lists semantic uses.",
+      "resolution": "Writer added existing net-gen1 sourceId; exact NET note read and verified."
+    },
+    {
+      "id": "G2-FRESH-PROSE",
+      "file": "genesis-2.json",
+      "passage": "2:21–22",
+      "issue": "One lexical description coincided with a sentence from the earlier chapter essay. Facts were accurate.",
+      "resolution": "Writer rephrased the paragraph; reviewer reread it, checked unchanged lexical claims and repeated the local overlap check."
+    }
+  ],
+  "actualChecks": [
+    "Read every paragraph in all 59 close-reading units against the actual bundled BSB Genesis 1–4 text, not merely the chapter titles or summaries. All 106 verses are covered once in order; grouping is one to four verses and follows recognizable clauses or episodes.",
+    "Parsed final JSON files independently. All section sourceIds resolve to unique document source entries; every section has sources, title and substantive paragraphs. Both the drafts and this review retain editorial-draft status and human theological review pending.",
+    "Genesis 1: verified bara H1254, ruach H7307 and tselem H6754 in BDB entries, alongside the actual passage. NET explicitly supports the caution that bara does not by itself specify creation from nothing. Spirit/wind is acknowledged as an interpretive choice rather than several meanings assumed simultaneously.",
+    "Genesis 1:4–8 and 26: checked the NET ordinary-day reading and NABRE literary structure, sky terminology and heavenly-court reading. The draft distinguishes these views from later Christian Trinitarian interpretation instead of asserting lexical proof for one contested conclusion.",
+    "Genesis 1: read each creation-day unit, blessing, image, commission, food provision and final evaluation in context. Genesis 9:3 and 2:1–3 were read for the explicitly later food provision and completion/rest connections. Care for creation is identified as application; no modern scientific taxonomy is claimed.",
+    "Genesis 2: verified shabat H7673 as cease/rest, nephesh H5315 as living being/life/person, ezer H5828 as help/helper including divine help, and tsela H6763 as rib/side in BDB. Hebrew text confirms adam/adamah wording and kenegdo correspondence. Lexical range is not used to settle body–soul metaphysics or all marriage-role questions.",
+    "Genesis 2: compared NET and NABRE translator discussions of composition, mist/springs, the knowledge tree, river identifications, emphatic death warning, formed/had formed, ish/ishah sound play and one-flesh kinship. The draft signals disagreement and does not invent a definite Eden location, two deaths from duplicated Hebrew, or a detailed anatomical reconstruction.",
+    "Genesis 2:1–3 and 15: read Exodus 20:8–11 and Genesis 3 for Sabbath and work/toil connections. Genesis 2:23–25 accurately follows the encounter, marriage observation and unashamed state. Applications remain distinct from claims about Hebrew grammar.",
+    "Genesis 3: checked arum/nakedness wordplay in NET; zera H2233 collective offspring, shuph H7779 in both blows and teshuqah H8669 longing in BDB. NET and NABRE support the reported disagreement over desire. The account is not used to command domination or permit abuse.",
+    "Genesis 3:15 distinguishes the immediate conflict from traditional Christian interpretation. Read Revelation 12:9 and Romans 16:20 directly, and NABRE discussion of the later messianic reading. Genesis is not claimed to name Jesus or explain the cross explicitly here.",
+    "Genesis 3: read every episode of command distortion, shared disobedience, hiding, questioning, judgment, naming, clothing and exclusion. No earlier serpent anatomy, specific origin of the touching restriction, or atonement ritual is invented. Revelation 22:1–3 was checked for the expressly later restoration connection.",
+    "Genesis 4: verified minchah H4503 includes produce and animal gifts, and oth H226 means sign/token. Read Leviticus 2:1–3 and Hebrews 11:4 for the grain-offering and faith connections; the draft does not falsely claim all non-animal offerings were unacceptable.",
+    "Genesis 4: checked NET notes for lifting/acceptance, crouching sin, punishment/guilt, occupational founders, vengeance and worship; BSB notes for Cain/Nod name associations and the invitation variant in 4:8. The sign has no invented appearance or racial identity. Lamech’s revenge is not treated as God’s command. Genesis 5:3–4 supports other children but does not identify Cain’s unnamed wife.",
+    "Completed a normalized 12-word-window comparison against the existing chapter-commentary JSON corpus. One factual lexical sentence in Genesis 2 resembled its earlier essay; asked the writer to freshen it and reread the changed paragraph. The final prose contains no matching 12-word window in that local comparison. This limited check cannot certify originality against every published source.",
+    "Read final metadata/source additions and revised Genesis 2:21–22 paragraph, then reran coverage/source checks and hashed those final bytes. No competitor commentary was used as prose for this review. BibleHub Scripture, translator footnotes and original lexicon text were consulted; generated BibleHub summaries were not treated as evidence."
+  ],
+  "checkedSources": [
+    "https://biblehub.com/bsb/genesis/1.htm",
+    "https://biblehub.com/bsb/genesis/2.htm",
+    "https://biblehub.com/bsb/genesis/9.htm",
+    "https://biblehub.com/bdb/1254.htm",
+    "https://biblehub.com/bdb/7307.htm",
+    "https://biblehub.com/bdb/6754.htm",
+    "https://bible.org/sites/bible.org/resources/netbible/gen1_notes.htm",
+    "https://bible.usccb.org/bible/genesis/1",
+    "https://biblehub.com/bsb/genesis/3.htm",
+    "https://biblehub.com/bsb/exodus/20.htm",
+    "https://biblehub.com/bdb/7673.htm",
+    "https://biblehub.com/bdb/5315.htm",
+    "https://biblehub.com/bdb/5828.htm",
+    "https://biblehub.com/bdb/6763.htm",
+    "https://biblehub.com/text/genesis/2-7.htm",
+    "https://biblehub.com/text/genesis/2-18.htm",
+    "https://bible.org/sites/bible.org/resources/netbible/gen2_notes.htm",
+    "https://bible.usccb.org/bible/genesis/2",
+    "https://bible.org/sites/bible.org/resources/netbible/gen3_notes.htm",
+    "https://biblehub.com/bdb/2233.htm",
+    "https://biblehub.com/bdb/7779.htm",
+    "https://biblehub.com/bdb/8669.htm",
+    "https://bible.usccb.org/bible/genesis/3",
+    "https://biblehub.com/bsb/revelation/12.htm",
+    "https://biblehub.com/bsb/romans/16.htm",
+    "https://biblehub.com/bsb/revelation/22.htm",
+    "https://biblehub.com/bsb/genesis/4.htm",
+    "https://biblehub.com/bdb/4503.htm",
+    "https://biblehub.com/bdb/226.htm",
+    "https://bible.org/sites/bible.org/resources/netbible/gen4_notes.htm",
+    "https://biblehub.com/bsb/leviticus/2.htm",
+    "https://biblehub.com/bsb/hebrews/11.htm",
+    "https://biblehub.com/bsb/genesis/5.htm"
+  ],
+  "sourceAccessNotes": [
+    "The official USCCB Genesis 2 URL returned HTTP 403 on direct open; its full indexed source text and translator notes were available through web search and were read there. Other cited sources were opened directly."
+  ],
+  "limitations": [
+    "Human theological review remains pending.",
+    "No app code changed, package built, deployment performed or visitor-time AI request introduced by this review.",
+    "Interpretive positions are documented as positions, not asserted as exhaustive scholarly consensus.",
+    "Originality check covers local chapter essays and exact normalized 12-word spans only; it is not a comprehensive plagiarism assessment."
+  ],
+  "optionalImprovements": [
+    {
+      "scope": "future batches",
+      "suggestion": "Vary paragraph length and the repeated negative-then-positive explanatory constructions where the passage permits. Current notes remain accessible and substantial; this is a stylistic refinement rather than a release blocker."
+    }
+  ]
+}

@@ -72,6 +72,19 @@ final class ContentLibrary: @unchecked Sendable {
     let books: [BibleBook]
     let home: HomeContent
     private let commentaryPaths: [String:String]
+    /// Reading plans, built once from the catalog and the Bible's chapter counts.
+    private(set) lazy var plans: [ReadingPlan] = PlanCatalog.plans(books:books)
+    func plan(_ id: String?) -> ReadingPlan? { plans.first { $0.id == id } }
+    /// A plan reading as a passage, starting at its first verse.
+    func passage(_ reading: PlanReading) -> Passage? { passage(book:reading.book,chapter:reading.chapter,verse:reading.start ?? 1) }
+    /// The verses a plan reading covers.
+    func verses(_ reading: PlanReading) -> [Verse] {
+        guard let p = passage(reading) else { return [] }
+        let all = verses(p)
+        guard let start = reading.start else { return all }
+        let end = reading.end ?? start
+        return all.filter { ($0.end ?? $0.v) >= start && $0.v <= end }
+    }
     private let searchLock = NSLock()
     private var searchIndex: ScriptureSearchIndex?
     init(root: URL = Bundle.main.resourceURL!.appendingPathComponent("Content")) throws {

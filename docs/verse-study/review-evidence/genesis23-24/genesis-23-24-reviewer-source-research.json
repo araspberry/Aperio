@@ -1,0 +1,184 @@
+{
+  "reviewer": "Independent AI reviewer /root/genesis6_evidence",
+  "recordedAt": "2026-11-10T03:28:17.779376+00:00",
+  "status": "Every final unit independently read; Genesis 24:64–65 final prose refinement reread. Exact frozen bytes approved in the separate independent review.",
+  "sourcesRead": [
+    {
+      "url": "https://classic.net.bible.org/bible.php?book=Gen&chapter=23",
+      "scope": "Full chapter and translation/study notes",
+      "findings": [
+        "Resident-alien language, prince-of-God/mighty-prince translation range, public exchange and complete property identification.",
+        "Four hundred shekels are weighed silver at merchant standard; modern conversions and assumptions about a fair price are unnecessary.",
+        "Notes cite ancient-law literature not independently read; a specific Hittite legal system cannot be certified from this narrative alone."
+      ]
+    },
+    {
+      "url": "https://classic.net.bible.org/bible.php?book=Gen&chapter=24",
+      "scope": "Full chapter and all translator/study notes through note 119",
+      "findings": [
+        "Senior servant remains unnamed; thigh oath is linked by the note to family continuity but its precise symbolism is not explained in Genesis.",
+        "A requested sign concerns demonstrable hospitality; the woman’s refusal releases the oath.",
+        "Hesed/emet language, emphatic family/land constraints, and the long reported speech were read.",
+        "The first scene mentions taking out jewelry before asking identity; the retelling explicitly places it after identity. No invented reconciliation is required.",
+        "Verse 63 Hebrew sense is uncertain; NET relax, other versions meditate or walk.",
+        "NET note 57 calls Laban greedy; commentary should distinguish observed attention to wealth from a secure claim about hidden motives."
+      ]
+    },
+    {
+      "url": "https://biblehub.com/bdb/1616.htm",
+      "scope": "BDB ger entry",
+      "findings": [
+        "Sojourner/newcomer without inherited rights; Genesis 23:4 and the paired later Leviticus 25:23 usage are explicitly listed."
+      ]
+    },
+    {
+      "url": "https://biblehub.com/bdb/8453.htm",
+      "scope": "BDB toshab entry",
+      "findings": [
+        "Sojourner/temporary dependent tenure; Genesis 23:4 and Leviticus 25:23 pair noted."
+      ]
+    },
+    {
+      "url": "https://biblehub.com/bdb/8255.htm",
+      "scope": "BDB sheqel entry",
+      "findings": [
+        "Weight used in valuation and payment; no need to present minted coins or a precise modern price."
+      ]
+    },
+    {
+      "url": "https://biblehub.com/bdb/2617.htm",
+      "scope": "BDB hesed relevant kindness, human and divine usage",
+      "findings": [
+        "Kindness/goodness and loyal conduct; Genesis 24:12,14,49 identified."
+      ]
+    },
+    {
+      "url": "https://biblehub.com/bdb/571.htm",
+      "scope": "BDB emet entry",
+      "findings": [
+        "Firmness, reliability, faithfulness; associated with hesed at Genesis 24:27,49; context determines translation."
+      ]
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/23-6.htm",
+      "scope": "Full verse Hebrew analysis",
+      "findings": [
+        "Nesi elohim actual construction supports the translation discussion; it is local honor language, not a declaration that Abraham ruled Hebron."
+      ]
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/23-16.htm",
+      "scope": "Full verse Hebrew analysis",
+      "findings": [
+        "Wayyishqol, sheqel, merchant-standard phrase checked against the payment narrative."
+      ]
+    },
+    {
+      "url": "https://biblehub.com/text/leviticus/25-23.htm",
+      "scope": "Full verse Hebrew analysis",
+      "findings": [
+        "Gerim wetoshabim confirms the same paired vocabulary later applied to Israel before God, in a different land-law setting."
+      ]
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/24-12.htm",
+      "scope": "Full verse Hebrew analysis",
+      "findings": [
+        "Haqreh request and hesed verified; explanation must remain about this particular mission."
+      ]
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/24-27.htm",
+      "scope": "Full verse Hebrew analysis",
+      "findings": [
+        "Hasdo waamitto confirms kindness/faithfulness pair actual wording."
+      ]
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/24-63.htm",
+      "scope": "Full verse Hebrew analysis and translation comparison",
+      "findings": [
+        "Lasuach actual form checked; translations differ, so certainty cannot be inferred from the interlinear gloss."
+      ]
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/23-4.htm",
+      "scope": "Full Hebrew verse",
+      "findings": [
+        "The exact ger/toshav pair is present in Genesis 23:4; compared with Leviticus 25:23."
+      ]
+    },
+    {
+      "url": "https://biblehub.com/bdb/6743.htm",
+      "scope": "BDB tsalach entry, particularly Hiphil II.1",
+      "findings": [
+        "Genesis 24:21,40,42,56 explicitly use bringing the journey to a successful issue."
+      ]
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/24-21.htm",
+      "scope": "Full Hebrew verse",
+      "findings": [
+        "Hahitsliach is Hiphil perfect; contextual object is his way/journey."
+      ]
+    },
+    {
+      "url": "https://biblehub.com/hebrew/7742.htm",
+      "scope": "Strong’s and NAS Exhaustive Concordance entries only",
+      "findings": [
+        "Traditional meditate/muse gloss; NAS says perhaps. Substantive modern topical essays on this page were not adopted as primary lexical evidence."
+      ]
+    },
+    {
+      "url": "https://classic.net.bible.org/passage.php?passage=gen+24",
+      "scope": "Final draft citation endpoint opened successfully; full equivalent chapter and notes had already been read at classic chapter endpoint",
+      "findings": [
+        "The final citation resolves and gives the same chapter narrative; uncertainties were independently checked against the full notes."
+      ]
+    }
+  ],
+  "limitedSources": [
+    {
+      "url": "https://biblehub.com/bdb/7742.htm",
+      "result": "Page opened but contained only word/forms and links, no substantive BDB definition. Not used as semantic evidence."
+    }
+  ],
+  "bundledScripture": {
+    "file": "/Users/alexanderraspberry/Documents/Codex/2026-09-29/ok/aperio-ios/Aperio/Content/data/bible.json",
+    "passagesRead": [
+      "Genesis 23:1–20",
+      "Genesis 24:1–67",
+      "Genesis 12:1,7",
+      "Genesis 13:14–18",
+      "Genesis 15:2–3",
+      "Genesis 17:8,16–17",
+      "Genesis 22:17–18",
+      "Genesis 25:9–10,20",
+      "Genesis 35:8",
+      "Genesis 47:29–31",
+      "Genesis 49:29–32",
+      "Genesis 50:12–13",
+      "Leviticus 25:23",
+      "Joshua 24:2–3",
+      "Hebrews 11:8–16",
+      "Genesis 12:1–5",
+      "Genesis 21:1–7",
+      "Genesis 25:7–10",
+      "Genesis 50:12–14",
+      "Genesis 16:13–14",
+      "Genesis 17:15–21",
+      "Genesis 22:20–24"
+    ],
+    "findings": [
+      "Land promise is wider than the secured burial plot; later family burials explicitly return to Machpelah. Hebrews reflects on patriarchal pilgrimage without making the burial an explicit resurrection prediction.",
+      "Genesis 15 names Eliezer, but Genesis 24 never identifies its servant with him. Genesis 47 supplies another thigh-oath scene without explaining all ritual mechanics.",
+      "Joshua 24 recalls the ancestral family’s other gods, discouraging a claim that kinship itself ensures religious purity.",
+      "Genesis 22:17 and 24:60 share the offspring/gates-of-enemies blessing; Genesis 35:8 later names Rebekah’s nurse Deborah."
+    ]
+  },
+  "limits": [
+    "Research will be matched to every actual draft claim before approval.",
+    "Human theological review remains pending.",
+    "No external legal-history article referenced by NET was independently read."
+  ]
+}

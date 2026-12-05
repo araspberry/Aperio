@@ -1,0 +1,160 @@
+{
+  "reviewer": "/root/genesis6_evidence",
+  "recordedAt": "2026-11-10T04:24:12.049102+00:00",
+  "scope": "Pre-draft independent source research; not final draft approval. Updated later only for actual further reads.",
+  "continuationRead": "aperio-ios/docs/VERSE-COMMENTARY-CONTINUATION.md",
+  "bundledScriptureFile": "aperio-ios/Aperio/Content/data/bible.json",
+  "bundledScriptureRead": [
+    "Genesis 25:1–34",
+    "Genesis 26:1–35",
+    "Genesis 12:1–4,10–20",
+    "Genesis 15:1,5–6,15",
+    "Genesis 16:11–16",
+    "Genesis 17:4–6,19–21",
+    "Genesis 20:1–18",
+    "Genesis 21:5,22–34",
+    "Genesis 22:16–18",
+    "Genesis 27:36",
+    "Genesis 28:1–5,8–9",
+    "Genesis 36:1–3",
+    "Deuteronomy 21:15–17",
+    "1 Chronicles 1:32–33",
+    "Romans 9:6–16",
+    "Hebrews 12:14–17",
+    "Job 1:1",
+    "Exodus 1:8–10",
+    "Genesis 23:17–20",
+    "Genesis 24:1–9,62–67",
+    "Genesis 27:1–46",
+    "Genesis 36:8–9",
+    "Genesis 49:29–33",
+    "Genesis 50:12–14",
+    "Genesis 21:12–21",
+    "2 Samuel 8:13–14",
+    "Deuteronomy 11:1",
+    "Genesis 17:9–14",
+    "Genesis 22:1–3"
+  ],
+  "webSourcesRead": [
+    {
+      "url": "https://classic.net.bible.org/bible.php?book=Gen&chapter=25",
+      "scope": "Full chapter and all translator/study notes read. Chronology and moral generalizations checked against the actual narrative."
+    },
+    {
+      "url": "https://classic.net.bible.org/bible.php?book=Gen&chapter=26",
+      "scope": "Full chapter and all translator/study notes read; source cautions retained for uncertain wording and historical reconstructions."
+    },
+    {
+      "url": "https://biblehub.com/bdb/8535.htm",
+      "scope": "Complete tam entry; context-specific wholesome/plain sense and Job integrity usage."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/25-18.htm",
+      "scope": "Actual naphal and al-pene kol-achav forms and phrase."
+    },
+    {
+      "url": "https://biblehub.com/bdb/1062.htm",
+      "scope": "Complete bekorah entry; firstborn right, not a combined guarantee of every later blessing."
+    },
+    {
+      "url": "https://biblehub.com/bdb/5307.htm",
+      "scope": "Initial naphal senses and specific settle idiom at Genesis 25:18; not every sense imported."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/25-27.htm",
+      "scope": "Actual tam form in the tents/hunter contrast."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/26-8.htm",
+      "scope": "Actual metsaheq Piel participle and Isaac/Rebekah marital context."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/26-22.htm",
+      "scope": "Actual Rehoboth/hirchiv wordplay and room/prosper statement."
+    },
+    {
+      "url": "https://biblehub.com/bdb/6230.htm",
+      "scope": "Esek contention entry; unrelated appended root not used."
+    },
+    {
+      "url": "https://biblehub.com/bdb/7856.htm",
+      "scope": "Sitnah hostility entry."
+    },
+    {
+      "url": "https://biblehub.com/bdb/7344.htm",
+      "scope": "Rehoboth entry, with the Genesis 26 well distinguished from other locations."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/26-33.htm",
+      "scope": "Actual Shibah and Beersheba Hebrew forms."
+    },
+    {
+      "url": "https://biblehub.com/bdb/6711.htm",
+      "scope": "Full tsachaq entry; the Piel conjugal-caress sense at Genesis 26:8 is context-specific."
+    },
+    {
+      "url": "https://biblehub.com/bdb/7656.htm",
+      "scope": "Full short Shibah entry: Genesis 26:33 and Greek oath rendering."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/16-12.htm",
+      "scope": "Actual al-pene kol-echav shared wording compared with Genesis 25:18; final verbs differ."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/25-23.htm",
+      "scope": "Actual two nations/two peoples and older-serves-younger oracle in Hebrew."
+    },
+    {
+      "url": "https://biblehub.com/bdb/622.htm",
+      "scope": "Read the gather entry through the Niphil gathered-to-people references at Genesis 25:8,17 and 49:29,33."
+    },
+    {
+      "url": "https://biblehub.com/bdb/6119.htm",
+      "scope": "Read the actual heel entry and specific Genesis 25:26 usage; later name wordplay checked against Genesis 27:36."
+    },
+    {
+      "url": "https://biblehub.com/bdb/123.htm",
+      "scope": "Read the Edom entry and its account of the narrative red wordplay; competing etymological proposals are not adopted as facts."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/25-30.htm",
+      "scope": "Read the repeated ha-adom forms and Edom name in the actual verse."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/26-5.htm",
+      "scope": "Read the actual charge/commandments/statutes/laws vocabulary."
+    },
+    {
+      "url": "https://biblehub.com/text/deuteronomy/11-1.htm",
+      "scope": "Read the actual overlapping charge/statutes/commandments vocabulary; the fourth term differs."
+    },
+    {
+      "url": "https://classic.net.bible.org/passage.php?passage=gen+26",
+      "scope": "Confirmed the draft’s alternate NET endpoint and read the chapter plus initial notes through well names; all chapter notes were previously read through the bible.php endpoint."
+    }
+  ],
+  "sourceCautions": [
+    "NET Genesis 25 note 12 can misleadingly connect the twenty-year wait for children with the post-Abraham blessing. Genesis 21:5 and 25:7,20,26 put Isaac at seventy-five and the twins at fifteen when Abraham dies; the family account at 25:19 returns to earlier events.",
+    "NET Genesis 25 note 49 generalizes about the character of Edomites. This must not become an ethnic characterization in the commentary.",
+    "BDB H1062 page has a Genesis 23:34 citation error; the intended birthright passage is Genesis 25:34.",
+    "Genesis 25:18 naphal has a settle idiom; hostility/opposite relationship is disputed. Do not present a single English gloss as a settled lexical conclusion.",
+    "The cooking/hunting sound-play proposal in NET is not an established semantic meaning of the cooking verb.",
+    "Tam does not mean Jacob is morally flawless; Hebrew range and the local tent/hunter contrast govern the explanation.",
+    "Genesis 26:5 uses familiar legal-obedience vocabulary without establishing that Abraham possessed the whole later Mosaic code.",
+    "Genesis 26 well names receive narrative explanations; no invented well counts, exact sites or forced harmonization with Genesis 21."
+  ],
+  "limits": [
+    "No external research articles cited by NET were independently read.",
+    "Canonical reference text was read from the bundled BSB; this does not claim that each corresponding Scripture web URL was fetched.",
+    "Human theological review remains pending."
+  ],
+  "draftReading": {
+    "chapters": [
+      25,
+      26
+    ],
+    "unitsRead": 37,
+    "paragraphsRead": 74,
+    "scope": "Every final unit and source list independently read. The parent-requested Genesis 25:29–30 age-neutral refinement was reread in final frozen bytes."
+  }
+}

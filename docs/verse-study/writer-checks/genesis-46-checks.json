@@ -1,0 +1,318 @@
+{
+  "checkedAt": "2026-11-10T21:55:20.876581+00:00",
+  "writer": "AI drafting agent /root/genesis15_16",
+  "status": "editorial-draft",
+  "humanTheologicalReview": "pending",
+  "independentReview": "The parent and separate reviewer /root/genesis6_evidence each report a full reading of the provisional nineteen units, thirty-eight paragraphs and sources. The parent requested removal of unfamiliar from the 46:33–34 heading; the reviewer requested an explicit Genesis 49 source for 46:30 and suggested a broader Genesis 38 source label. All three refinements are applied. This record documents writer checks, not independent exact-byte sealing; final parent freeze authorization remains separate.",
+  "drafts": [
+    {
+      "file": "genesis-46.json",
+      "bookIndex": 0,
+      "chapter": 46,
+      "writer": "AI drafting agent /root/genesis15_16",
+      "sha256": "82b5bbfcba4aa161e8226eced229067a041fd441dbb0e24eec383a6034a08d52",
+      "sections": 19,
+      "expectedVerses": 34,
+      "coveredVerses": 34,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 2059,
+      "editorialFlags": []
+    }
+  ],
+  "unitLengths": [
+    {
+      "start": 1,
+      "end": 2,
+      "words": 107
+    },
+    {
+      "start": 3,
+      "end": 3,
+      "words": 105
+    },
+    {
+      "start": 4,
+      "end": 4,
+      "words": 116
+    },
+    {
+      "start": 5,
+      "end": 7,
+      "words": 111
+    },
+    {
+      "start": 8,
+      "end": 9,
+      "words": 101
+    },
+    {
+      "start": 10,
+      "end": 11,
+      "words": 108
+    },
+    {
+      "start": 12,
+      "end": 12,
+      "words": 108
+    },
+    {
+      "start": 13,
+      "end": 14,
+      "words": 105
+    },
+    {
+      "start": 15,
+      "end": 15,
+      "words": 111
+    },
+    {
+      "start": 16,
+      "end": 18,
+      "words": 104
+    },
+    {
+      "start": 19,
+      "end": 20,
+      "words": 106
+    },
+    {
+      "start": 21,
+      "end": 22,
+      "words": 110
+    },
+    {
+      "start": 23,
+      "end": 25,
+      "words": 106
+    },
+    {
+      "start": 26,
+      "end": 26,
+      "words": 108
+    },
+    {
+      "start": 27,
+      "end": 27,
+      "words": 110
+    },
+    {
+      "start": 28,
+      "end": 29,
+      "words": 110
+    },
+    {
+      "start": 30,
+      "end": 30,
+      "words": 112
+    },
+    {
+      "start": 31,
+      "end": 32,
+      "words": 108
+    },
+    {
+      "start": 33,
+      "end": 34,
+      "words": 113
+    }
+  ],
+  "genealogyCountCheck": {
+    "basis": "Named descendants in the bundled Hebrew-based BSB Genesis 46 list; distinct Hezrons are identified by their fathers. This ledger reproduces this text’s categories, not an independently reconstructed historical census.",
+    "namesByMaternalBranch": {
+      "Leah": [
+        "Reuben",
+        "Hanoch",
+        "Pallu",
+        "Hezron (Reuben)",
+        "Carmi",
+        "Simeon",
+        "Jemuel",
+        "Jamin",
+        "Ohad",
+        "Jachin",
+        "Zohar",
+        "Shaul",
+        "Levi",
+        "Gershon",
+        "Kohath",
+        "Merari",
+        "Judah",
+        "Er",
+        "Onan",
+        "Shelah",
+        "Perez",
+        "Zerah",
+        "Hezron (Perez)",
+        "Hamul",
+        "Issachar",
+        "Tola",
+        "Puvah",
+        "Job",
+        "Shimron",
+        "Zebulun",
+        "Sered",
+        "Elon",
+        "Jahleel",
+        "Dinah"
+      ],
+      "Zilpah": [
+        "Gad",
+        "Ziphion",
+        "Haggi",
+        "Shuni",
+        "Ezbon",
+        "Eri",
+        "Arodi",
+        "Areli",
+        "Asher",
+        "Imnah",
+        "Ishvah",
+        "Ishvi",
+        "Beriah",
+        "Serah",
+        "Heber",
+        "Malchiel"
+      ],
+      "Rachel": [
+        "Joseph",
+        "Manasseh",
+        "Ephraim",
+        "Benjamin",
+        "Bela",
+        "Becher",
+        "Ashbel",
+        "Gera",
+        "Naaman",
+        "Ehi",
+        "Rosh",
+        "Muppim",
+        "Huppim",
+        "Ard"
+      ],
+      "Bilhah": [
+        "Dan",
+        "Hushim",
+        "Naphtali",
+        "Jahzeel",
+        "Guni",
+        "Jezer",
+        "Shillem"
+      ]
+    },
+    "namedDescendantsBeforeExclusions": 71,
+    "deceasedExcluded": [
+      "Er",
+      "Onan"
+    ],
+    "livingNamedDescendants": 69,
+    "alreadyInEgypt": [
+      "Joseph",
+      "Manasseh",
+      "Ephraim"
+    ],
+    "accompanyingDescendants": 66,
+    "sonsWives": "Expressly excluded from verse 26 total, though present in verse 5.",
+    "householdIncludingJacob": 70,
+    "leahLivingNamedDescendants": 32,
+    "leahSubtotalExplanation": "Including Jacob with the first branch yields 33; the commentary identifies this as an explanation of the arithmetic, not an explicitly stated counting convention.",
+    "septuagintAndActs": "The Greek textual tradition represented by Brenton’s Genesis 46 has expanded/rearranged genealogy and a total of 75; Acts 7:14 explicitly gives 75. No invented five wives, single traveler census or precise birth timetable is used to harmonize these forms."
+  },
+  "legacyOverlap": {
+    "normalizedConsecutiveWords": 12,
+    "legacyChapterFilesRead": 1190,
+    "matchingWindows": 0,
+    "matches": []
+  },
+  "actualChecks": [
+    "Read current native continuation and progress documents, including integrated Genesis 1–44 coverage, the November 10 owner voice refinement and the native release hold. Checked assigned scratch before drafting: only parent run/preservation records existed. Read all thirty-four bundled BSB verses of Genesis 46 before writing. No prior chapter draft was regenerated or overwritten.",
+    "Wrote nineteen connected units with two substantive paragraphs each and all thirty-four verses covered once in order. Ran native verse_study.py canon() and validate() against the scratch draft. Additional assertions verify exact coverage, paragraph uniqueness, editorial-draft/human-pending status, two paragraphs in each unit, defined and used source IDs, and individual unit lengths. No editorial flags were returned.",
+    "Read the entire NET Genesis 46 chapter and all twenty-nine notes through the ordinary chapter endpoint after its print URL failed. Recovered the later notes in a second targeted read. The cited URL is the successfully read ordinary endpoint. The hypothetical Benjamin chronology in note 15 and precise economic/private strategy in note 28 are not treated as narrated fact.",
+    "Read Genesis 26:1–5,23–25, Genesis 28:10–15, Genesis 12:1–3 and Genesis 45:16–28. The Beersheba connection is grounded in Isaac’s actual nighttime assurance and worship there; the move to Egypt is linked to the newly disclosed Joseph and the food crisis. The different instructions to Isaac and Jacob are read in their respective contexts, with continuity in divine faithfulness rather than a universal travel rule.",
+    "Read actual Hebrew Genesis 46:3–4 and NET notes 5–6. The promise places the great nation in Egypt, and the return assurance is emphatic in Hebrew. The hand-on-eyes expression is explained in the context of Jacob’s death with Joseph present. Read Genesis 49:29–33 and 50:1–14 for death and burial, and Exodus 3:7–10 for the later people’s deliverance. The draft distinguishes burial in Canaan from a return to Jacob’s former life, and personal burial from the descendants’ later exodus.",
+    "Checked the wagons, wives, children, livestock and possessions against 46:5–7 and the earlier invitation in 45:16–28. The wives are explicitly present in the journey but excluded from the verse 26 count. The description does not equate the stated descendant total with every person who traveled, or erase women because a particular calculation excludes spouses.",
+    "Read Exodus 1:1–14 and 6:14–20 against the opening family entries. Reuben’s four sons and Levi’s three names recur in Exodus, which follows Kohath’s line toward Moses and Aaron. The draft explains the narrative continuity of family and clans without claiming every person’s moral standing from being listed. Shaul’s Canaanite mother remains unnamed and no private history of the marriage is invented.",
+    "Read Genesis 38 initially at the deaths and births, then reread the entire chapter after the reviewer’s source-label suggestion. Compared Numbers 26:19–21. Er and Onan are named but explicitly deceased in Canaan, so their appearance does not imply travel. Hezron and Hamul are Perez’s sons, distinct from Reuben’s Hezron. The difficult Tamar history is referenced without repeating or excusing Judah’s wrongdoing.",
+    "Read Numbers 26:15–25 and NET notes 10–11 for variant family-name forms. The BSB’s Job and NET’s Jashub reflect textual differences that the NET notes identify; Numbers 26:24 supplies the actual Jashub comparison. No identification with a separate biblical person, invented etymology or certainty about the origin of the variation is asserted.",
+    "Read actual Hebrew 46:15 and tallied every name in the Leah branch manually into the ledger, then checked the tally programmatically. There are thirty-four named descendants including two deceased, leaving thirty-two living names. Including Jacob, whom verse 8 names in its introduction, accounts for the subtotal thirty-three and the final household seventy; the prose explicitly identifies this as a way of accounting for the figure rather than an explicit explanatory clause of verse 15. Dinah is included and no unnamed birth is invented to make the arithmetic work.",
+    "Tallied Gad and Asher’s branches: Gad with seven sons gives eight; Asher with four sons, Serah and Beriah’s two sons gives eight; total sixteen. Read Numbers 26:44–46 for the recurring Serah, Heber and Malchiel references. The draft distinguishes generations and identifies Serah as Asher’s daughter and Jacob’s granddaughter; it preserves Zilpah’s named place without claiming her circumstances were a consensual modern arrangement.",
+    "Read Genesis 41:50–52 and the explicit Egyptian births in 46:20. Joseph, Manasseh and Ephraim were already in Egypt; their inclusion demonstrates the household scope of the list. Asenath’s Egyptian family connection is stated rather than suppressed, and no unsupported religious conversion or priestly role is assigned to her.",
+    "Compared Benjamin’s ten-name entry in 46:21 with Numbers 26:38–40, where Ard and Naaman appear under Bela. The commentary acknowledges differing genealogical arrangements and does not invent a date for each birth or infer that Benjamin was a small child merely because he is the youngest brother. The fourteen-person Rachel branch is checked as Joseph, Benjamin, Joseph’s two sons and the ten named Benjamin descendants in this list.",
+    "Read actual Hebrew 46:23: the standard plural heading sons precedes the one Hushim name. Compared Numbers 26:42 and 48–49 for Shuham and Naphtali’s four names. The draft records the differing form Hushim/Shuham without inventing how or when it arose. Bilhah’s seven comprises Dan, Hushim, Naphtali and Naphtali’s four named sons.",
+    "Read actual Hebrew 46:26–27 and BDB H5315’s substantive enumeration section, which explicitly cites Genesis 46:15,18,22,25–27. Nephesh is explained as persons in this numerical context. The ledger records seventy-one named descendants, minus two deceased and three already in Egypt to give sixty-six accompanying descendants; adding Jacob and the three already in Egypt yields seventy. Wives are not added by guesswork.",
+    "Read Brenton’s complete Septuagint Genesis 46 translation, including the expanded Joseph genealogy, different Benjamin arrangement and stated seventy-five total. Read actual Greek Acts 7:14 and bundled Acts 7:9–17. The draft connects Acts’ seventy-five with this ancient textual form rather than explaining it as five additional spouses. Read Deuteronomy 10:20–22 and Exodus 1:1–7 for their seventy and subsequent growth. The note does not claim to have resolved every chronological or manuscript question.",
+    "Reread Genesis 44:18–34 for Judah’s concern for Jacob, and checked 46:28–29 with NET notes 20–22. Judah is sent ahead to coordinate the arrival; the prose does not choose a precise unreported route or ritual purpose. Joseph’s chariot, appearance, embrace and prolonged weeping are narrated; no private timing or emotional process is invented beyond them.",
+    "Read Genesis 47:27–31 for Jacob’s seventeen years in Egypt, and after the reviewer’s request read Genesis 49:28–33 directly for the collective account of blessings, burial instructions and death. Added gen49 to the 46:30 source IDs. The note therefore distinguishes Jacob’s satisfied expression about dying from an immediate death and supports the actual later events mentioned.",
+    "Read Genesis 47:1–6 to follow the planned audience with Pharaoh and settlement. Read actual Hebrew 46:34 and substantive BDB H8441, including its explicit references to 43:32 and 46:34. The word to’evah here reports Egyptian aversion rather than a divine prohibition of shepherding. Pharaoh’s own livestock and his request for skilled keepers qualify a simplistic picture of uniform hostility. Removed unfamiliar from the heading as the parent requested; the final heading describes occupation without implying Egyptians did not know shepherding.",
+    "Reread all paragraphs for clear, varied and substantial explanation rather than genealogical filler. Named people, women, generations and differences in counting receive contextual attention. God’s presence and faithful preservation connect to the promised nation and the later exodus; no unsupported explicit Holy Spirit mention or forced Christological prediction is inserted.",
+    "Compared every fresh paragraph’s normalized twelve-word windows against all 1190 native legacy chapter-commentary JSON files except index.json. No matching windows were found. This is a limited local exact-overlap check, not comprehensive external plagiarism certification.",
+    "Created only the assigned scratch chapter and writer-check record as deliverables. No app/UI, popup styling, Site, integrated content, build, archive, package, version, store submission, public deployment, audience or visitor-time generation was changed. Parent integration and independent exact-byte sealing remain separate."
+  ],
+  "webSourcesActuallyRead": [
+    "https://classic.net.bible.org/bible.php?book=Gen&chapter=46",
+    "https://biblehub.com/sep/genesis/46.htm",
+    "https://biblehub.com/bdb/5315.htm",
+    "https://biblehub.com/bdb/8441.htm",
+    "https://biblehub.com/text/genesis/46-3.htm",
+    "https://biblehub.com/text/genesis/46-4.htm",
+    "https://biblehub.com/text/genesis/46-15.htm",
+    "https://biblehub.com/text/genesis/46-23.htm",
+    "https://biblehub.com/text/genesis/46-26.htm",
+    "https://biblehub.com/text/genesis/46-27.htm",
+    "https://biblehub.com/text/genesis/46-34.htm",
+    "https://biblehub.com/text/acts/7-14.htm"
+  ],
+  "localScriptureActuallyRead": [
+    "Genesis 46:1–34",
+    "Genesis 12:1–3",
+    "Genesis 15:13–16",
+    "Genesis 26:1–5",
+    "Genesis 26:23–25",
+    "Genesis 28:10–15",
+    "Genesis 35:22–26",
+    "Genesis 37:18–35",
+    "Genesis 38:1–30",
+    "Genesis 41:50–52",
+    "Genesis 43:32–34",
+    "Genesis 44:18–34",
+    "Genesis 45:16–28",
+    "Genesis 47:1–6",
+    "Genesis 47:27–31",
+    "Genesis 49:28–33",
+    "Genesis 50:1–14",
+    "Exodus 1:1–14",
+    "Exodus 3:7–10",
+    "Exodus 6:14–20",
+    "Numbers 26:15–25",
+    "Numbers 26:35–50",
+    "Acts 7:9–17",
+    "Deuteronomy 10:20–22"
+  ],
+  "resolvedWriterRefinements": [
+    {
+      "unit": "46:33–34",
+      "requestedBy": "parent /root",
+      "change": "Removed unfamiliar from the heading; the final heading is Their occupation shapes the settlement. The chapter itself recognizes Pharaoh’s livestock and knowledgeable keepers."
+    },
+    {
+      "unit": "46:30",
+      "requestedBy": "independent reviewer /root/genesis6_evidence",
+      "change": "Read Genesis 49:28–33, created its source entry and attached gen49 to support Jacob’s later blessings and burial preparation. No prose changed."
+    },
+    {
+      "unit": "46:12",
+      "requestedBy": "independent reviewer /root/genesis6_evidence",
+      "change": "Reread all Genesis 38 and broadened its source label to cover the complete Judah/Tamar history referenced, rather than only the initial deaths and final births. No prose changed."
+    }
+  ],
+  "limitations": [
+    "Human theological review is pending. Writer checks are separate from independent AI exact-byte approval, parent freeze authorization and integration.",
+    "Genesis 46:15 does not explicitly explain its thirty-three subtotal. The proposed Jacob-inclusive first group is labeled as an accounting explanation; no invented individual or birth is introduced.",
+    "The named list and its stated categories are the basis of the ledger. The record does not establish exact birth dates for every descendant or resolve all differences between this genealogy and Numbers 26.",
+    "The ancient Greek genealogy was consulted through Brenton’s translation, not a manuscript collation of every Septuagint witness. Actual Greek Acts 7:14 was checked. No supposed single historical census is invented to flatten the seventy/seventy-five textual difference.",
+    "NET’s hypothetical Benjamin age reconstruction and economic/private strategy assumptions are not adopted as facts. The failed print URL was not relied upon; the accessible ordinary chapter URL is cited.",
+    "Public BSB URLs identify passages actually read in the local bundled Bible rather than separate page fetches. Commentary and translation licensing remain unchanged.",
+    "No integrated app, simulator, build or release verification is claimed; the approved olive and near-white frameless popup and all later app edits remain untouched.",
+    "The twelve-word test detects only exact normalized overlap within the specified legacy corpus, not all possible external source dependence."
+  ]
+}

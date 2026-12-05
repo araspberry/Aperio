@@ -1,0 +1,20 @@
+{
+  "checkedAt": "2026-11-10T21:58:31.477251+00:00",
+  "status": "passed",
+  "compiledChaptersCompared": 48,
+  "compiledManifestSha256": "3827cb2e012e0cd421b0abbbe6b8625b1049918bb5713621d76ff3713b65adc2",
+  "sourceAndCompiledManifestEqual": true,
+  "allCompiledChaptersMatchReviewedSource": true,
+  "version": "2.0.2",
+  "build": "33",
+  "coverage": {
+    "targetBooks": 66,
+    "targetChapters": 1189,
+    "targetVerses": 31102,
+    "reviewedChapters": 48,
+    "reviewedVerses": 1493,
+    "reviewedUnits": 813,
+    "remainingChapters": 1141,
+    "completedBooks": []
+  }
+}

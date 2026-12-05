@@ -1,0 +1,15 @@
+{
+  "verifiedImportedCells": 28936,
+  "supplementalNotes": 16,
+  "preservedChapterFiles": 72,
+  "preservedOtherContentFiles": 17389,
+  "compiledChapterHashes": 1189,
+  "swiftContentTests": 8,
+  "pythonPipelineTests": 10,
+  "pythonImportTests": 4,
+  "simulatorBuild": "passed",
+  "publicRelease": false,
+  "simulatorInstall": "passed",
+  "simulatorLaunchPID": 69118,
+  "visualCheck": "John 13:15 imported text displayed in Study Center \u2192 Verses; not a full UI suite"
+}

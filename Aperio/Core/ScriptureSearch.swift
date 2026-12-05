@@ -33,8 +33,43 @@ struct ScriptureSearchIndex: Sendable {
     func search(_ input: String) -> [SearchResult] {
         let query = String(input.trimmingCharacters(in:.whitespacesAndNewlines).prefix(300))
         guard query.count >= 2 else { return [] }
-        if let references = reference(query) { return references }
+        let curated = topic(query)
+        if let references = reference(query) { return curated.isEmpty ? references : curated }
         let words = Self.words(query), phrase = words.joined(separator:" ")
+        guard !curated.isEmpty else { return ranked(words:words,phrase:phrase) }
+        // Suggested topics open with hand-picked passages, then word matches.
+        let chosen = Set(curated.map(\.id))
+        let extra = ranked(words:words,phrase:phrase).filter { !chosen.contains($0.id) }
+        return Array((curated + extra).prefix(100))
+    }
+
+    /// Hand-picked passages for the suggested topics on the Search screen.
+    /// The verse most often meant comes first; the rest of its passage follows.
+    private static let topics: [String:[(book:String,chapter:Int,lead:Int?,verses:ClosedRange<Int>?)]] = [
+        "peace when anxious": [("Philippians",4,6,6...7),("Matthew",6,nil,25...34),("1 Peter",5,nil,7...7),("John",14,nil,27...27),("Isaiah",26,nil,3...3),("Psalm",94,nil,19...19)],
+        "works tested by fire": [("1 Corinthians",3,13,10...15),("1 Peter",1,nil,6...7)],
+        "love is patient": [("1 Corinthians",13,4,4...7),("1 John",4,nil,7...12),("Romans",13,nil,8...10)],
+        "psalm 23": [("Psalm",23,nil,nil)]
+    ]
+    private func topic(_ query: String) -> [SearchResult] {
+        let key = Self.words(query).joined(separator:" ")
+        guard let entries = Self.topics[key] else { return [] }
+        var results = [SearchResult]()
+        for entry in entries {
+            guard let b = books.firstIndex(where: { $0.name == entry.book }), entry.chapter <= books[b].chapters.count else { continue }
+            var matches = documents.filter { doc in
+                let p = doc.result.passage
+                return p.book == b && p.chapter == entry.chapter && (entry.verses?.contains(p.verse) ?? true)
+            }.map { SearchResult(passage:$0.result.passage,text:$0.result.text,reference:$0.result.reference,match:"Topic") }
+            if let lead = entry.lead, let index = matches.firstIndex(where: { $0.passage.verse == lead }) {
+                matches.insert(matches.remove(at:index),at:0)
+            }
+            results += matches
+        }
+        return results
+    }
+
+    private func ranked(words: [String], phrase: String) -> [SearchResult] {
         let terms = Array(Set(words.filter { !Self.stop.contains($0) }.map(Self.root))).sorted()
         guard !terms.isEmpty else { return [] }
         // Exact spelling and inflections take priority. A single typo is only

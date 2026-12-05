@@ -1,0 +1,110 @@
+{
+  "reviewer": "exodus11_12_review",
+  "reviewDate": "2026-11-10",
+  "status": "complete",
+  "humanTheologicalReview": "pending",
+  "method": "Independently read assigned BSB chapters and canonical parallels in the native bible.json, and opened the named translator, lexical and Hebrew-text pages. Source conclusions do not substitute for final per-unit review.",
+  "sources": [
+    {
+      "url": "https://classic.net.bible.org/bible.php?book=Exo&chapter=11",
+      "accessedUrl": "https://classic.net.bible.org/bible.php?book=Exo&chapter=11&mode=print",
+      "scope": "Complete chapter and notes 1–21.",
+      "finding": "Notes 1 and 5 allow a parenthetical chronology and establish asking, without dishonest borrowing. Notes 15 and 17 explain the dog idiom and distinction. The servant’s firstborn and national cry prevent reducing the judgment to Pharaoh alone; the notes do not establish individual guilt for every victim."
+    },
+    {
+      "url": "https://classic.net.bible.org/bible.php?book=Exo&chapter=12",
+      "accessedUrl": "https://classic.net.bible.org/bible.php?book=Exo&chapter=12&mode=print",
+      "scope": "Complete chapter and notes 1–111, including all chronological, lexical, population and participation notes.",
+      "finding": "Notes 6, 16 and 21 support flock animal, physical wholeness and a debated evening interval. Notes 26 and 33 qualify pasach and its relation to Isaiah 31:5; note 64 does not name the destroyer. Notes 47 and 76 warrant care about cut off and universal bereavement language. Note 88 rejects lending as the contextual sense. Note 92 distinguishes the stated men from total-population calculations and disputed reductions; note 99 discusses chronology without itself documenting Greek/Samaritan wording. Notes 101 and 105–110 support watchfulness and conditional foreigner participation."
+    },
+    {
+      "url": "https://biblehub.com/bdb/6452.htm",
+      "scope": "Entire named Brown–Driver–Briggs entry H6452, including both numbered verbs and cited Exodus/Isaiah forms.",
+      "finding": "Entry I associates Exodus 12:13,23,27 and Isaiah 31:5 with passing over/spared houses. Entry II treats limping separately and questions their connection. This supports a cautious protective reading, not a certain etymology or claim that the verb means hovering."
+    },
+    {
+      "url": "https://biblehub.com/text/exodus/12-13.htm",
+      "scope": "Complete Hebrew text-analysis table.",
+      "finding": "The actual form upasachti is first-person singular; the preposition and second-person plural suffix follow it. The text associates seeing the blood with passing over and freedom from the destructive plague. No NLT word alignment inferred."
+    },
+    {
+      "url": "https://biblehub.com/text/isaiah/31-5.htm",
+      "scope": "Complete Hebrew text-analysis table.",
+      "finding": "The actual pasoach form is an infinitive absolute alongside separate verbs for covering, delivering and preserving. Shared root with Exodus is verified; the hovering-birds image belongs to this sentence’s imagery, not the lexical definition of pasach."
+    },
+    {
+      "url": "https://biblehub.com/text/exodus/12-6.htm",
+      "scope": "Complete Hebrew text-analysis table.",
+      "finding": "The actual timing words are ben ha-arbayim: between plus the definite dual form for evenings. This verifies the phrase used in the draft; precise timing is assessed with NET note 21 rather than inferred from English alignment."
+    },
+    {
+      "url": "https://biblehub.com/bdb/1060.htm",
+      "scope": "Entire BDB H1060 entry, independently opened after reading the writer’s additional-source record.",
+      "finding": "Lists individual and collective human firstborn, animal firstborn, and figurative use for Israel. The drafts appropriately make no age-specific lexical claim; the entry is additional research, not a required draft citation."
+    }
+  ],
+  "nativeCanonicalReadings": [
+    {
+      "range": "Exodus 11:1–10; 12:1–51",
+      "finding": "All assigned verses read from primary-scripture.json: final warning; household rite; instructions and remembered rescue; firstborn deaths and wailing; exit, numbers and duration; participation law."
+    },
+    {
+      "range": "Exodus 1:8–22; 2:23–25; 3:16–22; 4:21–23; 10:24–29",
+      "finding": "Forced labor and killing orders, Israel’s heard cry, promised valuables and release, firstborn warning, and refusal over livestock establish the immediate narrative. They do not supply personal biographies or guilt of those killed."
+    },
+    {
+      "range": "Exodus 13:1–10",
+      "finding": "Firstborn consecration and repeated remembrance instructions follow the rescue; Abib is named, and the teaching instruction addresses the child personally."
+    },
+    {
+      "range": "Genesis 15:12–16",
+      "finding": "The prediction links affliction, judgment and departure with possessions; the stated four hundred years is not silently equated to Exodus 12:40’s duration."
+    },
+    {
+      "range": "1 Corinthians 5:1–13",
+      "finding": "Paul explicitly calls Christ the Passover sacrifice in a church-discipline context and applies leaven to malice/wickedness versus sincerity/truth. This is a later Christian canonical application."
+    },
+    {
+      "range": "John 19:28–37; Psalm 34:17–22; Numbers 9:9–14",
+      "finding": "John reports unbroken bones as scriptural fulfillment without naming Exodus there. Both the Passover bone rule and Psalm 34’s righteous sufferer supply relevant canonical contexts; no exclusive quotation origin established."
+    },
+    {
+      "range": "Isaiah 31:1–9",
+      "finding": "The protection image occurs in warning against relying on Egypt and promises Jerusalem rescue while calling Israel to return; supports protection in context without collapsing settings."
+    },
+    {
+      "range": "Numbers 33:1–4; Deuteronomy 16:1–8",
+      "finding": "Numbers juxtaposes Israel’s departure and Egypt burying firstborn, and names judgment on gods. Deuteronomy explains unleavened bread through affliction, haste and remembrance; its later centralized rite is distinct from the first household meal."
+    },
+    {
+      "range": "Luke 22:14–20",
+      "finding": "Jesus’ final Passover meal explicitly carries remembrance and new-covenant language; this supplies a later canonical connection, not an original Exodus detail."
+    },
+    {
+      "range": "Galatians 3:15–29",
+      "finding": "Paul locates 430 years between promise and law in his argument that the law cannot annul God’s promise; this is relevant complexity, not proof of a single unqualified Exodus date."
+    },
+    {
+      "range": "Acts 15:1–29",
+      "finding": "The circumcision dispute, Spirit given to Gentiles, grace and council decision establish that Exodus’s historical participation rule must not become a Christian circumcision requirement."
+    },
+    {
+      "range": "Exodus 6:1–8; 9:13–35; 10:21–29",
+      "finding": "Independently read the additional complete source-label scopes used in chapter 11: forced expulsion promised in 6:1, Pharaoh’s renewed sin and self-hardening in 9:34, and the family/livestock restriction and dismissal in 10:24–29. No inferred chronology beyond the qualified NET possibility."
+    },
+    {
+      "range": "Genesis 15:17–21; 17:9–14; Exodus 13:11–16; John 19:38–42; Psalm 34:15–16",
+      "finding": "Read the remaining verses needed to complete every source-label scope. Genesis 17 explicitly includes purchased household males in circumcision; Exodus 13 repeats teaching through a child’s question; John’s ensuing burial does not make the unbroken-bones reference an exclusive Exodus citation."
+    },
+    {
+      "range": "Exodus 4:18–20",
+      "finding": "Read to complete the broader writer-evidence scope 4:18–23. The household return to Egypt and staff preparation add no unasserted interpretation to the final commentary."
+    }
+  ],
+  "accessLimits": [
+    "Named works cited within NET notes were not separately consulted and are not claimed as direct source readings.",
+    "No original manuscript, archaeological chronology, demographic reconstruction or exact Exodus date independently established."
+  ],
+  "draftReadScope": "All 29 units, every title and all 58 paragraphs, all 28 source entries, and the complete writer record read independently. Final frozen hashes match those exact unchanged bytes. At parent instruction, no redundant second reading of identical bytes was claimed.",
+  "writerEvidenceRead": "Entire exodus-11-12-checks.json, including 22 source readings, three additional readings, all 29 unit checks, actual checks, reuse/access limits, counts and draft hashes. Independently checked every supporting source and additionally read BDB H1060 and Exodus 4:18–20."
+}

@@ -1,0 +1,261 @@
+{
+  "reviewDate": "2026-11-10",
+  "reviewedAt": "2026-11-10T08:42:12.584984+00:00",
+  "reviewer": "Independent AI reviewer /root/genesis6_evidence",
+  "status": "editorial-draft",
+  "humanTheologicalReview": "pending",
+  "decision": "passed-independent-ai-review-for-preview",
+  "scope": "Every unit, paragraph and source entry independently read; final prose refinements reread. Approval covers only the listed exact bytes for local preview integration. Parent and both writers confirmed full-batch freeze before sealing.",
+  "drafts": [
+    {
+      "file": "genesis-33.json",
+      "filename": "genesis-33.json",
+      "bookIndex": 0,
+      "chapter": 33,
+      "writer": "AI drafting agent /root/genesis13_14",
+      "sha256": "794cf1672fa233c0f37bc60d426bd5b79b04dde5054a15b1fd97655abe005fe1",
+      "sections": 13,
+      "expectedVerses": 20,
+      "coveredVerses": 20,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1299,
+      "wordCountMethod": "Whitespace-delimited paragraph words; titles and metadata excluded.",
+      "reviewedRanges": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          12,
+          14
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          17,
+          17
+        ],
+        [
+          18,
+          18
+        ],
+        [
+          19,
+          19
+        ],
+        [
+          20,
+          20
+        ]
+      ],
+      "editorialFlags": [],
+      "sourceCount": 19
+    },
+    {
+      "file": "genesis-34.json",
+      "filename": "genesis-34.json",
+      "bookIndex": 0,
+      "chapter": 34,
+      "writer": "AI drafting agent /root/genesis15_16",
+      "sha256": "281af651e4b6a77db9c3893468eb1712482ce0f2ddf5627b9925c95bd3dc0e12",
+      "sections": 16,
+      "expectedVerses": 31,
+      "coveredVerses": 31,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1687,
+      "wordCountMethod": "Whitespace-delimited paragraph words; titles and metadata excluded.",
+      "reviewedRanges": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          13,
+          15
+        ],
+        [
+          16,
+          17
+        ],
+        [
+          18,
+          19
+        ],
+        [
+          20,
+          21
+        ],
+        [
+          22,
+          23
+        ],
+        [
+          24,
+          24
+        ],
+        [
+          25,
+          26
+        ],
+        [
+          27,
+          29
+        ],
+        [
+          30,
+          30
+        ],
+        [
+          31,
+          31
+        ]
+      ],
+      "editorialFlags": [],
+      "sourceCount": 21
+    }
+  ],
+  "totals": {
+    "chapters": 2,
+    "units": 29,
+    "verses": 51,
+    "paragraphs": 58,
+    "paragraphWords": 2986
+  },
+  "requiredCorrections": [],
+  "resolvedCorrections": [
+    {
+      "passage": "Genesis 33:4; 33:15–16",
+      "origin": "Writer prose refinements",
+      "resolution": "Reread the final embrace/shared-tears description and removal of speculative reasons for refusing the escort. The narrative leaves Jacob’s private reason unstated."
+    },
+    {
+      "passage": "Genesis 34:25–26",
+      "origin": "Parent precision correction",
+      "resolution": "Reread the final clause anchoring Dinah’s location to the brothers’ arrival and removal from Shechem’s house. It no longer claims continuous whereabouts throughout negotiations."
+    }
+  ],
+  "actualChecks": [
+    "Read the current native continuation and checkpoint, all 51 bundled BSB verses, both complete NET chapters and their translator/study notes, and all 29 units / 58 paragraphs with both source lists. Reread final refinements. The units supply fresh, substantial close reading with appropriate names and contextual connections; no unresolved required corrections remain.",
+    "Genesis 33:1–11: checked the household order and Jacob going ahead, seven bows and the earlier blessing, Esau’s embrace, children as gracious gifts, and the gifts/reception sequence against Genesis 27–32. No private feelings, conversion or demanded payment for safety are asserted. Actual Hebrew 33:10–11 and BDB berakah support the face-of-God comparison and gift/blessing echo without identifying Esau as divine or claiming a legal transfer of the covenant blessing.",
+    "Genesis 33:12–20: checked the vulnerable household’s pace, declined escort and separate destinations without supplying Jacob’s motive or an unrecorded Seir visit. Actual Hebrew and BDB support sukkot/shelters, shalem/safe with the alternative place-name rendering, qesitah’s uncertain value and El-Elohe-Israel. Safe arrival is not a claim that the hip was healed. Genesis 12 and Joshua 24:32 supply the actual Shechem altar and later burial/purchased-field connections.",
+    "Genesis 34:1–12: checked anah’s broad range against the actual taking, sexual action, defilement and outrage context; the sexual-violation reading is supported without claiming every anah occurrence means rape. Dinah’s visit does not assign her blame, and her unreported age, consent and thoughts are not invented. Shechem’s later affection does not establish her response or undo the violation. Actual defilement language and BDB tama do not assign her guilt. Nebalah and the not-done-in-Israel phrase are checked against actual 2 Samuel 13:12 and its narrative context. Mohar and the accompanying gift are verified without treating payment as restored consent or moral repair.",
+    "Genesis 34:13–24: actual mirmah confirms the narrator’s explicit deception judgment. Genesis 17 supports circumcision as the covenant sign, including household members beyond biological descent. The promised one people, public gate negotiations, Shechem’s standing and economic persuasion are kept within their reported speech and sequence. Ruth 4 provides a limited public-negotiation parallel. No universal legal custom, every citizen’s private motive or separate plan for violent property seizure is fabricated.",
+    "Genesis 34:25–31: checked third-day pain, named attackers, male deaths, Dinah’s removal and the final narrowed location clause. Actual Hebrew 34:27 says came upon the slain, distinguishing plunder from a newly narrated killing; participants are not exhaustively identified. Plural defilement does not prove every townsman assaulted Dinah. Actual 34:29 establishes captivity of women and children. Genesis 49:5–7 condemns violent anger; Genesis 35:5 records protection from pursuit without endorsing the massacre. The final rhetorical question concerns Dinah’s treatment and does not identify her as a prostitute. Her dignity and the wrong of collective revenge both remain clear.",
+    "Ran native canon() and validate() on the exact frozen files: all 51 verses occur once in order, every source ID resolves and every defined source is used, each unit has two nonblank paragraphs, no editorial flags. Hashes match both writer records and the parent freeze. Checked all 58 normalized paragraphs within the batch and against 34 saved close-reading chapters: zero duplicates. Compared normalized twelve-word windows with recursive strings in 1,190 legacy commentary files excluding index: zero matches.",
+    "Validated the fully populated temporary record with native review_entries(), rechecked both final draft hashes, and atomically renamed only after full-batch freeze. Wrote scratch research, validation and review records only; no app edit, integration, build, packaging, deployment or reader-time AI generation occurred."
+  ],
+  "checkedSources": [
+    "https://classic.net.bible.org/bible.php?book=Gen&chapter=33",
+    "https://classic.net.bible.org/bible.php?book=Gen&chapter=34&mode=print",
+    "https://biblehub.com/text/genesis/33-10.htm",
+    "https://biblehub.com/text/genesis/33-11.htm",
+    "https://biblehub.com/text/genesis/33-18.htm",
+    "https://biblehub.com/bdb/8003.htm",
+    "https://biblehub.com/bdb/1293.htm",
+    "https://biblehub.com/text/genesis/34-2.htm",
+    "https://biblehub.com/bdb/6031.htm",
+    "https://biblehub.com/text/genesis/34-7.htm",
+    "https://biblehub.com/bdb/5039.htm",
+    "https://biblehub.com/bdb/4119.htm",
+    "https://biblehub.com/text/genesis/34-13.htm",
+    "https://biblehub.com/text/genesis/34-27.htm",
+    "https://biblehub.com/text/2_samuel/13-12.htm",
+    "https://biblehub.com/text/2_samuel/13-14.htm",
+    "https://biblehub.com/bdb/7192.htm",
+    "https://biblehub.com/text/genesis/33-20.htm",
+    "https://biblehub.com/text/genesis/33-17.htm",
+    "https://biblehub.com/text/genesis/34-12.htm",
+    "https://biblehub.com/text/genesis/34-3.htm",
+    "https://biblehub.com/text/genesis/34-25.htm",
+    "https://biblehub.com/text/genesis/34-29.htm",
+    "https://biblehub.com/bdb/5521.htm",
+    "https://biblehub.com/text/genesis/33-19.htm",
+    "https://biblehub.com/bdb/2930.htm",
+    "https://biblehub.com/text/genesis/34-5.htm",
+    "https://biblehub.com/text/genesis/34-31.htm"
+  ],
+  "checkedBundledScripture": {
+    "file": "/Users/alexanderraspberry/Documents/Codex/2026-09-29/ok/aperio-ios/Aperio/Content/data/bible.json",
+    "passages": [
+      "Genesis 33:1–20",
+      "Genesis 34:1–31",
+      "Genesis 32:13–32",
+      "Genesis 35:1–5",
+      "Genesis 49:5–7",
+      "Genesis 12:6–7",
+      "Genesis 17:9–14",
+      "Genesis 27:27–41",
+      "Genesis 28:10–22",
+      "Genesis 29:30–35",
+      "Genesis 30:21",
+      "Genesis 35:27–29",
+      "Genesis 37:3–4",
+      "2 Samuel 13:1–22",
+      "Joshua 24:32",
+      "Genesis 12:4–8",
+      "Genesis 31:1–55",
+      "Genesis 32:1–12",
+      "Ruth 4:1–12"
+    ],
+    "method": "Actual bundled passage text read directly; not a claim that each corresponding online BSB URL was separately fetched."
+  },
+  "sourceResearchRecord": "genesis-33-34-reviewer-source-research.json",
+  "validationRecord": "genesis-33-34-reviewer-validation.json",
+  "limitations": [
+    "Human theological review remains pending. This independent AI review does not represent human approval.",
+    "Jacob’s unreported private motives, shalem’s alternative rendering, the value of a qesitah, Dinah’s unreported experience and exact plunder participants retain real evidentiary limits. Later canonical judgment and narrative inference are distinguished from explicit immediate narration.",
+    "NET Genesis 33 print endpoint failed; the ordinary endpoint succeeded and all text/notes were read. BDB H5523 misrouted to the unrelated H5522 Sikkuth entry and was excluded; actual Hebrew and BDB H5521 were used instead.",
+    "NET’s speculative family feelings, motives for Succoth and Jacob’s indifference/confusion were not imported. NET 34:27’s main rendering differs from its own note and the actual Hebrew; the latter controls the commentary. Anah is interpreted in context rather than equated universally with rape.",
+    "External scholarly works cited inside translator/lexical entries were not independently read. BibleHub’s generated topical or homiletical material was not used.",
+    "Exact local overlap checks are limited and are not comprehensive plagiarism certification.",
+    "Local preview only; packaging, store submission, public/mobile release and deployment remain on hold."
+  ]
+}

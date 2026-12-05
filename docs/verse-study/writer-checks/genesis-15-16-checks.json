@@ -1,0 +1,85 @@
+{
+  "checkedAt": "2026-11-10T01:05:26.916441+00:00",
+  "writer": "AI drafting agent /root/genesis15_16",
+  "status": "editorial-draft",
+  "humanTheologicalReview": "pending",
+  "independentReview": "pending; this is a writer check, not independent approval",
+  "drafts": [
+    {
+      "file": "genesis-15.json",
+      "bookIndex": 0,
+      "chapter": 15,
+      "writer": "AI drafting agent /root/genesis15_16",
+      "sha256": "a24fb1fe0011b26d3c5db8573ad749241256e52d2605aec27e2c3a1063fb1892",
+      "sections": 13,
+      "expectedVerses": 21,
+      "coveredVerses": 21,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1259
+    },
+    {
+      "file": "genesis-16.json",
+      "bookIndex": 0,
+      "chapter": 16,
+      "writer": "AI drafting agent /root/genesis15_16",
+      "sha256": "487fc23f2a8c72df7aa8d70522c508b1d2dc3cf747a739270788c30ec139d256",
+      "sections": 11,
+      "expectedVerses": 16,
+      "coveredVerses": 16,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1167
+    }
+  ],
+  "actualChecks": [
+    "Read all bundled BSB Genesis 15 and 16 verses and wrote fresh close-reading notes in 24 units covering all 37 verses. Structural validator scripts/verse_study.py validate() passed both final documents with no length/grouping flags; source IDs resolve; all ranges are in order without gaps or repeats.",
+    "Read NET Genesis 15 translator notes and BDB H539. The Hiphil sense of aman is trust/believe, not an etymological assertion that faith has every sense of the root. Read Romans 4:1–12, Galatians 3:6–9, James 2:21–24 in bundled Scripture; paragraph identifies distinct later canonical emphases without inventing a quotation or claiming Genesis alone develops the full later debate.",
+    "Read Genesis 13:14–17 and 14:21–24 for the promised innumerable descendants and Abram refusing wealth from Sodom. Genesis 15:1 is situated after these events without inventing precise private motives or a historical date.",
+    "Read Jeremiah 34:18–20 directly for passing between a divided calf and the stated covenant-breaker penalty. Genesis 15:9–10/17 use this actual biblical parallel for the oath reading; Genesis states no Abram passage through the pieces. Smoke/fire as God undertaking covenant is presented as an interpretation tied to 15:18; Exodus 13:21–22 is a later fitting parallel.",
+    "Read Exodus 1:11–14 and 12:35–36 directly for forced labor and possessions at departure. Retained the stated 400 years and fourth generation without imposing a modern generation length or fabricating a harmonization with other biblical durations. No proposed absolute dates. Genesis 25:7–10 directly verifies Abraham’s old-age burial connection.",
+    "Genesis 15:18–21 retains both named boundary rivers and references the ten peoples without claiming a precise disputed river identification or authorizing modern geopolitical action. NET 15 note 50 confirms the Hebrew cut-a-covenant idiom.",
+    "Read NET Genesis 16 notes, actual BSB translation footnotes, BDB H6031/H4397/H7210, and Hebrew 16:9. Actual anah citations include 16:6, 15:13, Exodus 1:11; 16:9 is Hitpael. The lexical connection is relevant to affliction/submission, without importing unrelated senses of anah into the passage.",
+    "Hagar’s enslavement and unequal authority are kept visible; neither her consent nor an unrecorded specific coercive act is invented. 16:9 acknowledges the difficulty of the return command and contextualizes it with actual Genesis 21:9–21. The application does not excuse abuse or direct a present-day victim into danger.",
+    "Read Judges 6:11–24 for shifting messenger/LORD speech alongside Genesis 16:7–13. Malak means messenger; representation and Christian preincarnate-Christ interpretation are distinguished. No assertion that all angel-of-LORD appearances are one identical entity.",
+    "Read Genesis 17:18–21 to distinguish Ishmael’s blessing from Isaac’s covenant line. Ishmael meaning God hears and Beer-lahai-roi meaning checked in BSB footnotes. Read Genesis 21:17 for the later God-hears connection. El Roi seeing sense checked in BDB H7210; NET 16:13 notes acknowledge precise exclamation ambiguity.",
+    "Read Job 39:5–8 directly for wild donkey independence and Genesis 25:17–18 for Ishmael’s later family description. NET 16:12 notes support opposite/across-from alternative to hostility. Draft preserves both freedom and conflict while rejecting a blanket modern ethnic/religious stereotype.",
+    "Compared normalized 12-word windows of every initial draft paragraph against all local chapter-commentary JSON source text except index.json. Zero matching windows. This is a limited overlap check, not comprehensive plagiarism certification. Four subsequent parent wording/heading fixes improve clarity and remove unnecessary contrastive phrasing; final hashes and structural checks were refreshed.",
+    "Only scratch files were written. No app/Site edits, no package, no upload/deployment, and no visitor-time generation were introduced."
+  ],
+  "webSourcesActuallyRead": [
+    "https://bible.org/sites/bible.org/resources/netbible/gen15_notes.htm",
+    "https://bible.org/sites/bible.org/resources/netbible/gen16_notes.htm",
+    "https://biblehub.com/bdb/539.htm",
+    "https://biblehub.com/bdb/6031.htm",
+    "https://biblehub.com/bdb/4397.htm",
+    "https://biblehub.com/bdb/7210.htm",
+    "https://biblehub.com/bsb/genesis/15.htm",
+    "https://biblehub.com/bsb/genesis/16.htm",
+    "https://biblehub.com/text/genesis/16-9.htm"
+  ],
+  "localScriptureActuallyRead": [
+    "Genesis 13:14–17",
+    "Genesis 14:21–24",
+    "Genesis 15:1–21",
+    "Genesis 16:1–16",
+    "Genesis 17:18–21",
+    "Genesis 21:9–21",
+    "Genesis 25:7–10, 17–18",
+    "Romans 4:1–12",
+    "Galatians 3:6–9",
+    "James 2:21–24",
+    "Jeremiah 34:18–20",
+    "Exodus 1:11–14",
+    "Exodus 12:35–36",
+    "Exodus 13:21–22",
+    "Job 39:5–8",
+    "Judges 6:11–24",
+    "Galatians 4:22–31 (considered but not included)"
+  ],
+  "limitations": [
+    "Independent AI review is still required.",
+    "Human theological review remains pending.",
+    "Only Scripture and primary translator/lexicon portions of BibleHub were used; generated overview/summary material was not used as evidence."
+  ]
+}

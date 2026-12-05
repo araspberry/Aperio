@@ -1,0 +1,202 @@
+{
+  "checkedAt": "2026-11-10T03:35:05.261992+00:00",
+  "reviewer": "Independent AI reviewer /root/genesis6_evidence",
+  "method": "Imported actual scripts/verse_study.py and ran canon() and validate(); no integration or app mutation. Refreshed after the final Genesis24:64–65 prose refinement.",
+  "drafts": [
+    {
+      "file": "genesis-23.json",
+      "bookIndex": 0,
+      "chapter": 23,
+      "sha256": "cf7b40e11953868742a3e66e468c45a46adbce321853a16ff9f9adaebf7663d5",
+      "sections": 11,
+      "verses": 20,
+      "paragraphWords": 1100,
+      "editorialFlags": [],
+      "paragraphs": 22,
+      "ranges": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          14,
+          15
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          17,
+          18
+        ],
+        [
+          19,
+          19
+        ],
+        [
+          20,
+          20
+        ]
+      ],
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "allSourceIdsResolve": true,
+      "humanTheologicalReview": "pending"
+    },
+    {
+      "file": "genesis-24.json",
+      "bookIndex": 0,
+      "chapter": 24,
+      "sha256": "ca15cb6d9fc93361ff23a213212609d53fac7c43f155000a88f9943fd39dbe55",
+      "sections": 28,
+      "verses": 67,
+      "paragraphWords": 2847,
+      "editorialFlags": [],
+      "paragraphs": 56,
+      "ranges": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          12,
+          14
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          17,
+          20
+        ],
+        [
+          21,
+          21
+        ],
+        [
+          22,
+          23
+        ],
+        [
+          24,
+          25
+        ],
+        [
+          26,
+          27
+        ],
+        [
+          28,
+          30
+        ],
+        [
+          31,
+          33
+        ],
+        [
+          34,
+          36
+        ],
+        [
+          37,
+          38
+        ],
+        [
+          39,
+          41
+        ],
+        [
+          42,
+          44
+        ],
+        [
+          45,
+          46
+        ],
+        [
+          47,
+          48
+        ],
+        [
+          49,
+          49
+        ],
+        [
+          50,
+          51
+        ],
+        [
+          52,
+          54
+        ],
+        [
+          55,
+          56
+        ],
+        [
+          57,
+          58
+        ],
+        [
+          59,
+          61
+        ],
+        [
+          62,
+          63
+        ],
+        [
+          64,
+          65
+        ],
+        [
+          66,
+          67
+        ]
+      ],
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "allSourceIdsResolve": true,
+      "humanTheologicalReview": "pending"
+    }
+  ],
+  "savedVerseStudyFilesCompared": 24,
+  "normalizedParagraphDuplicates": [],
+  "legacyEssayFilesCompared": 1190,
+  "legacyTwelveWordMatches": [],
+  "scopeLimit": "Exact local normalized comparisons only; not comprehensive plagiarism certification."
+}

@@ -1,0 +1,95 @@
+{
+  "parent": "/root",
+  "recordedAt": "2026-11-09T23:22:24.396266-05:00",
+  "scope": "Actual parent source reading and full draft review; independent review is recorded separately.",
+  "bundledScriptureRead": [
+    "Genesis 25:1–34",
+    "Genesis 26:1–35",
+    "Genesis 17:18–21",
+    "Genesis 21:1–7",
+    "Genesis 21:22–34",
+    "Genesis 15:13–16",
+    "Genesis 22:15–18",
+    "Genesis 24:1–9",
+    "Genesis 27:35–40",
+    "Genesis 28:1–9",
+    "Genesis 36:1–3",
+    "Romans 9:6–18",
+    "Hebrews 12:14–17",
+    "1 Chronicles 1:28–34",
+    "1 Chronicles 5:1–2",
+    "Deuteronomy 21:15–17",
+    "Job 1:1–3",
+    "Genesis 12:10–20",
+    "Genesis 20:1–18",
+    "Genesis 17:1–14",
+    "Genesis 13:5–18",
+    "Exodus 1:8–14",
+    "Genesis 49:29–33",
+    "Numbers 20:23–29",
+    "Genesis 27:41–46",
+    "Deuteronomy 11:1–7",
+    "2 Samuel 8:13–14",
+    "Genesis 36:8–9",
+    "Genesis 50:12–14",
+    "Genesis 27:11–23"
+  ],
+  "webSourcesRead": [
+    {
+      "url": "https://classic.net.bible.org/bible.php?book=Gen&chapter=25&mode=print",
+      "scope": "All chapter text and translator/study notes; final notes opened separately."
+    },
+    {
+      "url": "https://classic.net.bible.org/bible.php?book=Gen&chapter=26&mode=print",
+      "scope": "All chapter text and translator/study notes; remaining notes opened separately."
+    },
+    {
+      "url": "https://biblehub.com/bdb/8535.htm",
+      "scope": "Actual BDB tam entry including Genesis 25:27 and Job usage."
+    },
+    {
+      "url": "https://biblehub.com/bdb/1062.htm",
+      "scope": "Actual BDB bekorah definition and references; page contains erroneous Genesis 23:34 link, not adopted."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/25-18.htm",
+      "scope": "Actual Hebrew forms, phrase and translation comparison."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/16-12.htm",
+      "scope": "Actual Hebrew forms and phrase: shared al-pene kol-ehaw wording but different final verbs."
+    },
+    {
+      "url": "https://biblehub.com/bdb/6711.htm",
+      "scope": "Actual BDB tsachaq entry, Piel conjugal caresses at Genesis 26:8."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/26-8.htm",
+      "scope": "Actual metsaheq form and adjacent Isaac name; narrative specifies his wife."
+    },
+    {
+      "url": "https://biblehub.com/bdb/7656.htm",
+      "scope": "Actual Shibah entry and its oath/name explanation."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/26-33.htm",
+      "scope": "Actual Hebrew Shibah and Beersheba forms and verse context."
+    }
+  ],
+  "sourceLimits": [
+    "BDB 7373 request failed; no successful reading claimed.",
+    "BDB 7847 request returned entry 7846 set, not the desired well-name evidence; not used.",
+    "NET Genesis 25 note 12 appears to connect blessing after Abraham’s death with twenty years of childlessness; primary chronology shows the twins were already fifteen when Abraham died. Writer and reviewer were alerted.",
+    "NET Genesis 25 note 49 offers a sweeping moral characterization of Edomites; the requested commentary should stay with the actual Esau narrative rather than repeat that characterization.",
+    "No external articles cited in translator notes were independently read."
+  ],
+  "release": "Local content preparation only; no publication or packaging.",
+  "draftReads": {
+    "genesis25": "All 19 units and source list read. Final age-neutral sentence at 29–30 reread and accepted; no remaining parent corrections.",
+    "genesis26": "All 18 units and source list read; no parent corrections requested."
+  },
+  "finalDraftHashes": {
+    "25": "4e75ca5d0468a066f93fa64b04b6f0d615eb92bd3950897963e2371b49126131",
+    "26": "bc860827e82c62003f5fe3561cc96613924d4725d679c39df4094fabbdce60ef"
+  }
+}
