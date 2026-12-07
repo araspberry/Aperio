@@ -1402,4 +1402,42 @@ final class AperioUITests: XCTestCase {
         app.buttons["tab.journal"].tap()
         XCTAssertTrue(app.staticTexts["Help me rest in your grace today."].waitForExistence(timeout:5) || app.descendants(matching:.any).matching(NSPredicate(format:"label CONTAINS %@","rest in your grace")).firstMatch.exists)
     }
+
+    /// Opens the real Apple and Google sign-in from the You tab, against the live
+    /// account service, and stops at the provider's page. Types nothing.
+    func testSignInEntryPoints() {
+        continueAfterFailure = true
+        let folder = ProcessInfo.processInfo.environment["UX_SCREENS_DIR"]
+        let app = XCUIApplication()
+        func shot(_ name:String) {
+            let image = XCUIScreen.main.screenshot()
+            let attachment = XCTAttachment(screenshot:image); attachment.name = name; attachment.lifetime = .keepAlways; add(attachment)
+            if let folder { try? image.pngRepresentation.write(to:URL(fileURLWithPath:folder).appendingPathComponent(name+".png")) }
+        }
+        app.launchEnvironment["APERIO_UI_TEST"] = "1"
+        app.launchEnvironment["APERIO_UI_TEST_RESET"] = "1"
+        app.launchEnvironment["APERIO_UI_TEST_ACCOUNT"] = "1"
+        app.launch()
+        XCTAssertTrue(app.buttons["tab.you"].waitForExistence(timeout:20))
+        app.buttons["tab.you"].tap()
+        let google = app.buttons["account.google"], apple = app.buttons["account.apple"]
+        XCTAssertTrue(google.waitForExistence(timeout:20), "Sign-in buttons appear once the account service answers")
+        XCTAssertTrue(apple.exists)
+        sleep(1); shot("93-sign-in-buttons")
+        // Google: the system asks to use supabase.co, then Google's account page opens.
+        google.tap()
+        let springboard = XCUIApplication(bundleIdentifier:"com.apple.springboard")
+        let allow = springboard.buttons["Continue"]
+        if allow.waitForExistence(timeout:8) { shot("94-google-system-prompt"); allow.tap() }
+        let googlePage = app.webViews.firstMatch
+        let reached = googlePage.waitForExistence(timeout:20)
+        sleep(4); shot("95-google-page")
+        XCTAssertTrue(reached, "Google's sign-in page opens")
+        let cancel = app.buttons["Cancel"]
+        if cancel.waitForExistence(timeout:5) { cancel.tap() }
+        XCTAssertTrue(apple.waitForExistence(timeout:10))
+        // Apple: the system sheet (or a sign-in-to-Apple-Account prompt on a bare simulator).
+        apple.tap(); sleep(4); shot("96-apple-sheet")
+    }
 }
+

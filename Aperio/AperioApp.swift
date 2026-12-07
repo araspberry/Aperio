@@ -18,7 +18,7 @@ import SwiftUI
         _personal = StateObject(wrappedValue: accountPersonal)
         _scripture = StateObject(wrappedValue:ReaderScriptureStore())
         #endif
-        _account = StateObject(wrappedValue:AccountStore(personal:accountPersonal,testing:ProcessInfo.processInfo.environment["APERIO_UI_TEST"] == "1"))
+        _account = StateObject(wrappedValue:AccountStore(personal:accountPersonal,testing:ProcessInfo.processInfo.environment["APERIO_UI_TEST"] == "1" && ProcessInfo.processInfo.environment["APERIO_UI_TEST_ACCOUNT"] != "1"))
     }
     private let library: Result<ContentLibrary,Error> = Result {
         let content = try ContentLibrary()
@@ -160,21 +160,28 @@ enum RemotePlanCatalog {
     static let defaultURL = URL(string:"https://plans.aperiobible.com/catalog.json")!
     private static var environment: [String:String] { ProcessInfo.processInfo.environment }
 
-    /// APERIO_PLANS_URL (for testing a file before it goes live), else the
+    /// Debug builds only: APERIO_PLANS_URL (for testing a file before it goes live), else the
     /// "plans.catalogURL" setting, else the live address. Off in UI tests unless set.
+    /// App Store builds always use the live address.
     static var catalogURL: URL? {
+        #if DEBUG
         if let override = environment["APERIO_PLANS_URL"] ?? UserDefaults.standard.string(forKey:"plans.catalogURL") {
             return override.isEmpty || override == "off" ? nil : URL(string:override)
         }
         return environment["APERIO_UI_TEST"] == "1" ? nil : defaultURL
+        #else
+        return defaultURL
+        #endif
     }
 
     static func useSavedCopy(in library: ContentLibrary) {
         let cache = PlanCatalogCache.standard
+        #if DEBUG
         // APERIO_PLANS_URL=off forgets any downloaded plans (back to the built-in ones).
         if environment["APERIO_PLANS_URL"] == "off" { cache.clear(); return }
         guard catalogURL != nil else { return }
         if environment["APERIO_UI_TEST_RESET"] == "1" { cache.clear(); return }
+        #endif
         if let (document,plans) = cache.load(books:library.books) {
             library.usePlanCatalog(document,plans:plans,covers:cache)
         }

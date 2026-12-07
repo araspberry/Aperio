@@ -25,6 +25,7 @@ struct AccountSignInView: View {
     let library: ContentLibrary
     @EnvironmentObject var account: AccountStore
     @EnvironmentObject var personal: PersonalStore
+    @Environment(\.colorScheme) private var colorScheme
     @StateObject private var browser = AccountBrowser()
     @State private var nonce: String?
     @State private var signingIn = false
@@ -74,7 +75,7 @@ struct AccountSignInView: View {
                         case .failure(let error):
                             if (error as? ASAuthorizationError)?.code != .canceled { account.message = "Apple sign-in could not finish. Please try again." }
                         }
-                    }.signInWithAppleButtonStyle(.black).frame(height:52).clipShape(RoundedRectangle(cornerRadius:10)).disabled(signingIn).accessibilityIdentifier("account.apple")
+                    }.signInWithAppleButtonStyle(colorScheme == .dark ? .white : .black).frame(height:52).clipShape(RoundedRectangle(cornerRadius:10)).disabled(signingIn).accessibilityIdentifier("account.apple")
                     Button {
                         signingIn = true
                         Task {
