@@ -59,5 +59,7 @@
 	</array>
 	<key>UIViewControllerBasedStatusBarAppearance</key>
 	<false/>
+	<key>AperioGoogleClientID</key>
+	<string></string>
 </dict>
 </plist>

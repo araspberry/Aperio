@@ -105,6 +105,15 @@ enum AccountKeychain {
         let next: AccountSession = try await authRequest("token?grant_type=pkce",body:["auth_code":code,"code_verifier":verifier])
         try await establish(next)
     }
+    /// Google's own page with Aperio's name, when an iOS client ID is set in Info.plist.
+    let googleNative = GoogleNativeSignIn()
+    func finishGoogleNative(_ google: GoogleNativeSignIn, callback: URL, verifier: String, state: String, nonce: String) async throws {
+        _ = try checkedConfiguration()
+        let code = try google.code(from:callback,state:state)
+        let tokens = try await google.exchange(code:code,verifier:verifier)
+        let next: AccountSession = try await authRequest("token?grant_type=id_token",body:["provider":"google","id_token":tokens.id_token,"access_token":tokens.access_token,"nonce":nonce])
+        try await establish(next)
+    }
     func finishApple(token: String, nonce: String, code: String) async throws {
         let next: AccountSession = try await authRequest("token?grant_type=id_token",body:["provider":"apple","id_token":token,"nonce":nonce])
         struct Saved: Decodable { var ok: Bool }

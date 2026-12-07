@@ -7,9 +7,9 @@ import CryptoKit
     func presentationAnchor(for session: ASWebAuthenticationSession) -> ASPresentationAnchor {
         UIApplication.shared.connectedScenes.compactMap { $0 as? UIWindowScene }.flatMap(\.windows).first(where: \.isKeyWindow) ?? ASPresentationAnchor()
     }
-    func open(_ url: URL) async throws -> URL {
+    func open(_ url: URL, callbackScheme: String = "aperio") async throws -> URL {
         try await withCheckedThrowingContinuation { continuation in
-            session = ASWebAuthenticationSession(url:url,callbackURLScheme:"aperio") { [weak self] url,error in
+            session = ASWebAuthenticationSession(url:url,callbackURLScheme:callbackScheme) { [weak self] url,error in
                 Task { @MainActor in self?.session = nil }
                 if let url { continuation.resume(returning:url) }
                 else { continuation.resume(throwing:error ?? AccountFailure(message:"Sign-in was cancelled.")) }
@@ -82,8 +82,15 @@ struct AccountSignInView: View {
                             defer { signingIn = false }
                             do {
                                 let verifier = try account.randomVerifier()
-                                let callback = try await browser.open(account.googleURL(verifier:verifier))
-                                try await account.finishGoogle(callback,verifier:verifier)
+                                if let google = account.googleNative {
+                                    // Straight to Google, which shows Aperio's name.
+                                    let state = try account.randomVerifier(), nonce = try account.randomVerifier()
+                                    let callback = try await browser.open(google.authorizationURL(verifier:verifier,state:state,nonce:nonce),callbackScheme:google.callbackScheme)
+                                    try await account.finishGoogleNative(google,callback:callback,verifier:verifier,state:state,nonce:nonce)
+                                } else {
+                                    let callback = try await browser.open(account.googleURL(verifier:verifier))
+                                    try await account.finishGoogle(callback,verifier:verifier)
+                                }
                             } catch { if (error as? ASWebAuthenticationSessionError)?.code != .canceledLogin { account.message = error.localizedDescription } }
                         }
                     } label: {
