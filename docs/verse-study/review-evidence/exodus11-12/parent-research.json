@@ -1,0 +1,77 @@
+{
+  "scope": "Parent actual source readings before final prose review; later draft-specific checks appended when drafts are ready.",
+  "canonicalSource": "aperio-ios/Aperio/Content/data/bible.json, bundled BSB",
+  "canonicalReadings": [
+    "Exodus 11:1–10",
+    "Exodus 12:1–51",
+    "Exodus 3:19–22",
+    "Exodus 4:21–23",
+    "Exodus 1:8–22",
+    "Exodus 2:23–25",
+    "1 Corinthians 5:1–13",
+    "John 19:31–37",
+    "Isaiah 31:1–9",
+    "Psalm 34:17–22",
+    "Numbers 9:9–14",
+    "Numbers 33:1–4",
+    "Deuteronomy 16:1–8",
+    "Luke 22:14–20",
+    "Acts 15:1–11",
+    "Galatians 3:15–18",
+    "Exodus 6:1–8",
+    "Exodus 9:13–35",
+    "Exodus 10:21–29",
+    "Exodus 3:16–18",
+    "Exodus 13:1–16",
+    "Genesis 15:12–21",
+    "Genesis 17:9–14",
+    "John 19:28–42",
+    "Psalm 34:15–16",
+    "Acts 15:12–29"
+  ],
+  "externalReadings": [
+    {
+      "url": "https://classic.net.bible.org/bible.php?book=Exo&chapter=11",
+      "scope": "Chapter and all21translator/study notes",
+      "focus": "Request verb, emphatic expulsion, possible narrative chronology, judgment, protection, hardening"
+    },
+    {
+      "url": "https://classic.net.bible.org/bible.php?book=Exo&chapter=12",
+      "scope": "Chapter and all111translator/study notes across three returned page windows",
+      "focus": "Animal selection; twilight uncertainty; Passover and protection; leaven; destroyer; chronology; gifts; population counts; vigil; participation regulations"
+    },
+    {
+      "url": "https://biblehub.com/bdb/6452.htm",
+      "scope": "Complete named Brown–Driver–Briggs entry, distinct passing-over and limping senses",
+      "focus": "Ex12:13,23,27 and Isa31:5 share passing-over/sparing usage; etymology not a basis for invented ritual movement"
+    },
+    {
+      "url": "https://biblehub.com/text/exodus/12-13.htm",
+      "scope": "Complete Hebrew text analysis",
+      "focus": "u-fasachti, first-person Qal form; sign and divine protection in context"
+    },
+    {
+      "url": "https://biblehub.com/text/isaiah/31-5.htm",
+      "scope": "Complete Hebrew text analysis",
+      "focus": "pasoach infinitive absolute with protecting/delivering verbs; same lexical root, distinct historical setting"
+    },
+    {
+      "url": "https://biblehub.com/text/exodus/12-6.htm",
+      "scope": "Complete Hebrew analysis, ben and dual evening form",
+      "focus": "Actual wording behind between the evenings verified; precise time remains qualified"
+    }
+  ],
+  "editorialConstraints": [
+    "Do not infer guilt of every bereaved family or suppress grief",
+    "Later Christian connections must be identified as such",
+    "Do not make a modern-clock-time Passover claim or invent an identity for the destroyer",
+    "Do not import circumcision as a Christian salvation requirement",
+    "Source summaries and borrowed wording kept brief; prose grounded primarily in canonical text"
+  ],
+  "draftReview": {
+    "Exodus11": "Read all5 units,10 paragraphs and9source entries; immediate context and language/chronology qualifications checked. No required correction.",
+    "Exodus12": "Read all24 units,48paragraphs and19source entries against immediate canonical context, actual later canonical passages and verified linguistic notes. No required correction.",
+    "status": "Parent prose/source/evidence readings complete; three files frozen for independent seal",
+    "writerEvidence": "Complete exodus-11-12-checks.json read:22source readings,additional readings,29per-unit checks,counts,source limits and limited overlap scope. No unresolved issue."
+  }
+}

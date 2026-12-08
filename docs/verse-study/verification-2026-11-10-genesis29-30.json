@@ -1,0 +1,182 @@
+{
+  "date": "2026-11-10",
+  "verifiedAt": "2026-11-10T01:49:32.026872-05:00",
+  "triggeredAt": "2026-11-10T06:30:43.811Z",
+  "scope": "Genesis 29–30 close-reading commentary, local iOS preview only",
+  "batchSizing": "Two chapters for careful treatment of marriage deception, unequal family relationships, naming wordplays, mandrakes and the disputed flock-breeding narrative.",
+  "coverage": {
+    "targetBooks": 66,
+    "targetChapters": 1189,
+    "targetVerses": 31102,
+    "reviewedChapters": 32,
+    "reviewedVerses": 946,
+    "reviewedUnits": 527,
+    "remainingChapters": 1157,
+    "completedBooks": []
+  },
+  "exactManifestSha256": "527a22a3d3924028a3428ff98ac14dad3723df85774428b2deccd58d52bee69e",
+  "batch": {
+    "chapters": 2,
+    "units": 39,
+    "verses": 78,
+    "paragraphs": 78,
+    "paragraphWords": 4034
+  },
+  "independentReviewRecords": [
+    "docs/verse-study/reviews/genesis-29-30-independent-review.json"
+  ],
+  "sealedReviewSha256": "1f161c9349e0757d32f89a2c935d58cb9a012680d79c284b906da571a6578337",
+  "checks": [
+    {
+      "check": "Independent AI content review",
+      "result": "passed",
+      "scope": "All 39 units and 78 paragraphs read; biblical and lexical claims checked; final Genesis 34 source addition for Dinah reread. Exact frozen hashes and atomically sealed review verified. Human theological review remains pending."
+    },
+    {
+      "check": "Parent content reading",
+      "result": "passed",
+      "scope": "Read all 39 units, source lists, both complete primary chapters, writer checks and the sealed review. Read relevant canonical passages, complete NET 29/30 notes and selected actual Hebrew/BDB evidence. Final Dinah revision reread against Genesis 34. Actual source inventory and limitations are retained in evidence."
+    },
+    {
+      "check": "Exact-byte integration and corpus audit",
+      "result": "passed",
+      "scope": "All 32 chapters match independent review hashes, with complete ordered coverage and valid source IDs. No duplicated paragraphs. New chapters, sealed review, writer checks and evidence equal frozen scratch bytes."
+    },
+    {
+      "check": "Integration pipeline regression tests",
+      "result": "passed",
+      "tests": 10,
+      "failures": 0,
+      "log": "/tmp/aperio-genesis29-30-pipeline-tests.log"
+    },
+    {
+      "check": "Swift VerseStudyTests",
+      "result": "passed",
+      "tests": 8,
+      "failures": 0,
+      "log": "/tmp/aperio-genesis29-30-content-tests.log"
+    },
+    {
+      "check": "Debug simulator build",
+      "result": "passed",
+      "log": "/tmp/aperio-genesis29-30-preview-build.log"
+    },
+    {
+      "check": "Compiled resource comparison",
+      "result": "passed",
+      "scope": "Built manifest equals source, and all 32 compiled chapter files match reviewed source hashes."
+    },
+    {
+      "check": "Simulator installation and normal-profile launch",
+      "result": "passed",
+      "device": "F94E7BC9-8147-43D1-A576-8784BE142410",
+      "launchPID": 79802,
+      "version": "2.0.2",
+      "build": "33",
+      "note": "Installation exit success confirmed before launch. Existing user profile preserved; no UI automation."
+    },
+    {
+      "check": "Whitespace diff checks",
+      "result": "passed",
+      "scope": "Native and Site checkouts; no Site files changed this run."
+    },
+    {
+      "check": "Visual UI inspection",
+      "result": "not rerun",
+      "reason": "Content-only batch; no fresh visual or complete UI-suite pass claimed."
+    }
+  ],
+  "parentSourcesRead": [
+    "https://classic.net.bible.org/bible.php?book=Gen&chapter=29&mode=print",
+    "https://classic.net.bible.org/bible.php?book=Gen&chapter=30&mode=print",
+    "https://biblehub.com/bdb/7390.htm",
+    "https://biblehub.com/text/genesis/29-17.htm",
+    "https://biblehub.com/bdb/8130.htm",
+    "https://biblehub.com/bdb/1736.htm",
+    "https://biblehub.com/bdb/5172.htm",
+    "https://biblehub.com/text/genesis/30-22.htm",
+    "https://biblehub.com/text/genesis/30-33.htm",
+    "https://biblehub.com/bdb/7411.htm",
+    "https://biblehub.com/text/genesis/49-8.htm",
+    "https://biblehub.com/bdb/2082.htm",
+    "https://biblehub.com/text/genesis/30-2.htm",
+    "https://biblehub.com/text/genesis/50-19.htm",
+    "https://biblehub.com/text/genesis/30-23.htm",
+    "https://biblehub.com/text/genesis/30-24.htm"
+  ],
+  "parentBundledPassagesRead": [
+    "Genesis 29:1–35",
+    "Genesis 30:1–43",
+    "Genesis 31:1–16",
+    "Genesis 16:1–6",
+    "Genesis 8:1–3",
+    "Genesis 27:18–36",
+    "Genesis 28:10–15",
+    "Genesis 50:19–21",
+    "Genesis 35:16–20",
+    "Exodus 2:23–25",
+    "Deuteronomy 21:15–17",
+    "Hosea 12:12–13",
+    "Luke 1:24–25",
+    "Ruth 4:11–12",
+    "Genesis 16:7–14",
+    "Genesis 24:10–32",
+    "Genesis 24:50–67",
+    "Genesis 49:8–10",
+    "Matthew 1:1–3",
+    "Genesis 50:19–23",
+    "Genesis 34:1–31",
+    "Genesis 31:38–42",
+    "Deuteronomy 18:9–14",
+    "Song of Solomon 7:11–13"
+  ],
+  "sourceAccessLimits": [
+    "NET interpretations assigning a certain private motive to Jacob or declaring Laban’s deception to be God’s discipline were not adopted as explicit narrative statements.",
+    "NET Genesis 30 note 50 says all Jacob’s children were born within seven years; Benjamin is later in Genesis 35. No blanket chronology adopted.",
+    "NET Genesis 30 note 78 swaps lamb/goat categories in its literal gloss; checked against actual Hebrew and bundled BSB.",
+    "No external scholarly articles cited within translator notes independently read.",
+    "Historical mandrake associations and reported rod practices do not establish a scientific mechanism or medical advice."
+  ],
+  "reviewEvidenceDirectory": "docs/verse-study/review-evidence/genesis29-30",
+  "nextChapters": [
+    {
+      "bookIndex": 0,
+      "book": "Genesis",
+      "chapter": 31,
+      "verses": 55
+    },
+    {
+      "bookIndex": 0,
+      "book": "Genesis",
+      "chapter": 32,
+      "verses": 32
+    },
+    {
+      "bookIndex": 0,
+      "book": "Genesis",
+      "chapter": 33,
+      "verses": 20
+    },
+    {
+      "bookIndex": 0,
+      "book": "Genesis",
+      "chapter": 34,
+      "verses": 31
+    }
+  ],
+  "publication": "Local preview only; no archive, version bump, store upload, submission, public Site deployment, audience change or Android release.",
+  "humanTheologicalReview": "pending",
+  "automation": {
+    "id": "continue-aperio-commentary",
+    "name": "Continue Aperio verse commentary",
+    "status": "ACTIVE",
+    "rrule": "FREQ=HOURLY;INTERVAL=1",
+    "persistedSettingsCheckedAt": "2026-11-10T01:49:32.026872-05:00",
+    "promptSha256": "fed17f34056a013f3d37bd6dc9e20a404d9058df60d1bb1c09b520cc43172a93",
+    "changedThisRun": false
+  },
+  "legacyEssayFollowups": "Older Genesis 6/9 chapter-essay issues remain separate; no legacy essays changed.",
+  "resolvedOperationalIssues": [
+    "An initial git status read used the parent non-repository directory; the native checkout read succeeded. Two ad hoc draft-inspection queries used incorrect field names; corrected to sections and start and then read the final unit successfully. No content or review bytes were changed by these failed reads."
+  ]
+}

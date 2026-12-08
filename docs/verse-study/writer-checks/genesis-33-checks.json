@@ -1,0 +1,144 @@
+{
+  "date": "2026-11-10",
+  "timeZone": "America/New_York",
+  "writer": "AI drafting agent /root/genesis13_14",
+  "status": "draft-awaiting-independent-review",
+  "humanTheologicalReview": "pending",
+  "drafts": [
+    {
+      "file": "genesis-33.json",
+      "bookIndex": 0,
+      "chapter": 33,
+      "writer": "AI drafting agent /root/genesis13_14",
+      "sha256": "794cf1672fa233c0f37bc60d426bd5b79b04dde5054a15b1fd97655abe005fe1",
+      "sections": 13,
+      "expectedVerses": 20,
+      "coveredVerses": 20,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1299,
+      "reviewedRanges": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          12,
+          14
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          17,
+          17
+        ],
+        [
+          18,
+          18
+        ],
+        [
+          19,
+          19
+        ],
+        [
+          20,
+          20
+        ]
+      ]
+    }
+  ],
+  "actualWriterChecks": [
+    "Read the current native continuation and progress documents, including the Scripture-interpreting-Scripture editorial rule and release hold. Checked the assigned scratch directory before drafting: it did not exist, so no saved Genesis 33 draft was overwritten. Read the prior exact schema.",
+    "Read all of Genesis 32 and Genesis 33 in the actual bundled Berean Standard Bible. Drafted every Genesis 33 verse exactly once in 13 ordered units, each with two substantive paragraphs. Read every paragraph in the final prose pass.",
+    "Read all 40 official NET Genesis 33 translator/study notes. Separated the narrative’s explicit actions from suggested private motives, the family’s unreported feelings, and unestablished causal claims about later events.",
+    "Read Genesis 29:30–35 for Jacob’s stated preference for Rachel. Compared the household order in 33:1–2 with Jacob’s own advance in 33:3. The draft observes unequal attachments and the distance from Esau without declaring that Jacob considered particular children expendable or that their feelings are narrated.",
+    "Read Genesis 27:27–41 for the blessing’s bowing language, Jacob’s deception, Esau’s grief and the prior death threat. The bowing in 33:3 is explained as a narrative reversal of posture, not a legal annulment of the blessing. Esau’s welcome is described through the actions narrated in 33:4.",
+    "Checked 33:5–9 against 32:9–21 for the prayer, household, generous provision, spaced gifts and hope of finding favor. The difference between Jacob’s respectful lord language and Esau’s brother language is taken from the actual dialogue. No demand for payment before welcome is inserted.",
+    "Read actual Hebrew 33:10 and all of Genesis 32, especially 32:20,28–30, for the face language and Peniel. The draft explains the stated comparison through favorable reception and the prior divine encounter, without identifying Esau as God.",
+    "Read BDB H1293 and actual Hebrew 33:11. Verified birkhati as my blessing, with berakah also used for a gift, and compared Genesis 27. The echo is distinguished from a transfer or cancellation of the covenant promise. God’s generosity and Esau’s acceptance are grounded in the verse itself.",
+    "Checked the travel offer, nursing animals, children’s pace, reference to Seir, declined escort and different destinations against 33:12–17. The draft records the unfulfilled-in-this-scene Seir statement without claiming a known later visit, a proven lie, or certainty about Jacob’s private intention. The final prose omits a list of speculative motives for declining the escort.",
+    "Read actual Hebrew 33:17 and BDB H5521, which explicitly cites livestock shelters in Genesis 33:17. Verified sukkot as the plural shelter/booth word associated with Succoth. No exact length of Jacob’s stay or invented building details are supplied.",
+    "Read BDB H8003 and actual Hebrew 33:18, including the displayed Shalem place-name alternative. The safe-arrival reading is favored in context while acknowledging the translation difference. Read Genesis 28:10–22 and reread 31:3,17–25,42–55 for the promised return and protection. Safely is not used to infer that Jacob’s hip was healed.",
+    "Read Genesis 12:4–8 for Abraham’s arrival at Shechem, the land promise and altar. Read Joshua 24:32–33 for Joseph’s later burial in the plot Jacob purchased. These passages are presented as earlier and later narrative connections, not as claims that all events occurred at an identical reconstructed archaeological spot.",
+    "Read BDB H7192 and actual Hebrew 33:19. Qesitah is described as a unit of uncertain value; the price is not converted to modern currency or identified as a certain coinage. The wording about the purchased plot follows the actual transaction.",
+    "Read actual Hebrew 33:20 and NET note 40 for the altar name El-Elohe-Israel. The draft gives the common rendering God, the God of Israel, relates Israel to Jacob’s new name in 32:28, and preserves its function as an altar’s name. The text does not identify the altar itself as God.",
+    "Ran native scripts/verse_study.py validation against the actual bundled canon after the final refinements: 13 units, 20 verses, 1299 paragraph words, no editorial flags. Verified draft/human-review-pending status, two paragraphs per unit, exact ordered coverage, and complete source-ID resolution with no unused source entries.",
+    "Compared normalized twelve-word spans in all draft paragraphs against 1190 local chapter-essay JSON files excluding index.json: no matches. Compared normalized whole paragraphs with existing saved verse-study content: no duplicates. This is a limited local exact-overlap check, not comprehensive plagiarism certification.",
+    "Parent and independent reviewer each read all 13 units and source entries with no required corrections. The writer then made two restrained prose refinements; both parent and reviewer reread and accepted the saved changes. Final draft and writer checks are frozen after those readings. Only the assigned scratch files were written; no integration or release was performed."
+  ],
+  "checkedWebSources": [
+    "https://classic.net.bible.org/bible.php?book=Gen&chapter=33",
+    "https://biblehub.com/bdb/1293.htm",
+    "https://biblehub.com/bdb/5521.htm",
+    "https://biblehub.com/bdb/8003.htm",
+    "https://biblehub.com/bdb/7192.htm",
+    "https://biblehub.com/text/genesis/33-10.htm",
+    "https://biblehub.com/text/genesis/33-11.htm",
+    "https://biblehub.com/text/genesis/33-17.htm",
+    "https://biblehub.com/text/genesis/33-18.htm",
+    "https://biblehub.com/text/genesis/33-19.htm",
+    "https://biblehub.com/text/genesis/33-20.htm"
+  ],
+  "bundledScriptureChecked": [
+    "Genesis 12:4–8",
+    "Genesis 27:27–41",
+    "Genesis 28:10–22",
+    "Genesis 29:30–35",
+    "Genesis 31:3,17–25,42–55",
+    "Genesis 32",
+    "Genesis 33",
+    "Genesis 35:1–7",
+    "Joshua 24:32–33"
+  ],
+  "sourceCorrectionsAndLimits": [
+    "NET note 3’s certainty about the family feeling expendable and this arrangement causing later jealousy was not adopted. The draft stays with the stated order and the already narrated preference for Rachel.",
+    "NET note 34’s reconstruction of private motives and its categorical judgment that Jacob remained unable to speak truthfully were not adopted. The recorded itinerary and its uncertainty are explained directly.",
+    "NET note 19’s blessing/gift observation supports a literary echo of Genesis 27; it is not treated as a formal surrender of the covenant blessing.",
+    "BibleHub’s requested BDB/5523 page returned an unrelated H5522 Sikkuth deity entry. It was excluded as evidence and replaced with the correct BDB H5521 shelter entry plus actual Genesis 33:17 and NET’s note. BDB/415 contained no lexical discussion, so the altar-name claim instead uses the actual Hebrew and NET note 40.",
+    "The actual Hebrew pages contain some questionable automatic morphology labels, such as the directional ending at 33:17. Claims were based on the readable word forms and named lexical/translator evidence, not those inconsistent display labels.",
+    "Scripture was checked in the actual bundled BSB; corresponding chapter URLs are supplied for readers. BibleHub generated overview prose was not used. No legacy essay or competitor commentary was copied."
+  ],
+  "resolvedProseCorrections": [
+    {
+      "range": "33:4",
+      "request": "Writer pass: describe the narrated outcome without assigning every cause of the tears.",
+      "resolution": "The final sentence now describes an embrace and shared tears rather than a specified combination of grief and relief. Parent and reviewer reread and accepted it."
+    },
+    {
+      "range": "33:15–16",
+      "request": "Writer pass: remove the unnecessary list of possible private motives for declining the escort.",
+      "resolution": "The paragraph states that the reason remains unstated and explains the actual offer, refusal and separate journeys. Parent and reviewer reread and accepted it."
+    }
+  ],
+  "limitations": [
+    "Human theological review remains pending.",
+    "This file records writer checks; independent approval is recorded separately by the reviewer.",
+    "No app files, manifests, builds, packages, store submissions, Site deployments, audience settings or other chapters were changed."
+  ]
+}

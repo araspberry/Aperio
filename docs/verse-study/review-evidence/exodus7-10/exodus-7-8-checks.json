@@ -1,0 +1,431 @@
+{
+  "writer": "exodus7_8_writer",
+  "checkDate": "2026-11-10",
+  "status": "writer-checked-awaiting-independent-review",
+  "humanTheologicalReview": "pending",
+  "scope": "Fresh Exodus 7–8 drafts only; 57 verses, 29 units. No app integration, build or release.",
+  "actualSourceReadings": [
+    {
+      "sourceIds": [
+        "ex7",
+        "ex8"
+      ],
+      "location": "work/verse-study-expansion/exodus7-10/primary-scripture.json and aperio-ios/Aperio/Content/data/bible.json",
+      "scope": "Exodus 7:1–25 and 8:1–32 read in full; bundled BSB supplies wording and English verse numbering."
+    },
+    {
+      "sourceIds": [
+        "ex1",
+        "ex3",
+        "ex4",
+        "ex5",
+        "ex6",
+        "ex9",
+        "deut7",
+        "luke11",
+        "matt12"
+      ],
+      "location": "aperio-ios/Aperio/Content/data/bible.json",
+      "scope": "Read Exodus 1:8–22; 3:16–22; 4:10–23; 5:1–9; 6:6–13, 28–30; 9:1–17; Deuteronomy 7:6–11; Luke 11:14–23; Matthew 12:22–32. Public BSB chapter URLs in drafts identify the same canonical sources; these passages were actually inspected locally."
+    },
+    {
+      "sourceIds": [
+        "net7"
+      ],
+      "url": "https://classic.net.bible.org/bible.php?book=Exo&chapter=7&mode=print",
+      "scope": "Chapter text and notes 1–63 displayed and read, particularly notes 1–2 on representative authority, 6 on hardening, 20 on tannin, 25 on chazaq, 47 on supplied subject at 7:20 and 57 on continuing hardness. Only notes 1–2 support an additional claim in the saved prose. BSB's actor at 7:20 retained."
+    },
+    {
+      "sourceIds": [
+        "net8"
+      ],
+      "url": "https://classic.net.bible.org/bible.php?book=Exo&chapter=8",
+      "scope": "Chapter text and displayed notes through note 75 read; saved lexical claims use notes 17, 36 and 47. Note 1 confirms English 8:1–4 = Hebrew 7:26–29 and English 8:5–32 = Hebrew 8:1–28. Notes 32/42 distinguish self-hardening and state; notes 49/52 examined without importing the disputed redemption wording into prose."
+    },
+    {
+      "sourceIds": [
+        "heb7_3",
+        "bdb7185"
+      ],
+      "urls": [
+        "https://biblehub.com/text/exodus/7-3.htm",
+        "https://biblehub.com/bdb/7185.htm"
+      ],
+      "scope": "Actual אַקְשֶׁה, Hiphil imperfect 1cs, and BDB qashah Hiphil 3a with explicit Exodus 7:3 divine subject; harden/make stubborn. Lexical sense does not resolve every theological question."
+    },
+    {
+      "sourceIds": [
+        "heb7_9",
+        "bdb8577"
+      ],
+      "urls": [
+        "https://biblehub.com/text/exodus/7-9.htm",
+        "https://biblehub.com/bdb/8577.htm"
+      ],
+      "scope": "Actual לְתַנִּין; tannin noun after preposition. BDB sense 1 includes serpent and explicitly Exodus 7:9, 10, 12; other senses demonstrate lexical breadth, not identification of the creature here as a sea monster."
+    },
+    {
+      "sourceIds": [
+        "heb7_13",
+        "bdb2388"
+      ],
+      "urls": [
+        "https://biblehub.com/text/exodus/7-13.htm",
+        "https://biblehub.com/bdb/2388.htm"
+      ],
+      "scope": "Actual וַיֶּחֱזַק, Qal consecutive imperfect 3ms; Pharaoh's heart is the subject. BDB Qal I.4a treats heart hardness at 7:13/22; distinct Piel causative uses also inspected. The local sentence names a condition, not an agent causing it."
+    },
+    {
+      "sourceIds": [
+        "heb8_16",
+        "bdb3654"
+      ],
+      "urls": [
+        "https://biblehub.com/text/exodus/8-16.htm",
+        "https://biblehub.com/bdb/3654.htm"
+      ],
+      "scope": "Actual לְכִנִּם, noun plural after preposition; kinnim. BDB presents gnats/lice as uncertain alternatives and cites this passage with Hebrew numbering, 8:12–14 for English 8:16–18."
+    },
+    {
+      "sourceIds": [
+        "heb8_21",
+        "bdb6157"
+      ],
+      "urls": [
+        "https://biblehub.com/text/exodus/8-21.htm",
+        "https://biblehub.com/bdb/6157.htm"
+      ],
+      "scope": "Actual הֶעָרֹב, noun with article; arov/he‘arov. BDB says probably swarm and associates the plague with stinging flies; NET preserves species uncertainty. BDB's Exodus 8:17 citation is English 8:21."
+    }
+  ],
+  "additionalReadingsNotUsedAsDraftSources": [
+    "Native BSB Exodus 31:12–18 and Psalm 78:40–55 inspected as possible parallels; neither used in final prose.",
+    "https://biblehub.com/text/exodus/8-15.htm inspected: וְהַכְבֵּד, Hiphil infinitive absolute functioning verbally; the saved unit makes no Hebrew claim and uses the explicit bundled BSB self-hardening statement."
+  ],
+  "perUnitChecks": [
+    {
+      "chapter": 7,
+      "range": "1–2",
+      "checked": "Delegated role and spokesman explanation against Exodus 4:14–16, Moses' fear in 6:30 and NET notes 1–2; no claim of Moses becoming deity.",
+      "sourceIds": [
+        "ex7",
+        "ex4",
+        "ex6",
+        "net7"
+      ]
+    },
+    {
+      "chapter": 7,
+      "range": "3–4",
+      "checked": "Divine aqšeh retained as causative action; previous oppression and later human/divine hardening inspected. Judicial reading identified as reasoned interpretation; no claim that divine involvement begins only after self-hardening.",
+      "sourceIds": [
+        "ex7",
+        "ex5",
+        "ex8",
+        "ex9",
+        "heb7_3",
+        "bdb7185"
+      ]
+    },
+    {
+      "chapter": 7,
+      "range": "5",
+      "checked": "Knowledge answers Pharaoh's 5:2 challenge; love/redemption link explicitly later Deuteronomy 7 reflection and judgment remains real.",
+      "sourceIds": [
+        "ex7",
+        "ex5",
+        "deut7"
+      ]
+    },
+    {
+      "chapter": 7,
+      "range": "6–7",
+      "checked": "Ages 80/83, obedience and contrast with 6:30; no invented incapacity or age chronology.",
+      "sourceIds": [
+        "ex7",
+        "ex6"
+      ]
+    },
+    {
+      "chapter": 7,
+      "range": "8–10",
+      "checked": "Aaron's staff and public obedience; actual letannin/BDB serpent sense, lexical breadth without asserted species.",
+      "sourceIds": [
+        "ex7",
+        "heb7_9",
+        "bdb8577"
+      ]
+    },
+    {
+      "chapter": 7,
+      "range": "11–12",
+      "checked": "Magicians' imitation and Aaron's swallowing staff; mechanism left undescribed, superiority inferred from narrated outcome.",
+      "sourceIds": [
+        "ex7"
+      ]
+    },
+    {
+      "chapter": 7,
+      "range": "13",
+      "checked": "Qal wayyeḥezaq and heart as subject; no agent inserted into sentence; verse 3 and prediction retained.",
+      "sourceIds": [
+        "ex7",
+        "heb7_13",
+        "bdb2388"
+      ]
+    },
+    {
+      "chapter": 7,
+      "range": "14–16",
+      "checked": "Refusal, morning Nile meeting, staff and worship demand; redemption/belonging link from 6:6–7, labor control from 5:4–9.",
+      "sourceIds": [
+        "ex7",
+        "ex5",
+        "ex6"
+      ]
+    },
+    {
+      "chapter": 7,
+      "range": "17–18",
+      "checked": "Announced consequences and knowledge purpose; 1:22 Nile decree read as literary reversal, not an asserted plague mechanism.",
+      "sourceIds": [
+        "ex7",
+        "ex1"
+      ]
+    },
+    {
+      "chapter": 7,
+      "range": "19",
+      "checked": "Water locations and vessels follow bundled BSB, without narrowing total language to one river stretch.",
+      "sourceIds": [
+        "ex7"
+      ]
+    },
+    {
+      "chapter": 7,
+      "range": "20–21",
+      "checked": "Public execution and warning/fulfillment sequence; BSB retained despite NET's different supplied subject.",
+      "sourceIds": [
+        "ex7"
+      ]
+    },
+    {
+      "chapter": 7,
+      "range": "22–23",
+      "checked": "Imitation, refusal and return to palace; no invented water source or mechanism, no recorded restoration accurately distinguished from absolute inability claim.",
+      "sourceIds": [
+        "ex7"
+      ]
+    },
+    {
+      "chapter": 7,
+      "range": "24–25",
+      "checked": "Digging is reported as search for drinking water; no asserted successful yield or duration beyond the seven-day interval and next warning.",
+      "sourceIds": [
+        "ex7",
+        "ex8"
+      ]
+    },
+    {
+      "chapter": 8,
+      "range": "1–2",
+      "checked": "Repeated demand and conditional frog warning after Nile judgment; public consequences grounded in countrywide warning.",
+      "sourceIds": [
+        "ex8",
+        "ex7"
+      ]
+    },
+    {
+      "chapter": 8,
+      "range": "3–4",
+      "checked": "Palace, bed, houses and food preparation locations all accounted for; no disease diagnosis or deity identification.",
+      "sourceIds": [
+        "ex8"
+      ]
+    },
+    {
+      "chapter": 8,
+      "range": "5–7",
+      "checked": "Aaron's directed action, water locations, magicians' additional frogs and subsequent request for removal.",
+      "sourceIds": [
+        "ex8"
+      ]
+    },
+    {
+      "chapter": 8,
+      "range": "8–9",
+      "checked": "Prayer request contrasted with 5:2; timing choice from NET note 17; no premature conversion claim.",
+      "sourceIds": [
+        "ex8",
+        "ex5",
+        "net8"
+      ]
+    },
+    {
+      "chapter": 8,
+      "range": "10–11",
+      "checked": "Tomorrow chosen by Pharaoh without invented motive; knowledge purpose and frogs remaining only in Nile.",
+      "sourceIds": [
+        "ex8"
+      ]
+    },
+    {
+      "chapter": 8,
+      "range": "12–14",
+      "checked": "Moses' prayer, God's answer, dead frogs and heaps/stench; aftermath distinguished from ongoing living infestation.",
+      "sourceIds": [
+        "ex8"
+      ]
+    },
+    {
+      "chapter": 8,
+      "range": "15",
+      "checked": "Pharaoh's explicit self-hardening after relief and correspondence with divine prediction; application tied to promise and outcome.",
+      "sourceIds": [
+        "ex8",
+        "ex7"
+      ]
+    },
+    {
+      "chapter": 8,
+      "range": "16–17",
+      "checked": "No recorded prior warning, dust origin and people/animals; actual Hebrew term and named sources preserve uncertain insect identity.",
+      "sourceIds": [
+        "ex8",
+        "heb8_16",
+        "bdb3654",
+        "net8"
+      ]
+    },
+    {
+      "chapter": 8,
+      "range": "18–19",
+      "checked": "Magicians fail and acknowledge divine action without full covenant confession; Luke 11 and Matthew 12 deliverance contexts read, Spirit link marked later canonical connection, no Hebrew/Greek identity claim.",
+      "sourceIds": [
+        "ex8",
+        "luke11",
+        "matt12"
+      ]
+    },
+    {
+      "chapter": 8,
+      "range": "20–21",
+      "checked": "Morning/Nile pattern, warning recipients, actual he‘arov and BDB/NET uncertainty; no modern species identification.",
+      "sourceIds": [
+        "ex8",
+        "ex7",
+        "heb8_21",
+        "bdb6157",
+        "net8"
+      ]
+    },
+    {
+      "chapter": 8,
+      "range": "22–23",
+      "checked": "Explicit Goshen boundary, next-day timing and knowledge purpose; chapter 7 and prior chapter 8 units checked for absence of earlier explicit geographical exemption.",
+      "sourceIds": [
+        "ex8",
+        "ex7"
+      ]
+    },
+    {
+      "chapter": 8,
+      "range": "24",
+      "checked": "Palace, officials' homes and ruined land follow narrated scope; no imported disease or universal animal mortality claim.",
+      "sourceIds": [
+        "ex8"
+      ]
+    },
+    {
+      "chapter": 8,
+      "range": "25–27",
+      "checked": "In-land concession, objection and feared stoning; original journey command inspected at 3:18. Exact Egyptian religious offense left open.",
+      "sourceIds": [
+        "ex8",
+        "ex3"
+      ]
+    },
+    {
+      "chapter": 8,
+      "range": "28–29",
+      "checked": "Restricted wilderness permission, prayer request, next-day removal promise and warning against repeated deceit connected to 8:8/15.",
+      "sourceIds": [
+        "ex8"
+      ]
+    },
+    {
+      "chapter": 8,
+      "range": "30–31",
+      "checked": "Prayer followed by complete removal from named groups before any release is recorded; no statement that Pharaoh kept promise.",
+      "sourceIds": [
+        "ex8"
+      ]
+    },
+    {
+      "chapter": 8,
+      "range": "32",
+      "checked": "Repeated self-hardening tied to 8:15; closing application grounded in repeated promises/refusal.",
+      "sourceIds": [
+        "ex8"
+      ]
+    }
+  ],
+  "resolvedChanges": [
+    "During drafting, kept judicial hardening as a reasoned reading while expressly retaining divine causation and human responsibility.",
+    "Hebrew-numbered BDB entries are labeled to prevent confusing Exodus 8 reference offsets.",
+    "Omitted speculative natural mechanisms, plague-to-deity assignments and an ungrounded claim that all earlier plagues spared Goshen.",
+    "Qualified the finger/Spirit connection as later canonical interpretation; read both Gospel controversy contexts.",
+    "Writer final reread clarified 8:10–11 as frogs remaining only in the Nile, without implying that dead land frogs migrate back; 8:18–19 now calls the magicians’ words testimony rather than an objection."
+  ],
+  "accessLimits": [
+    "Ordinary NET Exodus 7 URL timed out twice; alternate book=Exod URL was inaccessible. Reviewer supplied mode=print URL, then writer independently opened and read that working page.",
+    "No print or paid commentary consulted; no date or Pharaoh identification attempted.",
+    "Duplicate check is a limited local comparison, not a claim of global originality detection."
+  ],
+  "validation": {
+    "method": "Imported aperio-ios/scripts/verse_study.py and called canon(root), validate(document, canon) for each scratch file. No integrate or audit write called.",
+    "completeOrderedCoverage": true,
+    "allSourceIdsResolveAndAllDefinedSourcesUsed": true,
+    "twoParagraphsEveryUnit": true,
+    "editorialFlags": [],
+    "paragraphComparison": {
+      "existingChapterFiles": 58,
+      "normalizedExactParagraphDuplicates": 0,
+      "withinPairDuplicates": 0
+    },
+    "legacyOverlap": {
+      "files": [
+        "aperio-ios/Aperio/Content/data/study/1/7.json",
+        "aperio-ios/Aperio/Content/data/study/1/8.json"
+      ],
+      "method": "Normalized twelve-word sequences from saved draft paragraphs compared with all string fields in these two legacy essays.",
+      "matches": 0
+    }
+  },
+  "drafts": [
+    {
+      "file": "exodus-7.json",
+      "bookIndex": 1,
+      "chapter": 7,
+      "sha256": "a236010ca4e56e0983f057b53c3e708fb9c51dbf9f840c3ee7249842c945e8ee",
+      "sections": 13,
+      "expectedVerses": 25,
+      "coveredVerses": 25,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1377
+    },
+    {
+      "file": "exodus-8.json",
+      "bookIndex": 1,
+      "chapter": 8,
+      "sha256": "82b6eba621d3353e349ffbf4d0ee5b1a38f5d4c52f8a8f8c37f1bc1590353b72",
+      "sections": 16,
+      "expectedVerses": 32,
+      "coveredVerses": 32,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1674
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "phase": "complete: reviewed, integrated, validated and local simulator refreshed",
+  "scope": "Streamlined four-chapter pilot with unchanged model settings and full review",
+  "startedAt": "2026-11-10T23:49:18Z",
+  "baselineCoverage": {
+    "targetBooks": 66,
+    "targetChapters": 1189,
+    "targetVerses": 31102,
+    "reviewedChapters": 54,
+    "reviewedVerses": 1652,
+    "reviewedUnits": 905,
+    "remainingChapters": 1135,
+    "completedBooks": [
+      "Genesis"
+    ]
+  },
+  "next": [
+    {
+      "bookIndex": 1,
+      "book": "Exodus",
+      "chapter": 7,
+      "verses": 25
+    },
+    {
+      "bookIndex": 1,
+      "book": "Exodus",
+      "chapter": 8,
+      "verses": 32
+    },
+    {
+      "bookIndex": 1,
+      "book": "Exodus",
+      "chapter": 9,
+      "verses": 35
+    },
+    {
+      "bookIndex": 1,
+      "book": "Exodus",
+      "chapter": 10,
+      "verses": 29
+    }
+  ],
+  "release": "local preview only",
+  "humanTheologicalReview": "pending",
+  "completedAt": "2026-11-10T23:59:10.354104+00:00",
+  "coverage": {
+    "targetBooks": 66,
+    "targetChapters": 1189,
+    "targetVerses": 31102,
+    "reviewedChapters": 58,
+    "reviewedVerses": 1758,
+    "reviewedUnits": 958,
+    "remainingChapters": 1131,
+    "completedBooks": [
+      "Genesis"
+    ]
+  },
+  "benchmark": "usage-benchmark.json",
+  "automationChangedThisRun": false
+}

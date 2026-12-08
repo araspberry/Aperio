@@ -1,0 +1,624 @@
+{
+  "writer": "exodus3_4_writer",
+  "checkDate": "2026-11-10",
+  "status": "writer-checked-awaiting-parent-freeze",
+  "humanTheologicalReview": "pending",
+  "scope": "Fresh Exodus3–4 close-reading drafts only; no integration or app changes.",
+  "sourceReadings": [
+    {
+      "url": "https://biblehub.com/bsb/exodus/3.htm",
+      "usedAs": [
+        "3:ex3",
+        "4:ex3"
+      ],
+      "label": "Exodus 3 · the burning bush, divine name and commission",
+      "readIn": "aperio-ios/Aperio/Content/data/bible.json or assigned primary-scripture.json; URL is the corresponding BSB reader locator"
+    },
+    {
+      "url": "https://biblehub.com/bsb/exodus/2.htm",
+      "usedAs": [
+        "3:ex2",
+        "4:ex2"
+      ],
+      "label": "Exodus 2:11–25 · Moses’ intervention, flight and the remembered covenant",
+      "readIn": "aperio-ios/Aperio/Content/data/bible.json or assigned primary-scripture.json; URL is the corresponding BSB reader locator"
+    },
+    {
+      "url": "https://biblehub.com/bsb/mark/12.htm",
+      "usedAs": [
+        "3:mark12"
+      ],
+      "label": "Mark 12:18–27 · Jesus cites the burning-bush account in teaching resurrection",
+      "readIn": "aperio-ios/Aperio/Content/data/bible.json or assigned primary-scripture.json; URL is the corresponding BSB reader locator"
+    },
+    {
+      "url": "https://biblehub.com/bsb/genesis/15.htm",
+      "usedAs": [
+        "3:gen15"
+      ],
+      "label": "Genesis 15:12–21 · slavery, judgment, possessions and the promised inhabited land",
+      "readIn": "aperio-ios/Aperio/Content/data/bible.json or assigned primary-scripture.json; URL is the corresponding BSB reader locator"
+    },
+    {
+      "url": "https://biblehub.com/bsb/exodus/19.htm",
+      "usedAs": [
+        "3:ex19"
+      ],
+      "label": "Exodus 19:1–8 · Israel at the mountain, brought to God",
+      "readIn": "aperio-ios/Aperio/Content/data/bible.json or assigned primary-scripture.json; URL is the corresponding BSB reader locator"
+    },
+    {
+      "url": "https://classic.net.bible.org/bible.php?book=Exo&chapter=3",
+      "usedAs": [
+        "3:net3"
+      ],
+      "label": "NET Bible · Exodus 3 translator notes on the divine name, journey and mighty hand",
+      "readIn": "Opened and read through web tool on 2026-11-10; actual relevant Hebrew/NET/BDB text, not generated overview"
+    },
+    {
+      "url": "https://biblehub.com/text/exodus/3-12.htm",
+      "usedAs": [
+        "3:heb3_12"
+      ],
+      "label": "Hebrew Exodus 3:12 · ehyeh in the promise of presence",
+      "readIn": "Opened and read through web tool on 2026-11-10; actual relevant Hebrew/NET/BDB text, not generated overview"
+    },
+    {
+      "url": "https://biblehub.com/text/exodus/3-14.htm",
+      "usedAs": [
+        "3:heb3_14"
+      ],
+      "label": "Hebrew Exodus 3:14 · ehyeh asher ehyeh",
+      "readIn": "Opened and read through web tool on 2026-11-10; actual relevant Hebrew/NET/BDB text, not generated overview"
+    },
+    {
+      "url": "https://biblehub.com/bdb/3068.htm",
+      "usedAs": [
+        "3:bdb3068"
+      ],
+      "label": "Brown–Driver–Briggs H3068 · YHWH, the name and competing interpretations",
+      "readIn": "Opened and read through web tool on 2026-11-10; actual relevant Hebrew/NET/BDB text, not generated overview"
+    },
+    {
+      "url": "https://biblehub.com/bsb/genesis/12.htm",
+      "usedAs": [
+        "3:gen12"
+      ],
+      "label": "Genesis 12:1–8 · promise and Abraham’s invocation of the LORD’s name",
+      "readIn": "aperio-ios/Aperio/Content/data/bible.json or assigned primary-scripture.json; URL is the corresponding BSB reader locator"
+    },
+    {
+      "url": "https://biblehub.com/bsb/exodus/6.htm",
+      "usedAs": [
+        "3:ex6"
+      ],
+      "label": "Exodus 6:2–8 · the divine name and the coming experience of deliverance",
+      "readIn": "aperio-ios/Aperio/Content/data/bible.json or assigned primary-scripture.json; URL is the corresponding BSB reader locator"
+    },
+    {
+      "url": "https://biblehub.com/text/exodus/3-15.htm",
+      "usedAs": [
+        "3:heb3_15"
+      ],
+      "label": "Hebrew Exodus 3:15 · YHWH and remembrance through generations",
+      "readIn": "Opened and read through web tool on 2026-11-10; actual relevant Hebrew/NET/BDB text, not generated overview"
+    },
+    {
+      "url": "https://biblehub.com/bsb/genesis/50.htm",
+      "usedAs": [
+        "3:gen50"
+      ],
+      "label": "Genesis 50:24–26 · Joseph’s promise of divine attention and return",
+      "readIn": "aperio-ios/Aperio/Content/data/bible.json or assigned primary-scripture.json; URL is the corresponding BSB reader locator"
+    },
+    {
+      "url": "https://biblehub.com/bsb/exodus/12.htm",
+      "usedAs": [
+        "3:ex12",
+        "4:ex12"
+      ],
+      "label": "Exodus 12:29–36 · release and the Egyptians granting Israel’s requests",
+      "readIn": "aperio-ios/Aperio/Content/data/bible.json or assigned primary-scripture.json; URL is the corresponding BSB reader locator"
+    },
+    {
+      "url": "https://biblehub.com/bsb/exodus/4.htm",
+      "usedAs": [
+        "4:ex4"
+      ],
+      "label": "Exodus 4 · signs, speech, return to Egypt and Israel’s belief",
+      "readIn": "aperio-ios/Aperio/Content/data/bible.json or assigned primary-scripture.json; URL is the corresponding BSB reader locator"
+    },
+    {
+      "url": "https://classic.net.bible.org/bible.php?book=Exo&chapter=4",
+      "usedAs": [
+        "4:net4"
+      ],
+      "label": "NET Bible · Exodus 4 notes on the skin condition and circumcision scene",
+      "readIn": "Opened and read through web tool on 2026-11-10; actual relevant Hebrew/NET/BDB text, not generated overview"
+    },
+    {
+      "url": "https://biblehub.com/bsb/exodus/7.htm",
+      "usedAs": [
+        "4:ex7blood",
+        "4:ex7roles"
+      ],
+      "label": "Exodus 7:14–25 · the Nile becomes blood in judgment",
+      "readIn": "aperio-ios/Aperio/Content/data/bible.json or assigned primary-scripture.json; URL is the corresponding BSB reader locator"
+    },
+    {
+      "url": "https://biblehub.com/bsb/luke/12.htm",
+      "usedAs": [
+        "4:luke12"
+      ],
+      "label": "Luke 12:4–12 · the Holy Spirit’s promised help before hostile authorities",
+      "readIn": "aperio-ios/Aperio/Content/data/bible.json or assigned primary-scripture.json; URL is the corresponding BSB reader locator"
+    },
+    {
+      "url": "https://biblehub.com/text/exodus/4-21.htm",
+      "usedAs": [
+        "4:heb4_21"
+      ],
+      "label": "Hebrew Exodus 4:21 · God as subject of the hardening verb",
+      "readIn": "Opened and read through web tool on 2026-11-10; actual relevant Hebrew/NET/BDB text, not generated overview"
+    },
+    {
+      "url": "https://biblehub.com/bdb/2388.htm",
+      "usedAs": [
+        "4:bdb2388"
+      ],
+      "label": "Brown–Driver–Briggs H2388 · chazaq, especially Piel hardening of the heart",
+      "readIn": "Opened and read through web tool on 2026-11-10; actual relevant Hebrew/NET/BDB text, not generated overview"
+    },
+    {
+      "url": "https://biblehub.com/bsb/exodus/8.htm",
+      "usedAs": [
+        "4:ex8"
+      ],
+      "label": "Exodus 8:15,30–32 · Pharaoh hardens his heart after relief",
+      "readIn": "aperio-ios/Aperio/Content/data/bible.json or assigned primary-scripture.json; URL is the corresponding BSB reader locator"
+    },
+    {
+      "url": "https://biblehub.com/bsb/exodus/9.htm",
+      "usedAs": [
+        "4:ex9"
+      ],
+      "label": "Exodus 9:12–21,27–35 · God hardens Pharaoh, and Pharaoh sins and hardens himself",
+      "readIn": "aperio-ios/Aperio/Content/data/bible.json or assigned primary-scripture.json; URL is the corresponding BSB reader locator"
+    },
+    {
+      "url": "https://biblehub.com/bsb/exodus/10.htm",
+      "usedAs": [
+        "4:ex10"
+      ],
+      "label": "Exodus 10:1–2 · signs and hardening in the declaration of God’s identity",
+      "readIn": "aperio-ios/Aperio/Content/data/bible.json or assigned primary-scripture.json; URL is the corresponding BSB reader locator"
+    },
+    {
+      "url": "https://biblehub.com/bsb/genesis/17.htm",
+      "usedAs": [
+        "4:gen17"
+      ],
+      "label": "Genesis 17:9–14 · circumcision as covenant obligation",
+      "readIn": "aperio-ios/Aperio/Content/data/bible.json or assigned primary-scripture.json; URL is the corresponding BSB reader locator"
+    },
+    {
+      "url": "https://biblehub.com/text/exodus/4-24.htm",
+      "usedAs": [
+        "4:heb4_24"
+      ],
+      "label": "Hebrew Exodus 4:24 · the unnamed object of the deadly encounter",
+      "readIn": "Opened and read through web tool on 2026-11-10; actual relevant Hebrew/NET/BDB text, not generated overview"
+    },
+    {
+      "url": "https://biblehub.com/text/exodus/4-25.htm",
+      "usedAs": [
+        "4:heb4_25"
+      ],
+      "label": "Hebrew Exodus 4:25 · Zipporah’s son, the pronoun with feet and bridegroom of blood",
+      "readIn": "Opened and read through web tool on 2026-11-10; actual relevant Hebrew/NET/BDB text, not generated overview"
+    },
+    {
+      "url": "https://biblehub.com/text/exodus/4-26.htm",
+      "usedAs": [
+        "4:heb4_26"
+      ],
+      "label": "Hebrew Exodus 4:26 · release and the narrator’s connection with circumcision",
+      "readIn": "Opened and read through web tool on 2026-11-10; actual relevant Hebrew/NET/BDB text, not generated overview"
+    },
+    {
+      "url": "https://biblehub.com/bsb/exodus/5.htm",
+      "usedAs": [
+        "4:ex5"
+      ],
+      "label": "Exodus 5:6–23 · harsher labor and the renewed crisis after the initial welcome",
+      "readIn": "aperio-ios/Aperio/Content/data/bible.json or assigned primary-scripture.json; URL is the corresponding BSB reader locator"
+    }
+  ],
+  "canonicalRangesActuallyRead": [
+    "Exodus3–6 complete in primary-scripture.json",
+    "Exodus2:11–25;7:1–7,14–25;8:15,30–32;9:12–21,27–35;10:1–2;12:29–36,43–49;19:1–8",
+    "Genesis12:1–8;15:12–21;17:9–14;50:24–26",
+    "Mark12:18–27;Luke12:4–12"
+  ],
+  "webReadingsDetail": [
+    "NET Exodus3 primary text and notes, especially40–50,55,62,65,74; NET Exodus4 primary text and notes, especially11,67–68,77–82,89–91.",
+    "Hebrew Exodus3:12,14,15;4:21,24,25,26 forms and syntax displays read directly.",
+    "BDB3068 name and differing derivations/presence readings; BDB2388 especially Piel5 and explicit Exodus4:21 citation."
+  ],
+  "perUnitChecks": [
+    {
+      "chapter": 3,
+      "range": [
+        1,
+        3
+      ],
+      "checked": "Checked the unconsumed bush and narrator’s movement from angel of the LORD to God’s voice; no identity of the angel beyond the narrative supplied.",
+      "sourceIds": [
+        "ex3"
+      ]
+    },
+    {
+      "chapter": 3,
+      "range": [
+        4,
+        5
+      ],
+      "checked": "Checked repeated personal call, boundary, sandals and holy ground; reverence explained from the immediate encounter.",
+      "sourceIds": [
+        "ex3"
+      ]
+    },
+    {
+      "chapter": 3,
+      "range": [
+        6,
+        6
+      ],
+      "checked": "Checked patriarchal identification against Exodus2 covenant context and Mark12:18–27 resurrection argument; Christian use explicitly later.",
+      "sourceIds": [
+        "ex3",
+        "ex2",
+        "mark12"
+      ]
+    },
+    {
+      "chapter": 3,
+      "range": [
+        7,
+        8
+      ],
+      "checked": "Checked divine seeing/hearing/knowing, rescue purpose, milk/honey and six existing peoples; Genesis15 promise is an inhabited-land context.",
+      "sourceIds": [
+        "ex3",
+        "gen15"
+      ]
+    },
+    {
+      "chapter": 3,
+      "range": [
+        9,
+        10
+      ],
+      "checked": "Checked repeated oppression as reason for sending; Exodus2 intervention and flight distinguished from explicit divine commission here.",
+      "sourceIds": [
+        "ex3",
+        "ex2"
+      ]
+    },
+    {
+      "chapter": 3,
+      "range": [
+        11,
+        12
+      ],
+      "checked": "Checked promise of presence and future mountain sign; Exodus19:1–8 arrival and brought-to-God language supply relational destination.",
+      "sourceIds": [
+        "ex3",
+        "ex19"
+      ]
+    },
+    {
+      "chapter": 3,
+      "range": [
+        13,
+        14
+      ],
+      "checked": "Checked actual ehyeh forms at3:12,14 against NET and BDB3068; present/future renderings and disputed interpretations retained; presence preferred from immediate recurrence.",
+      "sourceIds": [
+        "ex3",
+        "net3",
+        "heb3_12",
+        "heb3_14",
+        "bdb3068"
+      ]
+    },
+    {
+      "chapter": 3,
+      "range": [
+        15,
+        15
+      ],
+      "checked": "Checked YHWH actual form, BDB name entry, Genesis12:8 invocation and Exodus6:3 tension; no claim that all earlier characters lacked the name.",
+      "sourceIds": [
+        "ex3",
+        "gen12",
+        "ex6",
+        "heb3_15",
+        "bdb3068"
+      ]
+    },
+    {
+      "chapter": 3,
+      "range": [
+        16,
+        17
+      ],
+      "checked": "Checked elders’ commission and Joseph’s Genesis50:24–26 assurance of divine attention/return; no one-to-one English or unverified lexical mapping claimed.",
+      "sourceIds": [
+        "ex3",
+        "gen50"
+      ]
+    },
+    {
+      "chapter": 3,
+      "range": [
+        18,
+        18
+      ],
+      "checked": "Checked three-day journey versus total absence; text lacks a return promise; NET notes do not settle the precise strategy.",
+      "sourceIds": [
+        "ex3",
+        "net3"
+      ]
+    },
+    {
+      "chapter": 3,
+      "range": [
+        19,
+        20
+      ],
+      "checked": "Checked NET’s contrary force rendering and note65 alongside BSB; verse20’s eventual release controls outcome without erasing grammatical difficulty.",
+      "sourceIds": [
+        "ex3",
+        "net3"
+      ]
+    },
+    {
+      "chapter": 3,
+      "range": [
+        21,
+        22
+      ],
+      "checked": "Checked women’s requests, children and plundering against Exodus12:35–36 granted requests and Genesis15:14 departure with possessions; no invented theft or wage calculation.",
+      "sourceIds": [
+        "ex3",
+        "ex12",
+        "gen15"
+      ]
+    },
+    {
+      "chapter": 4,
+      "range": [
+        1,
+        3
+      ],
+      "checked": "Checked imagined disbelief against Exodus3:18 and prior challenge in2:14; staff and flight narrated before public use of sign.",
+      "sourceIds": [
+        "ex4",
+        "ex3",
+        "ex2"
+      ]
+    },
+    {
+      "chapter": 4,
+      "range": [
+        4,
+        5
+      ],
+      "checked": "Checked tail-grasp, transformation and explicit belief purpose; authority assigned to God rather than autonomous magical object.",
+      "sourceIds": [
+        "ex4"
+      ]
+    },
+    {
+      "chapter": 4,
+      "range": [
+        6,
+        7
+      ],
+      "checked": "Checked disease/restoration sequence and NET note11’s broader biblical skin-affliction category; no modern diagnosis asserted.",
+      "sourceIds": [
+        "ex4",
+        "net4"
+      ]
+    },
+    {
+      "chapter": 4,
+      "range": [
+        8,
+        9
+      ],
+      "checked": "Checked conditional signs and Nile-water instruction; distinguished this anticipated small-scale sign from narrated river judgment in Exodus7:14–25.",
+      "sourceIds": [
+        "ex4",
+        "ex7blood"
+      ]
+    },
+    {
+      "chapter": 4,
+      "range": [
+        10,
+        10
+      ],
+      "checked": "Checked Moses’ stated speech difficulty and timeframe; no stutter, language-loss or confidence diagnosis asserted.",
+      "sourceIds": [
+        "ex4"
+      ]
+    },
+    {
+      "chapter": 4,
+      "range": [
+        11,
+        12
+      ],
+      "checked": "Checked Creator claim and promised speaking help; no disability/guilt inference; Luke12:4–12 inspected in hostile-authority context and identified as later related promise.",
+      "sourceIds": [
+        "ex4",
+        "luke12"
+      ]
+    },
+    {
+      "chapter": 4,
+      "range": [
+        13,
+        14
+      ],
+      "checked": "Checked request for someone else, divine anger and Aaron’s provision together; no invented Aaron motive or priestly-training claim.",
+      "sourceIds": [
+        "ex4"
+      ]
+    },
+    {
+      "chapter": 4,
+      "range": [
+        15,
+        17
+      ],
+      "checked": "Checked God→Moses→Aaron speech sequence and shared help; Exodus7:1–7 explains representative analogy without deifying Moses.",
+      "sourceIds": [
+        "ex4",
+        "ex7roles"
+      ]
+    },
+    {
+      "chapter": 4,
+      "range": [
+        18,
+        20
+      ],
+      "checked": "Checked Jethro’s permission, dead pursuers, family departure and staff-of-God designation against Exodus2:11–25; no Pharaoh identification/date supplied.",
+      "sourceIds": [
+        "ex4",
+        "ex2"
+      ]
+    },
+    {
+      "chapter": 4,
+      "range": [
+        21,
+        21
+      ],
+      "checked": "Checked actual Piel achazzeq with God as subject against BDB2388 Piel5; compared8:15,32;9:12,34;10:1–2 for divine agency and human culpability without a simplistic sequential rule.",
+      "sourceIds": [
+        "ex4",
+        "heb4_21",
+        "bdb2388",
+        "ex8",
+        "ex9",
+        "ex10"
+      ]
+    },
+    {
+      "chapter": 4,
+      "range": [
+        22,
+        23
+      ],
+      "checked": "Checked corporate firstborn-son identification and warning against Exodus12:29–36; God’s announced judgment distinguished from any command for Moses to kill.",
+      "sourceIds": [
+        "ex4",
+        "ex12"
+      ]
+    },
+    {
+      "chapter": 4,
+      "range": [
+        24,
+        26
+      ],
+      "checked": "Checked pronouns in4:24–26 and NET’s supplied Moses; Genesis17:9–14 supports covenant-obligation reading. Preserved ambiguity; no named son, illness, Midianite ritual or send-back reconstruction asserted.",
+      "sourceIds": [
+        "ex4",
+        "gen17",
+        "net4",
+        "heb4_24",
+        "heb4_25",
+        "heb4_26"
+      ]
+    },
+    {
+      "chapter": 4,
+      "range": [
+        27,
+        28
+      ],
+      "checked": "Checked Aaron’s command, mountain meeting, kiss and Moses’ communication of words/signs; no chronological reconstruction or private motive added.",
+      "sourceIds": [
+        "ex4"
+      ]
+    },
+    {
+      "chapter": 4,
+      "range": [
+        29,
+        31
+      ],
+      "checked": "Checked elders, belief and worship against3:18 and5:6–23; collective presentation avoids4:30 disputed sign-performer subject while matching BSB narrative.",
+      "sourceIds": [
+        "ex4",
+        "ex3",
+        "ex5"
+      ]
+    }
+  ],
+  "resolvedChanges": [],
+  "reviewFeedbackReceived": "Parent and independent reviewer reported no required prose or source corrections before this record was completed; independent review is separately recorded.",
+  "validation": {
+    "nativeValidator": "Imported aperio-ios/scripts/verse_study.py; called canon() and validate() against native bible.json; both passed without editorial flags.",
+    "sourceResolution": "Every sourceId resolves; every defined source is used.",
+    "exactParagraphComparison": {
+      "scope": "Both new drafts internally, against each other and all54 existing native close-reading chapters",
+      "paragraphsChecked": 52,
+      "matches": 0
+    },
+    "legacyOverlap": {
+      "scope": "12-token casefolded word sequences against corresponding native commentary/exodus-3.json and exodus-4.json; automated comparison only, no reuse of legacy prose",
+      "matches": 0
+    },
+    "limits": "Overlap check is local and limited; not a global plagiarism determination."
+  },
+  "accessLimits": [
+    "No access failures in cited source checks. Scripture sources were read in the bundled BSB; linked BSB mirror pages were not separately fetched.",
+    "NET/BDB embedded citations to further scholarship were not separately consulted. No manuscript-image collation, NLT alignment or claim of human theological approval."
+  ],
+  "drafts": [
+    {
+      "file": "exodus-3.json",
+      "bookIndex": 1,
+      "chapter": 3,
+      "writer": "exodus3_4_writer",
+      "sha256": "17f2122119b53049f2c504001b051acabb1b6b8a08332852c5a73a70d723942c",
+      "sections": 12,
+      "expectedVerses": 22,
+      "coveredVerses": 22,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1254,
+      "editorialFlags": []
+    },
+    {
+      "file": "exodus-4.json",
+      "bookIndex": 1,
+      "chapter": 4,
+      "writer": "exodus3_4_writer",
+      "sha256": "92974063e9e369f947c09277bf07ed45dd68d54236614349e3fefd27a18248c9",
+      "sections": 14,
+      "expectedVerses": 31,
+      "coveredVerses": 31,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1505,
+      "editorialFlags": []
+    }
+  ]
+}

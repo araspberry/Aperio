@@ -1,0 +1,22 @@
+{
+  "manifestSha256": "916f978d040ae6f28cdfae2fb4274d9b6ee73879a3346a0b0a30a63b9834849f",
+  "sourceAndCompiledChaptersMatch": 62,
+  "exactIndependentReviewHashesMatch": 62,
+  "protectedFilesUnchanged": 14,
+  "priorChaptersUnchanged": 58,
+  "version": "2.0.2",
+  "build": "33",
+  "coverage": {
+    "targetBooks": 66,
+    "targetChapters": 1189,
+    "targetVerses": 31102,
+    "reviewedChapters": 62,
+    "reviewedVerses": 1879,
+    "reviewedUnits": 1017,
+    "remainingChapters": 1127,
+    "completedBooks": [
+      "Genesis"
+    ]
+  },
+  "checkInvocationCorrection": "Initial ad hoc historical review lookup assumed bookIndex on prototype entries. Their older review schema omits identity fields; corrected to exact SHA-256 membership. Native full audit separately passed all content identities."
+}

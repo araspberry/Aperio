@@ -1,0 +1,117 @@
+{
+  "date": "2026-11-10",
+  "verifiedAt": "2026-11-11T00:21:05.783738+00:00",
+  "scope": "Streamlined four-chapter scheduled continuation; saved close-reading commentary and local simulator only",
+  "coverage": {
+    "targetBooks": 66,
+    "targetChapters": 1189,
+    "targetVerses": 31102,
+    "reviewedChapters": 62,
+    "reviewedVerses": 1879,
+    "reviewedUnits": 1017,
+    "remainingChapters": 1127,
+    "completedBooks": [
+      "Genesis"
+    ]
+  },
+  "batch": {
+    "chapters": 4,
+    "verses": 121,
+    "units": 59,
+    "paragraphs": 118,
+    "paragraphWords": 6103
+  },
+  "exactManifestSha256": "916f978d040ae6f28cdfae2fb4274d9b6ee73879a3346a0b0a30a63b9834849f",
+  "independentReview": {
+    "file": "docs/verse-study/reviews/exodus-7-10-independent-review.json",
+    "sha256": "5f3893289db87f345c0426c555d740af5302942ff4854a96bfa3843a38eb36ba",
+    "scope": "Every59unit/118paragraph/46source entry and both complete writer records independently read; actual canonical,NET,BDB,Hebrew sources checked; six frozen hashes matched;9:12 title corrected and writer Exodus8 deltas reread; no required corrections."
+  },
+  "parentReview": "Every unit, source entry and both writer records read, plus final deltas and all independent evidence; focused actual source scopes recorded in parent-research.json.",
+  "checks": {
+    "audit": "passed:62 exact independently reviewed chapters,1879verses,1017units",
+    "pipelineTests": {
+      "passed": 10,
+      "failed": 0,
+      "log": "pipeline-tests.log"
+    },
+    "contentTests": {
+      "passed": 8,
+      "failed": 0,
+      "log": "content-tests.log"
+    },
+    "debugSimulatorBuild": {
+      "result": "passed",
+      "log": "preview-build.log"
+    },
+    "compiledResources": "passed:manifest and all62 chapters match source and exact review hashes",
+    "preservation": "passed:14protected files and58prior chapters unchanged",
+    "simulator": {
+      "device": "F94E7BC9-8147-43D1-A576-8784BE142410",
+      "installExitCode": 0,
+      "launchExitCode": 0,
+      "launchPID": 48237,
+      "version": "2.0.2",
+      "build": "33",
+      "normalProfilePreserved": true
+    },
+    "visualInspection": "Not rerun for content-only batch; no fresh visual or full UI-suite claim.",
+    "checkInvocationCorrections": [
+      "Ad hoc validator initially received canon tuple instead of chapter map; corrected with no content mutation.",
+      "Ad hoc historical review lookup initially assumed identity fields on prototype reviews; corrected to exact hash membership, with native audit separately verifying all content identities."
+    ],
+    "finalRecords": "Passed: native and Site git diff --check; all29 copied evidence files match scratch; six frozen hashes unchanged; index,coverage and verification agree; next queue Exodus11–14."
+  },
+  "reviewEvidenceDirectory": "docs/verse-study/review-evidence/exodus7-10",
+  "nextChapters": [
+    {
+      "bookIndex": 1,
+      "book": "Exodus",
+      "chapter": 11,
+      "verses": 10
+    },
+    {
+      "bookIndex": 1,
+      "book": "Exodus",
+      "chapter": 12,
+      "verses": 51
+    },
+    {
+      "bookIndex": 1,
+      "book": "Exodus",
+      "chapter": 13,
+      "verses": 22
+    },
+    {
+      "bookIndex": 1,
+      "book": "Exodus",
+      "chapter": 14,
+      "verses": 31
+    }
+  ],
+  "humanTheologicalReview": "pending",
+  "publication": "Local preview only. No archive,package,version bump,store upload/submission,public Site deployment,audience change or Android release.",
+  "newerDirectionPreserved": "Olive #536143 frameless #FAFAFA Strong’s popup and all protected native/Site files unchanged.",
+  "benchmark": {
+    "scope": "Streamlined four-chapter continuation; measurement after simulator launch before final records",
+    "startedAt": "2026-11-11T00:01:23.557784+00:00",
+    "measuredAt": "2026-11-11T00:17:12.780993+00:00",
+    "elapsedSeconds": 949.2,
+    "chapters": 4,
+    "verses": 121,
+    "units": 59,
+    "paragraphWords": 6103,
+    "weeklyUsedPercentBefore": 89,
+    "weeklyUsedPercentAfter": 95,
+    "increasePercentagePoints": 6,
+    "remainingPercentAtSnapshot": 5,
+    "sameWindow": true,
+    "resetUnix": 1794925110,
+    "exactTaskCreditsConsumed": null,
+    "interpretation": "Shared account meter, rounded and potentially delayed; not exact task attribution, available purchasable credits or a whole-Bible cost forecast. Different chapters and reading/checking time affect elapsed comparison.",
+    "workflow": "Focused fresh writer/reviewer contexts, all units and sources checked, parent complete readings, exact hash integration and local validation; no model/reasoning override."
+  },
+  "automationChangedThisRun": false,
+  "legacyEssayFollowups": "Older Genesis6/9 essay issues remain separate; no essay changes.",
+  "finalRecordedAt": "2026-11-11T00:21:21.116405+00:00"
+}

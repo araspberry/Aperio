@@ -1,0 +1,20 @@
+{
+  "status": "completed-local-preview",
+  "coverage": {
+    "targetBooks": 66,
+    "targetChapters": 1189,
+    "targetVerses": 31102,
+    "reviewedChapters": 72,
+    "reviewedVerses": 2150,
+    "reviewedUnits": 1129,
+    "remainingChapters": 1117,
+    "completedBooks": [
+      "Genesis"
+    ]
+  },
+  "parentReading": "All 36 units and final independent review read in full",
+  "checks": "Audit, 10 pipeline tests, 8 Swift tests, Debug build, 72 compiled hashes, 68 prior chapter hashes passed; simulator installed and launched process59603. No fresh visual check.",
+  "integrationNote": "Initial review basename collision safely refused; identical review bytes copied to distinct exodus17-20-independent-review.json and integrated successfully.",
+  "nextAction": "Exodus 21\u201324; inspect saved work first",
+  "releaseHold": true
+}

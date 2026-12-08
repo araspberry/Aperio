@@ -1,0 +1,875 @@
+{
+  "reviewer": "AI independent reviewer /root/exodus3_6_review",
+  "reviewDate": "2026-11-10",
+  "status": "complete-independent-source-and-prose-review-of-frozen-files",
+  "primaryRead": [
+    "Bundled BSB Exodus 3:1–22",
+    "Bundled BSB Exodus 4:1–31",
+    "Bundled BSB Exodus 5:1–23",
+    "Bundled BSB Exodus 6:1–30",
+    "Genesis12:7–9",
+    "Genesis15:13–16",
+    "Genesis17:1–14",
+    "Genesis26:24–25",
+    "Genesis28:13–15",
+    "Genesis50:24–26",
+    "Exodus1:15–22",
+    "Exodus2:11–25",
+    "Exodus7:1–7",
+    "Exodus8:15–19,30–32",
+    "Exodus9:8–17,27–35",
+    "Exodus12:29–51",
+    "Exodus18:1–12",
+    "Exodus19:1–6",
+    "Leviticus18:12–14",
+    "Numbers26:9–11,57–61",
+    "Mark12:18–27",
+    "Luke12:4–12",
+    "Genesis12:1–8",
+    "Genesis15:12–21",
+    "Exodus19:7–8",
+    "Exodus7:14–25",
+    "Exodus9:18–21",
+    "Exodus10:1–6",
+    "Exodus1:8–14",
+    "Genesis15:1–11",
+    "Deuteronomy7:6–11",
+    "Numbers14:20–35",
+    "Leviticus18:1–11",
+    "Numbers26:5–14,57–62",
+    "Numbers16:1–15",
+    "Leviticus10:1–7",
+    "Numbers1:1–16",
+    "Exodus28:1–5"
+  ],
+  "externalRead": [
+    {
+      "url": "https://classic.net.bible.org/bible.php?book=Exo&chapter=3",
+      "scope": "Primary text and all74 translator/study notes."
+    },
+    {
+      "url": "https://classic.net.bible.org/bible.php?book=Exo&chapter=4",
+      "scope": "Primary text and all 91 translator/study notes."
+    },
+    {
+      "url": "https://classic.net.bible.org/bible.php?book=Exo&chapter=5",
+      "scope": "Primary text and all 64 translator/study notes."
+    },
+    {
+      "url": "https://classic.net.bible.org/bible.php?book=Exo&chapter=6",
+      "scope": "Primary text and all49 translator/study notes, including entire disputed-name discussion."
+    }
+  ],
+  "lexicalRead": [
+    {
+      "url": "https://biblehub.com/text/exodus/3-12.htm",
+      "scope": "Ehyeh actual form and plural service verb."
+    },
+    {
+      "url": "https://biblehub.com/text/exodus/3-14.htm",
+      "scope": "Ehyeh asher ehyeh actual forms."
+    },
+    {
+      "url": "https://biblehub.com/bdb/1961.htm",
+      "scope": "Named BDB hayah entry headword and first-person form; not entire long entry."
+    },
+    {
+      "url": "https://biblehub.com/bdb/3068.htm",
+      "scope": "Named BDB YHWH entry headword and competing etymological interpretations; presence reading and source-critical historical readings."
+    },
+    {
+      "url": "https://biblehub.com/text/exodus/4-21.htm",
+      "scope": "Actual Piel chazaq with divine first-person subject."
+    },
+    {
+      "url": "https://biblehub.com/bdb/2388.htm",
+      "scope": "Named BDB chazaq headword and relevant Qal/Piel subsections, including Piel5 citing4:21 and9:12."
+    },
+    {
+      "url": "https://biblehub.com/text/exodus/4-24.htm",
+      "scope": "Actual indefinite male object pronouns; Moses not named."
+    },
+    {
+      "url": "https://biblehub.com/text/exodus/4-25.htm",
+      "scope": "Son, feet-pronoun and blood-bridegroom forms; Moses not named."
+    },
+    {
+      "url": "https://biblehub.com/bdb/2860.htm",
+      "scope": "Named BDB chathan bridegroom sense specifically citing4:25–26."
+    },
+    {
+      "url": "https://biblehub.com/text/exodus/6-3.htm",
+      "scope": "Actual Niphal known form; Shaddai and YHWH distinguished."
+    },
+    {
+      "url": "https://biblehub.com/text/exodus/6-9.htm",
+      "scope": "Actual miqqotser ruakh and hard-service clause."
+    },
+    {
+      "url": "https://biblehub.com/text/exodus/6-12.htm",
+      "scope": "Actual uncircumcised-lips phrase."
+    },
+    {
+      "url": "https://biblehub.com/bdb/6189.htm",
+      "scope": "Named BDB arel figurative speech-incapacity sense explicitly cites6:12,30."
+    },
+    {
+      "url": "https://biblehub.com/text/exodus/3-15.htm",
+      "scope": "Actual YHWH and name/memorial/generation wording."
+    },
+    {
+      "url": "https://biblehub.com/text/exodus/4-26.htm",
+      "scope": "Release pronoun and explicit circumcision explanation."
+    },
+    {
+      "url": "https://biblehub.com/text/exodus/6-6.htm",
+      "scope": "Actual gaal form with outstretched-arm and judgments clauses."
+    },
+    {
+      "url": "https://biblehub.com/bdb/1350.htm",
+      "scope": "Named BDB gaal Qal3b specifically cites Egyptian bondage in6:6; related kinsman/payment senses distinguished."
+    },
+    {
+      "url": "https://biblehub.com/bdb/7115.htm",
+      "scope": "Named BDB qotser headword and interpretation as impatience; NET/BSB favor discouragement in context."
+    }
+  ],
+  "limitations": [
+    "Primary and canonical Scripture read in bundled BSB; corresponding public BSB reader URLs were not separately fetched.",
+    "Named NET translator notes and named BDB entries were actually inspected. No independent manuscript collation or Egyptological chronology; further scholarship cited inside these sources was not separately read.",
+    "BDB HTML contains incidental OCR/reference defects; actual verses and relevant senses were checked directly. No NLT word alignment or universal lexical equivalence is asserted.",
+    "Divine-name readings, hardening agency and blood-bridegroom pronouns/force remain qualified. Genealogy does not establish a precise elapsed chronology.",
+    "Independent AI review is for exact frozen local-preview bytes only. Human theological review remains pending; no app integration/build/publication/release performed."
+  ],
+  "unitChecks": [
+    {
+      "chapter": 3,
+      "range": [
+        1,
+        3
+      ],
+      "sourceIds": [
+        "ex3"
+      ],
+      "actualCheck": "Ordinary shepherding, unconsumed bush and angel/LORD/God narrative alternation verified; no forced identity of angel or bush allegory.",
+      "result": "passed-for-frozen-local-preview"
+    },
+    {
+      "chapter": 3,
+      "range": [
+        4,
+        5
+      ],
+      "sourceIds": [
+        "ex3"
+      ],
+      "actualCheck": "Calling, response, prohibited approach and removal of sandals verified; presence-based holiness is contextual inference, no invented universal sandal custom.",
+      "result": "passed-for-frozen-local-preview"
+    },
+    {
+      "chapter": 3,
+      "range": [
+        6,
+        6
+      ],
+      "sourceIds": [
+        "ex3",
+        "ex2",
+        "mark12"
+      ],
+      "actualCheck": "Patriarchal identification and fear verified; Mark12:18–27 actually cites bush account for resurrection, expressly later interpretation.",
+      "result": "passed-for-frozen-local-preview"
+    },
+    {
+      "chapter": 3,
+      "range": [
+        7,
+        8
+      ],
+      "sourceIds": [
+        "ex3",
+        "gen15"
+      ],
+      "actualCheck": "Seeing/hearing/knowing, intervention, abundance and all six peoples checked; Genesis15:12–21 supports promised inhabited land.",
+      "result": "passed-for-frozen-local-preview"
+    },
+    {
+      "chapter": 3,
+      "range": [
+        9,
+        10
+      ],
+      "sourceIds": [
+        "ex3",
+        "ex2"
+      ],
+      "actualCheck": "Cry precedes explicit sending; Exodus2:11–25 distinguishes earlier unauthorized killing/flight from this commission.",
+      "result": "passed-for-frozen-local-preview"
+    },
+    {
+      "chapter": 3,
+      "range": [
+        11,
+        12
+      ],
+      "sourceIds": [
+        "ex3",
+        "ex19"
+      ],
+      "actualCheck": "Promised presence and future mountain-service sign checked against Exodus19:1–8; relational goal is explicit19:4.",
+      "result": "passed-for-frozen-local-preview"
+    },
+    {
+      "chapter": 3,
+      "range": [
+        13,
+        14
+      ],
+      "sourceIds": [
+        "ex3",
+        "net3",
+        "heb3_12",
+        "heb3_14",
+        "bdb3068"
+      ],
+      "actualCheck": "Actual identical ehyeh form in3:12/14; NET3 and named BDB3068 support qualified presence preference among interpretations; no fixed etymology claimed.",
+      "result": "passed-for-frozen-local-preview"
+    },
+    {
+      "chapter": 3,
+      "range": [
+        15,
+        15
+      ],
+      "sourceIds": [
+        "ex3",
+        "gen12",
+        "ex6",
+        "heb3_15",
+        "bdb3068"
+      ],
+      "actualCheck": "Actual YHWH in3:15 checked; Genesis12:8 has invocation, Exodus6:2–8 raises knowledge question; no false first-use claim.",
+      "result": "passed-for-frozen-local-preview"
+    },
+    {
+      "chapter": 3,
+      "range": [
+        16,
+        17
+      ],
+      "sourceIds": [
+        "ex3",
+        "gen50"
+      ],
+      "actualCheck": "Attend/bring-up promises compared directly with Genesis50:24–26; thematic parallel, no unverified Hebrew-word claim.",
+      "result": "passed-for-frozen-local-preview"
+    },
+    {
+      "chapter": 3,
+      "range": [
+        18,
+        18
+      ],
+      "sourceIds": [
+        "ex3",
+        "net3"
+      ],
+      "actualCheck": "Three-day journey and no stated return promise checked; NET3 flags intent uncertainty; command and greater deliverance distinguished.",
+      "result": "passed-for-frozen-local-preview"
+    },
+    {
+      "chapter": 3,
+      "range": [
+        19,
+        20
+      ],
+      "sourceIds": [
+        "ex3",
+        "net3"
+      ],
+      "actualCheck": "NET3:19 translator alternatives actually differ from BSB;3:20 gives release outcome, no alleged Hebrew unanimity.",
+      "result": "passed-for-frozen-local-preview"
+    },
+    {
+      "chapter": 3,
+      "range": [
+        21,
+        22
+      ],
+      "sourceIds": [
+        "ex3",
+        "ex12",
+        "gen15"
+      ],
+      "actualCheck": "Women/children/valuables and plunder verified; Exodus12:29–36 confirms granting requests and Genesis15:14 foretells possessions; no forced loan/deception/reparation theory.",
+      "result": "passed-for-frozen-local-preview"
+    },
+    {
+      "chapter": 4,
+      "range": [
+        1,
+        3
+      ],
+      "sourceIds": [
+        "ex4",
+        "ex3",
+        "ex2"
+      ],
+      "actualCheck": "Fear of disbelief tested against3:18 and2:13–15; staff transformation and flight explicit; concern interpretation does not assert hidden motives.",
+      "result": "passed-for-frozen-local-preview"
+    },
+    {
+      "chapter": 4,
+      "range": [
+        4,
+        5
+      ],
+      "sourceIds": [
+        "ex4"
+      ],
+      "actualCheck": "Tail-grasp, reversal and explicit authentication purpose checked; no serpent-deity theory introduced.",
+      "result": "passed-for-frozen-local-preview"
+    },
+    {
+      "chapter": 4,
+      "range": [
+        6,
+        7
+      ],
+      "sourceIds": [
+        "ex4",
+        "net4"
+      ],
+      "actualCheck": "Visible affliction/restoration checked; NET4 note11 supports broad biblical skin-affliction category, without modern diagnosis.",
+      "result": "passed-for-frozen-local-preview"
+    },
+    {
+      "chapter": 4,
+      "range": [
+        8,
+        9
+      ],
+      "sourceIds": [
+        "ex4",
+        "ex7blood"
+      ],
+      "actualCheck": "Conditional signs and separate dry-ground blood instruction checked; Exodus7:14–25 is later wider Nile judgment, not already performed.",
+      "result": "passed-for-frozen-local-preview"
+    },
+    {
+      "chapter": 4,
+      "range": [
+        10,
+        10
+      ],
+      "sourceIds": [
+        "ex4"
+      ],
+      "actualCheck": "Self-described speech difficulty checked; no unsupported stutter/foreign-language diagnosis or claim of dishonesty.",
+      "result": "passed-for-frozen-local-preview"
+    },
+    {
+      "chapter": 4,
+      "range": [
+        11,
+        12
+      ],
+      "sourceIds": [
+        "ex4",
+        "luke12"
+      ],
+      "actualCheck": "Creator question and promised teaching checked; Luke12:4–12 specifically promises Spirit help before rulers; later parallel explicitly marked.",
+      "result": "passed-for-frozen-local-preview"
+    },
+    {
+      "chapter": 4,
+      "range": [
+        13,
+        14
+      ],
+      "sourceIds": [
+        "ex4"
+      ],
+      "actualCheck": "Request for another, divine anger, Aaron approaching and glad welcome checked; no claimed secret purpose or punishment theory.",
+      "result": "passed-for-frozen-local-preview"
+    },
+    {
+      "chapter": 4,
+      "range": [
+        15,
+        17
+      ],
+      "sourceIds": [
+        "ex4",
+        "ex7roles"
+      ],
+      "actualCheck": "Words through Moses to Aaron, help for both and staff checked;7:1–7 supports prophetic representative comparison, not deification.",
+      "result": "passed-for-frozen-local-preview"
+    },
+    {
+      "chapter": 4,
+      "range": [
+        18,
+        20
+      ],
+      "sourceIds": [
+        "ex4",
+        "ex2"
+      ],
+      "actualCheck": "Jethro permission, prior death-seekers dead, household and staff-of-God checked against2:11–25; no chronological Pharaoh identification.",
+      "result": "passed-for-frozen-local-preview"
+    },
+    {
+      "chapter": 4,
+      "range": [
+        21,
+        21
+      ],
+      "sourceIds": [
+        "ex4",
+        "heb4_21",
+        "bdb2388",
+        "ex8",
+        "ex9",
+        "ex10"
+      ],
+      "actualCheck": "Actual4:21 divine subject/Piel chazaq and named BDB2388 Piel5 verified;8:15,32;9:12,34 distinguish divine/self-hardening;10:1–6 verifies signs, knowledge and culpable refusal.",
+      "result": "passed-for-frozen-local-preview"
+    },
+    {
+      "chapter": 4,
+      "range": [
+        22,
+        23
+      ],
+      "sourceIds": [
+        "ex4",
+        "ex12"
+      ],
+      "actualCheck": "Corporate firstborn and service claim checked;12:29–36 confirms later judgment; no command authorizing Moses to kill.",
+      "result": "passed-for-frozen-local-preview"
+    },
+    {
+      "chapter": 4,
+      "range": [
+        24,
+        26
+      ],
+      "sourceIds": [
+        "ex4",
+        "gen17",
+        "net4",
+        "heb4_24",
+        "heb4_25",
+        "heb4_26"
+      ],
+      "actualCheck": "Actual4:24–26 pronouns and circumcision explanation checked; Moses reference preferred but uncertain, Genesis17:9–14 supports covenant inference; no named son, illness or invented omission motive.",
+      "result": "passed-for-frozen-local-preview"
+    },
+    {
+      "chapter": 4,
+      "range": [
+        27,
+        28
+      ],
+      "sourceIds": [
+        "ex4"
+      ],
+      "actualCheck": "Aaron commanded, mountain meeting/kiss, entire message and signs communicated verified; no chronology/motive reconstruction.",
+      "result": "passed-for-frozen-local-preview"
+    },
+    {
+      "chapter": 4,
+      "range": [
+        29,
+        31
+      ],
+      "sourceIds": [
+        "ex4",
+        "ex3",
+        "ex5"
+      ],
+      "actualCheck": "Belief, worship, attended suffering and3:18 fulfillment checked;5:6–23 supplies impending reversal; wording avoids disputed identity of sign-performer.",
+      "result": "passed-for-frozen-local-preview"
+    },
+    {
+      "chapter": 5,
+      "range": [
+        1,
+        2
+      ],
+      "sourceIds": [
+        "ex5",
+        "ex7"
+      ],
+      "actualCheck": "Worship demand, divine people and refusal checked;7:1–5 explicitly anticipates Egyptian knowledge through acts, not neutral information-seeking.",
+      "result": "passed-for-frozen-local-preview"
+    },
+    {
+      "chapter": 5,
+      "range": [
+        3,
+        3
+      ],
+      "sourceIds": [
+        "ex5",
+        "ex3",
+        "net5"
+      ],
+      "actualCheck": "Three-day journey compared with3:18 and NET5 note10; us in threatened harm retained, no promised three-day total or Egyptian object invented.",
+      "result": "passed-for-frozen-local-preview"
+    },
+    {
+      "chapter": 5,
+      "range": [
+        4,
+        5
+      ],
+      "sourceIds": [
+        "ex5",
+        "ex1"
+      ],
+      "actualCheck": "Work command and numerous people checked against1:8–14; labor exploitation is contextual interpretation, no private palace motive asserted.",
+      "result": "passed-for-frozen-local-preview"
+    },
+    {
+      "chapter": 5,
+      "range": [
+        6,
+        7
+      ],
+      "sourceIds": [
+        "ex5"
+      ],
+      "actualCheck": "Same-day straw withdrawal and taskmaster/foreman chain checked, with5:14 identifying Israelite foremen.",
+      "result": "passed-for-frozen-local-preview"
+    },
+    {
+      "chapter": 5,
+      "range": [
+        8,
+        9
+      ],
+      "sourceIds": [
+        "ex5"
+      ],
+      "actualCheck": "Quota retained and laziness accusation contrasted with narrator;5:9 directly gives suppressing attention purpose.",
+      "result": "passed-for-frozen-local-preview"
+    },
+    {
+      "chapter": 5,
+      "range": [
+        10,
+        12
+      ],
+      "sourceIds": [
+        "ex5"
+      ],
+      "actualCheck": "Competing introductory commands, search, stubble and scattering checked; motion distinguished from actual release.",
+      "result": "passed-for-frozen-local-preview"
+    },
+    {
+      "chapter": 5,
+      "range": [
+        13,
+        14
+      ],
+      "sourceIds": [
+        "ex5"
+      ],
+      "actualCheck": "Daily pressure, quota shortfall and beating of appointed Israelite foremen explicit; no victim-blame added.",
+      "result": "passed-for-frozen-local-preview"
+    },
+    {
+      "chapter": 5,
+      "range": [
+        15,
+        16
+      ],
+      "sourceIds": [
+        "ex5",
+        "net5"
+      ],
+      "actualCheck": "Servant appeal and withheld-straw complaint checked; NET5 note42 verifies difficult fault-clause grammar and alternative attribution.",
+      "result": "passed-for-frozen-local-preview"
+    },
+    {
+      "chapter": 5,
+      "range": [
+        17,
+        19
+      ],
+      "sourceIds": [
+        "ex5"
+      ],
+      "actualCheck": "Repeated laziness allegation, refusal of relief and foremen recognition checked; commentary describes imposed obstacle, not a tested universal impossibility claim.",
+      "result": "passed-for-frozen-local-preview"
+    },
+    {
+      "chapter": 5,
+      "range": [
+        20,
+        21
+      ],
+      "sourceIds": [
+        "ex5",
+        "ex4"
+      ],
+      "actualCheck": "Waiting brothers, LORD invoked as judge, stench and sword metaphors checked against4:29–31 welcome; anguish not proof commission false.",
+      "result": "passed-for-frozen-local-preview"
+    },
+    {
+      "chapter": 5,
+      "range": [
+        22,
+        23
+      ],
+      "sourceIds": [
+        "ex5",
+        "ex6"
+      ],
+      "actualCheck": "Return to LORD and direct complaint checked alongside6:1–13 answer; no denial of suffering or claim victims caused slavery through weak faith.",
+      "result": "passed-for-frozen-local-preview"
+    },
+    {
+      "chapter": 6,
+      "range": [
+        1,
+        1
+      ],
+      "sourceIds": [
+        "ex6",
+        "ex3",
+        "ex12"
+      ],
+      "actualCheck": "Future release/expulsion checked against3:19–20 and12:29–33; BSB mighty-hand rendering followed without overloading debated hand subject.",
+      "result": "passed-for-frozen-local-preview"
+    },
+    {
+      "chapter": 6,
+      "range": [
+        2,
+        3
+      ],
+      "sourceIds": [
+        "ex6",
+        "ex3",
+        "gen15",
+        "gen17",
+        "heb6_3",
+        "net6"
+      ],
+      "actualCheck": "Actual6:3 forms/NET6 alternatives compared with15:7 divine self-identification,17:1 YHWH/Shaddai and3:15;6:7 supports qualified experiential preference, not lexical proof or scholarly unanimity.",
+      "result": "passed-for-frozen-local-preview"
+    },
+    {
+      "chapter": 6,
+      "range": [
+        4,
+        5
+      ],
+      "sourceIds": [
+        "ex6",
+        "ex2",
+        "gen17"
+      ],
+      "actualCheck": "Covenant land/sojourning and heard/remembered groans checked against2:23–25 and17:1–8; no divine forgetfulness inferred.",
+      "result": "passed-for-frozen-local-preview"
+    },
+    {
+      "chapter": 6,
+      "range": [
+        6,
+        6
+      ],
+      "sourceIds": [
+        "ex6",
+        "deut7"
+      ],
+      "actualCheck": "Out/deliver/redeem plus arm/judgment checked; Deuteronomy7:6–11 explicitly grounds redemption in love and oath, marked later reflection.",
+      "result": "passed-for-frozen-local-preview"
+    },
+    {
+      "chapter": 6,
+      "range": [
+        7,
+        8
+      ],
+      "sourceIds": [
+        "ex6",
+        "ex19",
+        "num14"
+      ],
+      "actualCheck": "Corporate people/God/land promise compared with19:1–8 and Numbers14:20–35; later unbelieving generation exclusion preserves promise without individual guarantee.",
+      "result": "passed-for-frozen-local-preview"
+    },
+    {
+      "chapter": 6,
+      "range": [
+        9,
+        9
+      ],
+      "sourceIds": [
+        "ex6",
+        "ex4",
+        "ex5"
+      ],
+      "actualCheck": "Failed hearing explicitly attributed to broken spirit/hard service;4:29–31 and5:6–23 show worsening circumstances; no identification with Holy Spirit or moral equivalence to Pharaoh.",
+      "result": "passed-for-frozen-local-preview"
+    },
+    {
+      "chapter": 6,
+      "range": [
+        10,
+        12
+      ],
+      "sourceIds": [
+        "ex6",
+        "ex4",
+        "heb6_12",
+        "bdb6189"
+      ],
+      "actualCheck": "Moses inference and renewed speech concern checked; actual6:12 and named BDB6189 specifically establish figurative uncircumcised-lips incapacity; no medical diagnosis.",
+      "result": "passed-for-frozen-local-preview"
+    },
+    {
+      "chapter": 6,
+      "range": [
+        13,
+        13
+      ],
+      "sourceIds": [
+        "ex6"
+      ],
+      "actualCheck": "Joint charge concerns both audiences and release; pause into14 genealogy checked as narrative structure.",
+      "result": "passed-for-frozen-local-preview"
+    },
+    {
+      "chapter": 6,
+      "range": [
+        14,
+        15
+      ],
+      "sourceIds": [
+        "ex6"
+      ],
+      "actualCheck": "Reuben/Simeon/Levi sequence, sons/clans and Canaanite-mother detail checked; no invented story or ethnic moral judgment.",
+      "result": "passed-for-frozen-local-preview"
+    },
+    {
+      "chapter": 6,
+      "range": [
+        16,
+        19
+      ],
+      "sourceIds": [
+        "ex6"
+      ],
+      "actualCheck": "Levi branches, Kohath/Amram and lifespans checked; no begetting ages appear, so summing lifespan lengths cannot determine elapsed time; no asserted missing generations.",
+      "result": "passed-for-frozen-local-preview"
+    },
+    {
+      "chapter": 6,
+      "range": [
+        20,
+        20
+      ],
+      "sourceIds": [
+        "ex6",
+        "lev18",
+        "num26"
+      ],
+      "actualCheck": "Parents and paternal-aunt relationship checked with later Leviticus18:1–14 prohibition; Numbers26:59 supplies Miriam, demonstrating selective children list without invented genealogy gaps.",
+      "result": "passed-for-frozen-local-preview"
+    },
+    {
+      "chapter": 6,
+      "range": [
+        21,
+        22
+      ],
+      "sourceIds": [
+        "ex6",
+        "num16",
+        "lev10"
+      ],
+      "actualCheck": "Korah/Izhar and Uzziel sons verified; Numbers16:1–15 shows rebellion, Leviticus10:1–7 supplies Mishael/Elzaphan/cousins burial connection.",
+      "result": "passed-for-frozen-local-preview"
+    },
+    {
+      "chapter": 6,
+      "range": [
+        23,
+        23
+      ],
+      "sourceIds": [
+        "ex6",
+        "num1",
+        "ex28"
+      ],
+      "actualCheck": "Elisheba/Amminadab/Nahshon checked against Numbers1:1–16 for Judah leadership; Exodus28:1–5 explicitly calls named four sons to priesthood.",
+      "result": "passed-for-frozen-local-preview"
+    },
+    {
+      "chapter": 6,
+      "range": [
+        24,
+        25
+      ],
+      "sourceIds": [
+        "ex6",
+        "num26"
+      ],
+      "actualCheck": "Korah descendants, Putiel daughter and Eleazar/Phinehas checked; Numbers26:5–14 explicitly retains Korah line, no unnamed-wife identity or descendant condemnation.",
+      "result": "passed-for-frozen-local-preview"
+    },
+    {
+      "chapter": 6,
+      "range": [
+        26,
+        27
+      ],
+      "sourceIds": [
+        "ex6"
+      ],
+      "actualCheck": "Reversing Aaron/Moses order and mission recap verified; divisions read as organized groups, without an unverified Hebrew-lexical or military technology claim.",
+      "result": "passed-for-frozen-local-preview"
+    },
+    {
+      "chapter": 6,
+      "range": [
+        28,
+        30
+      ],
+      "sourceIds": [
+        "ex6",
+        "ex7"
+      ],
+      "actualCheck": "6:28–30 reprises12 and commission;7:1–2 supplies representative speaking arrangement; no new successful audience invented.",
+      "result": "passed-for-frozen-local-preview"
+    }
+  ],
+  "sourceEntriesRead": {
+    "exodus-3.json": 14,
+    "exodus-4.json": 18,
+    "exodus-5.json": 7,
+    "exodus-6.json": 22
+  },
+  "writerRecordsRead": [
+    "exodus-3-4-checks.json complete: all source entries, actual-reading scopes,26unitchecks,validation,limits,and draft counts/hashes.",
+    "exodus-5-6-checks.json complete:24source readings,27unit checks,self-corrections,access limits,validation,and final counts/hashes.",
+    "Both full records match independently read final drafts; no required reviewer corrections. Writer self-corrections were checked against final prose; earlier unsaved versions were not reviewed."
+  ],
+  "finalFiles": {
+    "exodus-3.json": "17f2122119b53049f2c504001b051acabb1b6b8a08332852c5a73a70d723942c",
+    "exodus-4.json": "92974063e9e369f947c09277bf07ed45dd68d54236614349e3fefd27a18248c9",
+    "exodus-5.json": "afbd6ae20d383382837f76651f596d340cb330f036ea56613f740da7254edec9",
+    "exodus-6.json": "cba1a4f8c0f94b67e1eac0c7b8ff40770553eab02363a7f7261c1ba8ab25eabb",
+    "exodus-3-4-checks.json": "65fb5d84cbeec251627757c202ef112a1f1965e5921dd8163b8c11d6efe6e0b5",
+    "exodus-5-6-checks.json": "4c83a4c0693b4caa8037bc79ff0ca4349574b03e6d62d5cbfce963f1596b8bd6"
+  },
+  "parentFreezeFile": "parent-final-freeze.json",
+  "parentFreezeSha256": "918f58e21aaf14ae3da7adff3254181c1eb3647dd171a126a365c8244a84cb6a",
+  "validationRecord": "exodus-3-6-reviewer-validation.json",
+  "validationSha256": "6249c507f5163e683ab281e33a6e00cab4f7c595d9895dabe814dd58a75f31d1"
+}

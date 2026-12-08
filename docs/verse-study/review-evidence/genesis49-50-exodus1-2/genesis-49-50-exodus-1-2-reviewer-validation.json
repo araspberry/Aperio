@@ -1,0 +1,360 @@
+{
+  "checkedAt": "2026-11-10T23:36:46.281646+00:00",
+  "reviewer": "Independent AI reviewer /root/genesis6_evidence",
+  "status": "passed",
+  "humanTheologicalReview": "pending",
+  "drafts": [
+    {
+      "file": "genesis-49.json",
+      "filename": "genesis-49.json",
+      "writerChecksFile": "genesis-49-50-checks.json",
+      "bookIndex": 0,
+      "chapter": 49,
+      "writer": "AI drafting agent /root/genesis13_14",
+      "sha256": "e2cd4b39057a8564bc06b62651c8f32ca3cc5a88e774509395d4a1818ce4259f",
+      "sections": 21,
+      "expectedVerses": 33,
+      "coveredVerses": 33,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 2209,
+      "wordCountMethod": "Whitespace-delimited paragraph words; titles and metadata excluded.",
+      "reviewedRanges": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          14,
+          15
+        ],
+        [
+          16,
+          17
+        ],
+        [
+          18,
+          18
+        ],
+        [
+          19,
+          19
+        ],
+        [
+          20,
+          20
+        ],
+        [
+          21,
+          21
+        ],
+        [
+          22,
+          22
+        ],
+        [
+          23,
+          24
+        ],
+        [
+          25,
+          26
+        ],
+        [
+          27,
+          27
+        ],
+        [
+          28,
+          28
+        ],
+        [
+          29,
+          32
+        ],
+        [
+          33,
+          33
+        ]
+      ],
+      "editorialFlags": [],
+      "sourceCount": 37,
+      "writerChecksSha256": "139b36264542cdf13293f7228785ed666fcb4ac46702ffed8440c04fe8fcefad"
+    },
+    {
+      "file": "genesis-50.json",
+      "filename": "genesis-50.json",
+      "writerChecksFile": "genesis-49-50-checks.json",
+      "bookIndex": 0,
+      "chapter": 50,
+      "writer": "AI drafting agent /root/genesis13_14",
+      "sha256": "4fb011fc2c12f077c8f8b4fc64289e0f2766619f10e0bde186b422a80c400f5e",
+      "sections": 14,
+      "expectedVerses": 26,
+      "coveredVerses": 26,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1443,
+      "wordCountMethod": "Whitespace-delimited paragraph words; titles and metadata excluded.",
+      "reviewedRanges": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          12,
+          14
+        ],
+        [
+          15,
+          15
+        ],
+        [
+          16,
+          17
+        ],
+        [
+          18,
+          19
+        ],
+        [
+          20,
+          20
+        ],
+        [
+          21,
+          21
+        ],
+        [
+          22,
+          23
+        ],
+        [
+          24,
+          25
+        ],
+        [
+          26,
+          26
+        ]
+      ],
+      "editorialFlags": [],
+      "sourceCount": 18,
+      "writerChecksSha256": "139b36264542cdf13293f7228785ed666fcb4ac46702ffed8440c04fe8fcefad"
+    },
+    {
+      "file": "exodus-1.json",
+      "filename": "exodus-1.json",
+      "writerChecksFile": "exodus-1-2-checks.json",
+      "bookIndex": 1,
+      "chapter": 1,
+      "writer": "AI drafting agent /root/genesis15_16",
+      "sha256": "3c4493df40c4b5fafe89983f1dd8f2ff8c8917d67e309ed577be95e41b7d0711",
+      "sections": 12,
+      "expectedVerses": 22,
+      "coveredVerses": 22,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1253,
+      "wordCountMethod": "Whitespace-delimited paragraph words; titles and metadata excluded.",
+      "reviewedRanges": [
+        [
+          1,
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          17,
+          17
+        ],
+        [
+          18,
+          19
+        ],
+        [
+          20,
+          21
+        ],
+        [
+          22,
+          22
+        ]
+      ],
+      "editorialFlags": [],
+      "sourceCount": 17,
+      "writerChecksSha256": "7f72e0a2bc9b6fd94301b68870fc0607a4936578c9a195b302cf15ad6e1eca64"
+    },
+    {
+      "file": "exodus-2.json",
+      "filename": "exodus-2.json",
+      "writerChecksFile": "exodus-1-2-checks.json",
+      "bookIndex": 1,
+      "chapter": 2,
+      "writer": "AI drafting agent /root/genesis15_16",
+      "sha256": "087df0c358f91b68dc7b6ffb8059e35c0cb1b22452ab07759e4a0b2a68c09ae9",
+      "sections": 14,
+      "expectedVerses": 25,
+      "coveredVerses": 25,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1515,
+      "wordCountMethod": "Whitespace-delimited paragraph words; titles and metadata excluded.",
+      "reviewedRanges": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          15,
+          15
+        ],
+        [
+          16,
+          17
+        ],
+        [
+          18,
+          20
+        ],
+        [
+          21,
+          22
+        ],
+        [
+          23,
+          23
+        ],
+        [
+          24,
+          24
+        ],
+        [
+          25,
+          25
+        ]
+      ],
+      "editorialFlags": [],
+      "sourceCount": 24,
+      "writerChecksSha256": "7f72e0a2bc9b6fd94301b68870fc0607a4936578c9a195b302cf15ad6e1eca64"
+    }
+  ],
+  "totals": {
+    "chapters": 4,
+    "units": 61,
+    "verses": 106,
+    "paragraphs": 122,
+    "paragraphWords": 6420
+  },
+  "coverage": "All 106 canonical verses covered exactly once in order.",
+  "sources": "Every source ID resolves; every defined source is used.",
+  "paragraphs": "Every unit has two nonblank paragraphs.",
+  "duplicateParagraphs": {
+    "withinBatch": [],
+    "savedCloseReadingChapterFilesCompared": 50,
+    "matches": []
+  },
+  "legacyOverlap": {
+    "normalizedConsecutiveWords": 12,
+    "legacyChapterFilesRead": 1190,
+    "matchingWindows": 0,
+    "matches": []
+  },
+  "frozenHashesMatchWriterChecks": true,
+  "scope": "Structural validation and limited local duplicate/overlap checks only; not comprehensive plagiarism certification. No app edits/build/release.",
+  "parentFullBatchFreezeConfirmed": true
+}

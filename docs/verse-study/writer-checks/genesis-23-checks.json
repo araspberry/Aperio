@@ -1,0 +1,114 @@
+{
+  "date": "2026-11-09",
+  "timeZone": "America/New_York",
+  "writer": "AI drafting agent /root/genesis13_14",
+  "status": "draft-awaiting-independent-review",
+  "humanTheologicalReview": "pending",
+  "drafts": [
+    {
+      "file": "genesis-23.json",
+      "bookIndex": 0,
+      "chapter": 23,
+      "writer": "AI drafting agent /root/genesis13_14",
+      "sha256": "cf7b40e11953868742a3e66e468c45a46adbce321853a16ff9f9adaebf7663d5",
+      "sections": 11,
+      "expectedVerses": 20,
+      "coveredVerses": 20,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1100,
+      "reviewedRanges": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          14,
+          15
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          17,
+          18
+        ],
+        [
+          19,
+          19
+        ],
+        [
+          20,
+          20
+        ]
+      ]
+    }
+  ],
+  "actualWriterChecks": [
+    "Read the current native continuation document and its Scripture-interpreting-Scripture direction. Checked the assigned scratch location before drafting: it was absent, so no existing Genesis 23 draft was overwritten.",
+    "Read every verse of Genesis 23 in the actual bundled Berean Standard Bible. All 20 verses are covered once, in order, across 11 substantive close-reading units with two paragraphs each.",
+    "Read the complete official NET Genesis 23 translator/study notes on the classic.NET endpoint, including the resident-alien expression, prince-of-God phrase, giving/selling exchange, gate setting, silver weight, and conveyance descriptions.",
+    "Checked Sarah’s stated age of 127 and her death at Hebron directly. Read Genesis 12:1,4–5 and Genesis 21:1–2,6–7 for her journey and joy at Isaac’s birth. No cause of death, travel separation, or connection with the timing of Genesis 22 is invented.",
+    "Read BDB H1616 and H8453 for ger and toshav. Read Leviticus 25:23 in the bundled text and its actual Hebrew-text analysis, verifying the matching plural forms gerim and toshavim. The draft distinguishes Abraham’s social position among Canaan’s residents from Israel’s later dependence on God as landowner.",
+    "Read the Hebrew text of Genesis 23:6 and NET note 13 for nesi elohim. The draft treats the expression as an honorific conveying high standing, preserves the divine-favor/superlative translation possibilities, and makes no claim of a formal royal office.",
+    "Checked each stage of the negotiation against Genesis 23:7–18. The cave request, field inclusion, repeated giving language, full-price request, quoted sum, payment, boundaries, and witnesses are all distinguished. The paid-sale reading is based on the actual sequence of price and payment; no deception, extortion, hidden motive, or precise external legal custom is assigned to Ephron.",
+    "Read BDB H8255 and NET notes on Genesis 23:15–16 for shekel as weight and the merchants’ standard. The draft describes weighed silver, not minted coins, and supplies no modern monetary equivalent or unsupported fair-price/overpricing judgment.",
+    "Checked the field/cave/tree inventory and city-gate witnesses directly in Genesis 23:17–18. The draft describes an acknowledged transfer without inventing a surviving written deed or an unrecorded legal ritual.",
+    "Read Genesis 13:14–18 and 17:8 for the broader land promise and Mamre setting. The purchased burial property is kept distinct from possession of all Canaan, and the prose makes no modern political directive.",
+    "Read Genesis 25:7–10, Genesis 49:29–32, and Genesis 50:12–14 for the later burials of Abraham, Isaac, Rebekah, Leah, and Jacob. Read Hebrews 11:8–13; its reflection on sojourning and dying in faith is explicitly described as a later canonical perspective.",
+    "Ran the native scripts/verse_study.py validator on final bytes against the actual bundled canon. No missing/overlapping verses, unresolved source IDs, blank prose, repeated paragraphs, or length/grouping flags. Also verified draft/human-review-pending status and two paragraphs in every unit.",
+    "Compared normalized twelve-word spans from all draft paragraphs against all 1,190 local chapter-essay JSON files except index.json: no matching spans. Compared full normalized paragraphs with existing saved verse-study notes: no duplicates. This is a limited local exact-overlap check, not comprehensive plagiarism certification.",
+    "Parent reported reading all 11 units and the source list with no requested wording corrections. Independent review is being finalized separately. Only the assigned scratch draft and writer check record were written."
+  ],
+  "checkedWebSources": [
+    "https://classic.net.bible.org/bible.php?book=Gen&chapter=23",
+    "https://biblehub.com/bdb/1616.htm",
+    "https://biblehub.com/bdb/8453.htm",
+    "https://biblehub.com/bdb/8255.htm",
+    "https://biblehub.com/text/genesis/23-6.htm",
+    "https://biblehub.com/text/leviticus/25-23.htm"
+  ],
+  "bundledScriptureChecked": [
+    "Genesis 12:1,4–5",
+    "Genesis 13:14–18",
+    "Genesis 17:8",
+    "Genesis 21:1–2,6–7",
+    "Genesis 23",
+    "Genesis 25:7–10",
+    "Genesis 49:29–32",
+    "Genesis 50:12–14",
+    "Leviticus 25:23",
+    "Hebrews 11:8–13"
+  ],
+  "sourceCorrectionsAndLimits": [
+    "No source age/chronology correction was required in this chapter. Modern price conversions and speculative motive/legal-custom reconstructions were not used.",
+    "BibleHub generated overview material was not used; the consulted material was BDB and actual Hebrew text."
+  ],
+  "resolvedProseCorrections": [],
+  "limitations": [
+    "This writer record is not independent approval; the separate reviewer will record final exact-hash checks.",
+    "Human theological review remains pending.",
+    "No app integration, simulator, archive, packaging, upload, or publication was performed by this writer."
+  ]
+}

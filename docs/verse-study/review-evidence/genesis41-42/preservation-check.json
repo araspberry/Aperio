@@ -1,0 +1,8 @@
+{
+  "checkedAt": "2026-11-10T19:57:16.121637+00:00",
+  "status": "passed",
+  "unchangedFiles": 14,
+  "baseline": "resumed-preintegration-preservation-hashes.json",
+  "nativeAndSiteDiffWhitespace": "passed",
+  "note": "This current baseline includes the later approved olive/frameless near-white popup work. Historical morning hashes were not used to revert newer edits."
+}

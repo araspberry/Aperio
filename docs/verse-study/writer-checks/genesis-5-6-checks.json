@@ -1,0 +1,297 @@
+{
+  "checkedAt": "2026-11-09T13:31:40.157322+00:00",
+  "writer": "AI drafting agent /root/verse_commentary",
+  "status": "writer-checks-complete",
+  "independentAIReview": "Genesis 5 and 6 passed independent full read and source checks by /root/word_alignment; final exact-hash batch review recorded separately",
+  "humanTheologicalReview": "pending",
+  "publication": "scratch only; no app edits, packaging, or deployment by writer",
+  "chapters": [
+    {
+      "file": "/Users/alexanderraspberry/Documents/Codex/2026-09-29/ok/work/verse-study-expansion/genesis-5.json",
+      "sha256": "10370d556bab375f87aa4f3dd766bebe269e718bc9684eaaf63efb0fd2b3c31b",
+      "verseCount": 32,
+      "unitCount": 13,
+      "totalWords": 1266,
+      "unitWordCounts": [
+        {
+          "start": 1,
+          "end": 2,
+          "words": 94
+        },
+        {
+          "start": 3,
+          "end": 5,
+          "words": 103
+        },
+        {
+          "start": 6,
+          "end": 8,
+          "words": 100
+        },
+        {
+          "start": 9,
+          "end": 11,
+          "words": 99
+        },
+        {
+          "start": 12,
+          "end": 14,
+          "words": 95
+        },
+        {
+          "start": 15,
+          "end": 17,
+          "words": 101
+        },
+        {
+          "start": 18,
+          "end": 20,
+          "words": 92
+        },
+        {
+          "start": 21,
+          "end": 22,
+          "words": 96
+        },
+        {
+          "start": 23,
+          "end": 24,
+          "words": 97
+        },
+        {
+          "start": 25,
+          "end": 27,
+          "words": 94
+        },
+        {
+          "start": 28,
+          "end": 29,
+          "words": 99
+        },
+        {
+          "start": 30,
+          "end": 31,
+          "words": 93
+        },
+        {
+          "start": 32,
+          "end": 32,
+          "words": 103
+        }
+      ],
+      "coverage": "all verses exactly once, in order",
+      "structure": "JSON, nonempty paragraphs, sourceIds all pass",
+      "twelveWordOverlapWithExistingChapterEssay": []
+    },
+    {
+      "file": "/Users/alexanderraspberry/Documents/Codex/2026-09-29/ok/work/verse-study-expansion/genesis-6.json",
+      "sha256": "1deb5a7a368fa08db73dc4757d9054f61607b03beebd39763b15da82422b043f",
+      "verseCount": 22,
+      "unitCount": 17,
+      "totalWords": 1680,
+      "unitWordCounts": [
+        {
+          "start": 1,
+          "end": 2,
+          "words": 102
+        },
+        {
+          "start": 3,
+          "end": 3,
+          "words": 99
+        },
+        {
+          "start": 4,
+          "end": 4,
+          "words": 100
+        },
+        {
+          "start": 5,
+          "end": 5,
+          "words": 101
+        },
+        {
+          "start": 6,
+          "end": 6,
+          "words": 97
+        },
+        {
+          "start": 7,
+          "end": 7,
+          "words": 97
+        },
+        {
+          "start": 8,
+          "end": 8,
+          "words": 96
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "words": 99
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "words": 101
+        },
+        {
+          "start": 13,
+          "end": 13,
+          "words": 100
+        },
+        {
+          "start": 14,
+          "end": 14,
+          "words": 104
+        },
+        {
+          "start": 15,
+          "end": 16,
+          "words": 103
+        },
+        {
+          "start": 17,
+          "end": 17,
+          "words": 91
+        },
+        {
+          "start": 18,
+          "end": 18,
+          "words": 99
+        },
+        {
+          "start": 19,
+          "end": 20,
+          "words": 100
+        },
+        {
+          "start": 21,
+          "end": 21,
+          "words": 92
+        },
+        {
+          "start": 22,
+          "end": 22,
+          "words": 99
+        }
+      ],
+      "coverage": "all verses exactly once, in order",
+      "structure": "JSON, nonempty paragraphs, sourceIds all pass",
+      "twelveWordOverlapWithExistingChapterEssay": []
+    }
+  ],
+  "sourceChecks": [
+    {
+      "url": "https://biblehub.com/bsb/genesis/5.htm",
+      "method": "web open and primary content read",
+      "checkedClaims": "All chapter text and BSB footnotes; also read actual bundled BSB. AI-generated BibleHub summaries not used."
+    },
+    {
+      "url": "https://biblehub.com/bsb/genesis/6.htm",
+      "method": "web open and primary content read",
+      "checkedClaims": "All chapter text and BSB footnotes, including remain/contend, uncertain wood, cubit conversions, roof/window. Also read actual bundled BSB."
+    },
+    {
+      "url": "https://bible.org/sites/bible.org/resources/netbible/gen5_notes.htm",
+      "method": "web open and primary content read",
+      "checkedClaims": "Adam as collective humanity; walking with God; Enoch’s departure; Noah/rest and nacham/comfort sound-play from different roots."
+    },
+    {
+      "url": "https://bible.org/sites/bible.org/resources/netbible/gen6_notes.htm",
+      "method": "web open and primary content read",
+      "checkedClaims": "All notes read; drafting uses qualified sons-of-God and 120-year interpretations. Additional checks of contextual grief, blameless integrity, violence, covenant and ark uncertainties informed source verification."
+    },
+    {
+      "url": "https://bible.usccb.org/bible/genesis/5",
+      "method": "web open and primary content read",
+      "checkedClaims": "Read primary translator notes on genealogy’s structure and function, textual number differences, Enoch and Noah. Background only; no unsupported chronological scheme added."
+    },
+    {
+      "url": "https://biblehub.com/bdb/5162.htm",
+      "method": "web open and primary content read",
+      "checkedClaims": "H5162 nacham: Piel comfort (5:29); Niphal sorrow/regret (6:6–7). Context and verbal form distinguished."
+    },
+    {
+      "url": "https://biblehub.com/bdb/6087.htm",
+      "method": "web open and primary content read",
+      "checkedClaims": "H6087 atsav: hurt/pain/grieve; explicit Genesis 6:6 hitpael. Related to but not identical with noun for toil."
+    },
+    {
+      "url": "https://biblehub.com/bdb/8549.htm",
+      "method": "web open and primary content read",
+      "checkedClaims": "H8549 tamim: integrity at Genesis 6:9; no genetic or racial meaning assigned."
+    },
+    {
+      "url": "https://biblehub.com/bdb/2555.htm",
+      "method": "web open and primary content read",
+      "checkedClaims": "H2555 hamas: violence/wrong, including harsh or unjust treatment."
+    },
+    {
+      "url": "https://biblehub.com/bdb/7843.htm",
+      "method": "web open and primary content read",
+      "checkedClaims": "H7843 shachat: moral corruption, ruin and destruction across Genesis 6:11–13."
+    },
+    {
+      "url": "https://biblehub.com/bdb/1613.htm",
+      "method": "web open and primary content read",
+      "checkedClaims": "H1613 gopher: tree/wood identification uncertain."
+    },
+    {
+      "url": "https://biblehub.com/bdb/5303.htm",
+      "method": "web open and primary content read",
+      "checkedClaims": "H5303 Nephilim: derivation uncertain; no confident fallen-angel etymology or biological reconstruction."
+    },
+    {
+      "url": "https://biblehub.com/bdb/1285.htm",
+      "method": "web open and primary content read",
+      "checkedClaims": "H1285 berit: covenant/commitment; Genesis 6:18 and 9 promise."
+    },
+    {
+      "url": "https://biblehub.com/bdb/5146.htm",
+      "method": "web open and primary content read",
+      "checkedClaims": "Noah proper name; used as cross-check only, NET5 supplied actual sound-play explanation."
+    }
+  ],
+  "localPrimaryChecks": {
+    "path": "/Users/alexanderraspberry/Documents/Codex/2026-09-29/ok/aperio-ios/Aperio/Content/data/bible.json",
+    "references": [
+      "Genesis 1:26–31",
+      "Genesis 2:7",
+      "Genesis 3:17,19",
+      "Genesis 4:17–18,23–26",
+      "Genesis 5 (all)",
+      "Genesis 6 (all)",
+      "Genesis 7:1–3,6–7",
+      "Genesis 8:21–22",
+      "Genesis 9:8–17,20–21",
+      "Genesis 10:1,32",
+      "Genesis 11:10–13",
+      "Job 1:6",
+      "Hebrews 11:5–7"
+    ],
+    "note": "Reader-facing BSB URLs supplied for canonical links. These cross-reference verses were verified directly in bundled primary text; no network fetch claimed for each link."
+  },
+  "excludedSources": [
+    {
+      "url": "https://bible.usccb.org/bible/genesis/6",
+      "result": "403 fetch failure; not used"
+    },
+    {
+      "url": "https://biblehub.com/bdb/6095.htm",
+      "result": "Wrong entry encountered during lookup (atsah); not used. Correct atsav entry H6087 checked."
+    },
+    {
+      "url": "https://biblehub.com/bdb/8537.htm",
+      "result": "Related noun tom, not tamim; not used. Correct tamim entry H8549 checked."
+    }
+  ],
+  "editorialChecks": [
+    "New close-reading prose, not reused chapter essays.",
+    "2 explanatory paragraphs per short unit; exact coverage verified.",
+    "Varied narrative focus and reduced unnecessary negative-then-positive constructions; real interpretive caveats retained.",
+    "Sons of God, 120 years, Nephilim, divine grief and uncertain ark details qualified.",
+    "Future canonical interpretation labeled as such; no unsupported chronological date, scientific mechanism, racial claim or symbolic meaning assigned.",
+    "All content remains editorial draft with human theological review pending."
+  ]
+}

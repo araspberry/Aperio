@@ -1,0 +1,134 @@
+{
+  "reviewer": "/root/genesis6_evidence",
+  "recordedAt": "2026-11-10T05:36:16.275973+00:00",
+  "scope": "Independent reading of both complete chapters, all 38 draft units and all 76 paragraphs; actual primary-language, translator and canonical checks. Corrected Genesis 28:15 reread against Genesis 35:1–7.",
+  "continuationRead": "aperio-ios/docs/VERSE-COMMENTARY-CONTINUATION.md",
+  "bundledScriptureRead": [
+    "Genesis 27:1–46",
+    "Genesis 28:1–22",
+    "Genesis 12:1–3",
+    "Genesis 13:14–17",
+    "Genesis 17:1–8",
+    "Genesis 25:21–34",
+    "Genesis 26:24,34–35",
+    "Genesis 31:3,13,38–42",
+    "Genesis 33:1–11",
+    "Genesis 35:1–15,27–29",
+    "2 Samuel 8:13–14",
+    "2 Kings 8:20–22",
+    "Hebrews 11:20–21",
+    "Hebrews 12:14–17",
+    "John 1:43–51",
+    "Genesis 24:3–8",
+    "Genesis 29:21–27",
+    "Genesis 26:12",
+    "Genesis 35:1–7 (reread for the correction)"
+  ],
+  "webSourcesRead": [
+    {
+      "url": "https://classic.net.bible.org/bible.php?book=Gen&chapter=27",
+      "scope": "All chapter text and all translator/study notes, including continuation notes through 93."
+    },
+    {
+      "url": "https://classic.net.bible.org/bible.php?book=Gen&chapter=28&mode=print",
+      "scope": "All 22 verses and all 43 translator/study notes."
+    },
+    {
+      "url": "https://biblehub.com/bdb/5551.htm",
+      "scope": "Full short sullam entry; sole Genesis 28:12 occurrence."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/28-13.htm",
+      "scope": "Actual nitsav alav forms and primary translation differences, above it/beside him."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/27-39.htm",
+      "scope": "Actual min prefixes and contrasting primary translation renderings."
+    },
+    {
+      "url": "https://biblehub.com/bdb/4480.htm",
+      "scope": "Initial min entry and targeted separative sense specifically citing Genesis 27:39 as probable."
+    },
+    {
+      "url": "https://classic.net.bible.org/bible.php?book=Heb&chapter=12&mode=print",
+      "scope": "Hebrews 12:14–17 and note 24 on the it/repentance/blessing referent; surrounding chapter text and notes were also returned and read."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/28-20.htm",
+      "scope": "Actual im conditional and vow wording."
+    },
+    {
+      "url": "https://biblehub.com/bdb/5324.htm",
+      "scope": "Niphil stand entry and location use by/on citing Genesis 28:13."
+    },
+    {
+      "url": "https://biblehub.com/hebrew/5921.htm",
+      "scope": "Strong’s/NAS lexical portion only: above/upon and beside range; modern topical article not used."
+    },
+    {
+      "url": "https://biblehub.com/bdb/1008.htm",
+      "scope": "Full Bethel entry; house of God/El and the Genesis 28 location/name association."
+    },
+    {
+      "url": "https://biblehub.com/bdb/5088.htm",
+      "scope": "Full neder entry; vow of service/gifts with Genesis 28:20 and 31:13."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/28-21.htm",
+      "scope": "Actual return-in-peace and LORD-will-be-my-God clause."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/28-12.htm",
+      "scope": "Actual sullam, erected, top reaching heaven and angels ascending/descending forms."
+    },
+    {
+      "url": "https://biblehub.com/bdb/8104.htm",
+      "scope": "Initial keep/guard range and targeted divine-subject keep/preserve/protect sense citing Genesis 28:15,20; not a claim to have read the complete long entry."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/28-15.htm",
+      "scope": "Actual keep/guard wording with Jacob as object, return and not-leave promises."
+    },
+    {
+      "url": "https://biblehub.com/hebrew/518.htm",
+      "scope": "Strong’s/NAS lexical material and BDB hypothetical-if section; modern topical article not used."
+    },
+    {
+      "url": "https://biblehub.com/bdb/4820.htm",
+      "scope": "Full short mirmah lexical entry; deceit and treachery, explicitly citing Genesis 27:35."
+    },
+    {
+      "url": "https://biblehub.com/bdb/6117.htm",
+      "scope": "Full short aqab entry; heel association and overreaching sense explicitly at Genesis 27:36."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/27-35.htm",
+      "scope": "Actual be-mirmah form and deceitful taking of the blessing."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/27-36.htm",
+      "scope": "Actual Jacob/overreaching wordplay and distinct birthright/blessing terms."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/27-40.htm",
+      "scope": "Actual sword, service, restless/rebel and breaking-the-yoke wording, with primary translation differences."
+    }
+  ],
+  "sourceLimits": [
+    "The NET Genesis 27 print endpoint was inaccessible; the non-print endpoint succeeded and was read completely.",
+    "BDB H5921 returned forms only, not a semantic entry. Actual Hebrew, the accessible BDB H5324 entry and Strong’s/NAS lexical material support the spatial wording check.",
+    "NET Genesis 27:44 asserts that Jacob never sees Rebekah again; this exceeds the explicit narrative. Only the unrecorded reunion and later twenty-year absence may be stated appropriately.",
+    "NET Genesis 27:40 speculates about the fall of Jerusalem; 2 Kings 8:20–22 provides an explicit earlier Edomite revolt for a contextual connection.",
+    "NET Genesis 28:11 speculates about magical stone use and Jacob’s monotheistic commitment; neither is treated as explicit narrative fact.",
+    "External scholarly articles cited in translator notes have not been independently read."
+  ],
+  "humanTheologicalReview": "pending",
+  "release": "local-preview-only",
+  "resolvedCorrections": [
+    {
+      "passage": "Genesis 28:15",
+      "finding": "Genesis 35:3 is spoken before departure and arrival at Bethel, not at Bethel.",
+      "resolution": "Final draft says In Genesis 35:3, before returning to Bethel. Reread against Genesis 35:1–7."
+    }
+  ]
+}

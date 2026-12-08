@@ -1,0 +1,282 @@
+{
+  "reviewDate": "2026-11-09",
+  "reviewedAt": "2026-11-10T02:32:07.663576+00:00",
+  "reviewer": "Independent AI reviewer /root/genesis6_evidence",
+  "status": "editorial-draft",
+  "humanTheologicalReview": "pending",
+  "decision": "passed-independent-ai-review-for-preview",
+  "scope": "Every one of the 35 units and 70 paragraphs was independently read; all subsequent prose revisions were reread. Approval is for the exact listed bytes for local preview integration only.",
+  "drafts": [
+    {
+      "file": "genesis-21.json",
+      "filename": "genesis-21.json",
+      "bookIndex": 0,
+      "chapter": 21,
+      "writer": "AI drafting agent /root/genesis13_14",
+      "sha256": "b49b0338fa1fb9ff98fbb37f8d87b7525908b054de11143bc8f29cf3986284d1",
+      "sections": 20,
+      "expectedVerses": 34,
+      "coveredVerses": 34,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1971,
+      "wordCountMethod": "Whitespace-delimited paragraph words, excluding titles and metadata.",
+      "reviewedRanges": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          14,
+          14
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          17,
+          17
+        ],
+        [
+          18,
+          19
+        ],
+        [
+          20,
+          21
+        ],
+        [
+          22,
+          22
+        ],
+        [
+          23,
+          24
+        ],
+        [
+          25,
+          26
+        ],
+        [
+          27,
+          27
+        ],
+        [
+          28,
+          30
+        ],
+        [
+          31,
+          32
+        ],
+        [
+          33,
+          34
+        ]
+      ],
+      "editorialFlags": []
+    },
+    {
+      "file": "genesis-22.json",
+      "filename": "genesis-22.json",
+      "bookIndex": 0,
+      "chapter": 22,
+      "writer": "AI drafting agent /root/genesis15_16",
+      "sha256": "206ec785217915954673196bec678f5c37a4f7beabddf1ea28ddc5675b711b09",
+      "sections": 15,
+      "expectedVerses": 24,
+      "coveredVerses": 24,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1587,
+      "wordCountMethod": "Whitespace-delimited paragraph words, excluding titles and metadata.",
+      "reviewedRanges": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          14,
+          14
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          17,
+          17
+        ],
+        [
+          18,
+          18
+        ],
+        [
+          19,
+          19
+        ],
+        [
+          20,
+          22
+        ],
+        [
+          23,
+          24
+        ]
+      ],
+      "editorialFlags": []
+    }
+  ],
+  "totals": {
+    "chapters": 2,
+    "units": 35,
+    "verses": 58,
+    "paragraphs": 70,
+    "paragraphWords": 3558
+  },
+  "requiredCorrections": [],
+  "resolvedCorrections": [
+    {
+      "passage": "Genesis 21:9",
+      "origin": "Parent; independently confirmed",
+      "resolution": "Removed an unnecessary hypothetical assault contrast while retaining the uncertain precise action and reasoned mocking preference."
+    },
+    {
+      "passage": "Genesis 21:15–16,18–19,20–21,27",
+      "origin": "Writer self-check; independently reviewed; 18–19 wording also flagged by independent reviewer",
+      "resolution": "Smoothed the Hagar/future wording, made care and later life affirmative, and removed a title suggesting unreported public witnesses."
+    },
+    {
+      "passage": "Genesis 22:6–8,9–10,14,18",
+      "origin": "Parent; independently confirmed",
+      "resolution": "Explained contextual provision, Isaac’s unreported response, Moriah’s regional/mountain link, and collective offspring/Christian fulfillment affirmatively while preserving the interpretive limits."
+    },
+    {
+      "passage": "Genesis 22:23–24 and net22 source",
+      "origin": "Parent; independently confirmed",
+      "resolution": "Uses twelve named children and the accessible classic NET passage URL. BDB H4601 also supports the relevant Maacah’s masculine classification, but the prose does not depend on it."
+    }
+  ],
+  "actualChecks": [
+    "Read the current continuation direction, all 58 bundled BSB verses in Genesis 21–22, and every draft unit. Independently read all final changed paragraphs after the writers’ freeze. Notes use the actual verses and named people, with later canonical connections identified as such.",
+    "Genesis 21:1–13: checked promised timing, paqad’s attentive action, eighth-day circumcision, the laughter sequence, household inheritance, and both sons’ futures against Genesis 16–18 and the whole chapter. Read NET 21, BDB H6711, Hebrew 21:1,9, and Greek Galatians 4:29. Metsaheq is a Piel participle with a contextual range; Galatians 4:21–31 supplies a later persecution/covenant interpretation, giving hostile mocking a reasoned preference without invented details or conflating all lexical senses.",
+    "Genesis 21:14–21: verified ages directly from Genesis 16:16,17:24–25,21:5,8. Ishmael was about fourteen at Isaac’s birth and older at the unspecified weaning/expulsion. NET 21:15 note29 incorrectly labels him thirteen at the wilderness event; that source error is not adopted. Hagar’s anguish, God hearing the boy, the hearing-name connection to16:11, opened eyes and actual water care, subsequent archery and marriage follow the text. No infant-carrying, newly created well, exact age, or invented prayer is asserted.",
+    "Genesis 21:22–34: reread Genesis 20 for the king’s kindness, sibling deception and prayer; checked recognition, oath, grievance, gift, seven lambs and well testimony in the chapter. BDB H884/H7650 and NET 21 support the oath/seven name wordplay without a universal numerological rule. Hebrew 21:33 confirms El Olam. Tamarisk and residence are not inflated into an unreported ritual or certain Philistine chronology.",
+    "Genesis 22:1–12: checked nasah in BDB H5254/Hebrew 22:1 and yachid in BDB H3173/Hebrew 22:2; Isaac’s unique promised-heir role is set alongside the living Ishmael. Read Genesis 17/21, Hebrews 11:17–19, James 2:14–26 and Genesis 15:6 for the precise faith, figurative restoration and action connections. Isaac’s age and response remain unreported. The full ordeal includes the actual prohibition against harm; Deuteronomy 12:29–32 and Jeremiah 7:30–34 provide explicit later child-sacrifice prohibitions, not permission to imitate the threatened act.",
+    "Genesis 22:13–19: verified explicit ram-for-son substitution and Romans 8:31–39 as a later Christian connection with Isaac’s survival/Christ’s death distinguished. BDB H7200, Hebrew 22:8 and NET 22 support contextual see/provide and the ambiguous provision/appearance saying. Read 2 Chronicles3:1–2 for the Moriah link, retaining Genesis’s region/unnamed-mountain distinction. Hebrews 6:13–20 directly interprets the divine oath. Hebrew 22:17/NET 22 support seed and gate/stronghold meanings; Genesis 12/15 and Galatians 3:6–18 support prior promise and later Christ-centered fulfillment without denying collective Hebrew usage.",
+    "Genesis 22:20–24: checked every genealogical unit against Genesis 11:26–32 and24:15–28,50–67. Eight sons through Milcah plus four children through Reumah, Kemuel/Aram, Bethuel/Rebekah, and the transition to Isaac’s marriage are accurately explained. No invented ethnic identification, age, or twelve-fold typology is added.",
+    "Independent validate() passed both frozen drafts: 20/15 units and 34/24 verses respectively, all source IDs resolve, two substantive paragraphs per unit, no missing or duplicate verses and no editorial flags. Exact SHA-256 values match the writers’ final freezes. Compared all 70 normalized paragraphs with one another and 22 saved close-reading files: no duplicates. Compared twelve-word windows with all 1,190 local chapter-essay JSON files excluding index: no matches.",
+    "Validated this review using review_entries and rechecked the recorded hashes. Wrote only scratch research/validation/review files; no app edits, integration, UI tests, packaging, deployment, or runtime text generation were performed by this reviewer."
+  ],
+  "checkedSources": [
+    "https://classic.net.bible.org/bible.php?book=Gen&chapter=21",
+    "https://classic.net.bible.org/passage.php?passage=gen+22",
+    "https://biblehub.com/bdb/6711.htm",
+    "https://biblehub.com/bdb/884.htm",
+    "https://biblehub.com/bdb/7650.htm",
+    "https://biblehub.com/bdb/5254.htm",
+    "https://biblehub.com/bdb/3173.htm",
+    "https://biblehub.com/bdb/7200.htm",
+    "https://biblehub.com/bdb/4601.htm",
+    "https://biblehub.com/text/genesis/21-1.htm",
+    "https://biblehub.com/text/genesis/21-9.htm",
+    "https://biblehub.com/text/genesis/21-33.htm",
+    "https://biblehub.com/text/genesis/22-1.htm",
+    "https://biblehub.com/text/genesis/22-2.htm",
+    "https://biblehub.com/text/genesis/22-8.htm",
+    "https://biblehub.com/text/genesis/22-17.htm",
+    "https://biblehub.com/text/galatians/4-29.htm"
+  ],
+  "checkedBundledScripture": {
+    "file": "/Users/alexanderraspberry/Documents/Codex/2026-09-29/ok/aperio-ios/Aperio/Content/data/bible.json",
+    "passages": [
+      "Genesis 21–22 (all verses)",
+      "Genesis 11:26–32",
+      "Genesis 12:1–9",
+      "Genesis 15:1–6",
+      "Genesis 16:7–16",
+      "Genesis 17:9–27",
+      "Genesis 18:9–15",
+      "Genesis 20",
+      "Genesis 24:1–9,15–28,50–67",
+      "Genesis 25:7–18",
+      "Genesis 26:12–33",
+      "Galatians 3:6–18;4:21–31",
+      "Hebrews 6:13–20;11:8–22",
+      "James 1:12–18;2:14–26",
+      "2 Chronicles3:1–2",
+      "Romans 8:31–39",
+      "John 1:29–36",
+      "Deuteronomy 12:29–32",
+      "Leviticus 18:21",
+      "Jeremiah 7:30–34",
+      "Psalm 90:1–4"
+    ],
+    "method": "Actual bundled Scripture text read directly; not a claim that every corresponding Scripture web URL was fetched. Some passages were researched but not used in the final notes."
+  },
+  "sourceResearchRecord": "genesis-21-22-reviewer-source-research.json",
+  "validationRecord": "genesis-21-22-reviewer-validation.json",
+  "limitations": [
+    "Human theological review remains pending; independent AI review is not human approval.",
+    "The NET21 age discrepancy was resolved against the chapter chronology rather than copied. Legacy NET endpoints/classic22 chapter endpoint and Hebrew22:14/BDB5769 requests failed; successful alternatives are listed, and no successful reading of failed pages is claimed.",
+    "Overlap checking is limited to exact normalized spans in the local corpus; not comprehensive plagiarism certification.",
+    "Approval covers local preview integration of these exact bytes only; mobile/public release remains on hold."
+  ]
+}

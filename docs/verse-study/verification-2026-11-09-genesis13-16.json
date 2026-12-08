@@ -1,0 +1,115 @@
+{
+  "date": "2026-11-09",
+  "verifiedAt": "2026-11-09T20:10:42.503062-05:00",
+  "scope": "Genesis 6 cross-Scripture revision plus Genesis 13–16 close-reading batch, local iOS preview only",
+  "coverage": {
+    "targetBooks": 66,
+    "targetChapters": 1189,
+    "targetVerses": 31102,
+    "reviewedChapters": 18,
+    "reviewedVerses": 470,
+    "reviewedUnits": 273,
+    "remainingChapters": 1171,
+    "completedBooks": []
+  },
+  "exactManifestSha256": "dae811f08a3effd20ae6278ab4ff9bebdfba559d11c06204f8fff6a3250428d6",
+  "independentReviewRecords": [
+    "docs/verse-study/reviews/genesis-6-cross-scripture-independent-review.json",
+    "docs/verse-study/reviews/genesis-13-16-independent-review.json"
+  ],
+  "genesis6Revision": {
+    "previousSha256": "1deb5a7a368fa08db73dc4757d9054f61607b03beebd39763b15da82422b043f",
+    "currentSha256": "6c22e1816bf35f94aa4454f6a327840018d77f28eed1dd88a3859beefc75e82f",
+    "changedUnits": [
+      [
+        1,
+        2
+      ],
+      [
+        4,
+        4
+      ]
+    ],
+    "unchangedUnits": 15,
+    "integration": "Parent explicitly checked old bytes against preserved snapshot and baseline hash before installing exact reviewed revision; previous review retained."
+  },
+  "checks": [
+    {
+      "check": "Independent AI content review",
+      "result": "passed",
+      "scope": "Every Genesis 13–16 unit and both changed Genesis 6 units; primary Scripture, original-language and translator sources; explicit versus inferred connections distinguished."
+    },
+    {
+      "check": "Corpus data audit",
+      "result": "passed",
+      "scope": "All 18 files match review hashes; complete ordered coverage, source IDs resolve, no repeated full paragraphs."
+    },
+    {
+      "check": "Swift VerseStudyTests",
+      "result": "passed",
+      "tests": 8,
+      "failures": 0,
+      "time": "2026-11-09 20:09 EST",
+      "scope": "Includes every bundled close-reading chapter, once-only display groups, combined/omitted translation rows and fallback behavior."
+    },
+    {
+      "check": "Debug simulator build",
+      "result": "passed",
+      "log": "/tmp/aperio-genesis13-16-preview-build.log"
+    },
+    {
+      "check": "Compiled resource comparison",
+      "result": "passed",
+      "scope": "Built manifest equals source; all 18 built chapters match reviewed hashes."
+    },
+    {
+      "check": "Simulator install and normal-profile launch",
+      "result": "passed",
+      "device": "F94E7BC9-8147-43D1-A576-8784BE142410",
+      "launchPID": 57084,
+      "version": "2.0.2",
+      "build": "33"
+    },
+    {
+      "check": "Visual UI inspection",
+      "result": "not rerun",
+      "reason": "Content-only batch; no new visual pass claimed."
+    },
+    {
+      "check": "git diff --check",
+      "result": "passed",
+      "scope": "Native and Site checkouts after documentation updates"
+    }
+  ],
+  "environmentNote": "Initial restricted simulator query could not access CoreSimulator. Authorized normal Xcode access succeeded. Tests, build, install and launch used that access.",
+  "nextChapters": [
+    {
+      "bookIndex": 0,
+      "book": "Genesis",
+      "chapter": 17,
+      "verses": 27
+    },
+    {
+      "bookIndex": 0,
+      "book": "Genesis",
+      "chapter": 18,
+      "verses": 33
+    },
+    {
+      "bookIndex": 0,
+      "book": "Genesis",
+      "chapter": 19,
+      "verses": 38
+    },
+    {
+      "bookIndex": 0,
+      "book": "Genesis",
+      "chapter": 20,
+      "verses": 18
+    }
+  ],
+  "publication": "Local simulator preview only; no archive, store upload, submission, public Site deployment, or Android app change.",
+  "humanTheologicalReview": "pending",
+  "automation": "No recurring automation enabled or resumed. Current continuation request recorded.",
+  "legacyEssayFollowups": "Older Genesis 6 and 9 essay issues remain separate recorded follow-ups; this revision changes the dedicated verse notes only."
+}

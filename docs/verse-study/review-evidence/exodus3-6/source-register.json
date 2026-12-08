@@ -1,0 +1,12 @@
+{
+  "purpose": "Shared research starting points, not evidence of reading or approval",
+  "primary": "primary-scripture.json",
+  "translatorSources": {
+    "3": "https://classic.net.bible.org/bible.php?book=Exo&chapter=3",
+    "4": "https://classic.net.bible.org/bible.php?book=Exo&chapter=4",
+    "5": "https://classic.net.bible.org/bible.php?book=Exo&chapter=5",
+    "6": "https://classic.net.bible.org/bible.php?book=Exo&chapter=6"
+  },
+  "priorExodusEvidence": "../genesis49-50-exodus1-2/exodus-1-2-checks.json",
+  "note": "Reuse verified references where relevant, but every writer and independent reviewer must actually inspect supporting text; register entries alone are not verification."
+}

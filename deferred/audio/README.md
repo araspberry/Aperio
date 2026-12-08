@@ -1,0 +1,1 @@
+Audio narration deferred at owner request November 13, 2026. These sources, catalog, and prior UI scenarios are preserved for future work and excluded from the app target/resources. Build 35 removes the reader audio controls and background audio capability. Home motion covers are unaffected.

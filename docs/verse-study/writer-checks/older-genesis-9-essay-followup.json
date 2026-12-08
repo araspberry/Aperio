@@ -1,0 +1,26 @@
+{
+  "recordedAt": "2026-11-09T13:43:17.196271+00:00",
+  "status": "follow-up only; no existing essay changed",
+  "issues": [
+    {
+      "file": "/Users/alexanderraspberry/Documents/Codex/2026-09-29/ok/aperio-ios/Aperio/Content/data/commentary/genesis-9.json",
+      "jsonPath": "modes.scholarly.overview[2]",
+      "exactExcerpt": "The Noahic covenant represents the first explicit use of *berit* (\"covenant\") in Scripture",
+      "issue": "Misplaces the first explicit occurrence if describing Genesis9; Genesis6:18 already uses covenant. Revise to distinguish initial announcement from later fuller statement.",
+      "checkedReferences": [
+        "https://biblehub.com/bsb/genesis/6.htm",
+        "https://biblehub.com/bsb/genesis/9.htm"
+      ]
+    },
+    {
+      "file": "/Users/alexanderraspberry/Documents/Codex/2026-09-29/ok/aperio-ios/Aperio/Content/data/commentary/genesis-9.json",
+      "jsonPath": "modes.prophetic.overview[3]",
+      "exactExcerpt": "The bow, an instrument of war, now hangs in the heavens aimed not at earth but toward heaven itself, as though God absorbs His own arrows of judgment.",
+      "issue": "Treats a developed theological image as if supplied by the passage. qeshet weapon sense is real; direction/absorbing arrows not stated. Label any retained connection as later imaginative interpretation, with supporting source, and acknowledge weapon-bow interpretation is debated.",
+      "checkedReferences": [
+        "https://biblehub.com/bdb/7198.htm",
+        "https://bible.org/sites/bible.org/resources/netbible/gen9_notes.htm"
+      ]
+    }
+  ]
+}

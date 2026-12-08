@@ -1,0 +1,132 @@
+{
+  "date": "2026-11-10",
+  "verifiedAt": "2026-11-10T19:59:38.295674+00:00",
+  "triggeredAt": "2026-11-10T19:47:32.654Z",
+  "scope": "Genesis 41–42 saved close-reading commentary; local iOS preview only",
+  "batchSizing": "Two chapters, 95 verses, resumed from preserved drafts/research after earlier reported usage failures. Same existing writers and reviewer used.",
+  "coverage": {
+    "targetBooks": 66,
+    "targetChapters": 1189,
+    "targetVerses": 31102,
+    "reviewedChapters": 44,
+    "reviewedVerses": 1363,
+    "reviewedUnits": 744,
+    "remainingChapters": 1145,
+    "completedBooks": []
+  },
+  "exactManifestSha256": "49288a42a4d88cee6b6210867ea4f02964ad983507ace370263105c2d663a3ee",
+  "batch": {
+    "chapters": 2,
+    "units": 48,
+    "verses": 95,
+    "paragraphs": 96,
+    "paragraphWords": 5118
+  },
+  "independentReviewRecords": [
+    {
+      "file": "docs/verse-study/reviews/genesis-41-42-independent-review.json",
+      "sha256": "7209c43bfef1fa19f42ee84d6489d5af57546d99752882e30f2c9af804d302c8"
+    }
+  ],
+  "checks": [
+    {
+      "check": "Independent AI content review",
+      "result": "passed",
+      "scope": "Every new unit, paragraph and source entry read; all final corrections reread and exact frozen hashes sealed. No unresolved required corrections. Human theological review pending."
+    },
+    {
+      "check": "Parent content reading",
+      "result": "passed",
+      "scope": "All 48 units / 96 paragraphs and 40 source entries read; eight final revised Genesis 41 units and both Genesis 42 refinements reread. Both full writer records, the full independent review, reviewer validation and source-evidence records read. Actual primary-source checks and limitations preserved."
+    },
+    {
+      "check": "Exact-byte integration and corpus audit",
+      "result": "passed",
+      "scope": "All 44 saved chapters match recorded independent-review hashes, complete ordered coverage and resolved source IDs. No duplicate paragraphs. Final drafts, review and evidence copies verified byte for byte."
+    },
+    {
+      "check": "Integration pipeline regression tests",
+      "result": "passed",
+      "tests": 10,
+      "failures": 0,
+      "log": "docs/verse-study/review-evidence/genesis41-42/aperio-genesis41-42-pipeline-tests.log"
+    },
+    {
+      "check": "Swift VerseStudyTests",
+      "result": "passed",
+      "tests": 8,
+      "failures": 0,
+      "log": "docs/verse-study/review-evidence/genesis41-42/aperio-genesis41-42-content-tests.log"
+    },
+    {
+      "check": "Debug simulator build",
+      "result": "passed",
+      "log": "docs/verse-study/review-evidence/genesis41-42/aperio-genesis41-42-preview-build.log"
+    },
+    {
+      "check": "Compiled resource comparison",
+      "result": "passed",
+      "scope": "Built manifest equals source; all 44 compiled chapter files match reviewed source hashes.",
+      "record": "docs/verse-study/review-evidence/genesis41-42/compiled-resource-check.json"
+    },
+    {
+      "check": "Simulator installation and normal-profile launch",
+      "result": "passed",
+      "device": "F94E7BC9-8147-43D1-A576-8784BE142410",
+      "launchPID": 26733,
+      "version": "2.0.2",
+      "build": "33",
+      "note": "Installation exit 0 confirmed before launch exit 0. Existing local profile preserved. No fresh visual inspection or complete UI-suite pass claimed."
+    },
+    {
+      "check": "Preexisting work preservation and whitespace",
+      "result": "passed",
+      "scope": "All 14 files in the resumed current baseline retain exact hashes, including approved olive/frameless near-white Strong’s popup and preexisting tracked native/Site changes. Native and Site git diff --check passed.",
+      "record": "docs/verse-study/review-evidence/genesis41-42/preservation-check.json"
+    },
+    {
+      "check": "Visual UI inspection",
+      "result": "not rerun",
+      "reason": "Content-only batch; existing rendering tests passed and the checked bundle was installed and launched. No fresh visual or complete UI-suite claim."
+    }
+  ],
+  "reviewEvidenceDirectories": [
+    "docs/verse-study/review-evidence/genesis41-42"
+  ],
+  "nextChapters": [
+    {
+      "bookIndex": 0,
+      "book": "Genesis",
+      "chapter": 43,
+      "verses": 34
+    },
+    {
+      "bookIndex": 0,
+      "book": "Genesis",
+      "chapter": 44,
+      "verses": 34
+    },
+    {
+      "bookIndex": 0,
+      "book": "Genesis",
+      "chapter": 45,
+      "verses": 28
+    },
+    {
+      "bookIndex": 0,
+      "book": "Genesis",
+      "chapter": 46,
+      "verses": 34
+    }
+  ],
+  "humanTheologicalReview": "pending",
+  "publication": "Local preview only. No archive, version bump, package, store upload/submission, public Site deployment, audience change or Android release.",
+  "newerDirectionPreserved": "Strong’s popup remains Theme.olive (#536143) on frameless #FAFAFA; no UI changes in this batch.",
+  "automation": {
+    "id": "continue-aperio-commentary",
+    "heartbeatProcessed": "2026-11-10T19:47:32.654Z",
+    "changedThisRun": false,
+    "note": "This records the observed heartbeat and completed work, not a separate fresh inspection of scheduler settings or remaining account usage."
+  },
+  "legacyEssayFollowups": "Known older Genesis 6/9 essay issues remain separate; no legacy essay changes."
+}

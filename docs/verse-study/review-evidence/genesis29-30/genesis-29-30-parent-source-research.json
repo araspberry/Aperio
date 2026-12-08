@@ -1,0 +1,122 @@
+{
+  "reviewer": "/root",
+  "recordedAt": "2026-11-10T06:46:02.151324+00:00",
+  "scope": "Parent completed reading all 39 final units, 78 paragraphs and source lists, including the final Dinah source revision; no further corrections.",
+  "bundledScriptureRead": [
+    "Genesis 29:1–35",
+    "Genesis 30:1–43",
+    "Genesis 31:1–16",
+    "Genesis 16:1–6",
+    "Genesis 8:1–3",
+    "Genesis 27:18–36",
+    "Genesis 28:10–15",
+    "Genesis 50:19–21",
+    "Genesis 35:16–20",
+    "Exodus 2:23–25",
+    "Deuteronomy 21:15–17",
+    "Hosea 12:12–13",
+    "Luke 1:24–25",
+    "Ruth 4:11–12",
+    "Genesis 16:7–14",
+    "Genesis 24:10–32",
+    "Genesis 24:50–67",
+    "Genesis 49:8–10",
+    "Matthew 1:1–3",
+    "Genesis 50:19–23",
+    "Genesis 34:1–31",
+    "Genesis 31:38–42",
+    "Deuteronomy 18:9–14",
+    "Song of Solomon 7:11–13"
+  ],
+  "webSourcesRead": [
+    {
+      "url": "https://classic.net.bible.org/bible.php?book=Gen&chapter=29&mode=print",
+      "scope": "Complete chapter and translator/study notes; later notes retrieved in follow-up open."
+    },
+    {
+      "url": "https://classic.net.bible.org/bible.php?book=Gen&chapter=30&mode=print",
+      "scope": "Complete chapter and translator/study notes; later notes retrieved in follow-up open."
+    },
+    {
+      "url": "https://biblehub.com/bdb/7390.htm",
+      "scope": "Full rak entry; tender/delicate/soft, including Genesis 29:17."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/29-17.htm",
+      "scope": "Actual rakkot form and primary translation alternatives."
+    },
+    {
+      "url": "https://biblehub.com/bdb/8130.htm",
+      "scope": "Sane entry, including passive feminine of wife in Genesis 29:31 and Deuteronomy 21:15–17."
+    },
+    {
+      "url": "https://biblehub.com/bdb/1736.htm",
+      "scope": "Full mandrake entry; historical association with love and procreation, not modern medical evidence."
+    },
+    {
+      "url": "https://biblehub.com/bdb/5172.htm",
+      "scope": "Full nachash entry, including divination/omen observation at Genesis 30:27."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/30-22.htm",
+      "scope": "Hebrew remembering, listening, opening womb."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/30-33.htm",
+      "scope": "Actual goat and lamb categories and accountability wording."
+    },
+    {
+      "url": "https://biblehub.com/bdb/7411.htm",
+      "scope": "Ramah deceive entry, including Genesis 29:25; distinguished from cast/shoot entry."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/49-8.htm",
+      "scope": "Judah name and actual yodu/praise wordplay."
+    },
+    {
+      "url": "https://biblehub.com/bdb/2082.htm",
+      "scope": "Substantive zabal entry: probable honor/exalt and alternate dwell derivation."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/30-2.htm",
+      "scope": "Actual in-the-place-of-God wording with anokhi pronoun."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/50-19.htm",
+      "scope": "Parallel in-the-place-of-God wording with ani pronoun; distinct revenge/judgment context."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/30-23.htm",
+      "scope": "Actual asaf form in removal-of-reproach naming explanation."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/30-24.htm",
+      "scope": "Actual Joseph name and yosef/jussive adding-another-son wordplay."
+    }
+  ],
+  "sourceLimits": [
+    "NET interpretations assigning a certain private motive to Jacob or declaring Laban’s deception to be God’s discipline were not adopted as explicit narrative statements.",
+    "NET Genesis 30 note 50 says all Jacob’s children were born within seven years; Benjamin is later in Genesis 35. No blanket chronology adopted.",
+    "NET Genesis 30 note 78 swaps lamb/goat categories in its literal gloss; checked against actual Hebrew and bundled BSB.",
+    "No external scholarly articles cited within translator notes independently read.",
+    "Historical mandrake associations and reported rod practices do not establish a scientific mechanism or medical advice."
+  ],
+  "humanTheologicalReview": "pending",
+  "release": "local-preview-only",
+  "draftReading": {
+    "chapters": [
+      29,
+      30
+    ],
+    "unitsRead": 39,
+    "paragraphsRead": 78,
+    "sourcesListsRead": true,
+    "writerCheckRecordsRead": true,
+    "parentCorrectionsRequested": [],
+    "independentCorrectionVerified": "Genesis 30:19–21 explicitly names Genesis 34 and adds gen34 source ID; parent read the final revision and all Genesis 34.",
+    "frozenDraftHashes": {
+      "genesis-29.json": "d78c3c5782f6a4bf037de3ac8d06fed01da06aec0b53f4754406f5f7f75a9ebb",
+      "genesis-30.json": "b174667c3f0e9d77c5d35609673d504823fd1d6dcf8a1dd24b8653d7e449b539"
+    }
+  }
+}

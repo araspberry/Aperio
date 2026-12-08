@@ -1,0 +1,175 @@
+{
+  "checkedAt": "2026-11-10T20:57:01.333383+00:00",
+  "reviewer": "Independent AI reviewer /root/genesis6_evidence",
+  "status": "completed-independent-review",
+  "instructionsRead": "Current native continuation through Genesis42, owner scholarly/relatable voice, approved frameless olive/near-white word popup and release hold.",
+  "bundledScripture": {
+    "file": "aperio-ios/Aperio/Content/data/bible.json",
+    "passages": [
+      "Genesis43:1–34",
+      "Genesis44:1–34",
+      "Genesis17:1–8",
+      "Genesis28:1–5",
+      "Genesis35:9–15",
+      "Genesis37:18–35",
+      "Genesis42:13–38",
+      "Genesis45:1–15",
+      "Mark10:35–45",
+      "Hebrews7:20–28",
+      "Genesis40:5–8",
+      "Genesis41:14–16",
+      "Genesis46:19–22",
+      "Genesis49:8–12",
+      "Hebrews7:11–19",
+      "Leviticus19:26",
+      "Deuteronomy18:9–14",
+      "1Samuel18:1–4",
+      "1Kings3:24–27",
+      "Genesis41:25–32",
+      "Genesis37:1–17",
+      "Genesis42:1–12",
+      "1Kings3:16–28"
+    ],
+    "method": "Directly read actual bundled BSB; corresponding public URLs not asserted fetched."
+  },
+  "sources": [
+    {
+      "url": "https://classic.net.bible.org/bible.php?book=Gen&chapter=43",
+      "status": "read",
+      "checked": "Full text and all58 translator notes; report differences, surety, compassion, seating and drinking."
+    },
+    {
+      "url": "https://classic.net.bible.org/bible.php?book=Gen&chapter=44&mode=print",
+      "status": "read",
+      "checked": "Full text and all53 notes; staged accusation, reduced penalty, Judah speech, substitute offer."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/43-9.htm",
+      "status": "read",
+      "checked": "Actual personal surety and lifelong blame wording."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/43-14.htm",
+      "status": "read",
+      "checked": "Actual ElShaddai and rahamim prayer for mercy; bereavement statement."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/43-30.htm",
+      "status": "read",
+      "checked": "Actual rahamaw compassion/affection and weeping, same lexeme as43:14."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/43-34.htm",
+      "status": "read",
+      "checked": "Actual drink and shakar form, fivefold portion, rendered intoxication/drinking freely in translations."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/44-33.htm",
+      "status": "read",
+      "checked": "Actual tahat in place of; Judah volunteers servitude for Benjamin."
+    },
+    {
+      "url": "https://biblehub.com/bdb/6148.htm",
+      "status": "read",
+      "checked": "Named arab surety entry explicitly43:9 and44:32; no automatic death pledge."
+    },
+    {
+      "url": "https://biblehub.com/bdb/5172.htm",
+      "status": "read",
+      "checked": "Named nahash divination range; historical hydromancy gloss distinguished from actual narrated practice."
+    },
+    {
+      "url": "https://biblehub.com/bdb/7937.htm",
+      "status": "read",
+      "checked": "Named shakar drinking/intoxication range explicitly43:34; no sanitizing denial of intoxication."
+    },
+    {
+      "url": "https://biblehub.com/bdb/7356.htm",
+      "status": "read",
+      "checked": "Substantive rahamim compassion entry explicitly43:14/30; morphology and same lexeme without etymological theology."
+    },
+    {
+      "url": "https://biblehub.com/bdb/7706.htm",
+      "status": "read",
+      "checked": "Shaddai etymology disputed; actual patriarchal-name uses17:1,28:3,35:11,43:14."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/44-16.htm",
+      "status": "read",
+      "checked": "Judah says God has found iniquity; actual found/cup repetition and no admission that they planted or stole it."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/44-30.htm",
+      "status": "read",
+      "checked": "Actual life bound to life language and relative-position youngster term; no fixed childhood age follows."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/44-32.htm",
+      "status": "read",
+      "checked": "Repeated personal guarantee and lifelong blame matches43:9; no explicit death-penalty promise."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/44-5.htm",
+      "status": "read",
+      "checked": "Actual infinitive-absolute plus verb divination expression; scripted speech identified, no narrated procedure."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/44-12.htm",
+      "status": "read",
+      "checked": "Actual search oldest to youngest and niphal finding the cup; compares 44:16 lexical finding."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/44-15.htm",
+      "status": "read",
+      "checked": "Actual emphatic nachash divination claim in Joseph’s speech."
+    },
+    {
+      "url": "https://biblehub.com/text/deuteronomy/18-10.htm",
+      "status": "read",
+      "checked": "Actual matching nachash verb among the prohibited omen/divination practices."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/43-23.htm",
+      "status": "read",
+      "checked": "Actual shalom and steward assurance/payment/Simeon release."
+    },
+    {
+      "url": "https://biblehub.com/text/1_kings/3-26.htm",
+      "status": "read",
+      "checked": "Actual nikhmeru rachameha compassion phrase parallels Genesis43:30 with feminine suffix."
+    },
+    {
+      "url": "https://biblehub.com/bdb/5315.htm",
+      "status": "read",
+      "checked": "Substantive named nephesh entry, especially life sense explicitly citing Genesis44:30; no full anthropology doctrine inferred."
+    }
+  ],
+  "sourceLimits": [
+    "NET43 print endpoint failed; ordinary endpoint supplied all primary text and all58 notes, read in overlapping opens.",
+    "NET44 note16 apparently omits not while explaining the reduced penalty; actual text controls. Note19 asserts Joseph’s complete private test motive more confidently than narration.",
+    "NET43 note16 turns lifelong blame into a definite life-for-life pledge; actual43:9 does not prescribe that penalty. Note38 first-providence claim unnecessary and overbroad.",
+    "BDB7356 has an incidental 2Kings3:26 reference where the relevant maternal-compassion passage is1Kings3:26; the actual 1Kings3:24–27 primary text was then checked; that confirms compassion wording and the correction of the book reference."
+  ],
+  "draftReview": {
+    "genesis44": {
+      "sha256AtRead": "99b1dba44a10438d7203dc248bd86863e30d404de55464b68e6629d7d80367f1",
+      "units": 16,
+      "paragraphs": 32,
+      "sourceEntries": 22,
+      "result": "Complete independent content/source reading, final revisions and complete writer record accepted. Final exact bytes validated after parent and both writers confirmed full-batch freeze. No unresolved required correction; human theological review pending."
+    },
+    "genesis43": {
+      "sha256AtRead": "3f11d9acd12160e20c73dcc868280df89502493247dd45dd03fb0377d906ada0",
+      "units": 18,
+      "paragraphs": 36,
+      "sourceEntries": 17,
+      "result": "Complete independent content/source reading, final revisions and complete writer record accepted. Final exact bytes validated after parent and both writers confirmed full-batch freeze. No unresolved required correction; human theological review pending."
+    }
+  },
+  "parentFreezeEvidence": "Parent and both writers confirmed final freeze on the exact recorded draft/check-record hashes. Writer records intentionally preserve their historical awaiting-freeze wording; subsequent explicit messages authorize this final review.",
+  "finalHashes": {
+    "43": "3f11d9acd12160e20c73dcc868280df89502493247dd45dd03fb0377d906ada0",
+    "44": "99b1dba44a10438d7203dc248bd86863e30d404de55464b68e6629d7d80367f1"
+  },
+  "freeze": "Parent and both writers confirmed full final freeze. Reviewer read both complete writer records, reread the final prose/source changes, and verified exact bytes, ordered coverage, source IDs, paragraph counts and limited local overlap."
+}

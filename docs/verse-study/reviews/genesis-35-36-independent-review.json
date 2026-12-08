@@ -1,0 +1,288 @@
+{
+  "reviewDate": "2026-11-10",
+  "reviewedAt": "2026-11-10T09:51:11.535113+00:00",
+  "reviewer": "Independent AI reviewer /root/genesis6_evidence",
+  "status": "editorial-draft",
+  "humanTheologicalReview": "pending",
+  "decision": "passed-independent-ai-review-for-preview",
+  "scope": "Every unit, paragraph and source entry independently read, including the final source-label refinements. Approval covers only the listed exact bytes for local preview integration. Parent and both writers confirmed full-batch freeze before sealing.",
+  "drafts": [
+    {
+      "file": "genesis-35.json",
+      "filename": "genesis-35.json",
+      "bookIndex": 0,
+      "chapter": 35,
+      "writer": "AI drafting agent /root/genesis13_14",
+      "sha256": "8ea10baa76c1ffe9586edf8780f4fed35a289d67167612ecdde6709cb513103f",
+      "sections": 15,
+      "expectedVerses": 29,
+      "coveredVerses": 29,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1553,
+      "wordCountMethod": "Whitespace-delimited paragraph words; titles and metadata excluded.",
+      "reviewedRanges": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          13,
+          15
+        ],
+        [
+          16,
+          17
+        ],
+        [
+          18,
+          18
+        ],
+        [
+          19,
+          20
+        ],
+        [
+          21,
+          22
+        ],
+        [
+          23,
+          26
+        ],
+        [
+          27,
+          27
+        ],
+        [
+          28,
+          29
+        ]
+      ],
+      "editorialFlags": [],
+      "sourceCount": 30
+    },
+    {
+      "file": "genesis-36.json",
+      "filename": "genesis-36.json",
+      "bookIndex": 0,
+      "chapter": 36,
+      "writer": "AI drafting agent /root/genesis15_16",
+      "sha256": "dceaf0148ad32890cef320b6264f8e49e97d5cbb78357b515959613cb9777353",
+      "sections": 19,
+      "expectedVerses": 43,
+      "coveredVerses": 43,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1954,
+      "wordCountMethod": "Whitespace-delimited paragraph words; titles and metadata excluded.",
+      "reviewedRanges": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          9,
+          12
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          17,
+          19
+        ],
+        [
+          20,
+          21
+        ],
+        [
+          22,
+          23
+        ],
+        [
+          24,
+          24
+        ],
+        [
+          25,
+          26
+        ],
+        [
+          27,
+          30
+        ],
+        [
+          31,
+          31
+        ],
+        [
+          32,
+          34
+        ],
+        [
+          35,
+          35
+        ],
+        [
+          36,
+          38
+        ],
+        [
+          39,
+          39
+        ],
+        [
+          40,
+          43
+        ]
+      ],
+      "editorialFlags": [],
+      "sourceCount": 21
+    }
+  ],
+  "totals": {
+    "chapters": 2,
+    "units": 34,
+    "verses": 72,
+    "paragraphs": 68,
+    "paragraphWords": 3507
+  },
+  "requiredCorrections": [],
+  "resolvedCorrections": [
+    {
+      "passage": "Genesis 35 source metadata",
+      "origin": "Parent and writer label refinements",
+      "resolution": "Reread the explicit Genesis 35 source label and the expanded Genesis 37 label identifying Joseph’s age and arrival in Egypt. Checked the latter against the actual chapter narrative. No reader prose changed after independent reading."
+    }
+  ],
+  "actualChecks": [
+    "Read the current native continuation/checkpoint, all 72 bundled BSB verses, complete NET Genesis 35 and 36 text and translator/study notes, and every one of the 34 units / 68 paragraphs and both source lists. The explanations remain substantial and passage-specific, including the genealogies. No unresolved content corrections remain.",
+    "Genesis 35:1–15: checked the Bethel return, vow and removal of foreign gods against Genesis 28 and 31. The actual terror wording and Genesis 49’s judgment preserve the distinction between protection and endorsement of the Shechem massacre. Actual Hebrew and BDB support El-bethel, Bethel and Allon-bacuth. Deborah’s nurse identification is checked against Genesis 24:59, without supplying her age or unreported arrival in Jacob’s household. The renewed Israel naming is related to Genesis 32 without assuming Jacob ceases to be used. El Shaddai is a traditional title rather than a certain etymological argument; actual Genesis 17, 28 and 48 support the promise connections. The stone, drink offering and oil follow the actual narrative without an invented liquid or ritual mechanism.",
+    "Genesis 35:16–29: Rachel’s earlier prayer, difficult labor, two names, burial and later remembrance match Genesis 30 and 48. Ben-oni, Benjamin and the right-hand associations were checked in actual Hebrew and BDB without inferring Jacob’s private motive or interpreting the death phrase as an exhaustive anthropology. Reuben’s act and unreported Bilhah response are distinguished from its explicit later consequences in Genesis 49 and 1 Chronicles 5. The Absalom parallel is correctly limited to a possible authority implication, not a proved private motive. The twelve-son maternal list is accurate, and Benjamin’s explicit Canaan birth qualifies the Paddan-aram summary. Isaac’s age, the twins’ birth, Joseph’s ages, seven abundant years, two famine years and Jacob’s age on arrival establish that Isaac’s closing death notice overlaps Joseph’s Egyptian years. The prose explains literary closure without forcing a false sequential chronology.",
+    "Genesis 36:1–19: checked the Edom/red-stew and two-nations connections, every maternal branch and generational relationship, and the actual wife-name differences against Genesis 25, 26 and 28. No alternative-name harmonization is fabricated. The repeated Hebrew daughter is interpreted with 36:24–25 while retaining ancestry limits. The property-driven separation, earlier Seir residence and later territory command fit Genesis 13/33 and Deuteronomy 2. Amalek’s later connection is grounded in Exodus 17 without blaming Timna’s status. Actual alluph and BDB support tribal/clan leadership. Korah’s list difficulty and the Samaritan omission are identified as a reported textual variant, not silently harmonized.",
+    "Genesis 36:20–30: directly compared the Horite branches and names with 1 Chronicles 1 and Deuteronomy 2:12,22. Timna’s connection is presented as the natural reading rather than a proved exhaustive family reconstruction. Repeated Anah names, daughter/children wording and Hivite/Horite labels remain qualified. Actual yemim and its sole occurrence were checked with BDB and NET; hot springs is plausible, not certain, and the KJV mules rendering does not establish invention of mule breeding. The seven branch names and subsequent chiefs are accurately tracked without invented historical timing.",
+    "Genesis 36:31–43: checked the actual kingship comparison and the entire royal sequence against 1 Chronicles 1:43–54. Different fathers/locations do not prove an elective constitution, and no reign dates or chronology are manufactured. Hadad’s Midian/Moab battle is limited to what is reported. The River identification retains uncertainty. Actual Masoretic Hadar, the reported Hadad witnesses and Chronicles’ death notice are distinguished without using the difference to date authorship. The final eleven chiefs are presented by families and territories, not added as eleven reigns. Genesis 37 supplies the narrative return to Jacob in Canaan.",
+    "Ran native canon() and validate() on both exact frozen files. All 72 verses occur once in order, all source IDs resolve and every defined source is used, every unit has two nonblank paragraphs, no editorial flags. Hashes match the writer records and parent freeze. Compared all 68 normalized paragraphs within the batch and against 36 saved close-reading chapters: zero duplicates. Compared normalized twelve-word windows with recursive strings in 1,190 legacy commentary files excluding index: zero matches.",
+    "Validated the fully populated temporary review with native review_entries(), rechecked both frozen draft hashes and atomically renamed only after full-batch freeze. Wrote scratch research, validation and review records only; no app edit, integration, build, packaging, deployment or reader-time AI generation occurred."
+  ],
+  "checkedSources": [
+    "https://classic.net.bible.org/bible.php?book=Gen&chapter=35",
+    "https://classic.net.bible.org/bible.php?book=Gen&chapter=36&mode=print",
+    "https://biblehub.com/text/genesis/36-2.htm",
+    "https://biblehub.com/bdb/3222.htm",
+    "https://biblehub.com/text/genesis/35-18.htm",
+    "https://biblehub.com/bdb/1126.htm",
+    "https://biblehub.com/bdb/1144.htm",
+    "https://biblehub.com/text/genesis/36-24.htm",
+    "https://biblehub.com/bdb/441.htm",
+    "https://biblehub.com/text/genesis/35-8.htm",
+    "https://biblehub.com/bdb/439.htm",
+    "https://biblehub.com/bdb/1008.htm",
+    "https://biblehub.com/bdb/7706.htm",
+    "https://biblehub.com/text/genesis/36-31.htm",
+    "https://biblehub.com/text/genesis/36-25.htm",
+    "https://biblehub.com/text/genesis/35-7.htm",
+    "https://biblehub.com/text/genesis/35-26.htm",
+    "https://biblehub.com/text/genesis/36-39.htm",
+    "https://biblehub.com/text/genesis/35-5.htm",
+    "https://biblehub.com/text/genesis/36-15.htm",
+    "https://biblehub.com/text/genesis/36-40.htm",
+    "https://biblehub.com/bdb/3225.htm",
+    "https://biblehub.com/text/genesis/35-11.htm",
+    "https://biblehub.com/text/genesis/35-22.htm"
+  ],
+  "checkedBundledScripture": {
+    "file": "/Users/alexanderraspberry/Documents/Codex/2026-09-29/ok/aperio-ios/Aperio/Content/data/bible.json",
+    "passages": [
+      "Genesis 35:1–29",
+      "Genesis 36:1–43",
+      "Genesis 24:59–61",
+      "Genesis 25:20–26",
+      "Genesis 26:34–35",
+      "Genesis 28:1–22",
+      "Genesis 30:22–24",
+      "Genesis 31:13",
+      "Genesis 32:22–32",
+      "Genesis 34:30–31",
+      "Genesis 37:1–3",
+      "Genesis 41:46",
+      "Genesis 45:4–11",
+      "Genesis 47:7–10",
+      "Genesis 48:3–7",
+      "Genesis 49:1–7",
+      "1 Chronicles 5:1–2",
+      "2 Samuel 16:20–23",
+      "1 Chronicles 1:34–54",
+      "Deuteronomy 2:1–12",
+      "Deuteronomy 23:7–8",
+      "Exodus 17:8–16",
+      "Genesis 1:27–28",
+      "Genesis 13:1–12",
+      "Genesis 17:1–8,15–21",
+      "Genesis 25:7–10",
+      "Genesis 33:1–20",
+      "Genesis 41:46–57",
+      "Exodus 19:10–15",
+      "Joshua 24:14–28",
+      "Genesis 25:27–34",
+      "Deuteronomy 2:13–23",
+      "Genesis 31:19,30–35",
+      "Genesis 34:25–31",
+      "Genesis 37:12–36"
+    ],
+    "method": "Actual bundled passage text read directly; not a claim that each corresponding online BSB URL was separately fetched."
+  },
+  "sourceResearchRecord": "genesis-35-36-reviewer-source-research.json",
+  "validationRecord": "genesis-35-36-reviewer-validation.json",
+  "limitations": [
+    "Human theological review remains pending. This independent AI review does not represent human approval.",
+    "Deborah’s age and household transition, Jacob’s naming motive, Bilhah’s experience and Reuben’s private motive are unreported. Canonical parallels illuminate the passage without filling those gaps.",
+    "Wife-name differences, repeated genealogy names, Hivite/Horite labels, yemim, some geographical identifications and precise political chronology retain real uncertainty. The text does not warrant convenient harmonizations or ethnic stereotypes.",
+    "NET Genesis 35 print endpoint failed; the ordinary endpoint succeeded and all text/notes were read. NET’s unsupported Deborah age, speculative motives and broad worldly-versus-righteous rhetoric in Genesis 36 were not imported. Actual primary text controls the explanations.",
+    "BDB and Hebrew pages contain occasional malformed references or generated labels; only checked relevant text was used. External scholarship cited inside entries was not independently read. Samaritan and other manuscript-witness claims were checked through NET’s textual notes, not direct manuscript inspection.",
+    "Exact local overlap checks are limited and are not comprehensive plagiarism certification. No new render, simulator or release check is claimed by this review.",
+    "Local preview only; packaging, store submission, public/mobile release and deployment remain on hold."
+  ]
+}

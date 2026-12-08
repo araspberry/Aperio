@@ -1,0 +1,134 @@
+{
+  "checkedAt": "2026-11-10T10:51:39.404621+00:00",
+  "writer": "AI drafting agent /root/genesis15_16",
+  "status": "editorial-draft",
+  "humanTheologicalReview": "pending",
+  "independentReview": "The separate reviewer /root/genesis6_evidence and parent /root each report reading all 11 units, 22 paragraphs and 16 source entries and checking the cited claims, with no required corrections. The parent authorized final freeze. This record documents writer checks; independent exact-hash review and batch sealing are recorded separately.",
+  "drafts": [
+    {
+      "file": "genesis-40.json",
+      "bookIndex": 0,
+      "chapter": 40,
+      "writer": "AI drafting agent /root/genesis15_16",
+      "sha256": "560b1e9cfac698efad0a824668f2acee0e51065046e144758123ace0b2f07a6b",
+      "sections": 11,
+      "expectedVerses": 23,
+      "coveredVerses": 23,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1128,
+      "editorialFlags": []
+    }
+  ],
+  "unitLengths": [
+    {
+      "start": 1,
+      "end": 3,
+      "words": 100
+    },
+    {
+      "start": 4,
+      "end": 5,
+      "words": 103
+    },
+    {
+      "start": 6,
+      "end": 7,
+      "words": 101
+    },
+    {
+      "start": 8,
+      "end": 8,
+      "words": 101
+    },
+    {
+      "start": 9,
+      "end": 11,
+      "words": 107
+    },
+    {
+      "start": 12,
+      "end": 13,
+      "words": 101
+    },
+    {
+      "start": 14,
+      "end": 15,
+      "words": 101
+    },
+    {
+      "start": 16,
+      "end": 17,
+      "words": 103
+    },
+    {
+      "start": 18,
+      "end": 19,
+      "words": 103
+    },
+    {
+      "start": 20,
+      "end": 22,
+      "words": 107
+    },
+    {
+      "start": 23,
+      "end": 23,
+      "words": 101
+    }
+  ],
+  "legacyOverlap": {
+    "normalizedConsecutiveWords": 12,
+    "legacyChapterFilesRead": 1190,
+    "matchingWindows": 0,
+    "matches": []
+  },
+  "actualChecks": [
+    "Read the current native VERSE-COMMENTARY-CONTINUATION.md, including the new November 10 owner voice refinement and the checkpoint through Genesis 38. Checked the assigned scratch directory before writing; no Genesis 40 draft existed. Read all 23 bundled BSB verses of Genesis 40. Wrote 11 fresh units with two substantive paragraphs each, exact ordered coverage and no duplicated paragraphs. Native validate() passes; every source ID resolves and every source is used. All units are 100–107 words, with no editorial flags.",
+    "Read the complete NET Genesis 40 text and all 33 translator notes through sequential page reads. Distinguished linguistic and narrative observations from extra inferred motives or judgments. The officials’ particular offenses are left unspecified, and NET note 3’s move from offending Pharaoh to deserving confinement is not imported. Neither a poisoning conspiracy nor the legal fairness of the imprisonment is invented.",
+    "Read Genesis 39:20–23 alongside Genesis 40’s prison setting and Genesis 41:1–16 alongside the cupbearer’s eventual recollection. Joseph’s ordinary service and attention to troubled faces are explained as the narrative sequence that opens the dream conversation. No claim is made about Joseph’s private emotional recovery, exact duration of the initial custody, or the captain’s private motive in assigning him to the officials.",
+    "Read actual Hebrew Genesis 40:8 and BDB H6623. Pithron refers to interpretation, specifically of dreams in this context. Read bundled Daniel 2:17–30 in full: the God-given disclosure and Daniel’s refusal to claim superior personal wisdom provide a contextual later parallel. Joseph’s claim that interpretations belong to God is not turned into a promise that every dream has a special divine message or that every believer can decode it.",
+    "Checked each of the cupbearer’s dream details against 40:9–13: three branches, rapid growth, grapes squeezed into the cup, and placement in Pharaoh’s hand. The restored service and the three-day interval come from Joseph’s explicit interpretation. The note does not treat vine imagery as a Eucharistic prediction, a literal wine-production description, or a universal dream-symbol dictionary.",
+    "Read actual Hebrew 40:13 and 19 and NET notes 18 and 29–30. The same lift-head wording receives different contextual meanings: restored office in 13 and head lifted from upon him in 19, followed by hanging or exposure and birds consuming the body. The added Hebrew phrase grounds the wordplay. No precise technical execution procedure or unreported reason for the baker’s guilt is supplied.",
+    "Read actual Hebrew 40:14–15 and 39:21 and both relevant portions of BDB H2617. The same hesed noun is used for the LORD’s kindness in prison and the kindness Joseph requests from the cupbearer. Joseph asks for remembrance, mention before Pharaoh and release; the Hebrew of 40:15 emphatically expresses being stolen or kidnapped. The note holds God’s presence and truthful human advocacy together without asserting that divine kindness guaranteed the cupbearer’s immediate cooperation.",
+    "Read actual Hebrew 40:16 and NET note 27. The uncertain hori description is presented as the reason for differing white-bread or wicker-basket renderings. The secure narrative contrast is retained: food intended for Pharaoh is eaten by birds, whereas the cupbearer gives Pharaoh the cup. No settled botanical, weaving or bakery reconstruction is supplied.",
+    "Checked the third-day birthday feast and the exact restoration/execution outcomes against 40:20–22. Read Genesis 41:25–40 and actual Hebrew 41:38, including ruach elohim in Pharaoh’s speech. The reference to God’s Spirit is identified as a later recognition within Genesis, not an explicit phrase in chapter 40 or a claim that Pharaoh articulated later Christian Trinitarian doctrine. The connection concerns divinely supplied wisdom while Joseph’s social status changes.",
+    "Read Genesis 40:23, Genesis 41:1–16 and Psalm 105:16–22. Two full years precede Pharaoh’s dreams and the cupbearer’s recollection. Psalm 105 later places Joseph’s suffering within God’s sending him ahead of the famine; this retrospective perspective is clearly distinguished from Joseph being given an immediate explanation in prison. NET note 32’s specific imagined encouragement and disappointment are not reported as Joseph’s narrated feelings. No universal promise of speedy vindication, promotion or freedom from prison is made.",
+    "Reread all 22 paragraphs for natural, specific, accessible prose and the owner’s refined editorial direction. God’s kindness, knowledge and later Spirit recognition arise from checked wording and contextual connections, rather than a repeated devotional template. No unsupported Christological analogy is attached to the cupbearer, baker, wine, execution or three-day interval.",
+    "Compared normalized twelve-word windows of every commentary paragraph against all 1190 native legacy chapter-commentary JSON files except index.json; zero matches were found. This is a limited exact-overlap check, not comprehensive plagiarism certification.",
+    "Created only the assigned scratch draft and writer record as deliverables. No native app or Site integration, simulator build, archive, package, version change, store submission, deployment, audience change or visitor-time generation occurred. Parent integration, independent exact-hash sealing and release decisions remain separate."
+  ],
+  "webSourcesActuallyRead": [
+    "https://classic.net.bible.org/bible.php?book=Gen&chapter=40&mode=print",
+    "https://biblehub.com/bdb/6623.htm",
+    "https://biblehub.com/bdb/2617.htm",
+    "https://biblehub.com/text/genesis/40-8.htm",
+    "https://biblehub.com/text/genesis/40-13.htm",
+    "https://biblehub.com/text/genesis/40-14.htm",
+    "https://biblehub.com/text/genesis/39-21.htm",
+    "https://biblehub.com/text/genesis/40-15.htm",
+    "https://biblehub.com/text/genesis/40-16.htm",
+    "https://biblehub.com/text/genesis/40-19.htm",
+    "https://biblehub.com/text/genesis/41-38.htm"
+  ],
+  "localScriptureActuallyRead": [
+    "Genesis 40:1–23",
+    "Genesis 39:20–23",
+    "Genesis 41:1–16",
+    "Genesis 41:25–40",
+    "Genesis 37:5–11",
+    "Daniel 2:17–30",
+    "Psalm 105:16–22"
+  ],
+  "resolvedWriterRefinements": [],
+  "limitations": [
+    "Human theological review remains pending. Writer checks are separate from independent content and exact-hash approval.",
+    "No integration, simulator rendering, build or release verification is claimed.",
+    "Public BSB URLs identify Scripture actually read in the bundled text, not separate web fetches. Generated online topical or homiletical additions were not used.",
+    "Exploratory BDB 5375 returned an Aramaic entry rather than the expected Hebrew nasa material; the Strong’s page also repeated that mismatched BDB block. These pages are not cited as lexical support. The lift-head explanation relies on actual Hebrew 40:13/19 and the NET translator notes.",
+    "An attempted actual-Hebrew fetch for 40:23 failed. The note’s remembrance/forgetting contrast is supported by the directly read primary BSB text and NET text/notes, with no additional grammatical claim based on the failed page.",
+    "NET comments that the officials deserved confinement or that Joseph necessarily felt particular encouragement and disappointment are interpretive additions, not reported narrative facts. They are not adopted.",
+    "The precise basket term remains uncertain. Pharaoh’s later Spirit-language is reported in its narrative setting without importing a complete later theological formulation into his understanding."
+  ],
+  "frozenAt": "2026-11-10T10:51:55.928691+00:00"
+}

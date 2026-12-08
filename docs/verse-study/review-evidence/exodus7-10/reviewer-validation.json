@@ -1,0 +1,119 @@
+{
+  "reviewer": "exodus7_10_review",
+  "reviewDate": "2026-11-10",
+  "status": "passed",
+  "humanTheologicalReview": "pending",
+  "freeze": "parent-final-freeze.json",
+  "sixFrozenHashesMatched": true,
+  "frozenFiles": {
+    "exodus-7.json": "a236010ca4e56e0983f057b53c3e708fb9c51dbf9f840c3ee7249842c945e8ee",
+    "exodus-8.json": "82b6eba621d3353e349ffbf4d0ee5b1a38f5d4c52f8a8f8c37f1bc1590353b72",
+    "exodus-9.json": "d3947b7aadb2c21008a9d1ff35216b18730c4f0119b488c8c08991bc5b46bd34",
+    "exodus-10.json": "824af302787afb8a7a46197f0458536f9f793d1f7db839c856eee4bd128100ec",
+    "exodus-7-8-checks.json": "3fefe6b794a54f8eda0f5146c887ec1fe3586b2f904b395a98940cb2817cb38c",
+    "exodus-9-10-checks.json": "6763e02695c67c8fcca8f639c2796c9403473f67d51044e1d40db259eecc674e"
+  },
+  "nativeValidation": {
+    "method": "Imported scripts/verse_study.py; called canon and validate against bundled canon. No integration, app edit or build.",
+    "chapters": 4,
+    "units": 59,
+    "verses": 121,
+    "paragraphs": 118,
+    "paragraphWords": 6103,
+    "unitWordRange": [
+      92,
+      138
+    ],
+    "sourceEntries": 46,
+    "allDefinedSourcesUsed": true,
+    "allSourceIdsResolve": true,
+    "twoParagraphsEveryUnit": true,
+    "orderedExactCoverage": true,
+    "bundledPrimaryMatchesNativeCanon": true,
+    "editorialFlags": []
+  },
+  "overlapChecks": {
+    "method": "Normalized exact paragraphs within batch and against all58 existing chapters; normalized12-word sequences against all string fields of four corresponding legacy essays. Limited local check, not global originality assurance.",
+    "existingChapterFiles": 58,
+    "existingUniqueParagraphs": 1918,
+    "legacyFiles": [
+      "aperio-ios/Aperio/Content/data/study/1/7.json",
+      "aperio-ios/Aperio/Content/data/study/1/8.json",
+      "aperio-ios/Aperio/Content/data/study/1/9.json",
+      "aperio-ios/Aperio/Content/data/study/1/10.json"
+    ],
+    "legacyStrings": 9589,
+    "withinBatchDuplicates": [],
+    "priorExactParagraphMatches": [],
+    "legacyTwelveWordMatches": []
+  },
+  "writerEvidence": [
+    {
+      "file": "exodus-7-8-checks.json",
+      "writer": "exodus7_8_writer",
+      "sha256": "3fefe6b794a54f8eda0f5146c887ec1fe3586b2f904b395a98940cb2817cb38c",
+      "readScope": "Entire final writer record, including all source readings, per-unit checks, resolved changes, access limits and validation metadata."
+    },
+    {
+      "file": "exodus-9-10-checks.json",
+      "writer": "exodus9_10_writer",
+      "sha256": "6763e02695c67c8fcca8f639c2796c9403473f67d51044e1d40db259eecc674e",
+      "readScope": "Entire final writer record, including all source readings, per-unit checks, resolved changes, access limits and validation metadata."
+    }
+  ],
+  "drafts": [
+    {
+      "file": "exodus-7.json",
+      "bookIndex": 1,
+      "chapter": 7,
+      "writer": "exodus7_8_writer",
+      "sha256": "a236010ca4e56e0983f057b53c3e708fb9c51dbf9f840c3ee7249842c945e8ee",
+      "sections": 13,
+      "expectedVerses": 25,
+      "coveredVerses": 25,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1377
+    },
+    {
+      "file": "exodus-8.json",
+      "bookIndex": 1,
+      "chapter": 8,
+      "writer": "exodus7_8_writer",
+      "sha256": "82b6eba621d3353e349ffbf4d0ee5b1a38f5d4c52f8a8f8c37f1bc1590353b72",
+      "sections": 16,
+      "expectedVerses": 32,
+      "coveredVerses": 32,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1674
+    },
+    {
+      "file": "exodus-9.json",
+      "bookIndex": 1,
+      "chapter": 9,
+      "writer": "exodus9_10_writer",
+      "sha256": "d3947b7aadb2c21008a9d1ff35216b18730c4f0119b488c8c08991bc5b46bd34",
+      "sections": 16,
+      "expectedVerses": 35,
+      "coveredVerses": 35,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1630
+    },
+    {
+      "file": "exodus-10.json",
+      "bookIndex": 1,
+      "chapter": 10,
+      "writer": "exodus9_10_writer",
+      "sha256": "824af302787afb8a7a46197f0458536f9f793d1f7db839c856eee4bd128100ec",
+      "sections": 14,
+      "expectedVerses": 29,
+      "coveredVerses": 29,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1422
+    }
+  ],
+  "reviewEntriesSchemaPassed": true
+}

@@ -1,0 +1,19 @@
+{
+  "checkedAt": "2026-11-10T19:56:48.594122+00:00",
+  "status": "passed",
+  "compiledManifestMatchesSource": true,
+  "compiledChaptersMatchReviewHashes": 44,
+  "coverage": {
+    "targetBooks": 66,
+    "targetChapters": 1189,
+    "targetVerses": 31102,
+    "reviewedChapters": 44,
+    "reviewedVerses": 1363,
+    "reviewedUnits": 744,
+    "remainingChapters": 1145,
+    "completedBooks": []
+  },
+  "manifestSha256": "49288a42a4d88cee6b6210867ea4f02964ad983507ace370263105c2d663a3ee",
+  "version": "2.0.2",
+  "build": "33"
+}

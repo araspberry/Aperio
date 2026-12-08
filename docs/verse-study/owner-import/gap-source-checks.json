@@ -1,0 +1,134 @@
+{
+  "status": "editorial-draft-human-review-pending",
+  "scope": "16 supplemental commentary notes only; BSB Scripture fields remain untouched",
+  "checks": [
+    {
+      "reference": "Matthew 17:21",
+      "sourceId": "biblehub-bsb-matthew-17",
+      "url": "https://biblehub.com/bsb/matthew/17.htm",
+      "checked": true,
+      "method": "Opened Bible Hub BSB chapter and read Scripture and exact textual footnote with web tool; not page-generated commentary",
+      "footnoteFinding": "17:20 note c: BYZ and TR include verse 21 about prayer and fasting; cross-reference Mark 9:29."
+    },
+    {
+      "reference": "Matthew 18:11",
+      "sourceId": "biblehub-bsb-matthew-18",
+      "url": "https://biblehub.com/bsb/matthew/18.htm",
+      "checked": true,
+      "method": "Opened Bible Hub BSB chapter and read Scripture and exact textual footnote with web tool; not page-generated commentary",
+      "footnoteFinding": "18:10 note b: BYZ and TR include verse 11; cross-reference Luke 19:10."
+    },
+    {
+      "reference": "Matthew 23:14",
+      "sourceId": "biblehub-bsb-matthew-23",
+      "url": "https://biblehub.com/bsb/matthew/23.htm",
+      "checked": true,
+      "method": "Opened Bible Hub BSB chapter and read Scripture and exact textual footnote with web tool; not page-generated commentary",
+      "footnoteFinding": "23:13 note c: BYZ and TR include verse 14; references Mark 12:40 and Luke 20:47."
+    },
+    {
+      "reference": "Mark 7:16",
+      "sourceId": "biblehub-bsb-mark-7",
+      "url": "https://biblehub.com/bsb/mark/7.htm",
+      "checked": true,
+      "method": "Opened Bible Hub BSB chapter and read Scripture and exact textual footnote with web tool; not page-generated commentary",
+      "footnoteFinding": "7:15 note h: BYZ and TR include verse 16, invitation to hear."
+    },
+    {
+      "reference": "Mark 9:44",
+      "sourceId": "biblehub-bsb-mark-9",
+      "url": "https://biblehub.com/bsb/mark/9.htm",
+      "checked": true,
+      "method": "Opened Bible Hub BSB chapter and read Scripture and exact textual footnote with web tool; not page-generated commentary",
+      "footnoteFinding": "9:43 note f: BYZ and TR include verse 44; references verse 48 and Isaiah 66:24."
+    },
+    {
+      "reference": "Mark 9:46",
+      "sourceId": "biblehub-bsb-mark-9",
+      "url": "https://biblehub.com/bsb/mark/9.htm",
+      "checked": true,
+      "method": "Opened Bible Hub BSB chapter and read Scripture and exact textual footnote with web tool; not page-generated commentary",
+      "footnoteFinding": "9:45 note g: BYZ and TR include verse 46; references verse 48 and Isaiah 66:24."
+    },
+    {
+      "reference": "Mark 11:26",
+      "sourceId": "biblehub-bsb-mark-11",
+      "url": "https://biblehub.com/bsb/mark/11.htm",
+      "checked": true,
+      "method": "Opened Bible Hub BSB chapter and read Scripture and exact textual footnote with web tool; not page-generated commentary",
+      "footnoteFinding": "11:25 note h: BYZ and TR include verse 26; cross-reference Matthew 6:15."
+    },
+    {
+      "reference": "Mark 15:28",
+      "sourceId": "biblehub-bsb-mark-15",
+      "url": "https://biblehub.com/bsb/mark/15.htm",
+      "checked": true,
+      "method": "Opened Bible Hub BSB chapter and read Scripture and exact textual footnote with web tool; not page-generated commentary",
+      "footnoteFinding": "15:27 note f: BYZ and TR include verse 28; references Isaiah 53:12 and Luke 22:37."
+    },
+    {
+      "reference": "Luke 17:36",
+      "sourceId": "biblehub-bsb-luke-17",
+      "url": "https://biblehub.com/bsb/luke/17.htm",
+      "checked": true,
+      "method": "Opened Bible Hub BSB chapter and read Scripture and exact textual footnote with web tool; not page-generated commentary",
+      "footnoteFinding": "17:35 note e: TR includes verse 36; cross-reference Matthew 24:40."
+    },
+    {
+      "reference": "Luke 23:17",
+      "sourceId": "biblehub-bsb-luke-23",
+      "url": "https://biblehub.com/bsb/luke/23.htm",
+      "checked": true,
+      "method": "Opened Bible Hub BSB chapter and read Scripture and exact textual footnote with web tool; not page-generated commentary",
+      "footnoteFinding": "23:16 note a: BYZ and TR include verse 17; references Matthew 27:15 and Mark 15:6."
+    },
+    {
+      "reference": "John 5:4",
+      "sourceId": "biblehub-bsb-john-5",
+      "url": "https://biblehub.com/bsb/john/5.htm",
+      "checked": true,
+      "method": "Opened Bible Hub BSB chapter and read Scripture and exact textual footnote with web tool; not page-generated commentary",
+      "footnoteFinding": "5:3 note d: NE, BYZ, TR include end of verse 3 and verse 4 concerning stirred water and angel."
+    },
+    {
+      "reference": "Acts 8:37",
+      "sourceId": "biblehub-bsb-acts-8",
+      "url": "https://biblehub.com/bsb/acts/8.htm",
+      "checked": true,
+      "method": "Opened Bible Hub BSB chapter and read Scripture and exact textual footnote with web tool; not page-generated commentary",
+      "footnoteFinding": "8:36 note c: TR includes verse 37, belief requirement and confession of Jesus Christ as Son of God."
+    },
+    {
+      "reference": "Acts 15:34",
+      "sourceId": "biblehub-bsb-acts-15",
+      "url": "https://biblehub.com/bsb/acts/15.htm",
+      "checked": true,
+      "method": "Opened Bible Hub BSB chapter and read Scripture and exact textual footnote with web tool; not page-generated commentary",
+      "footnoteFinding": "15:33 note d: TR includes verse 34 stating Silas remained."
+    },
+    {
+      "reference": "Acts 24:7",
+      "sourceId": "biblehub-bsb-acts-24",
+      "url": "https://biblehub.com/bsb/acts/24.htm",
+      "checked": true,
+      "method": "Opened Bible Hub BSB chapter and read Scripture and exact textual footnote with web tool; not page-generated commentary",
+      "footnoteFinding": "24:6 note b: TR includes expanded wording spanning 6–8; verse 7 alleges Lysias forcibly removed Paul."
+    },
+    {
+      "reference": "Acts 28:29",
+      "sourceId": "biblehub-bsb-acts-28",
+      "url": "https://biblehub.com/bsb/acts/28.htm",
+      "checked": true,
+      "method": "Opened Bible Hub BSB chapter and read Scripture and exact textual footnote with web tool; not page-generated commentary",
+      "footnoteFinding": "28:28 note g: BYZ and TR include verse 29 concerning hearers departing in dispute."
+    },
+    {
+      "reference": "Romans 16:24",
+      "sourceId": "biblehub-bsb-romans-16",
+      "url": "https://biblehub.com/bsb/romans/16.htm",
+      "checked": true,
+      "method": "Opened Bible Hub BSB chapter and read Scripture and exact textual footnote with web tool; not page-generated commentary",
+      "footnoteFinding": "16:23 note f: SBL, BYZ, TR include verse 24 grace blessing."
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "checkedAt": "2026-11-10T19:51:06.414966+00:00",
+  "writer": "AI drafting agent /root/genesis15_16",
+  "status": "editorial-draft",
+  "humanTheologicalReview": "pending",
+  "independentReview": "The separate reviewer /root/genesis6_evidence has read every unit and source, requested a narrow precision refinement in 42:37, and reread the revised 42:37 and writer-refined 42:5–6. The requested Genesis 45 source addition for 42:5–6 is applied. Parent final reading and freeze authorization remain separate and pending. This record documents writer checks, not independent review sealing.",
+  "drafts": [
+    {
+      "file": "genesis-42.json",
+      "bookIndex": 0,
+      "chapter": 42,
+      "writer": "AI drafting agent /root/genesis15_16",
+      "sha256": "9740bbaeecbd274049c0e361d2ae6b89407fcbae14d41e668d84a00218c08cdb",
+      "sections": 18,
+      "expectedVerses": 38,
+      "coveredVerses": 38,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1923,
+      "editorialFlags": []
+    }
+  ],
+  "unitLengths": [
+    {
+      "start": 1,
+      "end": 2,
+      "words": 103
+    },
+    {
+      "start": 3,
+      "end": 4,
+      "words": 105
+    },
+    {
+      "start": 5,
+      "end": 6,
+      "words": 100
+    },
+    {
+      "start": 7,
+      "end": 8,
+      "words": 102
+    },
+    {
+      "start": 9,
+      "end": 12,
+      "words": 106
+    },
+    {
+      "start": 13,
+      "end": 14,
+      "words": 106
+    },
+    {
+      "start": 15,
+      "end": 17,
+      "words": 109
+    },
+    {
+      "start": 18,
+      "end": 20,
+      "words": 111
+    },
+    {
+      "start": 21,
+      "end": 22,
+      "words": 117
+    },
+    {
+      "start": 23,
+      "end": 24,
+      "words": 104
+    },
+    {
+      "start": 25,
+      "end": 26,
+      "words": 105
+    },
+    {
+      "start": 27,
+      "end": 28,
+      "words": 109
+    },
+    {
+      "start": 29,
+      "end": 32,
+      "words": 112
+    },
+    {
+      "start": 33,
+      "end": 34,
+      "words": 113
+    },
+    {
+      "start": 35,
+      "end": 35,
+      "words": 106
+    },
+    {
+      "start": 36,
+      "end": 36,
+      "words": 108
+    },
+    {
+      "start": 37,
+      "end": 37,
+      "words": 99
+    },
+    {
+      "start": 38,
+      "end": 38,
+      "words": 108
+    }
+  ],
+  "legacyOverlap": {
+    "normalizedConsecutiveWords": 12,
+    "legacyChapterFilesRead": 1190,
+    "matchingWindows": 0,
+    "matches": []
+  },
+  "actualChecks": [
+    "Read the current native VERSE-COMMENTARY-CONTINUATION.md and VERSE-COMMENTARY-PROGRESS.md, including the November 10 owner voice refinement and integrated coverage through Genesis 40. Reread the continuation on resuming the saved draft. No Genesis 42 draft existed at initial inspection; resumed the same saved work rather than regenerating after the later parent instruction. Read all 38 bundled BSB verses of Genesis 42. Wrote 18 fresh units with two substantive paragraphs each, exact ordered coverage and no duplicated paragraphs. Native validate() passes; all source IDs resolve and all listed sources are used. No editorial flags were returned.",
+    "Read the complete NET Genesis 42 text and all 80 translator notes through sequential reads, including the initially truncated middle portion. Distinguished actual linguistic/narrative observations from unreported private intentions. NET notes 15,18,35 reconstruct Joseph’s precise conscience-testing strategy; the draft retains his explicit stated truth test and observed acts without treating the full proposed strategy as narrated fact. Note 46 says refusal to ignore rather than refusal to listen; the draft follows the primary text and actual Hebrew refusal to listen.",
+    "Read Genesis 41:53–57 alongside 42:1–6. The food supply results from Joseph’s preparation and distribution, while Jacob’s knowledge is limited to hearing of grain in Egypt. The opening explains the concrete need for food without inventing reasons for the brothers’ initial inaction or making famine an automatic judgment on Jacob’s household.",
+    "Read Genesis 35:16–20, Genesis 37:1–36 and Genesis 44:18–34. Rachel’s death at Benjamin’s birth and the explanation of Rachel’s two sons contextualize Jacob’s intense concern for Benjamin. The draft does not call Benjamin Jacob’s only remaining son, invent his age, or imply that every member of the household participated in Joseph’s sale.",
+    "Read all Genesis 37 dreams and their immediate family context. The brothers’ bowing and the setting of grain connect 42:5–6 with the sheaves dream. The draft describes a developing correspondence rather than claiming every detail of both dreams has already been fulfilled or insisting, as NET note 13 does, that both parents must later physically come. Genesis 45:4–5 is attached to the refined wording about the men who sold Joseph, grounding their responsibility in Joseph’s later explicit statement without resolving every disputed sale-agent detail in 37:28.",
+    "Read actual Hebrew Genesis 42:7 and substantive BDB H5234. Recognition and acting as a stranger are adjacent in the Hebrew; BDB distinguishes the relevant verbal usages. The explanation uses that literary contrast without deriving a new theology from a shared sound or asserting that the narrator supplies every private reason for Joseph’s harsh behavior.",
+    "Read actual Hebrew 42:9 and NET notes 19/21/24. The exposed or vulnerable places of the land concern the charge of spying, and the phrase about one brother being no more expresses the family’s account rather than independently verified death. The note keeps Joseph’s recognition and knowledge separate from what the brothers believe.",
+    "Checked the original demand, oath formula, three-day confinement and revised arrangement against 42:15–20; also read actual Hebrew 42:18. Joseph initially proposes one traveler and the rest confined, then leaves one in custody and sends the others with grain. His statement that he fears God is explicit. The draft does not infer a conversion or apostasy from the Pharaoh oath, supply a complete ancient Egyptian oath practice, or treat coercive detention as a universal method of reconciliation.",
+    "Read actual Hebrew 42:21, BDB H818, and the primary Genesis 37 narrative. The brothers confess guilt, recall Joseph’s pleas, and repeat the distress term in applying his suffering to theirs. Their recollection supplies a detail not directly narrated in Genesis 37. The draft records their specific acknowledgment of having seen and refused to listen rather than presenting this as already complete confession to Jacob or a guaranteed finished transformation.",
+    "Read actual Hebrew Genesis 42:22 and 9:5, and bundled Genesis 9:1–7. The same darash verb appears in the demand for an accounting for blood, with different forms and speakers. Reuben’s language is interpreted within his stated fear while Joseph remains alive. The connection explains accountability for human life without asserting that the brothers actually killed Joseph or that the narrator declares every hardship to be a precise divine punishment.",
+    "Checked the interpreter, private understanding, tears, return to the men and binding of Simeon against 42:23–24; read Genesis 45:1–15. No reason is invented for selecting Simeon, no assumed language loss is supplied for Joseph, and the tears are not assigned an exact unreported psychological sequence. Later open recognition and weeping in Genesis 45 are identified as later events, not an accomplished reunion within chapter 42.",
+    "Read the grain, returned silver and journey-provision commands and both discoveries against 42:25–28 and 35. The draft distinguishes Joseph’s narrated order from the brothers’ frightened question about God. Read Genesis 43:1–15 and 23–34: Jacob plans to return the money and the steward later reassures them. The note does not insist on an unreported private motive for the silver, identify the unnamed brother at the lodging place, or claim the first discovery and all-sack discovery occur at the same moment.",
+    "Compared the return report in 42:29–34 with the earlier encounter. The reported future release and freedom to trade or move about are retained as the brothers’ account. The retelling omits Simeon’s binding and the explicit death threat. The note describes those differences without claiming knowledge of a private plan to deceive Jacob or presenting omitted details as nonexistent.",
+    "Read Jacob’s lament in 42:36 beside the narrative’s confirmed facts and Genesis 45:5–8. Joseph’s survival, Simeon’s detention and food provision expose the limits of Jacob’s present view. The later divine preservation-of-life explanation is clearly identified as Joseph’s later interpretation and is not used to dismiss Jacob’s genuine grief or excuse the brothers’ original wrongdoing.",
+    "Read Reuben’s pledge in 42:37 and Judah’s later pledges/actions in 43:9 and 44:33. Applied the independent reviewer’s precision correction: the note now compares the actual proposed costs, falling on Reuben’s sons or upon Judah himself, instead of asserting Reuben’s private lack of willingness. No execution of the children is narrated or implied, and Jacob’s refusal is retained.",
+    "Read actual Hebrew 42:38 and substantive BDB H7585, especially its specific citations of Genesis 37:35 and 42:38. Sheol is explained in this context as the realm of the dead within Jacob’s fear of dying from grief. The note does not build a complete later afterlife doctrine from the word or suggest that all of Jacob’s other children have died. The ending’s link with Genesis 37:35 is directly grounded in the repeated grief language.",
+    "Reread the complete prose for accessible scholarly depth, named people, varied verse-specific explanation and the owner’s refined voice. Preservation of life, the exposure of wrongdoing and the movement toward reunion are rooted in the actual narrative and later Genesis connections. No forced Christological prediction or explicit Holy Spirit reference is inserted into a chapter that does not name the Spirit.",
+    "Compared normalized twelve-word windows of every commentary paragraph against all 1190 native legacy chapter-commentary JSON files except index.json; zero matches were found. This is a limited exact-overlap check, not comprehensive plagiarism certification.",
+    "Created and revised only the assigned scratch draft and writer record as deliverables. No native app, popup styling, Site, integration, simulator build, archive, package, version change, store submission, deployment, audience change or visitor-time generation occurred. Independent exact-hash sealing, parent integration and release decisions remain separate."
+  ],
+  "webSourcesActuallyRead": [
+    "https://classic.net.bible.org/bible.php?book=Gen&chapter=42&mode=print",
+    "https://biblehub.com/bdb/5234.htm",
+    "https://biblehub.com/bdb/818.htm",
+    "https://biblehub.com/bdb/7585.htm",
+    "https://biblehub.com/text/genesis/42-7.htm",
+    "https://biblehub.com/text/genesis/42-9.htm",
+    "https://biblehub.com/text/genesis/42-18.htm",
+    "https://biblehub.com/text/genesis/42-21.htm",
+    "https://biblehub.com/text/genesis/42-22.htm",
+    "https://biblehub.com/text/genesis/9-5.htm",
+    "https://biblehub.com/text/genesis/42-38.htm"
+  ],
+  "localScriptureActuallyRead": [
+    "Genesis 42:1–38",
+    "Genesis 37:1–36",
+    "Genesis 41:53–57",
+    "Genesis 43:1–15",
+    "Genesis 43:23–34",
+    "Genesis 44:18–34",
+    "Genesis 45:1–15",
+    "Genesis 9:1–7",
+    "Genesis 35:16–20"
+  ],
+  "resolvedWriterRefinements": [
+    {
+      "unit": "42:5–6",
+      "requestedBy": "writer; independent reviewer requested the source addition",
+      "change": "Narrowed collective wording about the household sending Joseph away to the men who sold him and their father’s household; attached the already-read Genesis 45 source for Joseph’s explicit statement in 45:4–5. Removed a redundant sentence about their survival."
+    },
+    {
+      "unit": "42:37",
+      "requestedBy": "independent reviewer /root/genesis6_evidence",
+      "change": "Replaced a claim about Reuben’s private lack of willingness with an explicit comparison of the proposed penalties: Judah upon himself, Reuben upon his sons."
+    }
+  ],
+  "limitations": [
+    "Human theological review remains pending. Writer checks are separate from independent exact-hash approval and parent integration.",
+    "No integration, simulator rendering, build or release verification is claimed. The approved popup appearance and all other app/UI files remain outside this writer’s edits.",
+    "Public BSB URLs identify Scripture actually read in the bundled text, not separate web fetches. Generated online topical or homiletical additions were not used.",
+    "NET notes 15,18,35 infer a detailed private strategy for Joseph, note 13 overstates what physical fulfillment of the dreams must require, and note 46 reverses listen/ignore in its explanation. These readings have not been adopted as narrated facts.",
+    "BDB H7585’s relevant definition and explicit Genesis 37:35/42:38 examples support the narrow Sheol gloss. Unrelated erroneous linked verse references elsewhere in the rendered entry were not used.",
+    "Joseph’s motives, the brothers’ perceived punishment and Jacob’s totalizing lament are kept at their actual narrative levels. The chapter does not provide a universal reconciliation technique, a license for coercion, or a rule that every confusing hardship is punishment.",
+    "The twelve-word legacy comparison detects only exact normalized overlap against the specified local chapter-essay corpus; it does not certify comprehensive originality across all external literature."
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "checkedAt": "2026-11-10T08:39:39.630554+00:00",
+  "writer": "AI drafting agent /root/genesis15_16",
+  "status": "editorial-draft",
+  "humanTheologicalReview": "pending",
+  "independentReview": "Parent has read every unit and approved the corrected 25–26 location clause. The independent reviewer has read all 16 units, 32 paragraphs and sources, checked the primary and lexical claims, and reported no required corrections. This writer record does not replace the separate independent exact-hash batch review.",
+  "drafts": [
+    {
+      "file": "genesis-34.json",
+      "bookIndex": 0,
+      "chapter": 34,
+      "writer": "AI drafting agent /root/genesis15_16",
+      "sha256": "281af651e4b6a77db9c3893468eb1712482ce0f2ddf5627b9925c95bd3dc0e12",
+      "sections": 16,
+      "expectedVerses": 31,
+      "coveredVerses": 31,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1687,
+      "editorialFlags": []
+    }
+  ],
+  "unitLengths": [
+    {
+      "start": 1,
+      "end": 2,
+      "words": 113
+    },
+    {
+      "start": 3,
+      "end": 4,
+      "words": 104
+    },
+    {
+      "start": 5,
+      "end": 6,
+      "words": 104
+    },
+    {
+      "start": 7,
+      "end": 7,
+      "words": 107
+    },
+    {
+      "start": 8,
+      "end": 10,
+      "words": 106
+    },
+    {
+      "start": 11,
+      "end": 12,
+      "words": 103
+    },
+    {
+      "start": 13,
+      "end": 15,
+      "words": 102
+    },
+    {
+      "start": 16,
+      "end": 17,
+      "words": 101
+    },
+    {
+      "start": 18,
+      "end": 19,
+      "words": 101
+    },
+    {
+      "start": 20,
+      "end": 21,
+      "words": 103
+    },
+    {
+      "start": 22,
+      "end": 23,
+      "words": 107
+    },
+    {
+      "start": 24,
+      "end": 24,
+      "words": 102
+    },
+    {
+      "start": 25,
+      "end": 26,
+      "words": 109
+    },
+    {
+      "start": 27,
+      "end": 29,
+      "words": 104
+    },
+    {
+      "start": 30,
+      "end": 30,
+      "words": 106
+    },
+    {
+      "start": 31,
+      "end": 31,
+      "words": 115
+    }
+  ],
+  "legacyOverlap": {
+    "normalizedConsecutiveWords": 12,
+    "legacyChapterFilesRead": 1190,
+    "matchingWindows": 0,
+    "matches": []
+  },
+  "actualChecks": [
+    "Read the current native VERSE-COMMENTARY-CONTINUATION.md at the checkpoint through Genesis 32 and checked the assigned scratch directory before writing. Read all 31 bundled BSB verses of Genesis 34. Wrote 16 fresh units, each with two substantive paragraphs. Native validate() passes; coverage is exact, ordered and nonduplicated, all source IDs resolve, all cited sources are used, no paragraphs are duplicated, and there are no editorial flags.",
+    "Read the complete accessible NET Genesis 34 primary text and translator notes. The narrative was checked separately from speculative explanatory notes. In particular, Jacob’s reported silence is distinguished from an unreported private motive; the chapter does not establish that he was indifferent or confused. The narrator’s sequence, named people and reported speech remain the basis of the notes.",
+    "Read actual Hebrew Genesis 34:2 and BDB H6031. The broad semantic range of anah is acknowledged; the sexual-violation reading rests on the taking, sexual action, chapter-wide defilement language and moral outrage together. The entry’s other senses are not treated as proof that the act here was consensual, nor is every occurrence of anah claimed to mean rape. Dinah’s age is not specified and no unreported consent, resistance speech or precise physical details are invented. Her visit to the local women is not made a cause for victim blame.",
+    "Checked NET’s speaking-to-the-heart explanation in 34:3 and the actual sequence of Shechem’s attachment, love, tender speech and marriage request. His reported affection is distinguished from moral repair or proof of Dinah’s feelings. Dinah is kept central without pretending to know words or thoughts that the chapter does not record.",
+    "Read BDB H2930, including its Piel sexual-defilement references to Genesis 34:5,13,27, and actual Hebrew 34:5,13. Shechem’s action is the defiling act; Dinah is not accused of wrongdoing. The note does not turn the term into a medical condition, a claim of permanent personal worthlessness or a universal legal status inferred from later law.",
+    "Read BDB H5039, actual Hebrew 34:7 and 2 Samuel 13:12, and all bundled 2 Samuel 13:1–22. Nebalah and the not-to-be-done-in-Israel formulation are verified in both accounts. The parallel supplies moral and lexical context without transferring Tamar’s narrated speech, age, resistance or subsequent circumstances into Dinah’s unrecorded experience. Legitimate grief is distinguished from the later approval of revenge.",
+    "Read Genesis 33:17–20 alongside the family alliance and land offers in 34:8–10. Jacob’s purchase from Hamor’s family in 33:19 supports the specific property connection. The note acknowledges NET’s travel/trade options without resting an argument on one disputed nuance. Hamor’s offer is accurately described as lacking an explicit acknowledgment of the sexual offense.",
+    "Read BDB H4119 and actual Hebrew 34:12 for mohar and the accompanying gift. The marriage payment is described in its narrated household setting, with no claim that the price repairs the wrong, that Dinah agrees to the proposed marriage, or that all ancient marriage arrangements operated identically.",
+    "Read actual Hebrew 34:13 and Genesis 17:9–14. Deceit is an explicit narrator judgment, and circumcision is the covenant sign. Genesis 17 includes household males not biologically descended from Abraham, so the unit does not reduce the sign to ethnic superiority. The narrative’s subsequent attack grounds the observation that the sign is used to create vulnerability; no hidden divine command to attack is manufactured.",
+    "Checked the promises and conditional threat in 34:16–17 against the already explicit deception. The note distinguishes the public terms from the brothers’ intentions rather than treating the promise of one people as a sincere agreement that later changes without warning.",
+    "Checked NET’s discussion of Shechem’s standing and the actual speech sequence in 34:18–24. Social importance is described as the community’s regard, not moral approval of his assault. The men’s acceptance is tied to Hamor and Shechem’s public arguments. No private motive is assigned to every citizen beyond the reported persuasion and compliance.",
+    "Read all bundled Ruth 4:1–12, compared with Genesis 34:20–21. The city-gate parallel is limited to the public setting for marriage and property negotiations. Ruth’s elders, legal procedures and different circumstances are not imported into Genesis 34. The peaceful description is evaluated in the narrative context of the brothers’ already disclosed deceit.",
+    "Checked the economic persuasion in 34:22–23. The expectation that Jacob’s livestock and possessions would become theirs is preserved, but it is not inflated into a narrated plan for a separate violent seizure. Dinah’s absence from the public case is an observation about the actual speech, not a fabricated account of her location or private feelings.",
+    "Read Genesis 49:1–7 and the actual sequence of Genesis 34:25–26. The named attackers, third day, pain, city’s vulnerability, killing of males, named deaths and removal of Dinah are kept explicit. No duration of Dinah’s residence is inferred beyond her presence in Shechem’s house at removal. Genesis 49’s condemnation of violent anger provides a contextual canonical judgment, while its separate ox-hamstringing statement is not imported as an event explicitly narrated in Genesis 34.",
+    "Read actual Hebrew 34:27,29 and NET notes 56–59. Hebrew 34:27 says came upon the slain, not killed them; the draft follows the actual text despite NET’s main rendering. The word other in bundled BSB is not treated as explicit Hebrew identification of all participants. Plunderers are not thereby individually identified as killers, and the plural defilement wording is not treated as proof that every townsman assaulted Dinah. The actual taking-captive verb and named women and children establish the human consequences of the raid.",
+    "Read Genesis 35:1–7 and 49:1–7 alongside Jacob’s immediate fear in 34:30. The distinction between his present survival concern and later condemnation of cruel anger is grounded in what the passages say. God’s terror preventing pursuit in 35:5 is described as protection, not approval of the massacre or a new command to carry it out.",
+    "Read actual Hebrew 34:31. The final question compares the treatment of Dinah to treatment as a prostitute; it does not identify her as one or assign her guilt. Genesis 49 supplies the later judgment on Simeon and Levi, preventing the chapter’s last speech from becoming an unqualified narrator endorsement. The prose keeps both the original sexual violation and the wrong of collective revenge visible.",
+    "Reread all 16 units against the primary chapter and consulted sources for specific explanation, clear named people, appropriate qualifications and natural accessible prose. Checked normalized twelve-word windows from every paragraph against all native legacy commentary JSON strings except index.json; no matches were found. This is a limited local exact-overlap check, not comprehensive plagiarism certification.",
+    "Wrote only the assigned scratch commentary and writer record as deliverables. No app or Site integration, simulator build, archive, package, version change, store submission, deployment or visitor-time content generation occurred. Independent exact-hash review, parent integration and release decisions remain separate."
+  ],
+  "webSourcesActuallyRead": [
+    "https://classic.net.bible.org/bible.php?book=Gen&chapter=34&mode=print",
+    "https://biblehub.com/bdb/6031.htm",
+    "https://biblehub.com/bdb/2930.htm",
+    "https://biblehub.com/bdb/5039.htm",
+    "https://biblehub.com/bdb/4119.htm",
+    "https://biblehub.com/text/genesis/34-2.htm",
+    "https://biblehub.com/text/genesis/34-5.htm",
+    "https://biblehub.com/text/genesis/34-7.htm",
+    "https://biblehub.com/text/genesis/34-12.htm",
+    "https://biblehub.com/text/genesis/34-13.htm",
+    "https://biblehub.com/text/genesis/34-27.htm",
+    "https://biblehub.com/text/genesis/34-29.htm",
+    "https://biblehub.com/text/genesis/34-31.htm",
+    "https://biblehub.com/text/2_samuel/13-12.htm"
+  ],
+  "localScriptureActuallyRead": [
+    "Genesis 34:1–31",
+    "Genesis 33:17–20",
+    "Genesis 35:1–7,22–26",
+    "Genesis 49:1–7",
+    "Genesis 17:9–14",
+    "Genesis 30:19–21",
+    "2 Samuel 13:1–22",
+    "Ruth 4:1–12"
+  ],
+  "resolvedWriterRefinements": [
+    {
+      "unit": "34:25–26",
+      "change": "Following the parent’s full reading, replaced an inference that Dinah remained in Shechem’s house throughout negotiations with the narrower narrated fact that she is there when the brothers arrive and remove her."
+    }
+  ],
+  "limitations": [
+    "Human theological review remains pending. Writer checks are separate from independent exact-hash approval.",
+    "No rendering, simulator build, integration or release verification is claimed.",
+    "Public BSB URLs identify Scripture read in the bundled text, not separate web fetches. BibleHub generated topical or homiletical additions were not used.",
+    "NET Genesis 34 note 10 speculates about Jacob’s indifference or confusion; those unreported motives are not imported. Its main rendering at 34:27 differs from its own literal note and the checked Hebrew; the draft follows came upon the slain.",
+    "The Hebrew defilement wording at 34:27 does not identify every townsman as a sexual assailant, and the exact participants in the plunder are not fully specified. No additional culpability is fabricated to justify collective punishment.",
+    "Dinah’s unrecorded age, consent, speech, interior response and continuous whereabouts are not supplied as facts. Contextual canonical parallels illuminate the recorded action without filling those narrative silences."
+  ]
+}

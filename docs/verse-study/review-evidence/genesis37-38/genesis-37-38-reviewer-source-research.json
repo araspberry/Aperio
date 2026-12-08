@@ -1,0 +1,245 @@
+{
+  "reviewer": "Independent AI reviewer /root/genesis6_evidence",
+  "checkedAt": "2026-11-10T10:45:36.657390+00:00",
+  "status": "completed-independent-review",
+  "humanTheologicalReview": "pending",
+  "instructionsRead": [
+    "aperio-ios/docs/VERSE-COMMENTARY-CONTINUATION.md"
+  ],
+  "bundledScripture": {
+    "file": "aperio-ios/Aperio/Content/data/bible.json",
+    "passages": [
+      "Genesis 37:1–36",
+      "Genesis 38:1–30",
+      "Genesis 35:16–20",
+      "Genesis 39:1–6",
+      "Genesis 40:14–15",
+      "Genesis 42:6–9,21–22",
+      "Genesis 45:1–8",
+      "Genesis 50:15–21",
+      "2 Samuel 13:18–19",
+      "Judges 8:22–24",
+      "Deuteronomy 25:5–10",
+      "Ruth 4:11–22",
+      "Matthew 1:1–6",
+      "Genesis 27:5–23",
+      "Genesis 43:26–30",
+      "Genesis 44:27–34",
+      "Genesis 46:12",
+      "Genesis 25:24–26",
+      "Hosea 4:10–14",
+      "Deuteronomy 23:17–18",
+      "Psalm 105:16–22",
+      "Acts 7:9–16",
+      "Genesis 25:27–28",
+      "Genesis 29:30–35",
+      "Genesis 36:6–8",
+      "Genesis 27:24–29",
+      "Genesis 42:1–5,18–24",
+      "Genesis 45:9–15",
+      "Judges 8:25–28",
+      "Genesis 35:9–15"
+    ],
+    "method": "Read actual bundled BSB text, not a claim that every corresponding public BSB page was fetched."
+  },
+  "sources": [
+    {
+      "url": "https://classic.net.bible.org/bible.php?book=Gen&chapter=37&mode=print",
+      "status": "read",
+      "checked": "Read whole primary chapter and all 77 notes using overlapping opens. Garment, mother in dream, and sale/trader wording require stated uncertainty. Notes 7,29,47 suggest private motive or characterization not explicit in narration; note 75 is a textual proposal, not established corruption."
+    },
+    {
+      "url": "https://classic.net.bible.org/bible.php?book=Gen&chapter=38&mode=print",
+      "status": "read",
+      "checked": "Read whole primary chapter and all 56 notes using overlapping opens. Notes 23/30 supply speculative private knowledge; note 41 supplies categorical cult history; note 50 makes sweeping legal approval. Note 55 mistakenly identifies Perez as the first hand; actual 28–30 assigns scarlet thread to Zerah. Those excesses excluded."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/37-3.htm",
+      "status": "read",
+      "checked": "ketonet passim and old-age-son wording"
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/37-28.htm",
+      "status": "read",
+      "checked": "Plural drawing/lifting/selling verbs have no explicit brothers subject in Hebrew; Midianite merchants are named"
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/37-36.htm",
+      "status": "read",
+      "checked": "Consonantal Medanites form; modern gloss may normalize to Midianites"
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/37-32.htm",
+      "status": "read",
+      "checked": "hakker-na recognition request"
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/37-33.htm",
+      "status": "read",
+      "checked": "Jacob recognizes garment; inflected recognition verb"
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/38-8.htm",
+      "status": "read",
+      "checked": "yabam brother-in-law duty and offspring for brother"
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/38-9.htm",
+      "status": "read",
+      "checked": "Repeated sexual action and stated offspring-denial motive"
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/38-21.htm",
+      "status": "read",
+      "checked": "qedeshah form in Hirah question, not evidence of an actual shrine scene"
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/38-25.htm",
+      "status": "read",
+      "checked": "Same hakker-na request as 37:32; seal/cord/staff"
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/38-26.htm",
+      "status": "read",
+      "checked": "Judah relative righteousness admission explicitly because Shelah withheld"
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/38-29.htm",
+      "status": "read",
+      "checked": "Perez and breaking-out wordplay, preceding hand withdrawn"
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/38-30.htm",
+      "status": "read",
+      "checked": "Scarlet-thread hand belongs to Zerah, who emerges afterward"
+    },
+    {
+      "url": "https://biblehub.com/text/2_samuel/13-18.htm",
+      "status": "read",
+      "checked": "Same ketonet passim wording for royal virgin daughter Tamar; distinct person from Genesis 38 Tamar."
+    },
+    {
+      "url": "https://biblehub.com/bdb/6446.htm",
+      "status": "read",
+      "checked": "BDB favors tunic reaching palms/soles; read alongside NET garment uncertainty, not as undisputed resolution"
+    },
+    {
+      "url": "https://biblehub.com/bdb/5234.htm",
+      "status": "read",
+      "checked": "BDB recognition senses and Genesis 37:32–33 / 38:25–26 occurrences"
+    },
+    {
+      "url": "https://biblehub.com/bdb/2992.htm",
+      "status": "read",
+      "checked": "BDB brother-in-law duty in Genesis 38:8 and Deuteronomy 25:5,7"
+    },
+    {
+      "url": "https://biblehub.com/bdb/6162.htm",
+      "status": "read",
+      "checked": "BDB pledge/security in Genesis 38:17–18,20"
+    },
+    {
+      "url": "https://biblehub.com/bdb/6556.htm",
+      "status": "read",
+      "checked": "BDB bursting forth/breach including Genesis 38:29"
+    },
+    {
+      "url": "https://biblehub.com/bdb/6948.htm",
+      "status": "opened-but-definition-missing",
+      "checked": "Only word forms returned; excluded as evidence for a substantive lexical or cult-history definition."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/37-4.htm",
+      "status": "read",
+      "checked": "leshalom: brothers unable to speak peaceably"
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/37-14.htm",
+      "status": "read",
+      "checked": "shalom: welfare of brothers and flocks, narrative echo of verse 4"
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/37-35.htm",
+      "status": "read",
+      "checked": "Sheol in Jacob’s mourning declaration"
+    },
+    {
+      "url": "https://biblehub.com/bdb/7585.htm",
+      "status": "read",
+      "checked": "BDB Sheol underworld/realm of death and direct Genesis reference; malformed later cross-references excluded"
+    },
+    {
+      "url": "https://biblehub.com/hebrew/6948.htm",
+      "status": "read",
+      "checked": "Only named Strong Exhaustive Concordance definition and actual concordance lines used; generated Topical Lexicon/history excluded"
+    },
+    {
+      "url": "https://biblehub.com/bdb/6557.htm",
+      "status": "read",
+      "checked": "BDB proper name Perez and Genesis/Ruth occurrences"
+    },
+    {
+      "url": "https://biblehub.com/bdb/1681.htm",
+      "status": "read",
+      "checked": "Dibbah range; specific truthful-report interpretation in BDB not treated as narrator-supplied proof of contents or motive"
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/37-2.htm",
+      "status": "read",
+      "checked": "Seventeen years, tending flock, Bilhah/Zilpah sons, dibbatam raah"
+    },
+    {
+      "url": "https://biblehub.com/bdb/6945.htm",
+      "status": "read",
+      "checked": "Substantive qadesh/qedeshah entry explicitly distinguishes broader prostitute use at Genesis 38:21–22; no inferred shrine location"
+    },
+    {
+      "url": "https://biblehub.com/bdb/2181.htm",
+      "status": "read",
+      "checked": "Zanah/zonah range and correct direct Genesis 38:15,24 references; malformed 38:34 cross-reference ignored"
+    },
+    {
+      "url": "https://biblehub.com/bdb/6663.htm",
+      "status": "read",
+      "checked": "Tsadeq be in the right, with min comparison and actual Genesis 38:26 occurrence; malformed Isaiah 38:26 link ignored"
+    },
+    {
+      "url": "https://biblehub.com/bdb/6555.htm",
+      "status": "read",
+      "checked": "Parats break/burst through, explicit womb occurrence Genesis 38:29"
+    },
+    {
+      "url": "https://biblehub.com/bdb/2226.htm",
+      "status": "read",
+      "checked": "Zerah named son of Judah and Tamar; no claim that Genesis explains his name"
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/38-15.htm",
+      "status": "read",
+      "checked": "Zonah judgment by Judah and face covering as narrated"
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/38-24.htm",
+      "status": "read",
+      "checked": "Accusation and Judah’s burn command as character speech"
+    },
+    {
+      "url": "https://biblehub.com/text/deuteronomy/25-5.htm",
+      "status": "read",
+      "checked": "Same yabam verb in later law; canonical comparison preserves distinct setting"
+    }
+  ],
+  "limits": [
+    "AI editorial review only; human theological review pending.",
+    "Narrative motives, uncertain etymologies and textual harmonizations must not be supplied as facts.",
+    "NET historical and interpretive suggestions were distinguished from the actual text."
+  ],
+  "draftReadings": {
+    "Genesis 37": "All 21 units, 42 paragraphs and 27 source entries read. Reread final 37:1 support, 37:4 Dothan wording, 37:25 removal of valuable, 37:28 heading, and expanded Genesis 35 label. Frozen bytes independently validated.",
+    "Genesis 38": "All 16 units, 32 paragraphs and 24 source entries read. All actual language claims and canonical connections independently checked. Frozen bytes independently validated."
+  },
+  "finalHashes": {
+    "37": "86ea14c7d6363d15551b2ea390c21b0c3a53d248270b324f8fcbdf231866f3f2",
+    "38": "cd61dc7092cd6c1f1818f7d00c9e141a563b7d22b8b56fc2ee4a5e7a771cc7fd"
+  }
+}

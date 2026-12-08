@@ -1,0 +1,99 @@
+{
+  "reviewer": "/root",
+  "recordedAt": "2026-11-10T05:35:16.053100+00:00",
+  "scope": "Parent read all final commentary units and source lists, checked relevant primary and lexical evidence, and reread the sole final location correction before confirming full batch freeze.",
+  "bundledScriptureRead": [
+    "Genesis 27:1–46",
+    "Genesis 28:1–22",
+    "Genesis 12:1–3",
+    "Genesis 25:21–34",
+    "Genesis 26:34–35",
+    "Genesis 31:3–13",
+    "Genesis 31:38–42",
+    "Genesis 33:1–11",
+    "Genesis 35:1–15",
+    "Genesis 35:27–29",
+    "2 Samuel 8:13–14",
+    "2 Kings 8:20–22",
+    "Hebrews 11:20–21",
+    "Hebrews 12:14–17",
+    "John 1:43–51",
+    "Genesis 24:3–8",
+    "Genesis 29:21–27",
+    "Genesis 17:1–8",
+    "Genesis 13:14–17",
+    "Genesis 26:12"
+  ],
+  "webSourcesRead": [
+    {
+      "url": "https://classic.net.bible.org/bible.php?book=Gen&chapter=27",
+      "scope": "All translator notes returned and read; chapter text also read in full from bundled BSB."
+    },
+    {
+      "url": "https://classic.net.bible.org/bible.php?book=Gen&chapter=28&mode=print",
+      "scope": "Complete chapter and translator notes read before context compaction."
+    },
+    {
+      "url": "https://biblehub.com/bdb/5551.htm",
+      "scope": "Full short sullam entry."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/28-13.htm",
+      "scope": "Hebrew forms and above/beside primary-translation alternatives."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/27-39.htm",
+      "scope": "Hebrew min prefixes and from/away-from translation alternatives."
+    },
+    {
+      "url": "https://biblehub.com/bdb/4820.htm",
+      "scope": "Full mirmah entry including Genesis 27:35."
+    },
+    {
+      "url": "https://biblehub.com/bdb/6117.htm",
+      "scope": "Full aqab entry including Genesis 27:36 and Genesis 25:26 wordplay."
+    },
+    {
+      "url": "https://biblehub.com/bdb/8104.htm",
+      "scope": "General shamar entry and keep/guard/protect senses, returned lines 6–20."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/28-20.htm",
+      "scope": "Actual im conditional and promise/vow wording."
+    }
+  ],
+  "sourceLimits": [
+    "Genesis 27 print endpoint failed; ordinary endpoint succeeded.",
+    "NET assertions that Jacob never sees Rebekah again, and its speculative magical-stone/monotheism account, are not treated as established narrative facts.",
+    "No external scholarly articles referenced in translator notes independently read."
+  ],
+  "humanTheologicalReview": "pending",
+  "release": "local-preview-only",
+  "draftReading": {
+    "chapters": [
+      27,
+      28
+    ],
+    "unitsRead": 38,
+    "paragraphsRead": 76,
+    "sourcesListsRead": true,
+    "parentCorrectionsRequested": [
+      {
+        "chapter": 28,
+        "start": 15,
+        "issue": "Genesis 35:3 acknowledgment happens before Jacob returns to Bethel, not at Bethel.",
+        "status": "Resolved and final wording reread: Genesis 35:3 acknowledgment occurs before return to Bethel."
+      }
+    ]
+  },
+  "finalDrafts": [
+    {
+      "file": "genesis-27.json",
+      "sha256": "54df1796e4e2705bbdbdac96c34abdde81ef4860849ba086256edb55f33557ec"
+    },
+    {
+      "file": "genesis-28.json",
+      "sha256": "d57f44ca91b048f78ba97eba0791f96166cfef175e68a777e88e4cc270bd14ee"
+    }
+  ]
+}

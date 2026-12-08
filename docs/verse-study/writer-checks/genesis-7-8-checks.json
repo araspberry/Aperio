@@ -1,0 +1,117 @@
+{
+  "scope": "Writer checks for fresh Genesis 7–8 close-reading notes. This does not constitute independent AI review or human theological review.",
+  "checkedOn": "2026-11-09",
+  "status": "editorial-draft",
+  "humanTheologicalReview": "pending",
+  "independentAIReview": "pending; drafts sent for review after these checks",
+  "chapters": [
+    {
+      "chapter": 7,
+      "path": "/Users/alexanderraspberry/Documents/Codex/2026-09-29/ok/work/verse-study-expansion/genesis-7.json",
+      "sha256": "49316927f77c6535eeb690e384ca96f593a2e15507cba479a1cc2184c1678c4b",
+      "verseCount": 24,
+      "unitCount": 12,
+      "wordCount": 1171,
+      "wordsPerUnit": [
+        90,
+        95,
+        91,
+        93,
+        100,
+        103,
+        100,
+        95,
+        106,
+        99,
+        101,
+        98
+      ],
+      "checks": {
+        "orderedContiguousCoverageExactlyOnce": true,
+        "twoParagraphsPerUnit": true,
+        "allUnitWordCounts60to110": true,
+        "sourceIdsResolve": true,
+        "sourceIdsUnique": true,
+        "statusEditorialDraftHumanReviewPending": true,
+        "exactParagraphReuseFromExistingCommentary": false,
+        "maximumParagraphSequenceSimilarityToExistingCommentary": 0.089
+      }
+    },
+    {
+      "chapter": 8,
+      "path": "/Users/alexanderraspberry/Documents/Codex/2026-09-29/ok/work/verse-study-expansion/genesis-8.json",
+      "sha256": "d1fa611b9edc643658a0f6dc594dbf0c8b8ad550be4ce14a9b75a6586a941327",
+      "verseCount": 22,
+      "unitCount": 13,
+      "wordCount": 1289,
+      "wordsPerUnit": [
+        104,
+        97,
+        96,
+        103,
+        98,
+        98,
+        106,
+        106,
+        98,
+        92,
+        95,
+        105,
+        91
+      ],
+      "checks": {
+        "orderedContiguousCoverageExactlyOnce": true,
+        "twoParagraphsPerUnit": true,
+        "allUnitWordCounts60to110": true,
+        "sourceIdsResolve": true,
+        "sourceIdsUnique": true,
+        "statusEditorialDraftHumanReviewPending": true,
+        "exactParagraphReuseFromExistingCommentary": false,
+        "maximumParagraphSequenceSimilarityToExistingCommentary": 0.075
+      }
+    }
+  ],
+  "actualSourceChecks": [
+    {
+      "source": "Aperio bundled Berean Standard Bible, data/bible.json",
+      "read": "All of Genesis 7 and 8; Genesis 1:1–2, 20–25; 6:5–13, 17–22; 9:8–17; 12:10. Also searched Genesis 1:1–8:19: no earlier explicit altar reference."
+    },
+    {
+      "url": "https://bible.org/sites/bible.org/resources/netbible/gen7_notes.htm",
+      "checked": "Pair expression in 7:9; tehom/creation imagery in 7:11; height/depth wording in 7:20."
+    },
+    {
+      "url": "https://bible.org/sites/bible.org/resources/netbible/gen8_notes.htm",
+      "checked": "Divine remembering as action; plural mountains of Ararat/Urartu regional reference; stages of drying; pleasing aroma; concessive rendering even though in 8:21."
+    },
+    {
+      "url": "https://biblehub.com/bdb/8415.htm",
+      "checked": "Tehom used for deep/waters in Genesis 1:2 and 7:11."
+    },
+    {
+      "url": "https://biblehub.com/bdb/2142.htm",
+      "checked": "Zakar with divine subject remembering through care and deliverance, including Genesis 8:1."
+    },
+    {
+      "url": "https://biblehub.com/bdb/7307.htm",
+      "checked": "Ruach wind sense specifically lists Genesis 8:1; word also has spirit/breath senses. Draft marks Spirit in Genesis 1:2 as BSB rendering."
+    },
+    {
+      "url": "https://bible.usccb.org/bible/genesis/7",
+      "checked": "Independent translation body for dates, forty-day rain, 150-day waters."
+    },
+    {
+      "url": "https://bible.usccb.org/bible/genesis/8",
+      "checked": "Independent translation for flood chronology, dove journeys, land drying, altar, continuing seasons; geographical note compared, draft avoids speculative modern landing site."
+    }
+  ],
+  "editorialChecks": [
+    "Read existing chapter essays for reference and wrote fresh close-reading prose; no chapter overview relabeled as verse-specific commentary.",
+    "Verified forty days of rain is not added to a further 150 days; Genesis 8:3 refers to the same 150-day period as 7:24. The later forty-day interval in 8:6 belongs to recession.",
+    "Distinguished ark resting (7th month), mountaintops appearing (10th month), surface dry (next 1st month), ground dry (2nd month 27th); no imposed modern absolute date.",
+    "Used original-language explanation only where supported by lexicon/translator notes. Ararat is a region, not an asserted modern summit. Genesis 7 described narratively without claiming an established modern flood model.",
+    "Revised caveat-heavy passages at reviewer/parent request: removed invented counterreadings about a second ark, raven faithlessness, Holy Spirit symbolism, practical danger responses; led with passage details.",
+    "Added BSB-specific Spirit rendering qualifier at 8:1 requested by reviewer.",
+    "Retained needed qualifications for Hebrew senses, chronology, geographical/modern reconstruction limits and 8:22 seasonal promise."
+  ]
+}

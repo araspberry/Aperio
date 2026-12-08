@@ -1,0 +1,283 @@
+{
+  "reviewDate": "2026-11-10",
+  "reviewedAt": "2026-11-10T05:36:16.275973+00:00",
+  "reviewer": "Independent AI reviewer /root/genesis6_evidence",
+  "status": "editorial-draft",
+  "humanTheologicalReview": "pending",
+  "decision": "passed-independent-ai-review-for-preview",
+  "scope": "Every unit and paragraph independently read. Approval applies only to the listed frozen bytes for local preview integration. Both writers and the parent confirmed the full batch freeze before sealing.",
+  "drafts": [
+    {
+      "file": "genesis-27.json",
+      "filename": "genesis-27.json",
+      "bookIndex": 0,
+      "chapter": 27,
+      "writer": "AI drafting agent /root/genesis13_14",
+      "sha256": "54df1796e4e2705bbdbdac96c34abdde81ef4860849ba086256edb55f33557ec",
+      "sections": 25,
+      "expectedVerses": 46,
+      "coveredVerses": 46,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 2497,
+      "wordCountMethod": "Whitespace-delimited paragraph words; titles and metadata excluded.",
+      "reviewedRanges": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          14,
+          17
+        ],
+        [
+          18,
+          19
+        ],
+        [
+          20,
+          20
+        ],
+        [
+          21,
+          22
+        ],
+        [
+          23,
+          24
+        ],
+        [
+          25,
+          27
+        ],
+        [
+          28,
+          28
+        ],
+        [
+          29,
+          29
+        ],
+        [
+          30,
+          32
+        ],
+        [
+          33,
+          33
+        ],
+        [
+          34,
+          35
+        ],
+        [
+          36,
+          36
+        ],
+        [
+          37,
+          38
+        ],
+        [
+          39,
+          39
+        ],
+        [
+          40,
+          40
+        ],
+        [
+          41,
+          41
+        ],
+        [
+          42,
+          43
+        ],
+        [
+          44,
+          45
+        ],
+        [
+          46,
+          46
+        ]
+      ],
+      "editorialFlags": []
+    },
+    {
+      "file": "genesis-28.json",
+      "filename": "genesis-28.json",
+      "bookIndex": 0,
+      "chapter": 28,
+      "writer": "AI drafting agent /root/genesis15_16",
+      "sha256": "d57f44ca91b048f78ba97eba0791f96166cfef175e68a777e88e4cc270bd14ee",
+      "sections": 13,
+      "expectedVerses": 22,
+      "coveredVerses": 22,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1321,
+      "wordCountMethod": "Whitespace-delimited paragraph words; titles and metadata excluded.",
+      "reviewedRanges": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          14,
+          14
+        ],
+        [
+          15,
+          15
+        ],
+        [
+          16,
+          17
+        ],
+        [
+          18,
+          19
+        ],
+        [
+          20,
+          21
+        ],
+        [
+          22,
+          22
+        ]
+      ],
+      "editorialFlags": []
+    }
+  ],
+  "totals": {
+    "chapters": 2,
+    "units": 38,
+    "verses": 68,
+    "paragraphs": 76,
+    "paragraphWords": 3818
+  },
+  "requiredCorrections": [],
+  "resolvedCorrections": [
+    {
+      "passage": "Genesis 28:15",
+      "origin": "Independent reviewer and parent",
+      "resolution": "Changed the location of Jacob’s acknowledgment in Genesis 35:3 from at Bethel to before returning to Bethel. Actual departure and arrival occur later in 35:5–6. Final unit reread and accepted."
+    }
+  ],
+  "actualChecks": [
+    "Read current continuation rules, all 68 bundled BSB verses, all NET Genesis 27–28 notes, all 38 draft units and all 76 paragraphs. The four-verse unit at 27:14–17 covers the coherent disguise preparation; all other units span one to three verses. Prose supplies distinct close reading rather than repeated chapter summaries.",
+    "Genesis 27:1–24: checked the family preferences and earlier oracle in Genesis 25, Isaac’s unreported death date against Genesis 35:27–29, and the exact sequence of Rebekah’s instructions, disguise, direct lies and Isaac’s tests. The draft neither excuses deception through the birthright sale nor invents divine authorization, private motives or magical transfer of guilt.",
+    "Genesis 27:25–38: checked the agricultural blessing against 26:12 and the authority/blessing language against 25:23 and 12:3. Isaac’s later knowing blessing in Genesis 28 and Hebrews 11:20 support the qualified faith discussion. BDB mirmah/aqab and Hebrew 27:35–36 support the deceit and name-wordplay explanations. Birthright sale and deceptive blessing are kept distinct. Hebrews 12:14–17 and NET note 24 preserve the disputed referent while identifying the sought blessing in Genesis; no universal refusal of genuine repentance is asserted.",
+    "Genesis 27:39–46: actual Hebrew min, BDB’s probable separative reading and the immediate contrast support the reasoned away-from preference while retaining the alternative. Hebrew 27:40 and the explicit Edomite subjection/revolt in 2 Samuel 8:14 and 2 Kings 8:20–22 support the later connection. Esau’s plan remains morally accountable. Rebekah’s expected short absence is compared with Jacob’s twenty years in 31:38–42 without inventing a never-repeated reunion. The marriage concern matches 26:34–35 and 28:1–9.",
+    "Genesis 28:1–14: checked the knowing blessing, wider family marriages, El Shaddai and Abrahamic covenant language against Genesis 17,24,26–27, with Laban’s later deception verified in 29:21–27. Actual sullam and BDB H5551 support ladder/stairway uncertainty and its sole biblical occurrence. John 1:51 is identified as a later Christian connection. Hebrew 28:13, BDB H5324 and the above/beside lexical range support spatial ambiguity without obscuring God’s address. Genesis 12:3 and 13:14–17 support worldwide-family and four-direction echoes.",
+    "Genesis 28:15–22: Hebrew shamar, BDB H8104 and the actual subject/object support protection of Jacob; Genesis 31:3 and 35:1–7 verify the later return and the corrected location. BDB Bethel and the narrative support the name, pillar and oil without magical-stone or speculative monotheism claims. Hebrew 28:20–21, BDB im and neder support a conditional vow responding to an already-given promise; no settled bargaining motive is assigned. Genesis 31:13 and 35:7 verify the remembered vow and altar, while the tenth’s practical implementation remains unreported.",
+    "Ran actual native canon() and validate() on the final frozen bytes. All 68 verses are covered once in order, all sourceIds resolve, every unit has two nonblank paragraphs and no editorial flags remain. SHA-256 values match both writer records and the parent’s full-batch freeze. Checked 76 normalized paragraphs against one another and 28 saved close-reading files: zero duplicates. Checked exact twelve-word sequences against recursive strings in all 1,190 legacy chapter-essay files excluding index: zero matches.",
+    "Validated the fully populated temporary review with native review_entries(), rechecked both exact draft hashes, then atomically renamed it to the final review filename. Only scratch research, validation and review records were written. No app edit, integration, build, UI test, packaging or deployment was performed by this reviewer."
+  ],
+  "checkedSources": [
+    "https://classic.net.bible.org/bible.php?book=Gen&chapter=27",
+    "https://classic.net.bible.org/bible.php?book=Gen&chapter=28&mode=print",
+    "https://biblehub.com/bdb/5551.htm",
+    "https://biblehub.com/text/genesis/28-13.htm",
+    "https://biblehub.com/text/genesis/27-39.htm",
+    "https://biblehub.com/bdb/4480.htm",
+    "https://classic.net.bible.org/bible.php?book=Heb&chapter=12&mode=print",
+    "https://biblehub.com/text/genesis/28-20.htm",
+    "https://biblehub.com/bdb/5324.htm",
+    "https://biblehub.com/hebrew/5921.htm",
+    "https://biblehub.com/bdb/1008.htm",
+    "https://biblehub.com/bdb/5088.htm",
+    "https://biblehub.com/text/genesis/28-21.htm",
+    "https://biblehub.com/text/genesis/28-12.htm",
+    "https://biblehub.com/bdb/8104.htm",
+    "https://biblehub.com/text/genesis/28-15.htm",
+    "https://biblehub.com/hebrew/518.htm",
+    "https://biblehub.com/bdb/4820.htm",
+    "https://biblehub.com/bdb/6117.htm",
+    "https://biblehub.com/text/genesis/27-35.htm",
+    "https://biblehub.com/text/genesis/27-36.htm",
+    "https://biblehub.com/text/genesis/27-40.htm"
+  ],
+  "checkedBundledScripture": {
+    "file": "/Users/alexanderraspberry/Documents/Codex/2026-09-29/ok/aperio-ios/Aperio/Content/data/bible.json",
+    "passages": [
+      "Genesis 27:1–46",
+      "Genesis 28:1–22",
+      "Genesis 12:1–3",
+      "Genesis 13:14–17",
+      "Genesis 17:1–8",
+      "Genesis 25:21–34",
+      "Genesis 26:24,34–35",
+      "Genesis 31:3,13,38–42",
+      "Genesis 33:1–11",
+      "Genesis 35:1–15,27–29",
+      "2 Samuel 8:13–14",
+      "2 Kings 8:20–22",
+      "Hebrews 11:20–21",
+      "Hebrews 12:14–17",
+      "John 1:43–51",
+      "Genesis 24:3–8",
+      "Genesis 29:21–27",
+      "Genesis 26:12",
+      "Genesis 35:1–7 (reread for the correction)"
+    ],
+    "method": "Actual bundled text read directly; not a claim that every corresponding Scripture web URL was fetched."
+  },
+  "sourceResearchRecord": "genesis-27-28-reviewer-source-research.json",
+  "validationRecord": "genesis-27-28-reviewer-validation.json",
+  "limitations": [
+    "Human theological review remains pending; independent AI review is a limited check, not human approval.",
+    "NET Genesis 27’s print endpoint failed; the non-print chapter and all notes were successfully read. BDB H5921 returned forms only; accessible Hebrew, BDB H5324 and Strong’s/NAS lexical material supplied the spatial check.",
+    "NET assertions or conjectures about no reunion with Rebekah, a specific Jerusalem-fall fulfillment, magical stone use and Jacob’s monotheism are not adopted as narrated facts. External scholarly articles cited within notes were not independently read.",
+    "The 27:39 translation, Hebrews 12:17 referent and 28:13 spatial arrangement remain genuinely disputed; the draft states the evidence and limits rather than claiming certainty.",
+    "Exact local overlap checks are limited and do not constitute comprehensive plagiarism certification.",
+    "Local preview only. Public/mobile release, packaging and deployment remain on hold."
+  ]
+}

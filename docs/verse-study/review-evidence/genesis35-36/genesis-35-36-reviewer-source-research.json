@@ -1,0 +1,164 @@
+{
+  "reviewer": "Independent AI reviewer /root/genesis6_evidence",
+  "recordedAt": "2026-11-10T09:45:37.943683+00:00",
+  "scope": "Every one of 34 units / 68 paragraphs and both complete source lists independently read; actual source claims and final label refinements checked. Final frozen-byte validation passed after parent and writer full-batch freeze.",
+  "continuationRead": "aperio-ios/docs/VERSE-COMMENTARY-CONTINUATION.md",
+  "checkpoint": "36 integrated chapters / 1,084 verses / 601 units; next Genesis 35; release hold preserved.",
+  "bundledScriptureRead": [
+    "Genesis 35:1–29",
+    "Genesis 36:1–43",
+    "Genesis 24:59–61",
+    "Genesis 25:20–26",
+    "Genesis 26:34–35",
+    "Genesis 28:1–22",
+    "Genesis 30:22–24",
+    "Genesis 31:13",
+    "Genesis 32:22–32",
+    "Genesis 34:30–31",
+    "Genesis 37:1–3",
+    "Genesis 41:46",
+    "Genesis 45:4–11",
+    "Genesis 47:7–10",
+    "Genesis 48:3–7",
+    "Genesis 49:1–7",
+    "1 Chronicles 5:1–2",
+    "2 Samuel 16:20–23",
+    "1 Chronicles 1:34–54",
+    "Deuteronomy 2:1–12",
+    "Deuteronomy 23:7–8",
+    "Exodus 17:8–16",
+    "Genesis 1:27–28",
+    "Genesis 13:1–12",
+    "Genesis 17:1–8,15–21",
+    "Genesis 25:7–10",
+    "Genesis 33:1–20",
+    "Genesis 41:46–57",
+    "Exodus 19:10–15",
+    "Joshua 24:14–28",
+    "Genesis 25:27–34",
+    "Deuteronomy 2:13–23",
+    "Genesis 31:19,30–35",
+    "Genesis 34:25–31",
+    "Genesis 37:12–36"
+  ],
+  "webSourcesRead": [
+    {
+      "url": "https://classic.net.bible.org/bible.php?book=Gen&chapter=35",
+      "scope": "Full chapter text and all 50 notes; overlapping opens completed the latter notes."
+    },
+    {
+      "url": "https://classic.net.bible.org/bible.php?book=Gen&chapter=36&mode=print",
+      "scope": "Full chapter text and all 27 translator/study notes."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/36-2.htm",
+      "scope": "Actual repeated daughter wording and names; checked text separately from generated morphology gender labels."
+    },
+    {
+      "url": "https://biblehub.com/bdb/3222.htm",
+      "scope": "Full short yemim entry; meaning dubious, perhaps hot springs."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/35-18.htm",
+      "scope": "Actual dying-life expression and both names."
+    },
+    {
+      "url": "https://biblehub.com/bdb/1126.htm",
+      "scope": "Full short Ben-oni entry."
+    },
+    {
+      "url": "https://biblehub.com/bdb/1144.htm",
+      "scope": "Benjamin name gloss and Genesis use."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/36-24.htm",
+      "scope": "Actual Anah son of Zibeon, pasturing and yemim wording."
+    },
+    {
+      "url": "https://biblehub.com/bdb/441.htm",
+      "scope": "Full short alluph entry; distinct senses and tribal-chief usage."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/35-8.htm",
+      "scope": "Deborah, nurse, burial and mourning-oak naming."
+    },
+    {
+      "url": "https://biblehub.com/bdb/439.htm",
+      "scope": "Full short mourning-oak entry."
+    },
+    {
+      "url": "https://biblehub.com/bdb/1008.htm",
+      "scope": "Bethel name and relevant Genesis usage; site contains a malformed Hos 35:15 reference, not used."
+    },
+    {
+      "url": "https://biblehub.com/bdb/7706.htm",
+      "scope": "Shaddai etymological uncertainty and actual patriarchal title uses."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/36-31.htm",
+      "scope": "Actual before king over Israelites wording."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/36-25.htm",
+      "scope": "Children/sons with explicit daughter Oholibamah."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/35-7.htm",
+      "scope": "Actual El-bethel naming and plural niglu form; no forced theological derivation."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/35-26.htm",
+      "scope": "Actual Paddan-aram summary alongside the explicit Canaan birth of Benjamin."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/36-39.htm",
+      "scope": "Actual Masoretic Hadar, Pau and Mehetabel lineage wording; translation variants distinguished."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/35-5.htm",
+      "scope": "Actual terror-of-God wording and non-pursuit; no moral endorsement of massacre implied."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/36-15.htm",
+      "scope": "Actual alluph title and initial Edomite chief names."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/36-40.htm",
+      "scope": "Actual families, places and names framing of territorial chief list."
+    },
+    {
+      "url": "https://biblehub.com/bdb/3225.htm",
+      "scope": "Relevant literal and figurative right-hand range, strength/protection/blessing associations; does not establish Jacob’s private naming motive."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/35-11.htm",
+      "scope": "Actual El Shaddai, fruitfulness, nations and kings wording."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/35-22.htm",
+      "scope": "Actual Reuben/Bilhah sexual action, Israel hearing and twelve-sons transition; no private motive or Bilhah response supplied."
+    }
+  ],
+  "sourceLimits": [
+    "NET Genesis 35 print endpoint failed; ordinary endpoint succeeded and full text/notes were read.",
+    "NET 35 note 20 gives Deborah an unsupported precise age; note 44 supplies speculative Reuben motives, and the name-change note supplies unreported Jacob motives. Those are not direct narrative facts.",
+    "NET 36’s broad worldly-versus-righteous progress claim is not demonstrated by this genealogy; no such rhetorical generalization should be imported.",
+    "Yemim, the wife-name differences, some genealogy relationships, precise king chronology and river identification have actual uncertainty. Textual variants and interpretations must be identified.",
+    "External works cited within translator or lexical entries were not independently read. Generated morphology labels are checked against the actual text and lexical sources rather than trusted uncritically."
+  ],
+  "humanTheologicalReview": "pending",
+  "release": "local-preview-only",
+  "draftChecks": {
+    "Genesis 36": {
+      "unitsRead": 19,
+      "paragraphsRead": 38,
+      "scope": "All units and sources read; primary text, Hebrew and actual canonical connections independently checked. No required corrections found. Final frozen-byte and overlap checks await full-batch freeze."
+    },
+    "Genesis 35": {
+      "unitsRead": 15,
+      "paragraphsRead": 30,
+      "scope": "Every paragraph and source entry read. Actual Hebrew/lexical names and titles checked; Deborah limits, repeated divine promise, Reuben’s later consequence, Benjamin’s explicit birth location and Isaac chronology checked against actual passages. No content corrections required; parent requested only a clearer chapter source label. Final Genesis 35 and Genesis 37 source-label refinements read; Genesis 37’s arrival in Egypt checked in the actual concluding narrative."
+    }
+  },
+  "chronologyCheck": "Genesis 25:26 gives Isaac sixty at the twins’ birth and 35:28 gives death at 180, so Jacob is 120 then. Joseph is thirty before seven abundant years and two famine years (41:46–54;45:6), and Jacob is 130 on arrival (47:9). Thus Isaac’s death falls in Joseph’s Egyptian years, while the narrative closes Isaac’s account before developing Joseph’s story. No precise numeric chronology was added to the prose."
+}

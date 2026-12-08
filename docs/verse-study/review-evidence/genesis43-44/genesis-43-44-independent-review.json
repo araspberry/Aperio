@@ -1,0 +1,290 @@
+{
+  "reviewDate": "2026-11-10",
+  "reviewedAt": "2026-11-10T20:57:01.333383+00:00",
+  "reviewer": "Independent AI reviewer /root/genesis6_evidence",
+  "status": "editorial-draft",
+  "humanTheologicalReview": "pending",
+  "decision": "passed-independent-ai-review-for-preview",
+  "scope": "Every unit, paragraph and source entry independently read; all final changes and both complete writer records reread. Exact-byte approval is for local preview integration by the parent only. Parent and both writers confirmed the full-batch freeze before atomic sealing.",
+  "drafts": [
+    {
+      "file": "genesis-43.json",
+      "filename": "genesis-43.json",
+      "bookIndex": 0,
+      "chapter": 43,
+      "writer": "AI drafting agent /root/genesis13_14",
+      "sha256": "3f11d9acd12160e20c73dcc868280df89502493247dd45dd03fb0377d906ada0",
+      "sections": 18,
+      "expectedVerses": 34,
+      "coveredVerses": 34,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1965,
+      "wordCountMethod": "Whitespace-delimited paragraph words; titles and metadata excluded.",
+      "reviewedRanges": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          15,
+          17
+        ],
+        [
+          18,
+          19
+        ],
+        [
+          20,
+          22
+        ],
+        [
+          23,
+          23
+        ],
+        [
+          24,
+          25
+        ],
+        [
+          26,
+          28
+        ],
+        [
+          29,
+          29
+        ],
+        [
+          30,
+          31
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          33,
+          33
+        ],
+        [
+          34,
+          34
+        ]
+      ],
+      "editorialFlags": [],
+      "sourceCount": 17,
+      "writerChecksSha256": "0b2301f47bc34abdcf15f45c5a6f05ed1b154d73188579afdc0682b9676db8cc"
+    },
+    {
+      "file": "genesis-44.json",
+      "filename": "genesis-44.json",
+      "bookIndex": 0,
+      "chapter": 44,
+      "writer": "AI drafting agent /root/genesis15_16",
+      "sha256": "99b1dba44a10438d7203dc248bd86863e30d404de55464b68e6629d7d80367f1",
+      "sections": 16,
+      "expectedVerses": 34,
+      "coveredVerses": 34,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1719,
+      "wordCountMethod": "Whitespace-delimited paragraph words; titles and metadata excluded.",
+      "reviewedRanges": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          11,
+          13
+        ],
+        [
+          14,
+          15
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          17,
+          17
+        ],
+        [
+          18,
+          20
+        ],
+        [
+          21,
+          23
+        ],
+        [
+          24,
+          26
+        ],
+        [
+          27,
+          29
+        ],
+        [
+          30,
+          31
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          33,
+          33
+        ],
+        [
+          34,
+          34
+        ]
+      ],
+      "editorialFlags": [],
+      "sourceCount": 22,
+      "writerChecksSha256": "a856de43c643c2be438ce5cd45d995713a78288e414e8147e3b65c5919af0b5d"
+    }
+  ],
+  "totals": {
+    "chapters": 2,
+    "units": 34,
+    "verses": 68,
+    "paragraphs": 68,
+    "paragraphWords": 3684
+  },
+  "requiredCorrections": [],
+  "resolvedCorrections": [
+    {
+      "location": "Genesis 43:30–31",
+      "change": "Corrected the meal action: Joseph returns and orders it served, rather than being described as personally serving it. Reviewer reread the revised unit against the actual verse."
+    },
+    {
+      "location": "Genesis 43:26–28",
+      "change": "Clarified that the brothers describe their father as Joseph’s servant. Reviewer reread and accepted the parent-requested pronoun refinement."
+    },
+    {
+      "location": "Genesis 43:10,29,32",
+      "change": "Reread the three final writer refinements: direct explanation of delay, generous welcome without implied guilt assigned to Benjamin, and affirmative explanation of the visible seating separation. The contextual meanings and limits are retained."
+    },
+    {
+      "location": "Genesis 44:30–31",
+      "change": "Verified the added substantive BDB H5315 source and its attachment to the existing nephesh explanation. The entry explicitly cites Genesis 44:30 under life; no prose changed."
+    }
+  ],
+  "actualChecks": [
+    "Read the current native continuation and checkpoint, including the scholarly/relatable voice, Scripture-interpreting-Scripture direction, newer olive/near-white frameless word popup and release hold. Read all 68 primary verses and all 34 commentary units / 68 paragraphs / 39 source entries. Every unit gives specific explanation and distinguishes narrated events, reported speech, interpretation and later Christian connections.",
+    "Genesis 43:1–10: compared the food crisis, Benjamin condition, reported questioning and Judah’s guarantee with Genesis 42 and 44:18–34. The omitted questions in the earlier narration allow an abbreviated-account explanation, not a certain reconstructed dialogue. Actual Hebrew 43:9 and BDB H6148 support personal surety and continuing blame. Reuben’s sons, Judah’s pledge and Judah’s later actual offer are kept distinct; no death penalty is inserted into 43:9.",
+    "Genesis 43:11–19: checked every gift product, returned silver plus new payment, Jacob’s possible-mistake explanation, prayer, departure, ordered meal and fearful response. Actual 43:14, Genesis 28:1–5 and BDB H7706 support the conventional God Almighty title and patriarchal blessing connection without a fixed etymology. Simeon is identified through the preceding custody context. The narrator’s meal instructions are distinguished from the brothers’ fear of enslavement, without inventing an announced punishment or Joseph’s full private strategy.",
+    "Genesis 43:20–29: checked the brothers’ disclosure against Joseph’s explicit return-of-silver order in 42:25; actual Hebrew 43:23 supports shalom reassurance, payment received and Simeon’s release. Human agency and the steward’s attribution to God are retained without invented duplicate money or a claim about his complete beliefs. Water, animal feed, gift, bowing and father inquiry are explained in sequence. Genesis 37 and 42 support the bowing echo; the father-as-servant wording and Benjamin’s maternal relationship/blessing are precise.",
+    "Genesis 43:30–34: directly compared actual Hebrew 43:14/30 and 1 Kings 3:26, full bundled 1 Kings 3:16–28 and named BDB H7356. The shared compassion noun and stirred-compassion expression support the prayer/response and maternal-compassion connections without forcing identical contexts. Corrected Joseph’s meal instruction. Separate servings retain the narrated Egyptian objection without invented historical motives; age order is explained through Joseph’s family knowledge. Actual 43:34 and BDB H7937 preserve the intoxication range and translation variation without prescribing drinking or inventing precise impairment. Benjamin’s fivefold portion and absence of reported protest do not certify complete repentance.",
+    "Genesis 44:1–15: verified the explicit planting of cup and silver before accusation, pursuit, earlier returned-silver defense, proposed death/all-slavery penalty and narrower one-person servitude response. All brothers tear clothes and return; Genesis 37 supplies the earlier grief contrast. Actual Hebrew 44:5/12/15 and Deuteronomy 18:10 plus named BDB H5172 support real divination language and the search order. Genesis 40:5–8 and 41:14–16,25–32 provide Joseph’s earlier attribution to God. The draft neither reduces divination to cleverness nor asserts an unreported ritual or definite lifelong absence of divination.",
+    "Genesis 44:16–26: actual 44:12/16 supports the finding-language link, while Genesis 42:21–22 supplies the strongest stated context for past guilt. The present cup theft remains staged; Judah’s precise referent is not named. Joseph’s offer to let the others leave creates a concrete moral parallel to Genesis 37 without a complete invented test strategy. Read each distinct stage of Judah’s extended appeal: family account, official demand, grief risk, return home and renewed food need. The alleged death of Joseph remains the family account, not narrator fact.",
+    "Genesis 44:27–34: checked Jacob’s grief against the bloodied robe and false conclusion in Genesis 37, and Judah’s fear against the speech itself. Actual Hebrew 44:30 and BDB H5315 support life bound to life, without treating Judah’s urgent warning as an independently narrated prediction. Actual 43:9/44:32 and BDB H6148 support repeated surety; actual 44:33 gives explicit substitution in servitude. Judah’s loss of freedom is not converted into an offer of death. Mark 10:35–45 supports the expressly identified later Christian comparison, with the differences retained. Genesis 45:1–15 confirms the narrative response after the plea.",
+    "Read both complete NET note sets critically: 58 notes for chapter 43 and 53 for chapter 44. Did not adopt the life-for-life overstatement, supposed first-providence claim, missing-negative error or categorical private-test motive. Corrected BDB H7356’s incidental wrong-book cross-reference by reading actual 1 Kings 3:26. Named lexical entries and actual primary wording controlled disputed or malformed incidental material.",
+    "Native validate() passes both exact frozen files without editorial flags. Independently verified all 68 canonical verses exactly once in order, two nonblank paragraphs per unit, every source ID resolving and every source used, and exact writer-record agreement. 3684 paragraph words. No duplicate paragraphs within the batch or against 44 integrated chapter files; no normalized consecutive twelve-word matches against 1190 local legacy files."
+  ],
+  "checkedSources": [
+    "https://classic.net.bible.org/bible.php?book=Gen&chapter=43",
+    "https://classic.net.bible.org/bible.php?book=Gen&chapter=44&mode=print",
+    "https://biblehub.com/text/genesis/43-9.htm",
+    "https://biblehub.com/text/genesis/43-14.htm",
+    "https://biblehub.com/text/genesis/43-30.htm",
+    "https://biblehub.com/text/genesis/43-34.htm",
+    "https://biblehub.com/text/genesis/44-33.htm",
+    "https://biblehub.com/bdb/6148.htm",
+    "https://biblehub.com/bdb/5172.htm",
+    "https://biblehub.com/bdb/7937.htm",
+    "https://biblehub.com/bdb/7356.htm",
+    "https://biblehub.com/bdb/7706.htm",
+    "https://biblehub.com/text/genesis/44-16.htm",
+    "https://biblehub.com/text/genesis/44-30.htm",
+    "https://biblehub.com/text/genesis/44-32.htm",
+    "https://biblehub.com/text/genesis/44-5.htm",
+    "https://biblehub.com/text/genesis/44-12.htm",
+    "https://biblehub.com/text/genesis/44-15.htm",
+    "https://biblehub.com/text/deuteronomy/18-10.htm",
+    "https://biblehub.com/text/genesis/43-23.htm",
+    "https://biblehub.com/text/1_kings/3-26.htm",
+    "https://biblehub.com/bdb/5315.htm"
+  ],
+  "checkedBundledScripture": {
+    "file": "aperio-ios/Aperio/Content/data/bible.json",
+    "passages": [
+      "Genesis43:1–34",
+      "Genesis44:1–34",
+      "Genesis17:1–8",
+      "Genesis28:1–5",
+      "Genesis35:9–15",
+      "Genesis37:18–35",
+      "Genesis42:13–38",
+      "Genesis45:1–15",
+      "Mark10:35–45",
+      "Hebrews7:20–28",
+      "Genesis40:5–8",
+      "Genesis41:14–16",
+      "Genesis46:19–22",
+      "Genesis49:8–12",
+      "Hebrews7:11–19",
+      "Leviticus19:26",
+      "Deuteronomy18:9–14",
+      "1Samuel18:1–4",
+      "1Kings3:24–27",
+      "Genesis41:25–32",
+      "Genesis37:1–17",
+      "Genesis42:1–12",
+      "1Kings3:16–28"
+    ],
+    "method": "Directly read actual bundled BSB; corresponding public URLs not asserted fetched."
+  },
+  "sourceResearchRecord": "genesis-43-44-reviewer-source-research.json",
+  "validationRecord": "genesis-43-44-reviewer-validation.json",
+  "limitations": [
+    "This is independent AI editorial review; human theological review remains pending.",
+    "Primary canonical passages were read in the bundled BSB; not every public BSB source URL was separately fetched. The Genesis 43 NET print endpoint failed, but its ordinary endpoint supplied the complete text and all 58 notes.",
+    "The complete earlier conversation, Joseph’s private strategy and any divination practice beyond his claims are not fully narrated. The notes preserve those limits and do not recommend staged accusations or coercion as a general reconciliation method.",
+    "Shaddai’s etymology remains uncertain. Shakar’s intoxication range is acknowledged without a precise impairment diagnosis. Egyptian meal separation is described from the narrative without an independent Egyptological reconstruction.",
+    "The Mark 10 connection is an explicitly identified later Christian reading, not a direct prediction in Judah’s speech. No unsupported Holy Spirit claim or AEV translation claim was added.",
+    "NET’s identified overstatements and apparent typo, and BDB’s incidental wrong-book compassion reference, were controlled by actual Scripture. The broader works cited within those sources were not independently verified.",
+    "Local exact-paragraph and twelve-word overlap checks are limited safeguards, not comprehensive plagiarism certification.",
+    "This reviewer made no app integration, UI/popup change, build, simulator action, package, store upload, Site deployment or audience change."
+  ]
+}

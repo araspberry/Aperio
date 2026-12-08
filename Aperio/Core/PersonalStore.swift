@@ -7,6 +7,14 @@ struct Annotation: Codable, Identifiable {
 }
 struct Prayer: Codable, Identifiable {
     var id = UUID().uuidString; var title: String; var body: String; var answered = false; var updated = Date()
+    /// Who or what the prayer is for: Myself, Family, Friends, Church, Work, Health, World.
+    var focus: String?
+    var created: Date?
+    var answeredDate: Date?
+    /// A few words about how God answered.
+    var testimony: String?
+    var prayedCount: Int?
+    var lastPrayed: Date?
 }
 struct PersonalData: Codable {
     var schema = 1
@@ -20,6 +28,22 @@ struct PersonalData: Codable {
     var quizScores = [String:Int]()
     var legacyImported = false
     var studySync: StudySyncState?
+    /// Reading appearance: automatic, paper, sepia or night. Nil means paper.
+    var appearance: String?
+    /// True when Scripture is shown as running paragraphs instead of verse by verse.
+    var paragraphLayout: Bool?
+    /// Days (yyyy-MM-dd) the reader finished Begin today or marked as read.
+    var rhythmDays: [String]?
+    /// Reading plan progress by plan id.
+    var planProgress: [String:PlanProgress]?
+    /// The plan shown on Today.
+    var activePlan: String?
+    /// Days (yyyy-MM-dd) the daily quiz was finished.
+    var quizDays: [String]?
+    /// Chapters opened most recently, newest first (for the passage picker).
+    var recentPassages: [Passage]?
+    /// Chapters read to the end, as "book:chapter".
+    var chaptersRead: [String]?
 }
 @MainActor final class PersonalStore: ObservableObject {
     @Published private(set) var data = PersonalData()

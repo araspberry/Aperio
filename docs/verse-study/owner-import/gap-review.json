@@ -1,0 +1,386 @@
+{
+  "decision": "passed-independent-ai-review-for-preview",
+  "requiredCorrections": [],
+  "sha256": "84fe1fefe7ee621aef1c932f31f76b32e20a244ce1e6622e3897f5d5cf90ec09",
+  "reviewer": "independent child agent /root/omitted_verse_notes/gap_independent_review",
+  "humanReviewPending": true,
+  "scope": "All 16 supplemental editorial commentary drafts, not the supplied owner commentary or application Scripture data.",
+  "noteCount": 16,
+  "sourceChapterCount": 15,
+  "reviewMethod": "Read every draft, independently reopened all 15 primary BSB chapter pages and exact 16 textual footnotes, compared contextual claims with chapter Scripture, checked source ID resolution, scope, paragraph count and word range. Final hash computed from exact reviewed file bytes.",
+  "limitations": [
+    "Approval is for preview, not human theological/editorial approval.",
+    "No application Scripture fields were edited or independently audited in this review; notes contain no Scripture field.",
+    "Cross-references described as footnote cross-references were verified in those actual footnotes; substantive commentary remains grounded in the chapter passages read."
+  ],
+  "notes": [
+    {
+      "reference": "Matthew 17:21",
+      "decision": "pass",
+      "wordCount": 155,
+      "paragraphCount": 2,
+      "sourceUrls": [
+        "https://biblehub.com/bsb/matthew/17.htm"
+      ],
+      "actualSourceRead": true,
+      "sourceCheck": {
+        "method": "Independent web open and find of Bible Hub BSB primary Scripture and Footnotes; generated chapter summary not used as evidence",
+        "footnote": "20 c",
+        "witnessLabels": "BYZ and TR",
+        "variantVerified": "Prayer and fasting; note points to Mark 9:29.",
+        "contextVerified": "Matthew 17:14–20; Mark 9:28–29 independently opened."
+      },
+      "findings": [
+        "Main-text omission correctly identified; reported variant not represented as BSB Scripture.",
+        "No unsupported manuscript date, priority, or named-codex claim.",
+        "Pastoral applications and interpretive cautions are reasonable commentary, not attributed quotations or additional historical facts."
+      ],
+      "requiredCorrections": []
+    },
+    {
+      "reference": "Matthew 18:11",
+      "decision": "pass",
+      "wordCount": 158,
+      "paragraphCount": 2,
+      "sourceUrls": [
+        "https://biblehub.com/bsb/matthew/18.htm"
+      ],
+      "actualSourceRead": true,
+      "sourceCheck": {
+        "method": "Independent web open and find of Bible Hub BSB primary Scripture and Footnotes; generated chapter summary not used as evidence",
+        "footnote": "10 b",
+        "witnessLabels": "BYZ and TR",
+        "variantVerified": "Son of Man saving the lost; note points to Luke 19:10.",
+        "contextVerified": "Matthew 18:1–14: humility, little ones, lost sheep, Father’s concern."
+      },
+      "findings": [
+        "Main-text omission correctly identified; reported variant not represented as BSB Scripture.",
+        "No unsupported manuscript date, priority, or named-codex claim.",
+        "Pastoral applications and interpretive cautions are reasonable commentary, not attributed quotations or additional historical facts."
+      ],
+      "requiredCorrections": []
+    },
+    {
+      "reference": "Matthew 23:14",
+      "decision": "pass",
+      "wordCount": 156,
+      "paragraphCount": 2,
+      "sourceUrls": [
+        "https://biblehub.com/bsb/matthew/23.htm"
+      ],
+      "actualSourceRead": true,
+      "sourceCheck": {
+        "method": "Independent web open and find of Bible Hub BSB primary Scripture and Footnotes; generated chapter summary not used as evidence",
+        "footnote": "13 c",
+        "witnessLabels": "BYZ and TR",
+        "variantVerified": "Widows’ houses, showy prayers, greater condemnation; references Mark 12:40 and Luke 20:47.",
+        "contextVerified": "Matthew 23:4–12,23–28: burdens, honor, service, justice, mercy, faithfulness, hypocrisy."
+      },
+      "findings": [
+        "Main-text omission correctly identified; reported variant not represented as BSB Scripture.",
+        "No unsupported manuscript date, priority, or named-codex claim.",
+        "Pastoral applications and interpretive cautions are reasonable commentary, not attributed quotations or additional historical facts."
+      ],
+      "requiredCorrections": []
+    },
+    {
+      "reference": "Mark 7:16",
+      "decision": "pass",
+      "wordCount": 156,
+      "paragraphCount": 2,
+      "sourceUrls": [
+        "https://biblehub.com/bsb/mark/7.htm"
+      ],
+      "actualSourceRead": true,
+      "sourceCheck": {
+        "method": "Independent web open and find of Bible Hub BSB primary Scripture and Footnotes; generated chapter summary not used as evidence",
+        "footnote": "15 h",
+        "witnessLabels": "BYZ and TR",
+        "variantVerified": "Invitation to hear.",
+        "contextVerified": "Mark 7:14–23: crowd called to understand, disciples question privately, heart and listed evils."
+      },
+      "findings": [
+        "Main-text omission correctly identified; reported variant not represented as BSB Scripture.",
+        "No unsupported manuscript date, priority, or named-codex claim.",
+        "Pastoral applications and interpretive cautions are reasonable commentary, not attributed quotations or additional historical facts."
+      ],
+      "requiredCorrections": []
+    },
+    {
+      "reference": "Mark 9:44",
+      "decision": "pass",
+      "wordCount": 155,
+      "paragraphCount": 2,
+      "sourceUrls": [
+        "https://biblehub.com/bsb/mark/9.htm"
+      ],
+      "actualSourceRead": true,
+      "sourceCheck": {
+        "method": "Independent web open and find of Bible Hub BSB primary Scripture and Footnotes; generated chapter summary not used as evidence",
+        "footnote": "43 f",
+        "witnessLabels": "BYZ and TR",
+        "variantVerified": "Repeated worm/fire saying; references verse 48 and Isaiah 66:24.",
+        "contextVerified": "Mark 9:33–50: service, children, stumbling, hand/foot/eye sayings, retained warning at verse 48."
+      },
+      "findings": [
+        "Main-text omission correctly identified; reported variant not represented as BSB Scripture.",
+        "No unsupported manuscript date, priority, or named-codex claim.",
+        "Pastoral applications and interpretive cautions are reasonable commentary, not attributed quotations or additional historical facts."
+      ],
+      "requiredCorrections": []
+    },
+    {
+      "reference": "Mark 9:46",
+      "decision": "pass",
+      "wordCount": 164,
+      "paragraphCount": 2,
+      "sourceUrls": [
+        "https://biblehub.com/bsb/mark/9.htm"
+      ],
+      "actualSourceRead": true,
+      "sourceCheck": {
+        "method": "Independent web open and find of Bible Hub BSB primary Scripture and Footnotes; generated chapter summary not used as evidence",
+        "footnote": "45 g",
+        "witnessLabels": "BYZ and TR",
+        "variantVerified": "Repeated worm/fire saying; references verse 48 and Isaiah 66:24.",
+        "contextVerified": "Mark 9:33–50: rivalry, warning, kingdom, peace at verse 50."
+      },
+      "findings": [
+        "Main-text omission correctly identified; reported variant not represented as BSB Scripture.",
+        "No unsupported manuscript date, priority, or named-codex claim.",
+        "Pastoral applications and interpretive cautions are reasonable commentary, not attributed quotations or additional historical facts."
+      ],
+      "requiredCorrections": []
+    },
+    {
+      "reference": "Mark 11:26",
+      "decision": "pass",
+      "wordCount": 157,
+      "paragraphCount": 2,
+      "sourceUrls": [
+        "https://biblehub.com/bsb/mark/11.htm"
+      ],
+      "actualSourceRead": true,
+      "sourceCheck": {
+        "method": "Independent web open and find of Bible Hub BSB primary Scripture and Footnotes; generated chapter summary not used as evidence",
+        "footnote": "25 h",
+        "witnessLabels": "BYZ and TR",
+        "variantVerified": "Warning about refusing forgiveness; reference Matthew 6:15.",
+        "contextVerified": "Mark 11:17,22–25: house of prayer, faith, prayer, forgiveness."
+      },
+      "findings": [
+        "Main-text omission correctly identified; reported variant not represented as BSB Scripture.",
+        "No unsupported manuscript date, priority, or named-codex claim.",
+        "Pastoral applications and interpretive cautions are reasonable commentary, not attributed quotations or additional historical facts."
+      ],
+      "requiredCorrections": []
+    },
+    {
+      "reference": "Mark 15:28",
+      "decision": "pass",
+      "wordCount": 164,
+      "paragraphCount": 2,
+      "sourceUrls": [
+        "https://biblehub.com/bsb/mark/15.htm"
+      ],
+      "actualSourceRead": true,
+      "sourceCheck": {
+        "method": "Independent web open and find of Bible Hub BSB primary Scripture and Footnotes; generated chapter summary not used as evidence",
+        "footnote": "27 f",
+        "witnessLabels": "BYZ and TR",
+        "variantVerified": "Fulfillment in being numbered with transgressors; references Isaiah 53:12 and Luke 22:37.",
+        "contextVerified": "Mark 15:27–39: robbers, mockery, death, centurion’s confession."
+      },
+      "findings": [
+        "Main-text omission correctly identified; reported variant not represented as BSB Scripture.",
+        "No unsupported manuscript date, priority, or named-codex claim.",
+        "Pastoral applications and interpretive cautions are reasonable commentary, not attributed quotations or additional historical facts."
+      ],
+      "requiredCorrections": []
+    },
+    {
+      "reference": "Luke 17:36",
+      "decision": "pass",
+      "wordCount": 164,
+      "paragraphCount": 2,
+      "sourceUrls": [
+        "https://biblehub.com/bsb/luke/17.htm"
+      ],
+      "actualSourceRead": true,
+      "sourceCheck": {
+        "method": "Independent web open and find of Bible Hub BSB primary Scripture and Footnotes; generated chapter summary not used as evidence",
+        "footnote": "35 e",
+        "witnessLabels": "TR",
+        "variantVerified": "Two men in field, one taken and one left; reference Matthew 24:40.",
+        "contextVerified": "Luke 17:26–37: Noah, Lot, possessions, Lot’s wife, paired people."
+      },
+      "findings": [
+        "Main-text omission correctly identified; reported variant not represented as BSB Scripture.",
+        "No unsupported manuscript date, priority, or named-codex claim.",
+        "Pastoral applications and interpretive cautions are reasonable commentary, not attributed quotations or additional historical facts."
+      ],
+      "requiredCorrections": []
+    },
+    {
+      "reference": "Luke 23:17",
+      "decision": "pass",
+      "wordCount": 164,
+      "paragraphCount": 2,
+      "sourceUrls": [
+        "https://biblehub.com/bsb/luke/23.htm"
+      ],
+      "actualSourceRead": true,
+      "sourceCheck": {
+        "method": "Independent web open and find of Bible Hub BSB primary Scripture and Footnotes; generated chapter summary not used as evidence",
+        "footnote": "16 a",
+        "witnessLabels": "BYZ and TR",
+        "variantVerified": "Pilate obligated to release a prisoner at feast; references Matthew 27:15 and Mark 15:6.",
+        "contextVerified": "Luke 23:13–25: innocence declarations, Barabbas’ crimes, demand and release."
+      },
+      "findings": [
+        "Main-text omission correctly identified; reported variant not represented as BSB Scripture.",
+        "No unsupported manuscript date, priority, or named-codex claim.",
+        "Pastoral applications and interpretive cautions are reasonable commentary, not attributed quotations or additional historical facts."
+      ],
+      "requiredCorrections": []
+    },
+    {
+      "reference": "John 5:4",
+      "decision": "pass",
+      "wordCount": 164,
+      "paragraphCount": 2,
+      "sourceUrls": [
+        "https://biblehub.com/bsb/john/5.htm"
+      ],
+      "actualSourceRead": true,
+      "sourceCheck": {
+        "method": "Independent web open and find of Bible Hub BSB primary Scripture and Footnotes; generated chapter summary not used as evidence",
+        "footnote": "3 d",
+        "witnessLabels": "NE, BYZ, and TR",
+        "variantVerified": "Longer reading includes end of verse 3 and verse 4: stirred water, angel, first entrant healed.",
+        "contextVerified": "John 5:3,5–9,17–23: main text distinguishes man’s explanation, healing at Jesus’ word, Father and Son give life."
+      },
+      "findings": [
+        "Main-text omission correctly identified; reported variant not represented as BSB Scripture.",
+        "No unsupported manuscript date, priority, or named-codex claim.",
+        "Pastoral applications and interpretive cautions are reasonable commentary, not attributed quotations or additional historical facts."
+      ],
+      "requiredCorrections": []
+    },
+    {
+      "reference": "Acts 8:37",
+      "decision": "pass",
+      "wordCount": 165,
+      "paragraphCount": 2,
+      "sourceUrls": [
+        "https://biblehub.com/bsb/acts/8.htm"
+      ],
+      "actualSourceRead": true,
+      "sourceCheck": {
+        "method": "Independent web open and find of Bible Hub BSB primary Scripture and Footnotes; generated chapter summary not used as evidence",
+        "footnote": "36 c",
+        "witnessLabels": "TR",
+        "variantVerified": "Wholehearted belief and confession of Jesus Christ as Son of God.",
+        "contextVerified": "Acts 8:12,29–39: belief and baptism, Isaiah explained, Ethiopian’s baptism and joy."
+      },
+      "findings": [
+        "Main-text omission correctly identified; reported variant not represented as BSB Scripture.",
+        "No unsupported manuscript date, priority, or named-codex claim.",
+        "Pastoral applications and interpretive cautions are reasonable commentary, not attributed quotations or additional historical facts."
+      ],
+      "requiredCorrections": []
+    },
+    {
+      "reference": "Acts 15:34",
+      "decision": "pass",
+      "wordCount": 164,
+      "paragraphCount": 2,
+      "sourceUrls": [
+        "https://biblehub.com/bsb/acts/15.htm"
+      ],
+      "actualSourceRead": true,
+      "sourceCheck": {
+        "method": "Independent web open and find of Bible Hub BSB primary Scripture and Footnotes; generated chapter summary not used as evidence",
+        "footnote": "33 d",
+        "witnessLabels": "TR",
+        "variantVerified": "Silas decided to remain.",
+        "contextVerified": "Acts 15:31–41: encouragement, peaceful sending, teaching, disagreement over Mark, Paul chooses Silas; no itinerary invented."
+      },
+      "findings": [
+        "Main-text omission correctly identified; reported variant not represented as BSB Scripture.",
+        "No unsupported manuscript date, priority, or named-codex claim.",
+        "Pastoral applications and interpretive cautions are reasonable commentary, not attributed quotations or additional historical facts."
+      ],
+      "requiredCorrections": []
+    },
+    {
+      "reference": "Acts 24:7",
+      "decision": "pass",
+      "wordCount": 166,
+      "paragraphCount": 2,
+      "sourceUrls": [
+        "https://biblehub.com/bsb/acts/24.htm"
+      ],
+      "actualSourceRead": true,
+      "sourceCheck": {
+        "method": "Independent web open and find of Bible Hub BSB primary Scripture and Footnotes; generated chapter summary not used as evidence",
+        "footnote": "6 b",
+        "witnessLabels": "TR",
+        "variantVerified": "Longer variant spans portions 6–8; Lysias’ forcible removal in verse 7 is part of prosecution speech.",
+        "contextVerified": "Acts 24:1–27: accusations, defense, evidence, resurrection, conscience, bribe and confinement."
+      },
+      "findings": [
+        "Main-text omission correctly identified; reported variant not represented as BSB Scripture.",
+        "No unsupported manuscript date, priority, or named-codex claim.",
+        "Pastoral applications and interpretive cautions are reasonable commentary, not attributed quotations or additional historical facts."
+      ],
+      "requiredCorrections": []
+    },
+    {
+      "reference": "Acts 28:29",
+      "decision": "pass",
+      "wordCount": 165,
+      "paragraphCount": 2,
+      "sourceUrls": [
+        "https://biblehub.com/bsb/acts/28.htm"
+      ],
+      "actualSourceRead": true,
+      "sourceCheck": {
+        "method": "Independent web open and find of Bible Hub BSB primary Scripture and Footnotes; generated chapter summary not used as evidence",
+        "footnote": "28 g",
+        "witnessLabels": "BYZ and TR",
+        "variantVerified": "Departure and sharp dispute among Jewish hearers.",
+        "contextVerified": "Acts 28:23–31: explicitly mixed response, disagreement, Gentiles, two years welcoming and teaching."
+      },
+      "findings": [
+        "Main-text omission correctly identified; reported variant not represented as BSB Scripture.",
+        "No unsupported manuscript date, priority, or named-codex claim.",
+        "Pastoral applications and interpretive cautions are reasonable commentary, not attributed quotations or additional historical facts."
+      ],
+      "requiredCorrections": []
+    },
+    {
+      "reference": "Romans 16:24",
+      "decision": "pass",
+      "wordCount": 166,
+      "paragraphCount": 2,
+      "sourceUrls": [
+        "https://biblehub.com/bsb/romans/16.htm"
+      ],
+      "actualSourceRead": true,
+      "sourceCheck": {
+        "method": "Independent web open and find of Bible Hub BSB primary Scripture and Footnotes; generated chapter summary not used as evidence",
+        "footnote": "23 f",
+        "witnessLabels": "SBL, BYZ, and TR",
+        "variantVerified": "Grace blessing and Amen.",
+        "contextVerified": "Romans 16:20–27: grace already in verse 20, coworkers/Tertius/Gaius, doxology and obedience of faith."
+      },
+      "findings": [
+        "Main-text omission correctly identified; reported variant not represented as BSB Scripture.",
+        "No unsupported manuscript date, priority, or named-codex claim.",
+        "Pastoral applications and interpretive cautions are reasonable commentary, not attributed quotations or additional historical facts."
+      ],
+      "requiredCorrections": []
+    }
+  ]
+}

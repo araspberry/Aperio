@@ -1,0 +1,158 @@
+{
+  "reviewer": "/root",
+  "recordedAt": "2026-11-10T07:42:31.787961+00:00",
+  "scope": "Parent full reading and source verification of Genesis 31–32 final commentary drafts; independent sealed review and integration remain separate.",
+  "bundledScriptureRead": [
+    "Genesis 31:1–55",
+    "Genesis 32:1–32",
+    "Hosea 12:1–14",
+    "Genesis 28:10–22",
+    "Genesis 33:1–11",
+    "Genesis 35:1–15",
+    "Genesis 48:15–16",
+    "Joshua 24:2–3",
+    "Exodus 22:10–13",
+    "Genesis 22:15–18",
+    "Genesis 24:49–51",
+    "Genesis 27:18–29",
+    "Genesis 27:41–45",
+    "Genesis 30:25–43",
+    "Judges 6:11–24",
+    "Judges 13:15–23",
+    "Genesis 25:21–28",
+    "Genesis 27:30–40",
+    "Genesis 35:16–20",
+    "Genesis 20:3–7",
+    "Genesis 29:18–30",
+    "Exodus 3:7–10"
+  ],
+  "webSourcesRead": [
+    {
+      "url": "https://classic.net.bible.org/bible.php?book=Gen&chapter=31&mode=print",
+      "scope": "Complete chapter and all 119 notes through overlapping reads."
+    },
+    {
+      "url": "https://classic.net.bible.org/bible.php?book=Gen&chapter=32&mode=print",
+      "scope": "Complete chapter and all 83 notes through overlapping reads."
+    },
+    {
+      "url": "https://biblehub.com/bdb/3478.htm",
+      "scope": "Israel entry; actual etymological alternatives, not only a fixed God-fights gloss."
+    },
+    {
+      "url": "https://biblehub.com/bdb/6343.htm",
+      "scope": "Pachad entry including designation of deity at Genesis 31:42,53."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/32-28.htm",
+      "scope": "Actual Israel name and sarita/striven naming explanation."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/31-20.htm",
+      "scope": "Actual stole-the-heart idiom and no disclosure of departure."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/31-53.htm",
+      "scope": "Actual plural judge verb and Fear of Isaac oath."
+    },
+    {
+      "url": "https://biblehub.com/text/hosea/12-4.htm",
+      "scope": "Actual angel, prevailed, wept and sought favor wording; with-us MT pronoun compared to BSB rendering."
+    },
+    {
+      "url": "https://classic.net.bible.org/bible.php?book=Hos&chapter=12",
+      "scope": "Complete primary chapter and translator notes, especially 3–6 and 12–13 parallels."
+    },
+    {
+      "url": "https://biblehub.com/bdb/8655.htm",
+      "scope": "Full teraphim entry; idols and divination range, varied sizes, no established inheritance ownership inference."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/32-20.htm",
+      "scope": "Verified actual amar rather than maqel; repeated face idioms, kipper/appease, gift and acceptance."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/31-47.htm",
+      "scope": "Actual two names for the witness heap. Some automatically parsed morphology in the page is erroneous; name strings only used."
+    },
+    {
+      "url": "https://biblehub.com/bdb/3026.htm",
+      "scope": "Short Jegar-sahadutha heap entry and Hebrew equivalent."
+    },
+    {
+      "url": "https://biblehub.com/bdb/4709.htm",
+      "scope": "Mizpah outlook-point, Genesis 31:49 usage; malformed alternate gloss excluded."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/32-1.htm",
+      "scope": "Actual angels-of-God phrase."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/28-12.htm",
+      "scope": "Matching angels-of-God phrase in the Bethel departure dream."
+    },
+    {
+      "url": "https://biblehub.com/bdb/4266.htm",
+      "scope": "Mahanaim/two-camps name entry."
+    },
+    {
+      "url": "https://biblehub.com/text/genesis/31-13.htm",
+      "scope": "Actual God-of-Bethel identification, anointing and vow reference."
+    },
+    {
+      "url": "https://biblehub.com/bdb/79.htm",
+      "scope": "Actual wrestling verb entry; distinct word from Jacob/Jabbok despite sound association."
+    },
+    {
+      "url": "https://biblehub.com/bdb/6439.htm",
+      "scope": "Peniel/Penuel face-of-God name and forms."
+    },
+    {
+      "url": "https://biblehub.com/bdb/8280.htm",
+      "scope": "Sarah/persevere/strive entry with actual Genesis/Hosea occurrences and numbering distinction."
+    },
+    {
+      "url": "https://biblehub.com/bdb/1567.htm",
+      "scope": "Full Galeed witness-pile name entry, compared with actual Genesis 31:47 and Jegar-sahadutha entry."
+    }
+  ],
+  "sourceLimits": [
+    "Hosea 12 NET print endpoint failed with cache miss; ordinary endpoint succeeded.",
+    "NET 32 note 43 contains apparent copy error identifying maqel as thought; do not adopt in place of amar.",
+    "NET assertions of Jacob’s private realization, stopped fighting, magical motive for seeking the name, or guaranteed success in everything exceed explicit narrative detail; not adopted as established facts.",
+    "Israel name has debated etymology; narrative wordplay and original derivation must remain distinct.",
+    "NET 31 claims Jacob did not need the treaty and speculates that Laban wanted it because of missing idols; not treated as narrative facts.",
+    "No external scholarly articles cited within NET independently read.",
+    "English and Hebrew verse numbers differ from Genesis 31:55 through 32:32; canonical coverage follows bundled BSB."
+  ],
+  "humanTheologicalReview": "pending",
+  "release": "local-preview-only",
+  "draftReading": {
+    "chapters": [
+      31,
+      32
+    ],
+    "unitsRead": 45,
+    "paragraphsRead": 90,
+    "sourceListsRead": true,
+    "parentCorrectionsRequested": [],
+    "independentlyRequestedCorrectionsReread": [
+      "Genesis 31:13 now distinguishes recollection of God’s care before arrival in Genesis 35 from the subsequent altar at Bethel.",
+      "Genesis 31:31–32 now describes Jacob’s confidence, retaining explicit anger at verse 36.",
+      "Added Genesis 27 source supports the earlier Esau-threat reference."
+    ],
+    "writer32RefinementsReread": [
+      "Standardized vayye’aveq and added NET Hosea 12 plus Hebrew Genesis 32:25,30 sources."
+    ]
+  },
+  "writerRecordsRead": [
+    "genesis-31-checks.json",
+    "genesis-32-checks.json"
+  ],
+  "frozenFileHashes": {
+    "genesis-31.json": "8c11294ff61a5ea5ea12ba92c498548155d6b963492c897cf4682b9bd1cfa744",
+    "genesis-32.json": "52c775c931912197e7e25cd640797fa622c05d15b10fc2dca0f9d3ac2d108a14",
+    "genesis-31-checks.json": "48bee0171bc0ea6368ce63e5cd1c983abae8f375175fa2c28d2835ec2b4eb0e2",
+    "genesis-32-checks.json": "ec9731fe2606df7c5e236b7f9e0a92c3d94b3f1036913b9162b8b5765942e417"
+  }
+}

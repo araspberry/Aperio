@@ -1,0 +1,409 @@
+{
+  "writer": "exodus9_10_writer",
+  "checkDate": "2026-11-10",
+  "status": "writer-checked-awaiting-independent-review",
+  "humanTheologicalReview": "pending",
+  "scope": "Fresh scratch Exodus 9–10 only; 64 verses, 30 units; no integration or app changes.",
+  "actualSourceReadings": [
+    {
+      "sourceIds": [
+        "ex9",
+        "ex10"
+      ],
+      "readFrom": "primary-scripture.json and bundled bible.json",
+      "scope": "Exodus 9:1–35; 10:1–29",
+      "checked": "Full narrative, verse numbering, hardening subjects, scope of plague exemptions and remaining livestock/crops."
+    },
+    {
+      "sourceIds": [
+        "ex3",
+        "ex4",
+        "ex8"
+      ],
+      "readFrom": "aperio-ios/Aperio/Content/data/bible.json",
+      "scope": "Exodus 3:18–22; 4:21–23; 8:15–19,20–29,30–32",
+      "checked": "Earlier hand promise; prior divine-hardening announcement; human hardening after relief; magicians; earlier conditional offers."
+    },
+    {
+      "sourceIds": [
+        "ex11",
+        "ex12",
+        "ex14"
+      ],
+      "readFrom": "aperio-ios/Aperio/Content/data/bible.json",
+      "scope": "Exodus 11:1–10; 12:21–42; 14:15–31",
+      "checked": "11:8 departure remains after 10:29; 12:31 summons acknowledged; children and livestock departure; east wind at sea."
+    },
+    {
+      "sourceIds": [
+        "deut7",
+        "ps24",
+        "ps78",
+        "rom9",
+        "gen1",
+        "2cor4"
+      ],
+      "readFrom": "aperio-ios/Aperio/Content/data/bible.json",
+      "scope": "Deuteronomy 7:6–11; Psalm 24:1–10; Psalm 78:1–8; Romans 9:14–24; Genesis 1:1–5; 2 Corinthians 4:1–6",
+      "checked": "Love/covenant redemption; earth ownership; generational memory warns Israel; actual Pauline quotation; creation/light connection distinguished from direct plague interpretation."
+    },
+    {
+      "sourceIds": [
+        "net9"
+      ],
+      "url": "https://classic.net.bible.org/bible.php?book=Exo&chapter=9",
+      "scope": "Chapter text and notes 1–82 read across page segments; draft relies on verse 6 translator note 14",
+      "checked": "Note gives broad catastrophic-loss or all-kinds alternatives. Field restriction is separately proposed from biblical context; none is presented as certain. Other notes checked hardening, preservation, shelter, crop survival; no specific deity, disease or chronology claim adopted."
+    },
+    {
+      "sourceIds": [
+        "heb9_16"
+      ],
+      "url": "https://biblehub.com/text/exodus/9-16.htm",
+      "scope": "Complete verse 9:16 analysis",
+      "checked": "Actual form הֶעֱמַדְתִּיךָ; Hiphil perfect 1cs with 2ms suffix; causative standing wording."
+    },
+    {
+      "sourceIds": [
+        "bdb5975"
+      ],
+      "url": "https://biblehub.com/bdb/5975.htm",
+      "scope": "Entry opening and Hiphil section, especially sense 2 and its Exodus 9:16 reference",
+      "checked": "Maintain, opposed to overthrow, explicitly includes Exodus 9:16; preserves preferred contextual reading rather than an etymological theological argument."
+    },
+    {
+      "sourceIds": [
+        "net10"
+      ],
+      "url": "https://classic.net.bible.org/bible.php?book=Exo&chapter=10",
+      "scope": "Chapter text and notes 1–82 read across page segments; draft relies on verse 10 notes 30–33",
+      "checked": "Scornful wish; ambiguity between accusation of evil and warning of trouble. No deity allusion adopted; other checked notes on darkness, sea name, animals and final face idiom are not asserted as lexical claims."
+    }
+  ],
+  "unitChecks": [
+    {
+      "chapter": 9,
+      "range": "1–3",
+      "checked": "Divine hand recalls 3:20; field qualification retained; no species or economic statistics inferred.",
+      "sourceIds": [
+        "ex9",
+        "ex3"
+      ]
+    },
+    {
+      "chapter": 9,
+      "range": "4–5",
+      "checked": "Protection and announced time explicit; Deut 7 love/redemption connection is identified as later interpretation.",
+      "sourceIds": [
+        "ex9",
+        "deut7"
+      ]
+    },
+    {
+      "chapter": 9,
+      "range": "6–7",
+      "checked": "All-livestock wording tested against 9:3,10,19–21; alternatives remain qualified; no restocking invented; investigation does not yield release.",
+      "sourceIds": [
+        "ex9",
+        "net9"
+      ]
+    },
+    {
+      "chapter": 9,
+      "range": "8–10",
+      "checked": "Soot action before Pharaoh and boils on people/animals; no recorded prior warning; no medical identification.",
+      "sourceIds": [
+        "ex9"
+      ]
+    },
+    {
+      "chapter": 9,
+      "range": "11",
+      "checked": "Magicians previously could not reproduce gnats, now cannot stand; no claim about salvation or subsequent biography.",
+      "sourceIds": [
+        "ex9",
+        "ex8"
+      ]
+    },
+    {
+      "chapter": 9,
+      "range": "12",
+      "checked": "LORD explicitly hardens here, earlier forecast in 4:21 and human acts in 8:15,32; 9:34 prevents simplistic sequential separation.",
+      "sourceIds": [
+        "ex9",
+        "ex4",
+        "ex8"
+      ]
+    },
+    {
+      "chapter": 9,
+      "range": "13–14",
+      "checked": "Recurring demand and knowledge purpose with earth-wide claim; avoids unsupported equation of plagues with named gods.",
+      "sourceIds": [
+        "ex9"
+      ]
+    },
+    {
+      "chapter": 9,
+      "range": "15–16",
+      "checked": "Actual Hebrew causative checked with analysis and BDB Hiphil 2; preservation preferred in context; Romans 9:17–18 actual quotation and sovereignty argument read in 9:14–24.",
+      "sourceIds": [
+        "ex9",
+        "heb9_16",
+        "bdb5975",
+        "rom9"
+      ]
+    },
+    {
+      "chapter": 9,
+      "range": "17–19",
+      "checked": "Arrogance specified by refusal; forewarning includes protection available to Egyptian servants/animals; no universal immunity promise.",
+      "sourceIds": [
+        "ex9"
+      ]
+    },
+    {
+      "chapter": 9,
+      "range": "20–21",
+      "checked": "Officials respond differently; practical fear of warning distinguished from an inferred complete conversion.",
+      "sourceIds": [
+        "ex9"
+      ]
+    },
+    {
+      "chapter": 9,
+      "range": "22–24",
+      "checked": "Moses obeys, LORD sends; unprecedented severity measured within Egyptian history; no dating claim.",
+      "sourceIds": [
+        "ex9"
+      ]
+    },
+    {
+      "chapter": 9,
+      "range": "25–26",
+      "checked": "Fields specified and shelter context retained; Goshen exemption limited to explicit hail; 31–32 qualifies crop destruction.",
+      "sourceIds": [
+        "ex9"
+      ]
+    },
+    {
+      "chapter": 9,
+      "range": "27–28",
+      "checked": "Explicit confession and release promise; this time preserved; sincerity judged by narrative outcome without invented private intent.",
+      "sourceIds": [
+        "ex9"
+      ]
+    },
+    {
+      "chapter": 9,
+      "range": "29–30",
+      "checked": "Prayer and earth ownership compared with Psalm 24; 9:20 retained as counterevidence to treating officials as homogeneous.",
+      "sourceIds": [
+        "ex9",
+        "ps24"
+      ]
+    },
+    {
+      "chapter": 9,
+      "range": "31–32",
+      "checked": "Crop survival by growth stage explains food remaining in 10:5; no calendar reconstruction.",
+      "sourceIds": [
+        "ex9",
+        "ex10"
+      ]
+    },
+    {
+      "chapter": 9,
+      "range": "33–35",
+      "checked": "Relief followed by human sin/hardening; compare 8:15 while retaining divine hardening in 9:12.",
+      "sourceIds": [
+        "ex9",
+        "ex8"
+      ]
+    },
+    {
+      "chapter": 10,
+      "range": "1–2",
+      "checked": "God claims hardening while 9:34 names sin; generational memory compared with Psalm 78:1–8 including warning against Israel’s own stubbornness.",
+      "sourceIds": [
+        "ex10",
+        "ex9",
+        "ps78"
+      ]
+    },
+    {
+      "chapter": 10,
+      "range": "3",
+      "checked": "Humility connected to actual release demand; prior confession/refusal checked in 9:27–35.",
+      "sourceIds": [
+        "ex10",
+        "ex9"
+      ]
+    },
+    {
+      "chapter": 10,
+      "range": "4–6",
+      "checked": "Locusts target hail survivors; next-day warning; fathers/grandfathers literary contrast with 10:2 is interpretive, not Hebrew identity claim.",
+      "sourceIds": [
+        "ex10",
+        "ex9"
+      ]
+    },
+    {
+      "chapter": 10,
+      "range": "7",
+      "checked": "Officials urge release because Egypt ruined; no fuller conversion inferred; differentiation from Pharaoh retained.",
+      "sourceIds": [
+        "ex10"
+      ]
+    },
+    {
+      "chapter": 10,
+      "range": "8–9",
+      "checked": "Inclusive ages/sexes/animals; children’s participation compared with 12:24–27 without making later ritual already given.",
+      "sourceIds": [
+        "ex10",
+        "ex12"
+      ]
+    },
+    {
+      "chapter": 10,
+      "range": "10–11",
+      "checked": "NET notes 30–33 support ambiguous evil line and scorn; retained families give leverage as consequence, not asserted private motive.",
+      "sourceIds": [
+        "ex10",
+        "net10"
+      ]
+    },
+    {
+      "chapter": 10,
+      "range": "12–13",
+      "checked": "Day/night east wind explicit; compare 14:21 within 14:15–31 for distinct rescue purpose; no mechanism invention or wind/Spirit equation.",
+      "sourceIds": [
+        "ex10",
+        "ex14"
+      ]
+    },
+    {
+      "chapter": 10,
+      "range": "14–15",
+      "checked": "Unequaled swarm within Egypt; destruction of survivors; darkened surface anticipates darkness as literary observation.",
+      "sourceIds": [
+        "ex10"
+      ]
+    },
+    {
+      "chapter": 10,
+      "range": "16–17",
+      "checked": "Confession now names LORD and brothers, asks forgiveness; no explicit release promise here; no private deceit alleged.",
+      "sourceIds": [
+        "ex10",
+        "ex9"
+      ]
+    },
+    {
+      "chapter": 10,
+      "range": "18–20",
+      "checked": "West wind, complete removal, divine hardening; no claim crops restored or sea location inferred.",
+      "sourceIds": [
+        "ex10"
+      ]
+    },
+    {
+      "chapter": 10,
+      "range": "21–22",
+      "checked": "Three-day darkness and no newly recorded warning; Genesis 1 comparison labeled literary/theological; no deity equivalence or cause asserted.",
+      "sourceIds": [
+        "ex10",
+        "gen1"
+      ]
+    },
+    {
+      "chapter": 10,
+      "range": "23",
+      "checked": "Physical paralysis and Israelite light kept primary; 2 Cor 4 creation/light/Christ link expressly later, not direct exegesis of plague.",
+      "sourceIds": [
+        "ex10",
+        "2cor4",
+        "gen1"
+      ]
+    },
+    {
+      "chapter": 10,
+      "range": "24–26",
+      "checked": "New livestock condition, sacrifice requirement and limited present knowledge; actual departure with animals in 12:31–38.",
+      "sourceIds": [
+        "ex10",
+        "ex12"
+      ]
+    },
+    {
+      "chapter": 10,
+      "range": "27–29",
+      "checked": "Threat and apparent final audience tested against 11:4–8 and 12:31; 11 continuation qualified and later summons acknowledged, no absolute claim of no communication.",
+      "sourceIds": [
+        "ex10",
+        "ex11",
+        "ex12"
+      ]
+    }
+  ],
+  "resolvedChanges": [
+    {
+      "range": "10:14–15",
+      "change": "Removed an unnecessary species/count disclaimer in favor of explaining the loss of the remaining harvest."
+    },
+    {
+      "range": "9:12 title",
+      "requestedBy": "exodus7_10_review",
+      "change": "Changed title to The LORD is named as the one who hardens Pharaoh, preventing any implication that divine hardening was not already explicit in the earlier forecasts."
+    }
+  ],
+  "accessLimits": [
+    "Canonical sources were read from the bundled BSB, not by fetching every linked BSB web page.",
+    "NET, Hebrew-analysis and BDB pages were available; NET notes are secondary translator commentary, used for the specifically identified claims. No Egyptian primary documents or modern disease/species studies were consulted.",
+    "The overlap check is a local twelve-word and exact-paragraph check, not a worldwide originality audit."
+  ],
+  "validation": {
+    "method": "Imported aperio-ios/scripts/verse_study.py; canon and validate against bundled Bible; additionally checked complete used source sets, two paragraphs per unit, editorial statuses and exact verse multiplicity.",
+    "draftParagraphs": 60,
+    "existingVerseStudyParagraphsCompared": 1918,
+    "legacyFilesCompared": [
+      "aperio-ios/Aperio/Content/data/study/1/9.json",
+      "aperio-ios/Aperio/Content/data/study/1/10.json"
+    ],
+    "legacyTextStringsCompared": 5224,
+    "duplicateDraftParagraphs": [],
+    "twelveWordMatches": []
+  },
+  "drafts": [
+    {
+      "file": "exodus-9.json",
+      "bookIndex": 1,
+      "chapter": 9,
+      "writer": "exodus9_10_writer",
+      "sha256": "d3947b7aadb2c21008a9d1ff35216b18730c4f0119b488c8c08991bc5b46bd34",
+      "sections": 16,
+      "expectedVerses": 35,
+      "coveredVerses": 35,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1630,
+      "editorialFlags": []
+    },
+    {
+      "file": "exodus-10.json",
+      "bookIndex": 1,
+      "chapter": 10,
+      "writer": "exodus9_10_writer",
+      "sha256": "824af302787afb8a7a46197f0458536f9f793d1f7db839c856eee4bd128100ec",
+      "sections": 14,
+      "expectedVerses": 29,
+      "coveredVerses": 29,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1422,
+      "editorialFlags": []
+    }
+  ]
+}

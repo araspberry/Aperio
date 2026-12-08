@@ -7,9 +7,9 @@ import CryptoKit
     func presentationAnchor(for session: ASWebAuthenticationSession) -> ASPresentationAnchor {
         UIApplication.shared.connectedScenes.compactMap { $0 as? UIWindowScene }.flatMap(\.windows).first(where: \.isKeyWindow) ?? ASPresentationAnchor()
     }
-    func open(_ url: URL) async throws -> URL {
+    func open(_ url: URL, callbackScheme: String = "aperio") async throws -> URL {
         try await withCheckedThrowingContinuation { continuation in
-            session = ASWebAuthenticationSession(url:url,callbackURLScheme:"aperio") { [weak self] url,error in
+            session = ASWebAuthenticationSession(url:url,callbackURLScheme:callbackScheme) { [weak self] url,error in
                 Task { @MainActor in self?.session = nil }
                 if let url { continuation.resume(returning:url) }
                 else { continuation.resume(throwing:error ?? AccountFailure(message:"Sign-in was cancelled.")) }
@@ -25,6 +25,7 @@ struct AccountSignInView: View {
     let library: ContentLibrary
     @EnvironmentObject var account: AccountStore
     @EnvironmentObject var personal: PersonalStore
+    @Environment(\.colorScheme) private var colorScheme
     @StateObject private var browser = AccountBrowser()
     @State private var nonce: String?
     @State private var signingIn = false
@@ -50,7 +51,7 @@ struct AccountSignInView: View {
                         Text(conflict.cloud?.note ?? "Removed from your account.")
                         Button("Keep device version") { personal.resolveStudyConflict(conflict.id,useDevice:true) }
                         Button("Keep website version") { personal.resolveStudyConflict(conflict.id,useDevice:false) }
-                    }.font(.subheadline).padding(16).background(.white,in:RoundedRectangle(cornerRadius:14))
+                    }.font(.subheadline).padding(16).background(Theme.card,in:RoundedRectangle(cornerRadius:14))
                 }
                 Button("Sign out") { signingOut = true }
                 Button("Delete Aperio account",role:.destructive) { deleting = true }.disabled(account.busy)
@@ -74,15 +75,22 @@ struct AccountSignInView: View {
                         case .failure(let error):
                             if (error as? ASAuthorizationError)?.code != .canceled { account.message = "Apple sign-in could not finish. Please try again." }
                         }
-                    }.signInWithAppleButtonStyle(.black).frame(height:52).clipShape(RoundedRectangle(cornerRadius:10)).disabled(signingIn).accessibilityIdentifier("account.apple")
+                    }.signInWithAppleButtonStyle(colorScheme == .dark ? .white : .black).frame(height:52).clipShape(RoundedRectangle(cornerRadius:10)).disabled(signingIn).accessibilityIdentifier("account.apple")
                     Button {
                         signingIn = true
                         Task {
                             defer { signingIn = false }
                             do {
                                 let verifier = try account.randomVerifier()
-                                let callback = try await browser.open(account.googleURL(verifier:verifier))
-                                try await account.finishGoogle(callback,verifier:verifier)
+                                if let google = account.googleNative {
+                                    // Straight to Google, which shows Aperio's name.
+                                    let state = try account.randomVerifier(), nonce = try account.randomVerifier()
+                                    let callback = try await browser.open(google.authorizationURL(verifier:verifier,state:state,nonce:nonce),callbackScheme:google.callbackScheme)
+                                    try await account.finishGoogleNative(google,callback:callback,verifier:verifier,state:state,nonce:nonce)
+                                } else {
+                                    let callback = try await browser.open(account.googleURL(verifier:verifier))
+                                    try await account.finishGoogle(callback,verifier:verifier)
+                                }
                             } catch { if (error as? ASWebAuthenticationSessionError)?.code != .canceledLogin { account.message = error.localizedDescription } }
                         }
                     } label: {

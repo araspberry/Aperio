@@ -1,0 +1,89 @@
+{
+  "date": "2026-11-10",
+  "timeZone": "America/New_York",
+  "writer": "AI drafting agent /root/genesis13_14",
+  "status": "draft-awaiting-independent-review",
+  "humanTheologicalReview": "pending",
+  "drafts": [
+    {
+      "file": "genesis-29.json",
+      "bookIndex": 0,
+      "chapter": 29,
+      "writer": "AI drafting agent /root/genesis13_14",
+      "sha256": "d78c3c5782f6a4bf037de3ac8d06fed01da06aec0b53f4754406f5f7f75a9ebb",
+      "sections": 19,
+      "expectedVerses": 35,
+      "coveredVerses": 35,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1921,
+      "reviewedRanges": [[1,3],[4,6],[7,8],[9,10],[11,12],[13,14],[15,15],[16,17],[18,20],[21,22],[23,24],[25,25],[26,27],[28,30],[31,31],[32,32],[33,33],[34,34],[35,35]]
+    }
+  ],
+  "actualWriterChecks": [
+    "Re-read the current native continuation document and its Scripture-interpreting-Scripture rule. Checked the assigned scratch location before drafting; the Genesis 29–30 directory was absent, so no saved Genesis 29 draft was overwritten.",
+    "Read all of Genesis 29 and 30 in the actual bundled Berean Standard Bible. The fresh draft covers all 35 Genesis 29 verses once in order, through 19 units with two substantive paragraphs each.",
+    "Read every official NET Genesis 29 translator/study note. Preserved distinctions between the text's reported actions and the notes' interpretive suggestions about motives, discipline, Leah's appearance, and name derivations.",
+    "Read Genesis 24:10–32,50–67 for the earlier well encounter, Rebekah's family relationship, running to the household, Laban's reception, and marriage journey. Read Genesis 28:1–5,10,13–15 for Jacob's destination and the promise of divine presence. The parallels are explained without converting the well's stone or sheep into an unsupported allegory.",
+    "Checked the well's shared watering routine, Jacob's advice, Rachel's work as a shepherd, the repeated kinship references, the kiss and tears, and Laban's greeting directly against Genesis 29:1–14. No unrecorded romantic strategy, motive to ingratiate himself, supernatural strength, or precise emotional cause is asserted.",
+    "Checked the month's stay, wage invitation, explicit offer of seven years for Rachel, and completed service against 29:14–22. Read Genesis 31:14–16,38–41 for the later family account of Laban's arrangements. The initial wage question is distinguished from the later dishonoring of the agreement, and the daughters' unreported responses are not invented.",
+    "Read BDB H7390 and the actual Hebrew of 29:17. Rakkot is identified as a form of rak with the tender/delicate/weak range. The precise description of Leah's eyes remains uncertain; the draft does not diagnose defective vision or declare her unattractive.",
+    "Checked the evening substitution, intercourse, morning discovery, and Zilpah's transfer against 29:23–25. Laban is named as the directing actor; Leah's response is left unreported. No specific veil, drunkenness, darkness mechanism, wedding costume, or degree of Leah's willing participation is supplied.",
+    "Read Genesis 27:15–27,35–36 and BDB H7411, together with NET's note about ramah and mirmah. The younger/older substitution and related deceit vocabulary establish the comparison with Jacob's earlier action. The draft does not claim that God commanded Laban's deception or explicitly identifies it as a particular divine punishment.",
+    "Checked the bridal week and additional service directly in 29:26–30 and the NET translator notes. Rachel is given after Leah's bridal week, with the second seven years subsequently served; the draft does not make Jacob wait fourteen years before marrying Rachel.",
+    "Checked the notices about Zilpah and Bilhah against 29:24,29 and their later roles in Genesis 30. The prose recognizes their dependent positions without inventing their own words, desires, or agreements.",
+    "Read BDB H8130, the actual Hebrew of 29:31, Deuteronomy 21:15–17, and the Hebrew of Deuteronomy 21:15. Senuah is explained in the immediate loved-more context of 29:30, preserving the seriousness of Leah's rejection. The later law is a contextual lexical parallel, not a claim that Jacob was being judged by an already promulgated Deuteronomic code.",
+    "Read Genesis 16:7–14 for God's seeing and hearing Hagar's affliction, and Genesis 30:22–24 for His later care for Rachel. God's attention to Leah is not turned into a universal fertility guarantee, moral ranking of the sisters, or measure of anyone's worth.",
+    "Read BDB H7205 and the Hebrew of 29:32 for Reuben's seeing/son wordplay. Read BDB H8095 and the Hebrew of 29:33 for the narrative association of Simeon with shama. The names are explained through the account's wordplay rather than treating every name explanation as an undisputed historical etymology.",
+    "Read BDB H3867 and the actual Hebrew of 29:34 for lavah and the joining/attachment wordplay with Levi. Read BDB H3034 and the Hebrew of 29:35 for odeh, from yadah, and the praise connection with Judah. Leah's hope of winning Jacob's affection is distinguished from a report that his affections changed.",
+    "Read Genesis 30:17–21 to verify that Leah's pause in childbearing was temporary, Genesis 49:8–10 for the later Judah/praise language, and Matthew 1:1–3 for Judah in Jesus' genealogy. The later canonical significance is distinguished from what Leah herself says at the birth.",
+    "Ran native scripts/verse_study.py validation against the actual bundled canon. It returned 19 units, 35 verses, 1,921 paragraph words, and no editorial flags. Verified editorial-draft and human-review-pending status, exact ordered coverage, two paragraphs per unit, and resolved source IDs.",
+    "Compared normalized twelve-word spans from all draft paragraphs with all 1,190 local chapter-essay JSON files except index.json; no matching spans were found. Compared normalized whole paragraphs against existing saved verse-study notes; no duplicates were found. This is a limited local exact-overlap check, not comprehensive plagiarism certification.",
+    "Read every drafted unit in the final prose pass. Parent and independent reviewer each reported reading all 19 units and the source claims with no required corrections. The draft bytes were unchanged after their readings. Only the assigned scratch draft and writer record were written; independent approval is documented separately."
+  ],
+  "checkedWebSources": [
+    "https://classic.net.bible.org/bible.php?book=Gen&chapter=29",
+    "https://biblehub.com/bdb/7390.htm",
+    "https://biblehub.com/bdb/8130.htm",
+    "https://biblehub.com/bdb/7411.htm",
+    "https://biblehub.com/bdb/7205.htm",
+    "https://biblehub.com/bdb/8095.htm",
+    "https://biblehub.com/bdb/3867.htm",
+    "https://biblehub.com/bdb/3034.htm",
+    "https://biblehub.com/text/genesis/29-17.htm",
+    "https://biblehub.com/text/genesis/29-31.htm",
+    "https://biblehub.com/text/genesis/29-32.htm",
+    "https://biblehub.com/text/genesis/29-33.htm",
+    "https://biblehub.com/text/genesis/29-34.htm",
+    "https://biblehub.com/text/genesis/29-35.htm",
+    "https://biblehub.com/text/deuteronomy/21-15.htm"
+  ],
+  "bundledScriptureChecked": [
+    "Genesis 16:7–14",
+    "Genesis 21:1–3",
+    "Genesis 24:10–32,50–67",
+    "Genesis 27:15–27,35–36",
+    "Genesis 28:1–5,10,13–15",
+    "Genesis 29",
+    "Genesis 30",
+    "Genesis 31:14–16,38–41",
+    "Genesis 33:1–7,13",
+    "Genesis 49:8–10",
+    "Deuteronomy 21:15–17",
+    "Matthew 1:1–3"
+  ],
+  "sourceCorrectionsAndLimits": [
+    "NET's assertions that Jacob's primary motive at the well was to ingratiate himself with Laban and that Laban may have needed convincing of Jacob's identity were not adopted as narrated facts.",
+    "NET's description of Laban's substitution as God's disciplinary method goes beyond an explicit statement in Genesis. The draft uses the actual reversal and related Hebrew vocabulary while leaving God's unspoken purpose unasserted.",
+    "NET's assessment that Leah did not measure up to Rachel is stronger than the uncertain eye adjective itself establishes. The draft preserves the ambiguity of rak and the explicit description of Rachel.",
+    "BDB expresses doubt about historical name meanings where NET gives more confident explanations. Simeon, Levi, Reuben, and Judah are explained through the narrative's verified wordplay, without requiring those associations to be exhaustive historical derivations.",
+    "BDB H3867's web display links its opening Ecclesiastes abbreviation to Genesis 8:13; that unrelated cross-reference was not used. The relevant Genesis 29:34 entry and actual Hebrew were checked directly.",
+    "BibleHub generated overview material was not used. Consulted material was BDB and the actual Hebrew text, alongside the official NET notes and the actual bundled Bible."
+  ],
+  "resolvedProseCorrections": [],
+  "limitations": [
+    "This writer record is not independent approval; the separate reviewer records checks of the final exact hash.",
+    "Human theological review remains pending.",
+    "No app integration, build, simulator action, archive, packaging, upload, or publication was performed by this writer."
+  ]
+}

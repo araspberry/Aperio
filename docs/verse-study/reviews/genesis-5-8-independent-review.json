@@ -1,0 +1,374 @@
+{
+  "reviewDate": "2026-11-09",
+  "reviewedAt": "2026-11-09T13:34:17.795653+00:00",
+  "reviewer": "Independent AI reviewer /root/word_alignment",
+  "status": "editorial-draft",
+  "humanTheologicalReview": "pending",
+  "decision": "passed-independent-ai-review-for-preview",
+  "scope": "Independent close-reading review of every Genesis 5–8 unit, actual source claims and complete coverage. This is AI editorial review, not human theological approval. Only the exact recorded file bytes passed.",
+  "drafts": [
+    {
+      "file": "genesis-5.json",
+      "filename": "genesis-5.json",
+      "bookIndex": 0,
+      "chapter": 5,
+      "writer": "AI drafting agent /root/verse_commentary",
+      "sha256": "10370d556bab375f87aa4f3dd766bebe269e718bc9684eaaf63efb0fd2b3c31b",
+      "sections": 13,
+      "expectedVerses": 32,
+      "coveredVerses": 32,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1266,
+      "wordCountMethod": "whitespace-delimited paragraph words",
+      "reviewedRanges": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          12,
+          14
+        ],
+        [
+          15,
+          17
+        ],
+        [
+          18,
+          20
+        ],
+        [
+          21,
+          22
+        ],
+        [
+          23,
+          24
+        ],
+        [
+          25,
+          27
+        ],
+        [
+          28,
+          29
+        ],
+        [
+          30,
+          31
+        ],
+        [
+          32,
+          32
+        ]
+      ]
+    },
+    {
+      "file": "genesis-6.json",
+      "filename": "genesis-6.json",
+      "bookIndex": 0,
+      "chapter": 6,
+      "writer": "AI drafting agent /root/verse_commentary",
+      "sha256": "1deb5a7a368fa08db73dc4757d9054f61607b03beebd39763b15da82422b043f",
+      "sections": 17,
+      "expectedVerses": 22,
+      "coveredVerses": 22,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1680,
+      "wordCountMethod": "whitespace-delimited paragraph words",
+      "reviewedRanges": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          14,
+          14
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          17,
+          17
+        ],
+        [
+          18,
+          18
+        ],
+        [
+          19,
+          20
+        ],
+        [
+          21,
+          21
+        ],
+        [
+          22,
+          22
+        ]
+      ]
+    },
+    {
+      "file": "genesis-7.json",
+      "filename": "genesis-7.json",
+      "bookIndex": 0,
+      "chapter": 7,
+      "writer": "AI drafting agent /root/verse_study_ui",
+      "sha256": "49316927f77c6535eeb690e384ca96f593a2e15507cba479a1cc2184c1678c4b",
+      "sections": 12,
+      "expectedVerses": 24,
+      "coveredVerses": 24,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1171,
+      "wordCountMethod": "whitespace-delimited paragraph words",
+      "reviewedRanges": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          17,
+          18
+        ],
+        [
+          19,
+          20
+        ],
+        [
+          21,
+          23
+        ],
+        [
+          24,
+          24
+        ]
+      ]
+    },
+    {
+      "file": "genesis-8.json",
+      "filename": "genesis-8.json",
+      "bookIndex": 0,
+      "chapter": 8,
+      "writer": "AI drafting agent /root/verse_study_ui",
+      "sha256": "d1fa611b9edc643658a0f6dc594dbf0c8b8ad550be4ce14a9b75a6586a941327",
+      "sections": 13,
+      "expectedVerses": 22,
+      "coveredVerses": 22,
+      "missingVerses": [],
+      "duplicateVerses": [],
+      "paragraphWordCount": 1289,
+      "wordCountMethod": "whitespace-delimited paragraph words",
+      "reviewedRanges": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          15,
+          17
+        ],
+        [
+          18,
+          19
+        ],
+        [
+          20,
+          20
+        ],
+        [
+          21,
+          21
+        ],
+        [
+          22,
+          22
+        ]
+      ]
+    }
+  ],
+  "requiredCorrections": [],
+  "resolvedCorrections": [
+    {
+      "id": "G7-G8-PROSE",
+      "file": "genesis-7.json / genesis-8.json",
+      "passage": "7:4–10, 13–14, 17–18, 21–23; 8:6–21",
+      "issue": "Several passages contained unnecessary cautions about ideas the text did not introduce, making the prose sound defensive rather than like sustained explanation.",
+      "resolution": "Writer completed a substantive style pass, removing such cautions as a second ark, avoiding practical action, a faithless raven, and identifying the dove as the Spirit. Reviewer read every final unit again and checked the replacement explanations against the passage."
+    },
+    {
+      "id": "G8-RUACH",
+      "file": "genesis-8.json",
+      "passage": "8:1",
+      "issue": "Reference to Genesis 1 Spirit rendering should remain consistent with the qualified discussion of Spirit/wind in the Genesis 1 draft.",
+      "resolution": "Writer added as the BSB renders it when referring to the Spirit in Genesis 1. Reviewer verified contextual wind in Genesis 8 and the semantic range in BDB."
+    }
+  ],
+  "actualChecks": [
+    "Read every paragraph in all 55 close-reading units against the actual bundled BSB Genesis 5–8 Scripture. The 100 verses are covered exactly once in order, with single verses or natural groups of up to three verses. No chapter essay was relabeled as verse commentary.",
+    "Independently parsed the final draft bytes, derived expected verse numbers from bundled bible.json, checked ordered exact coverage and sourceId resolution, confirmed unique source identifiers and no repeated full paragraphs, and matched each final SHA-256 to the writer’s frozen file.",
+    "Genesis 5: checked every named father, son, age, total and recorded death against the text. Identified Enoch and Lamech within their distinct family lines, checked chapter 4 references, and verified that Genesis 5:32 does not claim the three sons are triplets or specify birth order.",
+    "Genesis 5: NET translator notes support adam as collective humanity here and walking with God as sustained fellowship. Read Hebrews 11:5–7 for the explicitly later interpretation of Enoch and Noah. The draft distinguishes that canonical explanation from Genesis’s brief description.",
+    "Genesis 5:28–29: verified Noah’s association with rest and nacham comfort as sound-play between different roots in NET5 and BDB H5162. The draft avoids treating the name as an exact dictionary equation or inventing biological explanations for the stated lifespans.",
+    "Genesis 6:1–4: read the actual NET6 discussion of heavenly beings, Sethite descendants and powerful rulers and Job 1:6. The draft reports disagreement and NET’s preference accurately. Read Genesis 11:10–17 and the Genesis 6 BSB footnotes to check the 120-year alternatives and ancient remain/contend rendering. The Nephilim derivation remains uncertain, as BDB H5303 states.",
+    "Genesis 6:5–13: checked nacham H5162 and atsav H6087 for contextual sorrow/grief; tamim H8549 for moral integrity in this passage; hamas H2555 for violence and wrong; shachat H7843 for corruption/destruction. Also read the Hebrew text of 6:13. The draft does not infer genetic purity, collapse every lexical meaning into one verse, or claim that all interpreters detach favor from Noah’s character.",
+    "Genesis 6:14–18: checked uncertain gopher wood in BDB H1613 and BSB footnotes, approximate cubit conversions of 450 by 75 by 45 feet, and roof/skylight/window alternatives. Verified covenant/commitment in BDB H1285, its first appearance in the Genesis text, and Genesis 9:8–17 for the later unfolding of the covenant. No pitch/atonement etymology or exhaustive construction plan is invented.",
+    "Genesis 6:19–22: compared the animals’ stated preservation, pair instructions, food gathering and Noah’s comprehensive obedience with the actual text. Hebrews 11:7 is explicitly a later canonical connection and was read directly.",
+    "Genesis 7: checked each entry scene, the household, clean/unclean distinctions, and male/female preservation. NET7 confirms two by two describes paired entry and need not contradict seven pairs. The draft identifies seven pairs as the BSB rendering and does not invent a list of clean species.",
+    "Genesis 7:11–12: checked tehom H8415 at both Genesis 1:2 and 7:11 in BDB and NET7. Creation reversal is described as a literary/theological connection; no measured modern geological reconstruction is claimed.",
+    "Genesis 7:17–24 and 8:2–14: checked every flood date and interval across both chapters. Forty days of rain, 150 days of prevailing waters, ark rest on month seven/day seventeen, mountaintops on month ten/day one, the later forty-day wait, the two seven-day waits, and the two dates in Noah’s 601st year are not incorrectly added or collapsed. Fifteen cubits is stated as the BSB reading of water above the mountains rather than universal total depth.",
+    "Genesis 7:21–23: the notes retain the loss of human and animal life and the dry-land/breathing scope of verse 22. Rescue and judgment are read with Genesis 6’s corruption and violence rather than turned into a harmless adventure or an unsupported rule for every modern disaster.",
+    "Genesis 8:1: verified zakar H2142, including BDB’s divine remembering with protection/deliverance and Genesis 8:1 citation, plus NET’s action-oriented explanation. Ruach H7307 is wind in this context; its wider breath/spirit range does not transfer every sense into this verse.",
+    "Genesis 8:4–5: NET identifies Ararat with the Urartu region and discusses the plural mountains. The note does not identify the exact modern summit or assert a recovered ark site. Read all three dove episodes, raven movement, drying dates and departure instructions against the actual narrative.",
+    "Genesis 8:20–22: verified the first explicit Genesis altar, clean-animal sacrifice after preservation, the human-language description of acceptance in NET8, and the BSB/NET concessive even though rendering. The continuing rhythms are not represented as a promise that every location escapes crop failure; Genesis 12:10 directly supplies the later famine example.",
+    "Reread every final Genesis 7–8 unit after the style pass and the Genesis 8:1 qualifier. Ran a normalized 12-word-window comparison of final paragraphs against all local chapter-commentary JSON files except index.json; no matching window remained. This is a limited local overlap check, not comprehensive plagiarism certification.",
+    "Sources consulted were Scripture, original lexicon entries, and translator notes. BibleHub’s generated summaries were not used as evidence or source prose. Draft status and human theological review pending are retained; review does not certify unqualified scholarly consensus."
+  ],
+  "checkedSources": [
+    "https://biblehub.com/bsb/genesis/1.htm",
+    "https://biblehub.com/bsb/genesis/2.htm",
+    "https://biblehub.com/bsb/genesis/3.htm",
+    "https://biblehub.com/bsb/genesis/4.htm",
+    "https://biblehub.com/bsb/genesis/5.htm",
+    "https://biblehub.com/bsb/genesis/6.htm",
+    "https://biblehub.com/bsb/genesis/7.htm",
+    "https://biblehub.com/bsb/genesis/8.htm",
+    "https://biblehub.com/bsb/genesis/9.htm",
+    "https://biblehub.com/bsb/genesis/10.htm",
+    "https://biblehub.com/bsb/genesis/11.htm",
+    "https://biblehub.com/bsb/genesis/12.htm",
+    "https://biblehub.com/bsb/job/1.htm",
+    "https://biblehub.com/bsb/hebrews/11.htm",
+    "https://bible.org/sites/bible.org/resources/netbible/gen5_notes.htm",
+    "https://bible.org/sites/bible.org/resources/netbible/gen6_notes.htm",
+    "https://bible.org/sites/bible.org/resources/netbible/gen7_notes.htm",
+    "https://bible.org/sites/bible.org/resources/netbible/gen8_notes.htm",
+    "https://biblehub.com/bdb/5162.htm",
+    "https://biblehub.com/bdb/5303.htm",
+    "https://biblehub.com/bdb/6087.htm",
+    "https://biblehub.com/bdb/8549.htm",
+    "https://biblehub.com/bdb/2555.htm",
+    "https://biblehub.com/bdb/7843.htm",
+    "https://biblehub.com/bdb/1613.htm",
+    "https://biblehub.com/bdb/1285.htm",
+    "https://biblehub.com/text/genesis/6-13.htm",
+    "https://biblehub.com/bdb/8415.htm",
+    "https://biblehub.com/bdb/2142.htm",
+    "https://biblehub.com/bdb/7307.htm"
+  ],
+  "limitations": [
+    "Human theological review remains pending.",
+    "This record covers dedicated Genesis 5–8 verse notes only; it does not approve legacy chapter essays.",
+    "No app edit, package, deployment or visitor-time AI request was introduced by this review.",
+    "The local exact-span overlap check is not a comprehensive plagiarism assessment."
+  ]
+}
